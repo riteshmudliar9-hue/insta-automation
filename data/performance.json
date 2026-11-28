@@ -258,7 +258,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:23.754780"
+   "fetched": "2026-11-28T22:54:40.674433"
   },
   "17914894887513259": {
    "id": "C1-2026-10-30",
@@ -278,7 +278,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:24.137412"
+   "fetched": "2026-11-28T22:54:41.284077"
   },
   "18097498862137309": {
    "id": "R1-2026-10-31",
@@ -289,16 +289,16 @@
    "date": "2026-10-31",
    "metrics": {
     "reach": 2,
-    "views": 4,
+    "views": 5,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 12529,
-    "ig_reels_video_view_total_time": 62649
+    "ig_reels_avg_watch_time": 10537,
+    "ig_reels_video_view_total_time": 63225
    },
-   "fetched": "2026-11-28T00:37:24.605925"
+   "fetched": "2026-11-28T22:54:41.771936"
   },
   "18106136219124221": {
    "id": "C1-2026-10-31",
@@ -318,7 +318,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:25.097653"
+   "fetched": "2026-11-28T22:54:42.428449"
   },
   "18011779505776759": {
    "id": "R3-2026-11-01",
@@ -329,16 +329,16 @@
    "date": "2026-11-01",
    "metrics": {
     "reach": 7,
-    "views": 13,
+    "views": 14,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 1635,
-    "ig_reels_video_view_total_time": 14717
+    "ig_reels_avg_watch_time": 1525,
+    "ig_reels_video_view_total_time": 15256
    },
-   "fetched": "2026-11-28T00:37:25.490476"
+   "fetched": "2026-11-28T22:54:43.550251"
   },
   "17976311646157299": {
    "id": "R2-2026-11-01",
@@ -349,16 +349,16 @@
    "date": "2026-11-01",
    "metrics": {
     "reach": 44,
-    "views": 50,
+    "views": 51,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 1524,
-    "ig_reels_video_view_total_time": 73180
+    "ig_reels_avg_watch_time": 1505,
+    "ig_reels_video_view_total_time": 73751
    },
-   "fetched": "2026-11-28T00:37:25.862757"
+   "fetched": "2026-11-28T22:54:44.256328"
   },
   "18088562087313529": {
    "id": "R3-2026-11-02",
@@ -369,16 +369,16 @@
    "date": "2026-11-02",
    "metrics": {
     "reach": 98,
-    "views": 119,
+    "views": 120,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3650,
-    "ig_reels_video_view_total_time": 390576
+    "ig_reels_avg_watch_time": 3621,
+    "ig_reels_video_view_total_time": 391122
    },
-   "fetched": "2026-11-28T00:37:26.190264"
+   "fetched": "2026-11-28T22:54:44.659941"
   },
   "17915659536517767": {
    "id": "R3-2026-11-03",
@@ -389,16 +389,16 @@
    "date": "2026-11-03",
    "metrics": {
     "reach": 14,
-    "views": 17,
+    "views": 18,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3258,
-    "ig_reels_video_view_total_time": 48880
+    "ig_reels_avg_watch_time": 3092,
+    "ig_reels_video_view_total_time": 49474
    },
-   "fetched": "2026-11-28T00:37:26.519741"
+   "fetched": "2026-11-28T22:54:45.569148"
   },
   "18100714499082089": {
    "id": "C1-2026-11-03",
@@ -418,7 +418,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:26.860627"
+   "fetched": "2026-11-28T22:54:46.229444"
   },
   "18350354326254097": {
    "id": "C1-2026-11-04",
@@ -438,7 +438,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:27.305374"
+   "fetched": "2026-11-28T22:54:47.040838"
   },
   "18138422668729549": {
    "id": "C1-2026-11-05",
@@ -458,7 +458,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:27.712439"
+   "fetched": "2026-11-28T22:54:47.647256"
   },
   "18221681746352226": {
    "id": "R2-2026-11-06",
@@ -469,16 +469,16 @@
    "date": "2026-11-06",
    "metrics": {
     "reach": 10,
-    "views": 15,
+    "views": 16,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 1139,
-    "ig_reels_video_view_total_time": 15956
+    "ig_reels_avg_watch_time": 1091,
+    "ig_reels_video_view_total_time": 16374
    },
-   "fetched": "2026-11-28T00:37:28.073457"
+   "fetched": "2026-11-28T22:54:48.359122"
   },
   "18221973046345893": {
    "id": "C1-2026-11-06",
@@ -498,7 +498,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:28.466797"
+   "fetched": "2026-11-28T22:54:48.869145"
   },
   "18221385628358334": {
    "id": "R2-2026-11-07",
@@ -509,16 +509,16 @@
    "date": "2026-11-07",
    "metrics": {
     "reach": 21,
-    "views": 23,
+    "views": 24,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 1789,
-    "ig_reels_video_view_total_time": 42952
+    "ig_reels_avg_watch_time": 1741,
+    "ig_reels_video_view_total_time": 43529
    },
-   "fetched": "2026-11-28T00:37:28.815048"
+   "fetched": "2026-11-28T22:54:49.747486"
   },
   "18029105531701167": {
    "id": "C1-2026-11-07",
@@ -538,7 +538,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:29.174789"
+   "fetched": "2026-11-28T22:54:50.591174"
   },
   "18153381661513907": {
    "id": "C1-2026-11-08",
@@ -558,7 +558,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:29.607313"
+   "fetched": "2026-11-28T22:54:51.276667"
   },
   "17874093885646285": {
    "id": "R2-2026-11-09",
@@ -569,16 +569,16 @@
    "date": "2026-11-09",
    "metrics": {
     "reach": 29,
-    "views": 34,
+    "views": 35,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 1684,
-    "ig_reels_video_view_total_time": 60640
+    "ig_reels_avg_watch_time": 1655,
+    "ig_reels_video_view_total_time": 61238
    },
-   "fetched": "2026-11-28T00:37:29.885915"
+   "fetched": "2026-11-28T22:54:51.939426"
   },
   "18118799447042892": {
    "id": "R3-2026-11-09",
@@ -589,16 +589,16 @@
    "date": "2026-11-09",
    "metrics": {
     "reach": 100,
-    "views": 117,
+    "views": 118,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 2356,
-    "ig_reels_video_view_total_time": 261539
+    "ig_reels_avg_watch_time": 2340,
+    "ig_reels_video_view_total_time": 262189
    },
-   "fetched": "2026-11-28T00:37:30.247706"
+   "fetched": "2026-11-28T22:54:52.361697"
   },
   "18120509542770400": {
    "id": "C1-2026-11-09",
@@ -618,7 +618,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:30.666471"
+   "fetched": "2026-11-28T22:54:52.857430"
   },
   "18091584512275932": {
    "id": "R3-2026-11-10",
@@ -629,16 +629,16 @@
    "date": "2026-11-10",
    "metrics": {
     "reach": 17,
-    "views": 25,
+    "views": 26,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3128,
-    "ig_reels_video_view_total_time": 75094
+    "ig_reels_avg_watch_time": 3029,
+    "ig_reels_video_view_total_time": 75741
    },
-   "fetched": "2026-11-28T00:37:31.201608"
+   "fetched": "2026-11-28T22:54:53.564028"
   },
   "18118981814058592": {
    "id": "R3-2026-11-11",
@@ -649,16 +649,16 @@
    "date": "2026-11-11",
    "metrics": {
     "reach": 44,
-    "views": 53,
+    "views": 54,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3383,
-    "ig_reels_video_view_total_time": 169185
+    "ig_reels_avg_watch_time": 3329,
+    "ig_reels_video_view_total_time": 169810
    },
-   "fetched": "2026-11-28T00:37:31.508412"
+   "fetched": "2026-11-28T22:54:54.125404"
   },
   "18116772473134051": {
    "id": "R1-2026-11-12",
@@ -669,16 +669,16 @@
    "date": "2026-11-12",
    "metrics": {
     "reach": 5,
-    "views": 7,
+    "views": 8,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3582,
-    "ig_reels_video_view_total_time": 32242
+    "ig_reels_avg_watch_time": 3284,
+    "ig_reels_video_view_total_time": 32849
    },
-   "fetched": "2026-11-28T00:37:31.831906"
+   "fetched": "2026-11-28T22:54:54.508818"
   },
   "18644745763020277": {
    "id": "R2-2026-11-13",
@@ -689,16 +689,16 @@
    "date": "2026-11-13",
    "metrics": {
     "reach": 31,
-    "views": 36,
+    "views": 37,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 2452,
-    "ig_reels_video_view_total_time": 88283
+    "ig_reels_avg_watch_time": 2402,
+    "ig_reels_video_view_total_time": 88905
    },
-   "fetched": "2026-11-28T00:37:32.177474"
+   "fetched": "2026-11-28T22:54:54.972206"
   },
   "18044248028838487": {
    "id": "C1-2026-11-13",
@@ -718,7 +718,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:32.596824"
+   "fetched": "2026-11-28T22:54:55.373381"
   },
   "18417790153082031": {
    "id": "R3-2026-11-14",
@@ -729,16 +729,16 @@
    "date": "2026-11-14",
    "metrics": {
     "reach": 5,
-    "views": 9,
+    "views": 10,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4295,
-    "ig_reels_video_view_total_time": 34366
+    "ig_reels_avg_watch_time": 3891,
+    "ig_reels_video_view_total_time": 35022
    },
-   "fetched": "2026-11-28T00:37:32.956945"
+   "fetched": "2026-11-28T22:54:55.878310"
   },
   "17997396765013224": {
    "id": "R1-2026-11-14",
@@ -749,16 +749,16 @@
    "date": "2026-11-14",
    "metrics": {
     "reach": 22,
-    "views": 33,
+    "views": 34,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 1552,
-    "ig_reels_video_view_total_time": 54352
+    "ig_reels_avg_watch_time": 1532,
+    "ig_reels_video_view_total_time": 55166
    },
-   "fetched": "2026-11-28T00:37:33.365874"
+   "fetched": "2026-11-28T22:54:56.354955"
   },
   "18141251272715720": {
    "id": "C1-2026-11-14",
@@ -778,7 +778,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:33.688141"
+   "fetched": "2026-11-28T22:54:56.787418"
   },
   "17939595105404370": {
    "id": "R1-2026-11-15",
@@ -789,16 +789,16 @@
    "date": "2026-11-15",
    "metrics": {
     "reach": 4,
-    "views": 6,
+    "views": 7,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3088,
-    "ig_reels_video_view_total_time": 24710
+    "ig_reels_avg_watch_time": 2955,
+    "ig_reels_video_view_total_time": 26597
    },
-   "fetched": "2026-11-28T00:37:33.981707"
+   "fetched": "2026-11-28T22:54:57.357931"
   },
   "18343965286272798": {
    "id": "R3-2026-11-15",
@@ -809,16 +809,16 @@
    "date": "2026-11-15",
    "metrics": {
     "reach": 12,
-    "views": 18,
+    "views": 19,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 2897,
-    "ig_reels_video_view_total_time": 52153
+    "ig_reels_avg_watch_time": 2787,
+    "ig_reels_video_view_total_time": 52969
    },
-   "fetched": "2026-11-28T00:37:34.428188"
+   "fetched": "2026-11-28T22:54:58.174741"
   },
   "17972608041193102": {
    "id": "R2-2026-11-15",
@@ -829,16 +829,16 @@
    "date": "2026-11-15",
    "metrics": {
     "reach": 16,
-    "views": 20,
+    "views": 21,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 1766,
-    "ig_reels_video_view_total_time": 37101
+    "ig_reels_avg_watch_time": 1827,
+    "ig_reels_video_view_total_time": 40200
    },
-   "fetched": "2026-11-28T00:37:34.791024"
+   "fetched": "2026-11-28T22:54:59.533613"
   },
   "18123030887060118": {
    "id": "C1-2026-11-15",
@@ -858,7 +858,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:35.266200"
+   "fetched": "2026-11-28T22:55:00.009746"
   },
   "18435986434148993": {
    "id": "C1-2026-11-16",
@@ -878,7 +878,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:35.600358"
+   "fetched": "2026-11-28T22:55:00.513701"
   },
   "17958015750317919": {
    "id": "C1-2026-11-17",
@@ -898,7 +898,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:35.957381"
+   "fetched": "2026-11-28T22:55:01.167911"
   },
   "17981751968924349": {
    "id": "R1-2026-11-18",
@@ -909,16 +909,16 @@
    "date": "2026-11-18",
    "metrics": {
     "reach": 10,
-    "views": 12,
+    "views": 13,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3047,
-    "ig_reels_video_view_total_time": 39611
+    "ig_reels_avg_watch_time": 5002,
+    "ig_reels_video_view_total_time": 70036
    },
-   "fetched": "2026-11-28T00:37:36.250921"
+   "fetched": "2026-11-28T22:55:01.881011"
   },
   "18132856063744185": {
    "id": "C1-2026-11-18",
@@ -938,7 +938,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:36.604983"
+   "fetched": "2026-11-28T22:55:02.173372"
   },
   "18140053345732832": {
    "id": "C1-2026-11-19",
@@ -958,7 +958,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:36.909512"
+   "fetched": "2026-11-28T22:55:02.991155"
   },
   "18034402712684290": {
    "id": "R3-2026-11-22",
@@ -969,16 +969,16 @@
    "date": "2026-11-22",
    "metrics": {
     "reach": 22,
-    "views": 63,
+    "views": 64,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 1486,
-    "ig_reels_video_view_total_time": 93662
+    "ig_reels_avg_watch_time": 1479,
+    "ig_reels_video_view_total_time": 94690
    },
-   "fetched": "2026-11-28T00:37:37.298119"
+   "fetched": "2026-11-28T22:55:03.625046"
   },
   "17911197123334119": {
    "id": "R2-2026-11-22",
@@ -989,16 +989,16 @@
    "date": "2026-11-22",
    "metrics": {
     "reach": 11,
-    "views": 12,
+    "views": 13,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 1353,
-    "ig_reels_video_view_total_time": 16245
+    "ig_reels_avg_watch_time": 1355,
+    "ig_reels_video_view_total_time": 17618
    },
-   "fetched": "2026-11-28T00:37:37.761183"
+   "fetched": "2026-11-28T22:55:04.031386"
   },
   "18160782373520072": {
    "id": "C1-2026-11-22",
@@ -1018,7 +1018,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:38.089841"
+   "fetched": "2026-11-28T22:55:04.854809"
   },
   "18158665822534590": {
    "id": "C1-2026-11-23",
@@ -1038,7 +1038,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:38.431728"
+   "fetched": "2026-11-28T22:55:05.366205"
   },
   "17960290755082015": {
    "id": "C1-2026-11-24",
@@ -1058,7 +1058,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:38.816479"
+   "fetched": "2026-11-28T22:55:06.133949"
   },
   "18235620049325025": {
    "id": "C1-2026-11-25",
@@ -1078,7 +1078,7 @@
     "profile_visits": 2,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:39.328644"
+   "fetched": "2026-11-28T22:55:06.678557"
   },
   "18006742476034403": {
    "id": "C1-2026-11-26",
@@ -1098,7 +1098,7 @@
     "profile_visits": 0,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:39.712034"
+   "fetched": "2026-11-28T22:55:07.369588"
   },
   "18107909321022474": {
    "id": "R2-2026-11-27",
@@ -1108,17 +1108,17 @@
    "topic": "Searching across shop Gmail, Drive, and Calendar simultaneously using Google Search Personal Intelligence",
    "date": "2026-11-27",
    "metrics": {
-    "reach": 10,
-    "views": 14,
+    "reach": 17,
+    "views": 22,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 1151,
-    "ig_reels_video_view_total_time": 16127
+    "ig_reels_avg_watch_time": 1082,
+    "ig_reels_video_view_total_time": 23810
    },
-   "fetched": "2026-11-28T00:37:40.033719"
+   "fetched": "2026-11-28T22:55:07.640431"
   },
   "18113857895199393": {
    "id": "C1-2026-11-27",
@@ -1128,17 +1128,77 @@
    "topic": "5 practical everyday AI skills every Indian SMB staff member should master based on Zoho-LinkedIn research",
    "date": "2026-11-27",
    "metrics": {
-    "reach": 0,
-    "views": 0,
+    "reach": 1,
+    "views": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "profile_visits": 0,
+    "follows": 0
+   },
+   "fetched": "2026-11-28T22:55:08.212137"
+  },
+  "18147561544890498": {
+   "id": "R3-2026-11-28",
+   "kind": "reel",
+   "format": "myth_fact",
+   "hook": "Kya aapka client data AI bankruptcy mein neelam ho sakta hai?",
+   "topic": "Why storing client data on consumer AI platforms creates severe data loss and sale risks in bankruptcy",
+   "date": "2026-11-28",
+   "metrics": {
+    "reach": 40,
+    "views": 44,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 2348,
+    "ig_reels_video_view_total_time": 96285
+   },
+   "fetched": "2026-11-28T22:55:08.730003"
+  },
+  "18120249485584291": {
+   "id": "R2-2026-11-28",
+   "kind": "reel",
+   "format": "manual_vs_auto",
+   "hook": "Simple text data ke liye Premium AI models pe Zapier tasks waste mat karo.",
+   "topic": "Choosing the right AI model on Zapier: OpenAI vs Anthropic vs Gemini for specific business tasks",
+   "date": "2026-11-28",
+   "metrics": {
+    "reach": 33,
+    "views": 74,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 2018,
+    "ig_reels_video_view_total_time": 133228
+   },
+   "fetched": "2026-11-28T22:55:09.582486"
+  },
+  "18658308301019240": {
+   "id": "C1-2026-11-28",
+   "kind": "carousel",
+   "format": "checklist",
+   "hook": "CERT-In WhatsApp warning: 4 security checks for merchant accounts",
+   "topic": "4 essential WhatsApp Business security steps to safeguard merchant accounts against data exposure vulnerabilities",
+   "date": "2026-11-28",
+   "metrics": {
+    "reach": 1,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "profile_visits": 0,
+    "profile_visits": 1,
     "follows": 0
    },
-   "fetched": "2026-11-28T00:37:40.356739"
+   "fetched": "2026-11-28T22:55:10.356787"
   }
  },
  "account": [
@@ -1350,6 +1410,12 @@
    "date": "2026-11-28",
    "followers_count": 2,
    "media_count": 67,
+   "id": "29357876020471934"
+  },
+  {
+   "date": "2026-11-28",
+   "followers_count": 3,
+   "media_count": 71,
    "id": "29357876020471934"
   }
  ]
