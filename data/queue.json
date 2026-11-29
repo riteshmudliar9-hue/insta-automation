@@ -6783,10 +6783,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1795929153,
-  "log": [],
+  "log": [
+   "2026-11-29T15:07:23.273967+05:30 published https://www.instagram.com/reel/DgUhqPThbmr/"
+  ],
   "dm_keyword": "EMAIL",
-  "dm_text": "Here are the 4 ways to handle the January 2027 Gmail Send As shutdown for your custom domain emails: 1. Cloudflare SMTP + Desktop App: Onboard domain in Cloudflare (Compute > Email Service > Email Sending), create API token, and configure outgoing SMTP to smtp.mx.cloudflare.net (port 465) in Apple Mail or Outlook. Cost: Free. 2. Migadu Micro: Mailbox hosting allowing 200 incoming and 20 outgoing emails daily. Cost: $19/year. 3. Fastmail: Full email hosting with web and mobile apps. Cost: $60/year. 4. Google Workspace: Keeps native Send As inside Gmail web and app. Cost: $7/month per user (annual plan)."
+  "dm_text": "Here are the 4 ways to handle the January 2027 Gmail Send As shutdown for your custom domain emails: 1. Cloudflare SMTP + Desktop App: Onboard domain in Cloudflare (Compute > Email Service > Email Sending), create API token, and configure outgoing SMTP to smtp.mx.cloudflare.net (port 465) in Apple Mail or Outlook. Cost: Free. 2. Migadu Micro: Mailbox hosting allowing 200 incoming and 20 outgoing emails daily. Cost: $19/year. 3. Fastmail: Full email hosting with web and mobile apps. Cost: $60/year. 4. Google Workspace: Keeps native Send As inside Gmail web and app. Cost: $7/month per user (annual plan).",
+  "media_id": "17913783537572776",
+  "permalink": "https://www.instagram.com/reel/DgUhqPThbmr/",
+  "published_at": "2026-11-29T15:07:23.273967+05:30"
  }
 ]
