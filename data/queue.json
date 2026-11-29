@@ -6575,9 +6575,11 @@
    "brand_consistency": 9,
    "publish_readiness": 9
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1795929153,
-  "log": [],
+  "log": [
+   "2026-11-29T23:53:30.715163+05:30 published https://www.instagram.com/reel/DgVd3BpuLBs/"
+  ],
   "dm_keyword": "PROPOSAL",
   "dm_text": "Here is the 4-step AI agent proposal workflow: 1. Input criteria: Provide a spreadsheet of client URLs and rules (e.g. sitemaps under 3,000 pages). 2. Connect pricing data: Use ChatGPT plugins to read HubSpot CRM records and past agreements to establish pricing tiers based on client size. 3. Template formatting: Point the agent to Google Drive templates or reference decks to generate a clean 1-page draft. 4. Human check: Review flagged discrepancies (like renewal dates) and approve final outgoing emails.",
   "presenter": {
@@ -6590,7 +6592,7 @@
      "line": "Client proposals manually banane mein hours waste mat karo, kyunki AI ye kaam ghanton mein karta hai.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points a finger at the camera to emphasize the problem. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Client proposals manually banane mein hours waste mat karo, kyunki AI ye kaam ghanton mein karta hai.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 785,
      "file": null,
      "got_msg": null
     },
@@ -6601,7 +6603,7 @@
      "line": "Spreadsheet mein client site URLs aur rules setup karo, phir ChatGPT past agreements se pricing calculate karega.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly and lowers his voice for a professional tip. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Spreadsheet mein client site URLs aur rules setup karo, phir ChatGPT past agreements se pricing calculate karega.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 786,
      "file": null,
      "got_msg": null
     },
@@ -6611,7 +6613,7 @@
      "cover": 2,
      "desc": "close-up of a laptop screen showing a spreadsheet with website URLs and pricing columns",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a laptop screen showing a spreadsheet with website URLs and pricing columns. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 787,
      "file": null,
      "got_msg": null
     },
@@ -6622,7 +6624,7 @@
      "line": "Google Drive templates se draft ready ho jayega, comment PROPOSAL, main aapko pura workflow DM kar dunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and shrugs lightly while gesturing towards the screen. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Google Drive templates se draft ready ho jayega, comment PROPOSAL, main aapko pura workflow DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 788,
      "file": null,
      "got_msg": null
     },
@@ -6632,7 +6634,7 @@
      "cover": 3,
      "desc": "over-the-shoulder shot of a phone on a desk receiving a notification",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a desk receiving a notification. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 789,
      "file": null,
      "got_msg": null
     }
@@ -6748,8 +6750,13 @@
    ],
    "composed_from": null,
    "hook_title": "AI Proposal Workflow",
-   "cta": "Comment PROPOSAL for the list"
-  }
+   "cta": "Comment PROPOSAL for the list",
+   "prompts_sent": true,
+   "prompts_sent_at": 1795976650
+  },
+  "media_id": "17959235793316903",
+  "permalink": "https://www.instagram.com/reel/DgVd3BpuLBs/",
+  "published_at": "2026-11-29T23:53:30.715163+05:30"
  },
  {
   "id": "R1-2026-11-29",
