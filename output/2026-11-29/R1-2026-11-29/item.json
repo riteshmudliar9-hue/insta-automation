@@ -1,0 +1,269 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Gmail 'Send As' feature shutdown force-migrates SMB email setups to custom domains",
+  "angle": "If your shop uses custom domain email mapped inside free Gmail via 'Send As', a 2027 deadline will break your outgoing client emails unless you update settings.",
+  "audience_problem": "Small business owners rely on free Gmail 'Send As' settings to send business emails without paying per-user Google Workspace fees.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   24
+  ],
+  "evergreen": true,
+  "keywords": [
+   "gmail send as",
+   "business email",
+   "email setup",
+   "google workspace",
+   "small business tip"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 10,
+   "viral": 8
+  },
+  "total": 8.72
+ },
+ "piece": {
+  "hooks": [
+   "Free Gmail se custom domain email bhejte ho? Ye badal raha hai.",
+   "Agar aap Gmail mein Send As option use karte ho, ye dekho.",
+   "January 2027 se aapke domain email ka Gmail setup toot jayega.",
+   "Custom domain mail ke liye Workspace ka monthly bill nahi dena? Ye dekho.",
+   "Stop relying on free Gmail Send As for custom domain emails."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets small business owners using free Gmail with custom domain Send As to save money, creating immediate curiosity without clickbait.",
+  "title": "Gmail Send As Shutdown 2027: Fix Custom Domain Emails",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Free Gmail se custom domain email bhejte ho? Ye badal raha hai.",
+    "on_screen": "Gmail Send As Closing",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Gmail Send As Stopping",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain Google policy change",
+    "narration": "Google January 2027 se non-hosted domains ka Send As option band kar raha hai.",
+    "on_screen": "Jan 2027 Deadline",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Send As ending Jan 2027",
+     "Non-Google domains affected",
+     "Gmail web and app impacted"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show operational risk",
+    "narration": "Invoices aur quotes regular gmail ID se jane lagenge, aapke domain se nahi.",
+    "on_screen": "Client Trust Risk",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Now",
+    "right_label": "Jan 2027",
+    "rows": [
+     {
+      "left": "info@yourshop.com",
+      "right": "yourshop@gmail.com"
+     },
+     {
+      "left": "Custom domain",
+      "right": "Personal Gmail"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain what stays working",
+    "narration": "Incoming email forwarding chalega, par reply karne ke liye hosting chahiye hogi.",
+    "on_screen": "Forwarding Still Works",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Incoming mail forwards",
+     "Replies need SMTP server"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide alternatives",
+    "narration": "Aap Cloudflare SMTP, Migadu 19 dollars per year, ya Workspace pe switch kar sakte ho.",
+    "on_screen": "4 Fixes Available",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Cloudflare SMTP (Free)",
+     "Migadu ($19/year)",
+     "Google Workspace ($7/mo)",
+     "Fastmail ($60/year)"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action",
+    "narration": "Comment EMAIL, main aapko saare 4 fixes aur detailed setup steps DM kar dunga.",
+    "on_screen": "Comment EMAIL",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment EMAIL For Guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to fix Gmail Send As shutdown for custom domain emails in 2027. Say you run a hardware store in Jaipur and use free Gmail with Send As to send GST invoices from your custom domain. In January 2027, Google stops letting Gmail send mail from third-party addresses it does not host. Incoming emails will still forward into Gmail, but outgoing replies will revert to your personal gmail address. You can fix this by routing outgoing mail through Cloudflare SMTP, using affordable hosts like Migadu ($19/year), or upgrading to Google Workspace ($7/month). Comment EMAIL for the full setup guide.",
+  "hashtags": [
+   "#Gmail",
+   "#SmallBusinessIndia",
+   "#EmailSetup",
+   "#GoogleWorkspace",
+   "#Cloudflare"
+  ],
+  "keywords": [
+   "gmail send as 2027",
+   "custom domain email gmail",
+   "cloudflare email routing smtp",
+   "google workspace price india",
+   "business email setup"
+  ],
+  "claims": [
+   {
+    "claim": "Google is removing Send As for third-party non-Google hosted addresses in January 2027.",
+    "source_id": 24
+   },
+   {
+    "claim": "Auto-forwarding incoming mail into Gmail will continue to work.",
+    "source_id": 24
+   },
+   {
+    "claim": "Google Workspace list price is $7 per month per user on the annual plan.",
+    "source_id": 24
+   },
+   {
+    "claim": "Migadu Micro mailbox hosting plan costs $19 per year.",
+    "source_id": 24
+   },
+   {
+    "claim": "Cloudflare added authenticated SMTP submission on June 8, 2026.",
+    "source_id": 24
+   }
+  ],
+  "dm_keyword": "EMAIL",
+  "dm_text": "Here are the 4 ways to handle the January 2027 Gmail Send As shutdown for your custom domain emails: 1. Cloudflare SMTP + Desktop App: Onboard domain in Cloudflare (Compute > Email Service > Email Sending), create API token, and configure outgoing SMTP to smtp.mx.cloudflare.net (port 465) in Apple Mail or Outlook. Cost: Free. 2. Migadu Micro: Mailbox hosting allowing 200 incoming and 20 outgoing emails daily. Cost: $19/year. 3. Fastmail: Full email hosting with web and mobile apps. Cost: $60/year. 4. Google Workspace: Keeps native Send As inside Gmail web and app. Cost: $7/month per user (annual plan)."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 9,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 10,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Google is removing Send As for third-party non-Google hosted addresses in January 2027.",
+    "supported": true
+   },
+   {
+    "claim": "Auto-forwarding incoming mail into Gmail will continue to work.",
+    "supported": true
+   },
+   {
+    "claim": "Google Workspace list price is $7 per month per user on the annual plan.",
+    "supported": true
+   },
+   {
+    "claim": "Migadu Micro mailbox hosting plan costs $19 per year.",
+    "supported": true
+   },
+   {
+    "claim": "Cloudflare added authenticated SMTP submission on June 8, 2026.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1: Visual card contains plain minimal text that duplicates the top headline.",
+   "Scene 6: Visual card is a text placeholder repeat of the top title."
+  ],
+  "issues": [
+   "Scene 5 mentions Cloudflare SMTP as a free fix, but should clarify in speech/caption that this requires using a desktop mail app (like Apple Mail or Outlook), as Cloudflare lacks IMAP and Gmail app won't support Send As for non-Google SMTP."
+  ],
+  "fix_instructions": "Specify clearly in the narration or caption that using Cloudflare SMTP (Option 1) requires switching to a desktop mail client like Apple Mail or Thunderbird, since it cannot be used directly inside Gmail web/app after Jan 2027."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 34.5,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R1-2026-11-29/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R1-2026-11-29/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R1-2026-11-29/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R1-2026-11-29/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R1-2026-11-29/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R1-2026-11-29/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   2.99,
+   16.41,
+   3.34,
+   3.56,
+   4.97,
+   3.27
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R1-2026-11-29/try1",
+ "attempt": 1,
+ "approved": true,
+ "hook": "Free Gmail se custom domain email bhejte ho? Ye badal raha hai.",
+ "log": [
+  "attempt 1: PASS {'hook': 8, 'originality': 9, 'practical_value': 8, 'natural_language': 8, 'accuracy': 10, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[24] Hacker News — Gmail \"Send as\" ends January 2027\nURL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\nBlog Gmail âSend asâ ends January 2027: a fix for Cloudflare Email Routing Gmail drops âSend asâ for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain.\nTB Tom Baker 27 November 2026, 14 minute read\nThe short answer: from January 2027, Gmail stops letting you send as addresses it does not host, and that includes any address on your own domain that Cloudflare Email Routing forwards to Gmail. Forwarding into Gmail keeps working, but your replies would go out from your @gmail.com address. To keep replying as you@yourdomain.com , send through Cloudflare Email Sendingâs SMTP server from a desktop mail app, move the domain to a mailbox host, or use an inbox that runs in your own Cloudflare account.\nI run more than twenty domains on Cloudflare, and for years my own setup was exactly the one this change breaks: catch-all forwarding into Gmail, and a âSend asâ entry for every address I replied from. Below is what changes, what each way out costs, and the three traps I would want to know about before touching DNS.\nFacts in this guide were checked against Googleâs and Cloudflareâs own documentation on 27 November 2026. Sources are listed at the end.\nGoogle is removing three features for addresses it does not host: âSend asâ for third-party addresses in Gmail on the web and in the Gmail mobile apps, Gmailify, and fetching mail from other accounts over POP. Forwarding into Gmail, IMAP access to Gmail, and Send as for Gmail or Workspace addresses all keep working.\nGoogleâs help page on the change is short and specific. The sentence that matters for Cloudflare users is this one:\nYou will no longer be able to send mail from third-party email accounts in Gmail on the web or in the Gmail mobile apps.\nThe Send as help page now carries the same warning at the top.\nSend as for any address Gmail does not host.\nGmailify , which applied Gmailâs spam filtering and labels to another providerâs account.\nCheck mail from other accounts , Gmailâs POP fetch.\nForwarding into Gmail. Google says plainly that you can keep auto-forwarding another providerâs mail to your Gmail address.\nIMAP and POP access to Gmail from Apple Mail, Outlook, Thunderbird and other clients.\nSend as for Google-hosted identities : other Gmail addresses, and aliases on a Google Workspace account.\nMail you already have. Imported and received messages stay put.\nDoes this affect a domain on Cloudflare Email Routing?\nYes. Google keeps Send as only for âGoogle-hosted identitiesâ. Cloudflare Email Routing only forwards mail; it does not host a mailbox, so an address it forwards is a third-party address to Gmail. That holds even if your Send as entry sends through smtp.gmail.com with an app password.\nA lot of guides hedge on this. Googleâs wording does not:\nYou can continue to use âSend asâ for any Google-hosted identities, including other Gmail addresses or aliases associated with your Google Workspace account. The discontinuation will not impact these addresses, which only applies to third-party, non-Google email accounts.\nIf your domainâs MX records point at Cloudflare, Google does not host that address. The common Cloudflare Routing setup, where Send as uses smtp.gmail.com as its outgoing server, is still a third-party address in Gmailâs settings, and it is what goes away.\nOne more thing people try: the Gmail mobile app can still add non-Google accounts. That only helps if the other account has a mailbox the app can log in to over IMAP. Cloudflare Email Routing has no IMAP server, so there is nothing to add.\nThere are four realistic ways to keep replying from your domain: send through Cloudflareâs own SMTP server from a desktop mail app, move the domainâs mail to a mailbox host, switch to Google Workspace, or run an inbox inside your own Cloudflare account. They differ mostly in cost per domain and in how much setup each new address needs.\nPrices are US list prices from each providerâs pricing page on 27 November 2026: Google Workspace ($7 a month per user on the annual plan, $8.40 flexible), Fastmail ($60 for 12 months), Migadu (Micro is $19 a year, yearly only), and iCloud+ ($0.99 a month for 50 GB in US dollar regions). Cloudflareâs side is covered in what Cloudflare Email Sending costs .\nThe small print on option B matters if you have many domains:\nMigadu Micro allows 200 incoming and 20 outgoing messages a day across the account, and its domain limit is âalmost unlimitedâ.\niCloud+ Custom Email Domain allows up to five domains with up to 10 addresses each , and needs an Apple Account with two-factor authentication.\nA domainâs MX records can only point one way. Moving to any host means Cloudflare Email Routing stops receiving for that domain.\nOne domain, you like Gmail, and you are happy to reply from a desktop app: option A. It is the smallest change.\nA few domains, and you want a phone app and IMAP: option B. Migadu Micro is the cheapest; Fastmail is the most polished.\nA team that already lives in Google Docs and Calendar: option C. It is the only option that keeps Send as inside Gmail itself.\nMany domains, catch-all on all of them, and a Mac: option D. Adding a domain costs nothing extra, and every address on it can reply as itself. I compare every app that does this in every inbox for Cloudflare Email Routing, compared .\nOption A step by step: Apple Mail and Cloudflareâs SMTP server\nCloudflare Email Sending has an SMTP endpoint at smtp.mx.cloudflare.net , port 465, implicit TLS only. Onboard your domain for Email Sending, create an API token with the Email Sending: Edit permission, then add the server to your mail app with the username api_token and the token as the password.\nCloudflare added authenticated SMTP submission on 8 June 2026 , as a beta, alongside the Workers binding and the REST API. It is the piece that makes option A possible without writing any code.\nIn the Cloudflare dashboard, go to Compute > Email Service > Email Sending , select Onboard Domain and pick the domain. Cloudflare adds these records :\nMX cf-bounce.yourdomain.com route1.mx.cloudflare.net MX cf-bounce.yourdomain.com route2.mx.cloudflare.net MX cf-bounce.yourdomain.com route3.mx.cloudflare.net TXT cf-bounce.yourdomain.com \"v=spf1 include:_spf.mx.cloudflare.net ~all\" TXT cf-bounce._domainkey.yourdomain.com (DKIM public key) TXT _dmarc.yourdomain.com (only if you have no DMARC record yet) These live on the cf-bounce subdomain and sit alongside your Email Routing records on the root domain, so receiving is not affected. Read the DMARC trap below before you press Done.\nCreate a Cloudflare API token with the Email Sending: Edit permission. Cloudflare accepts account-owned tokens, which it recommends, and user-owned ones.\nTreat it like a password. Cloudflareâs SMTP reference is explicit: anyone with the token can send email from any onboarded domain on the account. If you onboard twenty domains, one lea",
+ "id": "R1-2026-11-29",
+ "caption_final": "How to fix Gmail Send As shutdown for custom domain emails in 2027. Say you run a hardware store in Jaipur and use free Gmail with Send As to send GST invoices from your custom domain. In January 2027, Google stops letting Gmail send mail from third-party addresses it does not host. Incoming emails will still forward into Gmail, but outgoing replies will revert to your personal gmail address. You can fix this by routing outgoing mail through Cloudflare SMTP, using affordable hosts like Migadu ($19/year), or upgrading to Google Workspace ($7/month). Comment EMAIL for the full setup guide.\n\n#Gmail #SmallBusinessIndia #EmailSetup #GoogleWorkspace #Cloudflare"
+}

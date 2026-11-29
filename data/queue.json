@@ -6542,5 +6542,251 @@
   "media_id": "18658308301019240",
   "permalink": "https://www.instagram.com/p/DgR8jMdkUVl/",
   "published_at": "2026-11-28T15:05:04.147542+05:30"
+ },
+ {
+  "id": "R2-2026-11-29",
+  "kind": "reel",
+  "date": "2026-11-29",
+  "slot": "2026-11-29T21:00",
+  "dir": "output/2026-11-29/R2-2026-11-29/try4",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "How to automate client website research and custom proposal drafting using ChatGPT plugins. If you spend hours scanning prospect websites and matching past pricing sheets, AI research agents can streamline the routine work. You supply a spreadsheet of target URLs and criteria like maximum 3,000 sitemap pages. The agent connects to your CRM and past agreements via ChatGPT plugins to generate structured pricing options, then formats them using Google Drive templates. Always retain human review to catch date discrepancies and maintain quality control. How long does your business currently take to issue a custom work quote? Comment PROPOSAL for the exact setup steps.\n\n#B2BAutomation #ChatGPTPlugins #ProposalAutomation #SmallBusinessTech",
+  "topic": "Automating B2B client website research and custom proposal drafting with AI agents",
+  "format": "demo",
+  "hook": "Client proposals manually banane mein hours waste mat karo. Ye dekho.",
+  "keywords": [
+   "proposal automation",
+   "B2B sales quotation workflow",
+   "ChatGPT CRM integration",
+   "automated website research",
+   "AI agents for business"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "status": "queued",
+  "produced_at": 1795929153,
+  "log": [],
+  "dm_keyword": "PROPOSAL",
+  "dm_text": "Here is the 4-step AI agent proposal workflow: 1. Input criteria: Provide a spreadsheet of client URLs and rules (e.g. sitemaps under 3,000 pages). 2. Connect pricing data: Use ChatGPT plugins to read HubSpot CRM records and past agreements to establish pricing tiers based on client size. 3. Template formatting: Point the agent to Google Drive templates or reference decks to generate a clean 1-page draft. 4. Human check: Review flagged discrepancies (like renewal dates) and approve final outgoing emails.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Client proposals manually banane mein hours waste mat karo, kyunki AI ye kaam ghanton mein karta hai.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points a finger at the camera to emphasize the problem. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Client proposals manually banane mein hours waste mat karo, kyunki AI ye kaam ghanton mein karta hai.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Spreadsheet mein client site URLs aur rules setup karo, phir ChatGPT past agreements se pricing calculate karega.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly and lowers his voice for a professional tip. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Spreadsheet mein client site URLs aur rules setup karo, phir ChatGPT past agreements se pricing calculate karega.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a laptop screen showing a spreadsheet with website URLs and pricing columns",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a laptop screen showing a spreadsheet with website URLs and pricing columns. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Google Drive templates se draft ready ho jayega, comment PROPOSAL, main aapko pura workflow DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and shrugs lightly while gesturing towards the screen. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Google Drive templates se draft ready ho jayega, comment PROPOSAL, main aapko pura workflow DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a phone on a desk receiving a notification",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a desk receiving a notification. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[42] OpenAI News — How Intentful uses dots to make more time for growth\nURL: https://openai.com/business/customer-stories/intentful-dots\nHow Intentful uses dots to make more time for growth | OpenAI OpenAI November 24, 2026\nHow a small business founder’s dot helps her with research and proposals, while alerting her to critical messages and resolving issues.\nShare Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive, with products such as ads that answer customers’ questions in real time and tools that make website information readable by AI. The company also advises and trains marketers on using AI.\nIn travel and tourism, Intentful works with destination organizations and local businesses such as hotels, restaurants, and attractions. A custom proposal is part of how Marina wins their business, showing prospects what’s possible and what it would take to deliver.\nTo keep Intentful growing, she needed more room for that strategic work, but she was spending too much time on research, hunting for files, and formatting decks. Her dot ⁠ changed all that, taking on tasks and meeting Marina’s needs before she even had to ask.\nFrom 300 websites to a proposal in hours instead of days\nFor one of Intentful’s tourism clients, Marina wanted to propose a package of Intentful’s AI services for hundreds of local businesses in the destination. Before she could price the package, she needed to work out which businesses’ websites the package could cover and what Intentful had charged other clients for similar work.\nShe brought in her dot, which she named Aria, to help her get from research to a proposal she could put her name on in a few hours instead of several days. First, Marina gave Aria a spreadsheet of URLs and criteria for deciding which sites to include. For example, a site needed a readable sitemap listing no more than 3,000 pages.\nNext, Aria helped Marina research pricing. Through ChatGPT ⁠ (opens in a new window) plugins, Aria reviewed Intentful’s sales data, including past engagements and discussions in HubSpot. It surfaced pricing from earlier agreements and context from Intentful’s plans for the following year.\nUsing that data, Marina and Aria then built a pricing model: page counts determined the pricing tier, and previous customer agreements also informed the price. “We worked through a custom pricing model together, and then Aria turned it into a one-page proposal I reviewed and edited,” said Marina.\nWhen drafting proposals, Aria knows to use Intentful’s templates from Google Drive. Marina can also point Aria to an earlier proposal as a reference, so the draft follows Intentful’s style from the start. “I need to say what needs to be in a proposal, but I don’t need to spend an hour figuring out its layout. My dot handles that,” Marina says.\nAria can also spot things Marina hadn’t thought to check. When Marina asked Aria to reuse pricing from an earlier proposal, it noticed that the original renewal date didn’t match the timing she remembered. Aria flagged the discrepancy and left the date out of the new draft.\nStaying ahead of messages, tasks, and team updates\nMarina uses the Gmail and Slack plugins in ChatGPT to catch up on conversations, find open tasks, and see where the team needs her. Aria checks for messages that need Marina’s attention. While Marina was offline, Aria spotted a reply she had been waiting for and let her know it included an invitation for a call that morning.\nMarina also uses Aria to talk through ideas, find conversations, check an account’s history in the CRM, or open and assign tasks in Asana. She often briefs Aria by phone while she travels.\nMarina loves that her dot works in the tools she already uses. When Aria writes a draft, Marina can leave comments in Google Docs exactly where she wants changes. On longer documents, she asks Aria to use suggesting mode so she can see what changed.\nAria also keeps up with changes in shared work without being asked. For a conference presentation, Marina created the deck and a colleague added two slides. “Aria noticed the new slides, updated the speaker notes without being asked, and let me know,” Marina says.\nMarina chooses which information Aria can access and always reviews outgoing email. She can keep work moving without handing over the final call.\nWhen Marina prepared an AI 101 session on agents, she used Aria to help build the lesson. The process was itself an example of what she wanted attendees to learn: delegate a real task, give the agent enough context, challenge the result, and stay in control of what goes out.\nAria’s support continued even after the class. After a flight, Marina saw a participant’s request for access to a training file. When she checked with Aria, it had already shared the file. And after a session for 50 marketers, Aria noticed that a software glitch was preventing participants from opening the recording. It flagged the access issue and offered to fix it before the link was shared.\nProduct updates, practical guides, upcoming events, and more.",
+   "scenes": [
+    {
+     "purpose": "Hook and problem state",
+     "narration": "Client proposals manually banane mein hours waste mat karo. Ye dekho.",
+     "on_screen": "Manual proposals waste time?",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Manual Proposal",
+     "right_label": "AI Agent Workflow",
+     "rows": [
+      {
+       "left": "2 Days research",
+       "right": "Few hours total"
+      },
+      {
+       "left": "Manual formatting",
+       "right": "Auto templates"
+      }
+     ]
+    },
+    {
+     "purpose": "Step 1 - Setting criteria and input data",
+     "narration": "Spreadsheet mein client site URLs aur rules setup karo, jaise max 3000 pages.",
+     "on_screen": "Step 1: Set research rules",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Upload client site URLs",
+      "Set page count criteria",
+      "Filter sites under 3000 pages"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Step 2 - Pricing analysis via CRM integration",
+     "narration": "ChatGPT plugins CRM aur past agreements check karke right pricing figure karta hai.",
+     "on_screen": "Step 2: Auto pricing model",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "ChatGPT Plugins",
+      "Read HubSpot CRM",
+      "Review Past Agreements",
+      "Calculate Price Tiers"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Step 3 - Automated draft generation from Drive templates",
+     "narration": "Phir Google Drive templates se automated 1 page proposal ready ho jata hai.",
+     "on_screen": "Step 3: Draft proposal",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Drive templates auto-filled in minutes",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Honest limitation and guardrails",
+     "narration": "Agent mistakes flag karta hai, par final draft hamesha aap review karo.",
+     "on_screen": "Always review before sending",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Agent flags contract dates",
+      "Human verifies final draft",
+      "Final send approval stays human"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Payoff and comment hook",
+     "narration": "Is AI proposal workflow ki setup details ke liye Comment PROPOSAL karo.",
+     "on_screen": "Comment PROPOSAL for details",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Comment PROPOSAL for setup guide",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "AI Proposal Workflow",
+   "cta": "Comment PROPOSAL for the list"
+  }
+ },
+ {
+  "id": "R1-2026-11-29",
+  "kind": "reel",
+  "date": "2026-11-29",
+  "slot": "2026-11-29T13:00",
+  "dir": "output/2026-11-29/R1-2026-11-29/try1",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "How to fix Gmail Send As shutdown for custom domain emails in 2027. Say you run a hardware store in Jaipur and use free Gmail with Send As to send GST invoices from your custom domain. In January 2027, Google stops letting Gmail send mail from third-party addresses it does not host. Incoming emails will still forward into Gmail, but outgoing replies will revert to your personal gmail address. You can fix this by routing outgoing mail through Cloudflare SMTP, using affordable hosts like Migadu ($19/year), or upgrading to Google Workspace ($7/month). Comment EMAIL for the full setup guide.\n\n#Gmail #SmallBusinessIndia #EmailSetup #GoogleWorkspace #Cloudflare",
+  "topic": "Gmail 'Send As' feature shutdown force-migrates SMB email setups to custom domains",
+  "format": "problem_fix",
+  "hook": "Free Gmail se custom domain email bhejte ho? Ye badal raha hai.",
+  "keywords": [
+   "gmail send as 2027",
+   "custom domain email gmail",
+   "cloudflare email routing smtp",
+   "google workspace price india",
+   "business email setup"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 9,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 10,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1795929153,
+  "log": [],
+  "dm_keyword": "EMAIL",
+  "dm_text": "Here are the 4 ways to handle the January 2027 Gmail Send As shutdown for your custom domain emails: 1. Cloudflare SMTP + Desktop App: Onboard domain in Cloudflare (Compute > Email Service > Email Sending), create API token, and configure outgoing SMTP to smtp.mx.cloudflare.net (port 465) in Apple Mail or Outlook. Cost: Free. 2. Migadu Micro: Mailbox hosting allowing 200 incoming and 20 outgoing emails daily. Cost: $19/year. 3. Fastmail: Full email hosting with web and mobile apps. Cost: $60/year. 4. Google Workspace: Keeps native Send As inside Gmail web and app. Cost: $7/month per user (annual plan)."
  }
 ]

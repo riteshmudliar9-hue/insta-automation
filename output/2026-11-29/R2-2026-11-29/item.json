@@ -1,0 +1,274 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Automating B2B client website research and custom proposal drafting with AI agents",
+  "angle": "Cut proposal prep from 2 hours to 10 minutes: how autonomous AI research agents scrape prospect websites and pre-fill tailored quotes.",
+  "audience_problem": "B2B contractors and service providers waste hours manually researching client backgrounds before drafting custom work quotes.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   42
+  ],
+  "evergreen": true,
+  "keywords": [
+   "b2b proposals",
+   "ai research agent",
+   "intentful aria",
+   "quote generation",
+   "sales automation"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.61
+ },
+ "piece": {
+  "hooks": [
+   "Client proposals manually banane mein hours waste mat karo. Ye dekho.",
+   "300 client websites research karke automatic quotation kaise banaye?",
+   "Manual proposal drafting band karo. AI agent se 10 minute mein banao.",
+   "Client budget research aur proposal drafting ChatGPT agent se kaise karein?",
+   "Client ko custom quote bhejne mein ghante lagte hain? Ye workflow dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets a major pain point for B2B contractors and service providers while promising an immediate visual solution.",
+  "title": "Automate B2B Client Proposal Drafting with AI Agents",
+  "scenes": [
+   {
+    "purpose": "Hook and problem state",
+    "narration": "Client proposals manually banane mein hours waste mat karo. Ye dekho.",
+    "on_screen": "Manual proposals waste time?",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Proposal",
+    "right_label": "AI Agent Workflow",
+    "rows": [
+     {
+      "left": "2 Days research",
+      "right": "Few hours total"
+     },
+     {
+      "left": "Manual formatting",
+      "right": "Auto templates"
+     }
+    ]
+   },
+   {
+    "purpose": "Step 1 - Setting criteria and input data",
+    "narration": "Spreadsheet mein client site URLs aur rules setup karo, jaise max 3000 pages.",
+    "on_screen": "Step 1: Set research rules",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Upload client site URLs",
+     "Set page count criteria",
+     "Filter sites under 3000 pages"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Step 2 - Pricing analysis via CRM integration",
+    "narration": "ChatGPT plugins CRM aur past agreements check karke right pricing figure karta hai.",
+    "on_screen": "Step 2: Auto pricing model",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "ChatGPT Plugins",
+     "Read HubSpot CRM",
+     "Review Past Agreements",
+     "Calculate Price Tiers"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Step 3 - Automated draft generation from Drive templates",
+    "narration": "Phir Google Drive templates se automated 1 page proposal ready ho jata hai.",
+    "on_screen": "Step 3: Draft proposal",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Drive templates auto-filled in minutes",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Honest limitation and guardrails",
+    "narration": "Agent mistakes flag karta hai, par final draft hamesha aap review karo.",
+    "on_screen": "Always review before sending",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Agent flags contract dates",
+     "Human verifies final draft",
+     "Final send approval stays human"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and comment hook",
+    "narration": "Is AI proposal workflow ki setup details ke liye Comment PROPOSAL karo.",
+    "on_screen": "Comment PROPOSAL for details",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment PROPOSAL for setup guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to automate client website research and custom proposal drafting using ChatGPT plugins. If you spend hours scanning prospect websites and matching past pricing sheets, AI research agents can streamline the routine work. You supply a spreadsheet of target URLs and criteria like maximum 3,000 sitemap pages. The agent connects to your CRM and past agreements via ChatGPT plugins to generate structured pricing options, then formats them using Google Drive templates. Always retain human review to catch date discrepancies and maintain quality control. How long does your business currently take to issue a custom work quote? Comment PROPOSAL for the exact setup steps.",
+  "hashtags": [
+   "#B2BAutomation",
+   "#ChatGPTPlugins",
+   "#ProposalAutomation",
+   "#SmallBusinessTech"
+  ],
+  "keywords": [
+   "proposal automation",
+   "B2B sales quotation workflow",
+   "ChatGPT CRM integration",
+   "automated website research",
+   "AI agents for business"
+  ],
+  "claims": [
+   {
+    "claim": "AI agents can process research across 300 client websites into a proposal in hours instead of days.",
+    "source_id": 42
+   },
+   {
+    "claim": "Agents can filter websites based on specific criteria like maximum 3,000 pages per sitemap.",
+    "source_id": 42
+   },
+   {
+    "claim": "ChatGPT plugins access CRM data like HubSpot and past agreements to calculate pricing models.",
+    "source_id": 42
+   },
+   {
+    "claim": "Agents can pull proposal templates directly from Google Drive to maintain consistent formatting.",
+    "source_id": 42
+   },
+   {
+    "claim": "AI agents can catch errors like incorrect renewal dates before final human review.",
+    "source_id": 42
+   }
+  ],
+  "dm_keyword": "PROPOSAL",
+  "dm_text": "Here is the 4-step AI agent proposal workflow: 1. Input criteria: Provide a spreadsheet of client URLs and rules (e.g. sitemaps under 3,000 pages). 2. Connect pricing data: Use ChatGPT plugins to read HubSpot CRM records and past agreements to establish pricing tiers based on client size. 3. Template formatting: Point the agent to Google Drive templates or reference decks to generate a clean 1-page draft. 4. Human check: Review flagged discrepancies (like renewal dates) and approve final outgoing emails."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "claims": [
+   {
+    "claim": "AI agents can process research across 300 client websites into a proposal in hours instead of days.",
+    "supported": true,
+    "note": "Supported by source text: 'From 300 websites to a proposal in hours instead of days'."
+   },
+   {
+    "claim": "Agents can filter websites based on specific criteria like maximum 3,000 pages per sitemap.",
+    "supported": true,
+    "note": "Supported by source text: 'readable sitemap listing no more than 3,000 pages'."
+   },
+   {
+    "claim": "ChatGPT plugins access CRM data like HubSpot and past agreements to calculate pricing models.",
+    "supported": true,
+    "note": "Supported by source text: 'Through ChatGPT plugins, Aria reviewed Intentful's sales data, including past engagements and discussions in HubSpot'."
+   },
+   {
+    "claim": "Agents can pull proposal templates directly from Google Drive to maintain consistent formatting.",
+    "supported": true,
+    "note": "Supported by source text: 'Aria knows to use Intentful's templates from Google Drive'."
+   },
+   {
+    "claim": "AI agents can catch errors like incorrect renewal dates before final human review.",
+    "supported": true,
+    "note": "Supported by source text: 'noticed that the original renewal date didn't match... flagged the discrepancy'."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "Note on technical currency: The source references 'ChatGPT plugins' which OpenAI deprecated in favor of Custom GPTs/Actions. In future updates, frame this as Custom GPT integrations or API connections to avoid referencing deprecated features."
+  ],
+  "fix_instructions": "This draft is in excellent shape and ready for publication. Optionally replace 'ChatGPT plugins' with 'Custom GPT actions' in the caption/ narration for modern technical accuracy."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 34.2,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R2-2026-11-29/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R2-2026-11-29/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R2-2026-11-29/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R2-2026-11-29/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R2-2026-11-29/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R2-2026-11-29/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.7,
+   6.38,
+   6.28,
+   5.27,
+   5.43,
+   5.17
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/R2-2026-11-29/try4",
+ "attempt": 4,
+ "approved": true,
+ "hook": "Client proposals manually banane mein hours waste mat karo. Ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 8} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['scene 4 narration 21 words (want 4-14)', 'hook 7/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 4: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 9, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 9} []"
+ ],
+ "material": "[42] OpenAI News — How Intentful uses dots to make more time for growth\nURL: https://openai.com/business/customer-stories/intentful-dots\nHow Intentful uses dots to make more time for growth | OpenAI OpenAI November 24, 2026\nHow a small business founder’s dot helps her with research and proposals, while alerting her to critical messages and resolving issues.\nShare Marina Petrova is CEO and cofounder of Intentful ⁠ (opens in a new window) , a lean team that helps brands make their marketing interactive, with products such as ads that answer customers’ questions in real time and tools that make website information readable by AI. The company also advises and trains marketers on using AI.\nIn travel and tourism, Intentful works with destination organizations and local businesses such as hotels, restaurants, and attractions. A custom proposal is part of how Marina wins their business, showing prospects what’s possible and what it would take to deliver.\nTo keep Intentful growing, she needed more room for that strategic work, but she was spending too much time on research, hunting for files, and formatting decks. Her dot ⁠ changed all that, taking on tasks and meeting Marina’s needs before she even had to ask.\nFrom 300 websites to a proposal in hours instead of days\nFor one of Intentful’s tourism clients, Marina wanted to propose a package of Intentful’s AI services for hundreds of local businesses in the destination. Before she could price the package, she needed to work out which businesses’ websites the package could cover and what Intentful had charged other clients for similar work.\nShe brought in her dot, which she named Aria, to help her get from research to a proposal she could put her name on in a few hours instead of several days. First, Marina gave Aria a spreadsheet of URLs and criteria for deciding which sites to include. For example, a site needed a readable sitemap listing no more than 3,000 pages.\nNext, Aria helped Marina research pricing. Through ChatGPT ⁠ (opens in a new window) plugins, Aria reviewed Intentful’s sales data, including past engagements and discussions in HubSpot. It surfaced pricing from earlier agreements and context from Intentful’s plans for the following year.\nUsing that data, Marina and Aria then built a pricing model: page counts determined the pricing tier, and previous customer agreements also informed the price. “We worked through a custom pricing model together, and then Aria turned it into a one-page proposal I reviewed and edited,” said Marina.\nWhen drafting proposals, Aria knows to use Intentful’s templates from Google Drive. Marina can also point Aria to an earlier proposal as a reference, so the draft follows Intentful’s style from the start. “I need to say what needs to be in a proposal, but I don’t need to spend an hour figuring out its layout. My dot handles that,” Marina says.\nAria can also spot things Marina hadn’t thought to check. When Marina asked Aria to reuse pricing from an earlier proposal, it noticed that the original renewal date didn’t match the timing she remembered. Aria flagged the discrepancy and left the date out of the new draft.\nStaying ahead of messages, tasks, and team updates\nMarina uses the Gmail and Slack plugins in ChatGPT to catch up on conversations, find open tasks, and see where the team needs her. Aria checks for messages that need Marina’s attention. While Marina was offline, Aria spotted a reply she had been waiting for and let her know it included an invitation for a call that morning.\nMarina also uses Aria to talk through ideas, find conversations, check an account’s history in the CRM, or open and assign tasks in Asana. She often briefs Aria by phone while she travels.\nMarina loves that her dot works in the tools she already uses. When Aria writes a draft, Marina can leave comments in Google Docs exactly where she wants changes. On longer documents, she asks Aria to use suggesting mode so she can see what changed.\nAria also keeps up with changes in shared work without being asked. For a conference presentation, Marina created the deck and a colleague added two slides. “Aria noticed the new slides, updated the speaker notes without being asked, and let me know,” Marina says.\nMarina chooses which information Aria can access and always reviews outgoing email. She can keep work moving without handing over the final call.\nWhen Marina prepared an AI 101 session on agents, she used Aria to help build the lesson. The process was itself an example of what she wanted attendees to learn: delegate a real task, give the agent enough context, challenge the result, and stay in control of what goes out.\nAria’s support continued even after the class. After a flight, Marina saw a participant’s request for access to a training file. When she checked with Aria, it had already shared the file. And after a session for 50 marketers, Aria noticed that a software glitch was preventing participants from opening the recording. It flagged the access issue and offered to fix it before the link was shared.\nProduct updates, practical guides, upcoming events, and more.",
+ "id": "R2-2026-11-29",
+ "caption_final": "How to automate client website research and custom proposal drafting using ChatGPT plugins. If you spend hours scanning prospect websites and matching past pricing sheets, AI research agents can streamline the routine work. You supply a spreadsheet of target URLs and criteria like maximum 3,000 sitemap pages. The agent connects to your CRM and past agreements via ChatGPT plugins to generate structured pricing options, then formats them using Google Drive templates. Always retain human review to catch date discrepancies and maintain quality control. How long does your business currently take to issue a custom work quote? Comment PROPOSAL for the exact setup steps.\n\n#B2BAutomation #ChatGPTPlugins #ProposalAutomation #SmallBusinessTech"
+}

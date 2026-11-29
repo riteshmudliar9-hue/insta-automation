@@ -1,0 +1,256 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Why sharing one ChatGPT account across staff will hit unexpected usage lockouts",
+  "angle": "OpenAI's unified usage meter across Chat and Work means shared team ChatGPT seats will run out of prompt limits mid-day; build team API access instead.",
+  "audience_problem": "Small business teams sharing single ChatGPT Plus logins get blocked mid-workday due to unified usage limit enforcement.",
+  "format": "manual_vs_auto",
+  "medium": "carousel",
+  "source_ids": [
+   6
+  ],
+  "evergreen": true,
+  "keywords": [
+   "chatgpt rate limits",
+   "shared account risk",
+   "openai usage meter",
+   "team AI tools",
+   "chatgpt work"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.61
+ },
+ "piece": {
+  "hooks": [
+   "Why sharing one ChatGPT account hits sudden mid-day lockouts",
+   "Shared ChatGPT login hitting limits? Here is what changed",
+   "Stop sharing one ChatGPT seat across your team staff"
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets small business owners who share a single paid account across staff to save costs, pointing out a sudden operational headache.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Why sharing one ChatGPT account hits sudden mid-day lockouts",
+    "subtitle": "OpenAI merged Chat and Work usage limits into a single shared meter.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "Shared ChatGPT seat vs Dedicated API setup",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "Shared ChatGPT Seat",
+    "right_label": "Dedicated API Setup",
+    "rows": [
+     {
+      "left": "Single shared usage meter",
+      "right": "Pay per prompt used"
+     },
+     {
+      "left": "Work + Chat drain limits fast",
+      "right": "No shared account cap"
+     },
+     {
+      "left": "Staff blocked mid-workday",
+      "right": "Isolated keys per staff"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "One single meter for Chat and Work",
+    "subtitle": "",
+    "body": "OpenAI is combining Chat and Work usage limits into one meter. Heavy reasoning tasks now drain your team total faster, causing staff to hit prompt lockouts mid-day.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "All ChatGPT models lock up together when you hit your limit.",
+    "fact": "Instant model conversations stay unlimited and do not count against your unified usage meter allowance.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "Steps to prevent team limit lockouts",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Move basic email drafting to Instant model chats",
+     "Stop loading heavy tender docs on shared logins",
+     "Set up pay-as-you-go API keys for high volume work",
+     "Assign separate logins to staff handling daily quotations"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Action plan for ChatGPT limit changes",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Unified meter merges Chat and Work usage limits",
+     "Heavy users hit usage limits sooner",
+     "Instant model stays free of allowance caps",
+     "Use API keys for heavy team document processing"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "If your office shares one ChatGPT login among staff to check GST invoices or draft supplier emails, your workflow might hit a sudden limit mid-day. OpenAI has unified Chat and Work usage into a single meter. Heavy tasks drain your team cap sooner than before. To avoid getting locked out mid-workday, move basic drafting to the unlimited Instant model or set up pay-as-you-go API keys for staff. How does your office currently manage shared AI logins among your team?",
+  "hashtags": [
+   "#ChatGPTUpdate",
+   "#SmallBusinessTech",
+   "#OfficeAutomation",
+   "#AIWorkflows"
+  ],
+  "keywords": [
+   "ChatGPT usage limit shared account",
+   "OpenAI chat and work unified meter",
+   "ChatGPT team limit lockout fix",
+   "ChatGPT instant model unlimited usage",
+   "small business AI account management"
+  ],
+  "claims": [
+   {
+    "claim": "OpenAI has started rolling out a unified Chat and Work experience in ChatGPT.",
+    "source_id": 6
+   },
+   {
+    "claim": "Under the new system, Chat and Work will share a single usage meter across ChatGPT.",
+    "source_id": 6
+   },
+   {
+    "claim": "A small fraction of heaviest ChatGPT users may hit usage limits sooner under the unified meter.",
+    "source_id": 6
+   },
+   {
+    "claim": "Conversations using the Instant model remain unlimited and will not count toward the shared allowance.",
+    "source_id": 6
+   },
+   {
+    "claim": "OpenAI planned to bring shared usage limits broadly in December.",
+    "source_id": 6
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 7,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "OpenAI has started rolling out a unified Chat and Work experience in ChatGPT.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "Under the new system, Chat and Work will share a single usage meter across ChatGPT.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "A small fraction of heaviest ChatGPT users may hit usage limits sooner under the unified meter.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "Conversations using the Instant model remain unlimited and will not count toward the shared allowance.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "OpenAI planned to bring shared usage limits broadly in December.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Slide 1: Top category badge reads 'MANUAL vs AUTOMATED', which is an inaccurate leftover template tag for an update about ChatGPT account usage limits."
+  ],
+  "issues": [
+   "Slide 1 pill badge badge header ('MANUAL vs AUTOMATED') conflicts with the topic of the carousel."
+  ],
+  "fix_instructions": "Update the header pill badge on Slide 1 from 'MANUAL vs AUTOMATED' to 'CHATGPT UPDATE' or 'AI STRATEGY' before publishing."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "natural_language 7/10 (<8)"
+ ],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-11-29/C1-2026-11-29/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Why sharing one ChatGPT account hits sudden mid-day lockouts",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 7, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 6} ['practical_value 7/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 6/10 (<8)', 'visual_integrity 7/10 (<8)']"
+ ],
+ "material": "[6] TechCrunch AI — OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work\nURL: https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/\nImage Credits: Jagmeet Singh / TechCrunch AI OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work Jagmeet Singh 12:03 PM PST · November 25, 2026 OpenAI has started rolling out a unified Chat and Work experience in ChatGPT to a few of its users, amid criticism from some subscribers that the merger could restrict their usage.\nThe ChatGPT maker began introducing the update to a small group of Pro subscribers, product lead Thibault “Tibo” Sottiaux said in a post on X on Tuesday. The rollout follows OpenAI’s earlier announcement of the merger in an email to users. An OpenAI spokesperson told TechCrunch that while most users are not expected to face more frequent usage resets, a small fraction of its heaviest users may hit their limits sooner.\nThat’s among the concerns raised by some ChatGPT subscribers on social media and OpenAI’s community forum recently. The users fear that merging the usage limits for Chat and Work could leave them with less access to advanced reasoning models than they currently have, even as they continue paying the same subscription fees .\nUnder the new system, Chat and Work will share a single usage meter across ChatGPT, the OpenAI spokesperson told TechCrunch. Conversations using the Instant model will, however, remain unlimited and will not count toward the shared allowance. Users can also continue using Instant after exhausting their usage limits. The spokesperson added that OpenAI would continue working to improve efficiency so subscribers could get more out of their plans.\nWhile the rollout has started for a small group of users, OpenAI plans to bring shared usage limits more broadly in December, per its support page.\nSimilar to OpenAI, rival Anthropic also moved to bring its conversational chat service Claude and work-focused Cowork under one interface in September.\nThe changes come as AI companies face mounting infrastructure costs and growing demand for increasingly capable models, putting pressure on their computing resources. Bringing conversational and work-related tools into a single interface could also make AI chatbots simpler to use, allowing users to move between chats and more complex tasks without switching tabs.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nJagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch. He previously worked as a principal correspondent at NDTV.\nYou can contact or verify outreach from Jagmeet by emailing [email protected] . View Bio 2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nA month with the iPhone Duo has changed how I use my phone\nOpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work\nJensen Huang broke Nvidia’s code of conduct, and his employees may not forget it\nThe canceled Tesla Cybertruck is the fastest-selling used truck in America\n1Password said hackers broke into its internal systems, but customer passwords are safe\nFigma employee sues, alleging company forced her to confront harassers\nAnthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+ "id": "C1-2026-11-29",
+ "caption_final": "If your office shares one ChatGPT login among staff to check GST invoices or draft supplier emails, your workflow might hit a sudden limit mid-day. OpenAI has unified Chat and Work usage into a single meter. Heavy tasks drain your team cap sooner than before. To avoid getting locked out mid-workday, move basic drafting to the unlimited Instant model or set up pay-as-you-go API keys for staff. How does your office currently manage shared AI logins among your team?\n\n#ChatGPTUpdate #SmallBusinessTech #OfficeAutomation #AIWorkflows"
+}

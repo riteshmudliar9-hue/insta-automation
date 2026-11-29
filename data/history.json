@@ -1174,5 +1174,37 @@
   "status": "published",
   "media_id": "18658308301019240",
   "permalink": "https://www.instagram.com/p/DgR8jMdkUVl/"
+ },
+ {
+  "id": "R2-2026-11-29",
+  "date": "2026-11-29",
+  "kind": "reel",
+  "format": "demo",
+  "topic": "Automating B2B client website research and custom proposal drafting with AI agents",
+  "hook": "Client proposals manually banane mein hours waste mat karo. Ye dekho.",
+  "keywords": [
+   "proposal automation",
+   "B2B sales quotation workflow",
+   "ChatGPT CRM integration",
+   "automated website research",
+   "AI agents for business"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "R1-2026-11-29",
+  "date": "2026-11-29",
+  "kind": "reel",
+  "format": "problem_fix",
+  "topic": "Gmail 'Send As' feature shutdown force-migrates SMB email setups to custom domains",
+  "hook": "Free Gmail se custom domain email bhejte ho? Ye badal raha hai.",
+  "keywords": [
+   "gmail send as 2027",
+   "custom domain email gmail",
+   "cloudflare email routing smtp",
+   "google workspace price india",
+   "business email setup"
+  ],
+  "status": "queued"
  }
 ]

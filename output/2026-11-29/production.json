@@ -1,0 +1,353 @@
+{
+ "date": "2026-11-29",
+ "tag": "2026-11-29",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Gmail 'Send As' feature shutdown force-migrates SMB email setups to custom domains",
+   "format": "problem_fix",
+   "total": 8.72,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Why sharing one ChatGPT account across staff will hit unexpected usage lockouts",
+   "format": "manual_vs_auto",
+   "total": 8.61,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Automating B2B client website research and custom proposal drafting with AI agents",
+   "format": "demo",
+   "total": 8.61,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Testing AI recording earbuds for hands-free client meeting minutes and contractor site notes",
+   "format": "tool_test",
+   "total": 8.55,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Malware alert: Malicious GGUF local AI models targeting small business PCs",
+   "format": "problem_fix",
+   "total": 8.55,
+   "scores": {
+    "relevance": 7,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Decision matrix: Matching business tasks to cheap vs high-reasoning AI models on Zapier",
+   "format": "checklist",
+   "total": 8.39,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Using AI photo recomposition to fix inventory photo angles without reshoots",
+   "format": "demo",
+   "total": 8.26,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Case Study: 3-tier AI agent structure automating 50% customer support without errors",
+   "format": "case_study",
+   "total": 8.25,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Preparing your catalog for buyer-side Personal AI Agents",
+   "format": "myth_fact",
+   "total": 8.07,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Meta Muse AI shopping on Amazon: What it means for social media sellers",
+   "format": "myth_fact",
+   "total": 7.89,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Vibe-coding custom live status widgets on Android for field tracking",
+   "format": "tutorial",
+   "total": 7.83,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "How local delivery fleet operators automate driver payouts and vehicle dispatch",
+   "format": "audience_q",
+   "total": 7.8,
+   "scores": {
+    "relevance": 7,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Emergency backup checklist for Pipedream & String AI workflows shutting down",
+   "format": "checklist",
+   "total": 7.75,
+   "scores": {
+    "relevance": 7,
+    "novelty": 9,
+    "hook_potential": 7,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "Superhuman Docs vs Notion: Selecting the right internal workspace for shop SOPs",
+   "format": "tool_test",
+   "total": 7.57,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 7,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  }
+ ],
+ "rejected_ideas": [],
+ "items": [
+  {
+   "id": "R1-2026-11-29",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Gmail 'Send As' feature shutdown force-migrates SMB email setups to custom domains",
+   "hook": "Free Gmail se custom domain email bhejte ho? Ye badal raha hai.",
+   "approved": true,
+   "attempts": 1,
+   "scores": {
+    "hook": 8,
+    "originality": 9,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 10,
+    "narrative": 8,
+    "visual_integrity": 8,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: PASS {'hook': 8, 'originality': 9, 'practical_value': 8, 'natural_language': 8, 'accuracy': 10, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-11-29/R1-2026-11-29/try1",
+   "duration": 34.5,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-11-29",
+   "kind": "reel",
+   "format": "demo",
+   "topic": "Automating B2B client website research and custom proposal drafting with AI agents",
+   "hook": "Client proposals manually banane mein hours waste mat karo. Ye dekho.",
+   "approved": true,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 8,
+    "natural_language": 9,
+    "accuracy": 9,
+    "narrative": 9,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 9
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+    "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 8} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+    "attempt 3: fail {'hook': 7, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['scene 4 narration 21 words (want 4-14)', 'hook 7/10 (<8)', 'practical_value 7/10 (<8)']",
+    "attempt 4: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 9, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 9} []"
+   ],
+   "dir": "output/2026-11-29/R2-2026-11-29/try4",
+   "duration": 34.2,
+   "voice": "edge"
+  },
+  {
+   "id": "R3-2026-11-29",
+   "kind": "reel",
+   "format": "tool_test",
+   "topic": "Testing AI recording earbuds for hands-free client meeting minutes and contractor site notes",
+   "hook": "Site visit pe client ke verbal changes bhool jaate ho? Ye dekho.",
+   "approved": false,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 6,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 8,
+    "pacing": 8,
+    "brand_consistency": 8,
+    "publish_readiness": 7
+   },
+   "reasons": [
+    "originality 7/10 (<8)",
+    "practical_value 6/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 6/10 (<8)']",
+    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 6/10 (<8)']",
+    "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 4: rules failed: ['total narration 104 words (want 40-85, i.e. 15-35 s)', 'scene 2 narration 19 words (want 4-14)', 'scene 4 narration 22 words (want 4-14)']"
+   ],
+   "dir": "output/2026-11-29/R3-2026-11-29/try2",
+   "duration": 34.2,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2026-11-29",
+   "kind": "carousel",
+   "format": "manual_vs_auto",
+   "topic": "Why sharing one ChatGPT account across staff will hit unexpected usage lockouts",
+   "hook": "Why sharing one ChatGPT account hits sudden mid-day lockouts",
+   "approved": false,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 7,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 8,
+    "pacing": 8,
+    "brand_consistency": 8,
+    "publish_readiness": 7
+   },
+   "reasons": [
+    "originality 7/10 (<8)",
+    "natural_language 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 7, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 6} ['practical_value 7/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 6/10 (<8)', 'visual_integrity 7/10 (<8)']"
+   ],
+   "dir": "output/2026-11-29/C1-2026-11-29/try2",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 24,
+  "tts": 26,
+  "failed": 0
+ }
+}
