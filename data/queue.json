@@ -6800,5 +6800,232 @@
   "media_id": "17913783537572776",
   "permalink": "https://www.instagram.com/reel/DgUhqPThbmr/",
   "published_at": "2026-11-29T15:07:23.273967+05:30"
+ },
+ {
+  "id": "R1-2026-11-30",
+  "kind": "reel",
+  "date": "2026-11-30",
+  "slot": "2026-11-30T21:00",
+  "dir": "output/2026-11-30/R1-2026-11-30/try3",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "How to protect your business API keys and WhatsApp automations from credential leak database dumps. Cybersecurity researchers recently found an unencrypted database with nearly 2 billion credentials exposed, including session tokens and browser cookies stolen by infostealer malware. Say you run a hardware shop in Delhi and staff members save work passwords in personal browsers: stolen cookies can allow attackers to bypass passwords and access your Zapier webhooks or billing accounts. Audit your team passwords today. Have you forced 2FA across all business tools yet? Comment AUDIT for security checklist.\n\n#CyberSecurityIndia #SmallBusinessIndia #ZapierAutomation #DataProtection #BusinessSecurity",
+  "topic": "Auditing business credential leaks to safeguard API keys and payment automations",
+  "format": "checklist",
+  "hook": "Agar aapke staff password reuse karte hain, ye security check dekho.",
+  "keywords": [
+   "credential leak audit",
+   "business automation security",
+   "Zapier security check",
+   "WhatsApp API safety",
+   "infostealer malware prevention"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1796017747,
+  "log": [],
+  "dm_keyword": "AUDIT",
+  "dm_text": "Security Audit Checklist for Business Automation: 1. A database leak exposed 2 billion credentials including browser cookies and session tokens stolen by malware. 2. Enable Two-Factor Authentication on all Zapier, WhatsApp API, and accounting accounts immediately. 3. Revoke and regenerate active API keys on any tool used by staff on shared devices. 4. Turn off auto-save passwords on browser settings across all shop computers.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Agar aapka staff browser mein password save karta hai toh ye security update zaroor suniye.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Leans in slightly and lowers his voice. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Agar aapka staff browser mein password save karta hai toh ye security update zaroor suniye.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Ek public database mein 2 billion leaked passwords aur browser cookies ki report saamne aayi hai.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Points to the camera with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Ek public database mein 2 billion leaked passwords aur browser cookies ki report saamne aayi hai.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a laptop screen showing a generic browser login page being filled automatically",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a laptop screen showing a generic browser login page being filled automatically. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Sabhi tools pe 2-Factor Authentication on karo, comment AUDIT aur main security checklist DM karunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and shrugs lightly. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Sabhi tools pe 2-Factor Authentication on karo, comment AUDIT aur main security checklist DM karunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a hand clicking a security toggle button on a computer screen",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a hand clicking a security toggle button on a computer screen. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[29] Hacker News — Nearly 2B credentials exposed in a publicly accessible database\nURL: https://www.expressvpn.com/research/2billion-credentials-exposed\n--> Nearly 2 billion credentials exposed in a publicly accessible database Research Written by Jeremiah Fowler November 24, 2026 9 min read Cybersecurity Researcher Jeremiah Fowler uncovered a data leak involving two billion credentials from what appears to be an illicit underground marketplace or possibly a legitimate research dataset and shared his findings with ExpressVPN . We are publishing his report to help the public stay informed and protected as part of our ongoing effort to make the web a safer place . What the exposed database contained\nI recently discovered a publicly exposed database that was neither password-protected nor encrypted. It contained approximately 2 billion credentials, including email addresses, login names, passwords, and more. In a limited sample of the records I reviewed, I observed logs that may contain saved application credentials, browser passwords, cookies, session tokens, authentication artifacts, device information, and other application identifiers.\nIn volume and scope, this is the largest collection of credentials I have discovered in my years as a security researcher, and it reinforces the growing threat that malware poses globally. This 2 billion record dataset is more than 13 times the size of a previous exposure of 149 million logins and passwords I reported earlier this year. That dataset was mostly limited to usernames, passwords, and login URLs. This one goes further, with session tokens, cookies, and device data that give attackers more ways in than a password alone.\nThe database contained 8,471 folders with credentials and account information in plaintext. Some documents were segmented by country and included abbreviations in the file names, such as US, UK, FR, DE, ES, and MX. An estimated 400,000 documents appeared to come from more advanced malware that created separate folders for individual victims. These included folders named applications, cookies, edge, important files, and operating systems, as well as .txt documents labeled system, process, clipboard, brute force, passwords, and more. Together, these could provide a detailed profile of each victim and their devices and accounts, revealing a much wider range of potential attack paths beyond those available through username, login URL, and password data alone.\nI also observed thousands of Tor .onion addresses associated with account names and passwords. The Tor .onion services are generally categorized as part of the dark web, and these credentials could potentially provide access to private forums, marketplaces, communication platforms, or other hidden services. While .onion accounts alone do not imply criminal or malicious activity, it is estimated that as much as 60% of dark web sites host illegal material and illicit activities. This is the first time I have seen a large number of dark web accounts in breached credentials. It should be noted that legitimate organizations, journalists, whistleblower platforms, and news organizations also operate .onion services to provide anonymity and bypass censorship.\nThe database contained no information identifying who owned or managed the exposed records. The files referenced or indicated multiple suspected cybercriminal data sources or underground credential operations as the original sources. I immediately reported my discovery to the hosting provider, and public access was restricted several days later. While I did not download the exposed files, they remained publicly accessible long enough for me to query common domains and extensions, estimate account totals, and put the discovery into perspective by domain or service.\nSome compromised accounts may appear in multiple documents, so the counts may include duplicates. The following estimates are based on queries counting individual lines containing specific domain names. These counts may also overlap across services or include multiple accounts belonging to the same user. They provide an estimate of potentially affected accounts within the database.\nThis screenshot shows an example of how the usernames, emails, passwords, and associated web services appeared in the exposed documents.\nThis screenshot shows an individual folder containing files created by more advanced malware that captured detailed information from the userâs device and accounts.\nThis screenshot shows how a number of the files were branded and included Telegram channels and contacts.\nThis screenshot shows a promotional message from a group offering access to geo-targeted emails and outlining its pricing models.\nThere are several possible explanations for how approximately 2 billion infostealer- and malware-related credential records attributed to multiple sources could end up in a single storage repository. One possibility is that the repository served as part of a criminal marketplace or aggregation operation where stolen credentials were collected from different malware-log providers, Telegram channels, resellers, or underground communities and organized into separate datasets for sale or redistribution. Criminal data brokers often aggregate data from multiple sources, and keeping the original source or supplier names could help the groups track data collections, remove duplicates, or package datasets for different buyers. The repository could also have belonged to an individual reseller or intermediary who acquired collections from numerous sources and maintained a private archive rather than operating a marketplace directly.\nThere are also possible legitimate explanations for why such a large collection of credentials was stored in one place. Cybersecurity researchers, threat-intelligence companies, anti-fraud organizations, academic researchers, and even some law enforcement agencies may collect compromised credentials to identify infostealer activity, notify victims, study criminal infrastructure, or monitor suspected criminal marketplaces. The folder structure appears to differ from that of the datasets involved in the 2025 Synthient discovery of 1.3 billion unique passwords circulating in multiple cybercriminal credential-stuffing datasets.\nIt is unknown exactly what the repository was used for or who owned and managed the database. Determining its actual purpose would require additional evidence, such as account ownership, access logs, payment records, cryptocurrency addresses, pricing information, customer lists, Telegram handles, research tools, scripts, documentation, or other artifacts that show how the data was acquired and how it was intended to be used. Unfortunately, this information was not clear, and we may never know the true purpose of the exposed dataset or who was responsible for the exposure. Regardless of the reason for the collection, the exposed credentials could put affected individuals and their accounts at risk.\nHow the exposed data could put users at risk\nThe exposed records included credentials associated with virtually every type of online service imaginable, including",
+   "scenes": [
+    {
+     "purpose": "Hook user with staff password reuse danger on automation keys",
+     "narration": "Agar aapke staff password reuse karte hain, ye security check dekho.",
+     "on_screen": "Password leak risk?",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "2 Billion Logins Leaked",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Detail the 2 billion credential dump scale",
+     "narration": "Ek huge database mein 2 billion leaked passwords aur browser cookies milne ki report aayi hai.",
+     "on_screen": "2B credentials exposed",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "2B exposed credentials",
+      "Browser cookies leaked",
+      "Session tokens exposed"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain infostealer malware threat to API tokens",
+     "narration": "Infostealer malware se saved browser passwords aur session tokens direct steal ho jaate hain.",
+     "on_screen": "Malware steals tokens",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "Staff Malware",
+      "Stolen Session Token",
+      "Bypass Password",
+      "Access Automation"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Provide actionable security steps",
+     "narration": "Saari business tools pe 2-Factor Authentication activate karo aur API keys revoke karo.",
+     "on_screen": "Enable 2FA today",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Enable 2FA everywhere",
+      "Revoke active API keys",
+      "Stop browser saving"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Deliver comment hook for DM delivery",
+     "narration": "Audit checklist ke liye, Comment AUDIT, main aapko security checklist DM kar dunga.",
+     "on_screen": "Comment AUDIT",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Protect Business Tokens",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "2 Billion Passwords Leaked",
+   "cta": "Comment AUDIT for checklist"
+  }
+ },
+ {
+  "id": "C1-2026-11-30",
+  "kind": "carousel",
+  "date": "2026-11-30",
+  "slot": "2026-11-30T09:00",
+  "dir": "output/2026-11-30/C1-2026-11-30/try2",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg"
+  ],
+  "caption": "If your business app is built on a niche AI 'vibe-coding' platform, pay attention. When a startup shuts down, they don't migrate your data—they delete it. Rocket, an Indian AI app builder, recently announced it is shutting down, leaving users with a strict deadline to extract their projects and data before the platform goes offline permanently. Don't rely on the cloud to keep your business running if you don't have a local export of your source code and database. Have you checked if your critical business tools have an 'export all' feature? What is your current backup strategy for custom-built software?\n\n#BusinessAutomation #SoftwareSafety #SMBTech #DataBackup #TechRisk",
+  "topic": "Emergency backup checklist for SMB apps built on low-code AI vibe-coding platforms",
+  "format": "checklist",
+  "hook": "AI app builder closing? Don't lose your business data",
+  "keywords": [
+   "AI app builder",
+   "business software shutdown",
+   "data backup",
+   "custom software",
+   "SMB IT"
+  ],
+  "scores": {
+   "hook": 9,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 10,
+   "publish_readiness": 9
+  },
+  "status": "queued",
+  "produced_at": 1796017747,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

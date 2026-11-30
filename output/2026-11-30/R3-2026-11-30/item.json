@@ -1,0 +1,246 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Correcting catalog photo angles directly on mobile using AI Recompose tools",
+  "angle": "Skip re-shooting misaligned inventory photos: adjust perspectives and product angles instantly with on-device photo editor AI.",
+  "audience_problem": "Retailers and traders take poorly angled stock pictures that look unprofessional on digital product catalogs.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   11
+  ],
+  "evergreen": true,
+  "keywords": [
+   "product photography",
+   "mobile editing",
+   "ai photo editor",
+   "catalog creation"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 8,
+   "feasibility": 10,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.26
+ },
+ "piece": {
+  "hooks": [
+   "Product photos ki perspective camera se dobara shoot mat karo.",
+   "WhatsApp catalog ke liye product photos galat angle se aaye?",
+   "Product catalog photos dobara shoot karne ki jhanjhat khatam.",
+   "Phone camera se inventory photos ka 3D angle change karo.",
+   "Badly angled stock photos ko feko mat, AI se angle badlo."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "It directly targets small business owners taking inventory photos for digital catalogs, addressing the hassle of re-shooting bad angles while staying 100% grounded in the feature's capability.",
+  "title": "Samsung AI Recompose Camera Feature",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Product catalog photos dobara shoot karne ki jhanjhat khatam.",
+    "on_screen": "Fix Catalog Photo Angle",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "No More Re-Shooting",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem & Tech Intro",
+    "narration": "Samsung camera app ke One UI 9.5 beta mein AI Recompose feature test ho raha hai.",
+    "on_screen": "Samsung One UI 9.5 Beta",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Upcoming AI Camera Feature",
+    "steps": [],
+    "items": [
+     "One UI 9.5 beta leak",
+     "Samsung Photo Editor app",
+     "Recompose feature test"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "How it works step by step",
+    "narration": "Spatial Core app photo ka 3D depth map banata hai. Aap drag karke perspective change kar sakte hain.",
+    "on_screen": "3D Depth Map Processing",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "3D Recompose Workflow",
+    "steps": [
+     "2D Photo Input",
+     "Spatial Core 3D Depth Map",
+     "3D Angle Drag & Rotate"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Compare manual vs AI and Cloud GenAI fill",
+    "narration": "Cloud generative AI blank spaces fill kar deta hai, bina studio re-shoot ke.",
+    "on_screen": "Manual vs AI Recompose",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "Manual Re-Shoot vs AI Recompose",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Re-Shoot",
+    "right_label": "AI Recompose",
+    "rows": [
+     {
+      "left": "Re-setup studio light",
+      "right": "Drag 1 finger angle"
+     },
+     {
+      "left": "Hours of re-taking",
+      "right": "Cloud AI auto-fill"
+     }
+    ]
+   },
+   {
+    "purpose": "Payoff and explicit automated alert call to action",
+    "narration": "Ye feature beta code mein hai. Comment RECOMPOSE, rollout hotey hi update DM kar dunga.",
+    "on_screen": "Comment RECOMPOSE Below",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Feature Release Alert",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to change inventory photo angles using upcoming Samsung AI Recompose camera feature. If your catalog stock photos look crooked or misaligned, re-shooting takes hours. Samsung is testing a tool in One UI 9.5 beta called Recompose. It creates a 3D depth map using Spatial Core, lets you rotate the perspective with one finger, and uses cloud generative AI to fill in missing backgrounds. Since it is currently only in beta code, it is not available on public phones yet. Comment RECOMPOSE to get an automated alert when it officially launches.",
+  "hashtags": [
+   "#SamsungAI",
+   "#EcommerceTips",
+   "#ProductCatalog",
+   "#OneUI9"
+  ],
+  "keywords": [
+   "Samsung AI Recompose",
+   "One UI 9.5 beta camera",
+   "catalog photo angle AI",
+   "3D photo perspective editor",
+   "product photography automation"
+  ],
+  "claims": [
+   {
+    "claim": "Samsung is testing an AI Recompose feature inside the Photo Editor app in One UI 9.5 beta code.",
+    "source_id": 11
+   },
+   {
+    "claim": "The feature uses a Spatial Core app to turn photos into 3D renderings using depth maps.",
+    "source_id": 11
+   },
+   {
+    "claim": "Users can drag with one finger to change perspective or two fingers to pan, zoom, and rotate.",
+    "source_id": 11
+   },
+   {
+    "claim": "Cloud generative AI is used to fill in missing parts of the image after perspective changes.",
+    "source_id": 11
+   }
+  ],
+  "dm_keyword": "RECOMPOSE",
+  "dm_text": "Here is how Samsung AI Recompose works based on the One UI 9.5 beta code breakdown: 1. Spatial Core converts your photo into a 3D depth map. 2. Drag with one finger to change photo perspective, or two fingers to rotate. 3. Cloud generative AI automatically fills in missing background details. Note: This tool is currently being tested in Samsung beta code and is not yet released to the public. We will send an update when it officially rolls out."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 5,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Samsung is testing an AI Recompose feature inside the Photo Editor app in One UI 9.5 beta code.",
+    "supported": true,
+    "note": "Supported by Source [11]."
+   },
+   {
+    "claim": "The feature uses a Spatial Core app to turn photos into 3D renderings using depth maps.",
+    "supported": true,
+    "note": "Supported by Source [11]."
+   },
+   {
+    "claim": "Users can drag with one finger to change perspective or two fingers to pan, zoom, and rotate.",
+    "supported": true,
+    "note": "Supported by Source [11]."
+   },
+   {
+    "claim": "Cloud generative AI is used to fill in missing parts of the image after perspective changes.",
+    "supported": true,
+    "note": "Supported by Source [11]."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "Since the feature is only found in One UI 9.5 beta code leak, immediate actionable practical value is limited for current phone users."
+  ],
+  "fix_instructions": "Make sure the narration and on-screen text emphasize clearly that this is an upcoming preview feature currently tested in beta code, so users don't spend time searching for it in their current phone settings today."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "practical_value 5/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.0,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R3-2026-11-30/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R3-2026-11-30/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R3-2026-11-30/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R3-2026-11-30/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R3-2026-11-30/try3/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.73,
+   7.38,
+   8.3,
+   5.92,
+   7.67
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R3-2026-11-30/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Product catalog photos dobara shoot karne ki jhanjhat khatam.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 3, 'natural_language': 7, 'accuracy': 6, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 7, 'publish_readiness': 4} ['scene 2: compare needs rows', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 3/10 (<8)']",
+  "attempt 2: fail {'hook': 6, 'originality': 7, 'practical_value': 4, 'natural_language': 7, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 7/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 5, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 5/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 7, 'practical_value': 5, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 5/10 (<8)', 'publish_readiness 6/10 (<7)']"
+ ],
+ "material": "[11] The Verge AI — Samsung is testing a feature that changes the angle of photos you’ve already taken\nURL: https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera\nSamsung is testing a feature that changes the angle of photos you’ve already taken | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Tech\nA new AI Recompose feature for One UI could let you reframe photos in 3D.\nA new AI Recompose feature for One UI could let you reframe photos in 3D.\nTerrence O'Brien Nov 28, 2026, 6:54 PM UTC Link\nTerrence O'Brien is the Verge’s weekend editor. He’s covered the tech industry for over 18 years and knows a thing or two about synths. Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The code is part of Samsung’s Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\nDrag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\nMove this slider to make background objects appear closer or farther away.\nThe Photo Assistant’s move and erase settings also say you can “change the angle and perspective of your photos.”\nAndroid Authority says that the feature works by using a separate Spatial Core app to turn the photo into a 3D rendering using a depth map. Users can then change the perspective in 3D before Photo Editor sends the image to the cloud, where generative AI would be used to fill in the missing parts of the image.\nThe best Cyber Monday deals you can already shop\nAlmost every great Black Friday deal is still available\nMy Frame TV died on Black Friday, so I bought a Hisense instead\nRuneScape breached, dev says change your password ASAP\nDisney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.",
+ "id": "R3-2026-11-30",
+ "caption_final": "How to change inventory photo angles using upcoming Samsung AI Recompose camera feature. If your catalog stock photos look crooked or misaligned, re-shooting takes hours. Samsung is testing a tool in One UI 9.5 beta called Recompose. It creates a 3D depth map using Spatial Core, lets you rotate the perspective with one finger, and uses cloud generative AI to fill in missing backgrounds. Since it is currently only in beta code, it is not available on public phones yet. Comment RECOMPOSE to get an automated alert when it officially launches.\n\n#SamsungAI #EcommerceTips #ProductCatalog #OneUI9"
+}

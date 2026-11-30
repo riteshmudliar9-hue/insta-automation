@@ -1,0 +1,247 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Why using AI text generators for customer quotes backfires (and why dedicated grammar checkers are safer)",
+  "angle": "Generative AI rewrites your exact pricing terms and tone, whereas dedicated grammar tools fix syntax while preserving precise numbers.",
+  "audience_problem": "Traders are afraid AI will rewrite their formal quotations with weird phrasing or inaccurate discount claims.",
+  "format": "myth_fact",
+  "medium": "reel",
+  "source_ids": [
+   64
+  ],
+  "evergreen": true,
+  "keywords": [
+   "ai writing tools",
+   "grammar checkers",
+   "quotation accuracy",
+   "business communication"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.61
+ },
+ "piece": {
+  "hooks": [
+   "Client ko quotation bhejne ke liye ChatGPT mat use karo. Ye use karo.",
+   "WhatsApp quotations mein text generator use karne se pehle ye galti dekho.",
+   "Quotation check karne ke liye AI generator mat use karo.",
+   "AI text generator aapka quotation aur discount rate rewrite kar sakta hai.",
+   "Client rates edit karne ke liye generative AI use mat karo."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly addresses a common habit among small business owners and warns against a specific business risk regarding client pricing.",
+  "title": "Why Generative AI Risks Client Quotations",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Client ko quotation bhejne ke liye ChatGPT mat use karo. Ye use karo.",
+    "on_screen": "ChatGPT se quotation mat banao",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Quotation warning for traders",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain risk",
+    "narration": "Generative AI writing tools aapka exact pricing aur discount terms change kar dete hain.",
+    "on_screen": "Pricing terms risk",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Gen AI Tool",
+    "right_label": "Grammar Checker",
+    "rows": [
+     {
+      "left": "Rewrites discounts",
+      "right": "Keeps numbers exact"
+     },
+     {
+      "left": "Changes tone",
+      "right": "Fixes only typos"
+     }
+    ]
+   },
+   {
+    "purpose": "Alternative solution",
+    "narration": "Pure AI grammar checkers sirf syntax aur spelling thik karte hain, terms nahi badalte.",
+    "on_screen": "Dedicated grammar check",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Spot spelling typos",
+     "Fix punctuation errors",
+     "Keep original numbers",
+     "Support Indian English"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Tool details",
+    "narration": "Grammarly jaise tools Indian English recognize karte hain aur basic checks free dete hain.",
+    "on_screen": "Grammarly free checks",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Free basic checks included",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and call to action",
+    "narration": "AI training bina efficiency 92% se 69% gir sakti hai. Comment CHECK, main list DM kar dunga.",
+    "on_screen": "Comment CHECK for list",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Comment CHECK",
+     "Get safe grammar tool list",
+     "Fix client quotations"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to safely edit client quotations using AI grammar checkers without changing discount rates.\n\nUsing generative AI text writers on client quotes or WhatsApp estimates can backfire if it alters exact pricing terms or discount figures. Pure AI grammar checkers refine your spelling and syntax without changing your custom business terms. Grammarly detects Indian English spelling and offers basic editing for free, with Pro plans starting at $12 per month. Studies show 92% of workers find AI boosts productivity, but that drops to 69% without proper training.\n\nComment CHECK for the recommended tool breakdown!",
+  "hashtags": [
+   "#SmallBusinessIndia",
+   "#GrammarChecker",
+   "#BusinessAutomation",
+   "#QuotationTips"
+  ],
+  "keywords": [
+   "client quotation edit",
+   "AI grammar checker",
+   "Grammarly Indian English",
+   "generative AI risks",
+   "business quotation accuracy"
+  ],
+  "claims": [
+   {
+    "claim": "Dedicated AI grammar checkers edit and refine content without acting as generative writing generators.",
+    "source_id": 64
+   },
+   {
+    "claim": "92% of workers say AI boosts productivity, but this drops to 69% for workers without AI training.",
+    "source_id": 64
+   },
+   {
+    "claim": "Grammarly recognizes spelling, grammar, and punctuation differences in Indian English.",
+    "source_id": 64
+   },
+   {
+    "claim": "Grammarly offers a free plan with basic grammar checks and 100 AI prompts per month, with Pro starting at $12 per month billed annually.",
+    "source_id": 64
+   }
+  ],
+  "dm_keyword": "CHECK",
+  "dm_text": "Here is the difference between AI text generators and dedicated AI grammar checkers:\n\n1. AI Writing Generators: Can rewrite sentences completely, risking changes to your exact discount terms and pricing numbers.\n2. AI Grammar Checkers: Focus purely on identifying spelling mistakes, punctuation errors, and conciseness while preserving your terms.\n3. Grammarly: Offers a free plan with basic spelling/grammar checks (including Indian English recognition) and 100 AI prompts per month. Paid Pro plan starts from $12/month (billed annually) for custom style guides.\n4. AI Training Fact: 92% of workers say AI boosts productivity, but that shrinks to 69% for workers without AI training."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Dedicated AI grammar checkers edit and refine content without acting as generative writing generators.",
+    "supported": true
+   },
+   {
+    "claim": "92% of workers say AI boosts productivity, but this drops to 69% for workers without AI training.",
+    "supported": true
+   },
+   {
+    "claim": "Grammarly recognizes spelling, grammar, and punctuation differences in Indian English.",
+    "supported": true
+   },
+   {
+    "claim": "Grammarly offers a free plan with basic grammar checks and 100 AI prompts per month, with Pro starting at $12 per month billed annually.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 2: The comparison table is slightly cramped; ensure the text does not touch the borders.",
+   "Scene 5: The flow chart arrows are a bit thin and might be hard to see on smaller screens; consider increasing the stroke weight."
+  ],
+  "issues": [
+   "The transition between the 'Generative AI' warning and the 'Grammar Checker' solution feels slightly abrupt.",
+   "The call to action in scene 5 is clear, but the visual hierarchy could be improved to make the 'Comment CHECK' button pop more."
+  ],
+  "fix_instructions": "1. In Scene 2, increase the padding within the comparison table cells to improve readability. 2. In Scene 5, make the 'Comment CHECK' box a more vibrant saffron color to draw the eye. 3. Add a 0.5-second transition or a slight pause in the narration between scene 2 and 3 to allow the viewer to process the shift from 'problem' to 'solution'. 4. Ensure the font size for the list items in Scene 3 is consistent with the rest of the deck."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.1,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R2-2026-11-30/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R2-2026-11-30/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R2-2026-11-30/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R2-2026-11-30/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R2-2026-11-30/try3/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   6.07,
+   6.37,
+   6.2,
+   6.28,
+   9.19
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R2-2026-11-30/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Client ko quotation bhejne ke liye ChatGPT mat use karo. Ye use karo.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 7, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'natural_language 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: rules failed: ['scene 3 narration 21 words (want 4-14)', 'scene 3: compare needs rows', 'scene 5 narration 21 words (want 4-14)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 4: rules failed: ['scene 2 narration 20 words (want 4-14)', 'scene 4 narration 21 words (want 4-14)']"
+ ],
+ "material": "[64] Zapier Blog — The 6 best grammar checkers in 2027\nURL: https://zapier.com/blog/best-ai-grammar-checker-rewording-tool\nWe independently review every app we recommend in our best apps lists. When you click some of the links on this page, we may earn a commission. Learn more .\nWith all the hype around AI, it'd be easy to forget that AI tools have existed for a while now. One area where AI has been working its magic for years is in AI grammar checkers.\nWe're not talking about AI writing generators here—these are purely AI grammar checkers, with broader editing tools designed to correct, refine, and improve your content. I use some of these apps daily as a prompt to make my writing more concise and, hopefully, more enjoyable.\nSo, if you're looking for the best grammar checker to catch typos and tighten up your writing, I did in-depth testing on the top contenders and narrowed it down to these six apps.\nWordtune for rewriting, shortening, and expanding content\nOur best apps roundups are written by humans who've spent much of their careers using, testing, and writing about software. Unless explicitly stated, we spend dozens of hours researching and testing apps, using each app as it's intended to be used and evaluating it against the criteria we set for the category. We're never paid for placement in our articles from any app or for links to any site—we value the trust readers put in us to offer authentic evaluations of the categories and apps we review. For more details on our process, read the full rundown of how we select apps to feature on the Zapier blog .\nThere are plenty of lists of the best grammar checkers, so what makes this one different? For starters, many of those lists become intertwined with AI generative writing apps, but this one steers clear and focuses primarily on AI content editing apps. Second, I didn't just read these apps' marketing materials and customer reviews. I spent dozens of hours researching and testing the best grammar checkers, AI rewording tools, paraphrasing apps, and other similar tools.\nI've used some of these apps for many years in my writing career, but I still signed up for each one and ran the editor through its paces, testing various scenarios, like spotting and fixing spelling and grammar errors or cutting fluff to make the text more concise.\nSome editing apps do one thing well, like paraphrasing, while others cover several bases. In my experience, I've not found one editing app that does everything well. And that's fine, as long as you know how to use a couple in tandem.\nIf you're using an AI grammar checker, it's worth knowing how it works and what it's best used for. Otherwise, it may not actually save you time as you hoped. 92% of workers say AI boosts their productivity, but that shrinks to 69% for workers without AI training.\nWith that in mind, here's what I was looking for while testing these apps:\nSpelling and grammar checker. At a minimum, each app needed to have the ability to identify and fix punctuation errors, spelling mistakes, and typos—with minimal false negatives and positives.\nStyle and tone suggestions. The best apps use contextual understanding to refine or enhance your writing style.\nStyle consistency. In some situations, especially when working in larger teams, you'll want the option to build a custom style guide so everyone writes consistently. For example, you can get suggestions on style, tone, vocabulary, readability, and even gender neutrality, and ensure it's compatible with and accommodates your unique writing style.\nPrivacy and IP controls. To use an AI grammar checker, you have to upload or otherwise share written content—whether that's an unpublished blog post, a forthcoming scientific publication, a contract, or anything in between—so I looked for tools that actively protect your privacy and intellectual property.\nExtra features. I was looking for built-in tools like multilingual support, plagiarism checkers, and paraphrasing tools to rewrite, shorten, or lengthen content when you want to write concisely or expand on a point.\nIntegrations. The best apps integrate with other writing platforms, such as Google Docs and Microsoft Word, or offer browser extensions.\nOverall, I whittled the list down from over 30 options to the six best grammar checkers.\nFree plan available; paid plans from $12/user/month\nRewriting, shortening, and expanding content\nFeature for adding analogies, counterarguments, facts, and more\nFree plan available; paid plans from $6.99/month (billed annually)\nCustom style guide without a team upgrade\nFree plan available; paid plans from $10/month\nAuto-detects language and switches accordingly\nFree plan available; paid plans from $5.83/month (billed annually)\nReal-time writing stats and readability/grade level tracking\nFree for editing on the web only; paid plan for $19.99 (one-time purchase)\nSubject-specific language suggestions for academic work\nFree plan available; paid plans from $7.20/month (billed annually)\nFor most people, Grammarly is the best grammar checker. It works on multiple desktop and mobile platforms, browsers, and apps. It's a comprehensive AI \"writing partner\" that covers all my criteria and includes extra features like a plagiarism checker (on paid plans only). You can set your writing goals when you start a new document and get tailored suggestions based on your selection. It also prompts for conciseness, clarity, and engagement automatically.\nWith the built-in generative AI functionality, you can use AI prompts to generate or rewrite text. Alternatively, if you want to quickly reword sentences, you can use its free online paraphrasing tool .\nAs a long-time user of Grammarly, I'm familiar with its quirks. Sometimes the suggestions are off or totally wrong—but, hey, it's a machine, not a human, and it suggests more positives than negatives. One thing I like is the flexibility to switch the Chrome browser extension on or off. So, for example, I keep it switched off while writing in Google Docs, so I don't get interrupted with suggestions. I much prefer to copy the text into the online editor afterward and work in editing mode then. The browser extension also doesn't play well in WordPress, so I switch it off there again.\nGrammarly also lets you create a style guide for your organization, but you'll need to upgrade to a paid plan (from $12/month). On paid plans, you can also configure snippets and brand tones, and it provides an analytics dashboard to help you identify team writing trends.\nGrammarly checks spelling and basic grammar in over 20 languages, and the Pro plan adds advanced suggestions for clarity and tone in English, Spanish, French, German, Portuguese, and Italian. It also recognizes a number of spelling, grammar, and punctuation differences in American, British, Canadian, Australian, and Indian English.\nGrammarly pricing: Free plan includes basic spelling and grammar checks, plus 100 AI prompts per month; from $12/month (billed annually) for the Pro plan, which includes a plagiarism checker, AI detector, and more AI prompts.\nBest grammar checker for rewriting, shortening, ",
+ "id": "R2-2026-11-30",
+ "caption_final": "How to safely edit client quotations using AI grammar checkers without changing discount rates.\n\nUsing generative AI text writers on client quotes or WhatsApp estimates can backfire if it alters exact pricing terms or discount figures. Pure AI grammar checkers refine your spelling and syntax without changing your custom business terms. Grammarly detects Indian English spelling and offers basic editing for free, with Pro plans starting at $12 per month. Studies show 92% of workers find AI boosts productivity, but that drops to 69% without proper training.\n\nComment CHECK for the recommended tool breakdown!\n\n#SmallBusinessIndia #GrammarChecker #BusinessAutomation #QuotationTips"
+}

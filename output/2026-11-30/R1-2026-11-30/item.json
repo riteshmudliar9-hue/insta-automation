@@ -1,0 +1,219 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Auditing business credential leaks to safeguard API keys and payment automations",
+  "angle": "A massive 2-billion credential dump means reused staff passwords can breach your shop's Zapier webhooks and WhatsApp API tokens.",
+  "audience_problem": "SMB owners re-use simple passwords across team tools, exposing internal business automation platforms to credential stuffing.",
+  "format": "checklist",
+  "medium": "reel",
+  "source_ids": [
+   29
+  ],
+  "evergreen": true,
+  "keywords": [
+   "credential leak",
+   "cybersecurity",
+   "api safety",
+   "password audit"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 10,
+   "viral": 9
+  },
+  "total": 8.9
+ },
+ "piece": {
+  "hooks": [
+   "Aapke staff ka simple password aapke WhatsApp API ko hack karwa sakta hai.",
+   "2 billion passwords online leak hue hain. Aapka Zapier account safe hai?",
+   "Aapka automated payment system hack hone se bachana hai? Ye check karo.",
+   "Agar aapke staff password reuse karte hain, ye security check dekho.",
+   "Ek malware leak aapka poora business automation access steal kar sakta hai."
+  ],
+  "chosen_hook": 3,
+  "hook_reason": "Directly targets business owners managing staff accounts, creating immediate practical urgency without hype.",
+  "title": "Business Credential Leak Audit Checklist",
+  "scenes": [
+   {
+    "purpose": "Hook user with staff password reuse danger on automation keys",
+    "narration": "Agar aapke staff password reuse karte hain, ye security check dekho.",
+    "on_screen": "Password leak risk?",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "2 Billion Logins Leaked",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Detail the 2 billion credential dump scale",
+    "narration": "Ek huge database mein 2 billion leaked passwords aur browser cookies milne ki report aayi hai.",
+    "on_screen": "2B credentials exposed",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "2B exposed credentials",
+     "Browser cookies leaked",
+     "Session tokens exposed"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain infostealer malware threat to API tokens",
+    "narration": "Infostealer malware se saved browser passwords aur session tokens direct steal ho jaate hain.",
+    "on_screen": "Malware steals tokens",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Staff Malware",
+     "Stolen Session Token",
+     "Bypass Password",
+     "Access Automation"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide actionable security steps",
+    "narration": "Saari business tools pe 2-Factor Authentication activate karo aur API keys revoke karo.",
+    "on_screen": "Enable 2FA today",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Enable 2FA everywhere",
+     "Revoke active API keys",
+     "Stop browser saving"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Deliver comment hook for DM delivery",
+    "narration": "Audit checklist ke liye, Comment AUDIT, main aapko security checklist DM kar dunga.",
+    "on_screen": "Comment AUDIT",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Protect Business Tokens",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to protect your business API keys and WhatsApp automations from credential leak database dumps. Cybersecurity researchers recently found an unencrypted database with nearly 2 billion credentials exposed, including session tokens and browser cookies stolen by infostealer malware. Say you run a hardware shop in Delhi and staff members save work passwords in personal browsers: stolen cookies can allow attackers to bypass passwords and access your Zapier webhooks or billing accounts. Audit your team passwords today. Have you forced 2FA across all business tools yet? Comment AUDIT for security checklist.",
+  "hashtags": [
+   "#CyberSecurityIndia",
+   "#SmallBusinessIndia",
+   "#ZapierAutomation",
+   "#DataProtection",
+   "#BusinessSecurity"
+  ],
+  "keywords": [
+   "credential leak audit",
+   "business automation security",
+   "Zapier security check",
+   "WhatsApp API safety",
+   "infostealer malware prevention"
+  ],
+  "claims": [
+   {
+    "claim": "A cybersecurity researcher discovered an unencrypted database containing approximately 2 billion exposed credentials including passwords, cookies, and session tokens.",
+    "source_id": 29
+   },
+   {
+    "claim": "The exposed database contained infostealer malware logs with saved application credentials, browser passwords, and cookies from over 400,000 advanced malware victims.",
+    "source_id": 29
+   }
+  ],
+  "dm_keyword": "AUDIT",
+  "dm_text": "Security Audit Checklist for Business Automation: 1. A database leak exposed 2 billion credentials including browser cookies and session tokens stolen by malware. 2. Enable Two-Factor Authentication on all Zapier, WhatsApp API, and accounting accounts immediately. 3. Revoke and regenerate active API keys on any tool used by staff on shared devices. 4. Turn off auto-save passwords on browser settings across all shop computers."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "A cybersecurity researcher discovered an unencrypted database containing approximately 2 billion exposed credentials including passwords, cookies, and session tokens.",
+    "supported": true,
+    "note": "Supported by Jeremiah Fowler's research reported via ExpressVPN."
+   },
+   {
+    "claim": "The exposed database contained infostealer malware logs with saved application credentials, browser passwords, and cookies from over 400,000 advanced malware victims.",
+    "supported": true,
+    "note": "Directly supported by the source text."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "This reel is well-structured, visually clean, and accurately translates a major global cyber breach into practical takeaways for Indian small business owners using automation tools. Ready for publication."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 34.3,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R1-2026-11-30/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R1-2026-11-30/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R1-2026-11-30/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R1-2026-11-30/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R1-2026-11-30/try3/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.42,
+   16.66,
+   5.07,
+   4.96,
+   4.19
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-11-30/R1-2026-11-30/try3",
+ "attempt": 3,
+ "approved": true,
+ "hook": "Agar aapke staff password reuse karte hain, ye security check dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['practical_value 7/10 (<8)', 'reel is 51.0 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 2: fail {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 64.4 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 3: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[29] Hacker News — Nearly 2B credentials exposed in a publicly accessible database\nURL: https://www.expressvpn.com/research/2billion-credentials-exposed\n--> Nearly 2 billion credentials exposed in a publicly accessible database Research Written by Jeremiah Fowler November 24, 2026 9 min read Cybersecurity Researcher Jeremiah Fowler uncovered a data leak involving two billion credentials from what appears to be an illicit underground marketplace or possibly a legitimate research dataset and shared his findings with ExpressVPN . We are publishing his report to help the public stay informed and protected as part of our ongoing effort to make the web a safer place . What the exposed database contained\nI recently discovered a publicly exposed database that was neither password-protected nor encrypted. It contained approximately 2 billion credentials, including email addresses, login names, passwords, and more. In a limited sample of the records I reviewed, I observed logs that may contain saved application credentials, browser passwords, cookies, session tokens, authentication artifacts, device information, and other application identifiers.\nIn volume and scope, this is the largest collection of credentials I have discovered in my years as a security researcher, and it reinforces the growing threat that malware poses globally. This 2 billion record dataset is more than 13 times the size of a previous exposure of 149 million logins and passwords I reported earlier this year. That dataset was mostly limited to usernames, passwords, and login URLs. This one goes further, with session tokens, cookies, and device data that give attackers more ways in than a password alone.\nThe database contained 8,471 folders with credentials and account information in plaintext. Some documents were segmented by country and included abbreviations in the file names, such as US, UK, FR, DE, ES, and MX. An estimated 400,000 documents appeared to come from more advanced malware that created separate folders for individual victims. These included folders named applications, cookies, edge, important files, and operating systems, as well as .txt documents labeled system, process, clipboard, brute force, passwords, and more. Together, these could provide a detailed profile of each victim and their devices and accounts, revealing a much wider range of potential attack paths beyond those available through username, login URL, and password data alone.\nI also observed thousands of Tor .onion addresses associated with account names and passwords. The Tor .onion services are generally categorized as part of the dark web, and these credentials could potentially provide access to private forums, marketplaces, communication platforms, or other hidden services. While .onion accounts alone do not imply criminal or malicious activity, it is estimated that as much as 60% of dark web sites host illegal material and illicit activities. This is the first time I have seen a large number of dark web accounts in breached credentials. It should be noted that legitimate organizations, journalists, whistleblower platforms, and news organizations also operate .onion services to provide anonymity and bypass censorship.\nThe database contained no information identifying who owned or managed the exposed records. The files referenced or indicated multiple suspected cybercriminal data sources or underground credential operations as the original sources. I immediately reported my discovery to the hosting provider, and public access was restricted several days later. While I did not download the exposed files, they remained publicly accessible long enough for me to query common domains and extensions, estimate account totals, and put the discovery into perspective by domain or service.\nSome compromised accounts may appear in multiple documents, so the counts may include duplicates. The following estimates are based on queries counting individual lines containing specific domain names. These counts may also overlap across services or include multiple accounts belonging to the same user. They provide an estimate of potentially affected accounts within the database.\nThis screenshot shows an example of how the usernames, emails, passwords, and associated web services appeared in the exposed documents.\nThis screenshot shows an individual folder containing files created by more advanced malware that captured detailed information from the userâs device and accounts.\nThis screenshot shows how a number of the files were branded and included Telegram channels and contacts.\nThis screenshot shows a promotional message from a group offering access to geo-targeted emails and outlining its pricing models.\nThere are several possible explanations for how approximately 2 billion infostealer- and malware-related credential records attributed to multiple sources could end up in a single storage repository. One possibility is that the repository served as part of a criminal marketplace or aggregation operation where stolen credentials were collected from different malware-log providers, Telegram channels, resellers, or underground communities and organized into separate datasets for sale or redistribution. Criminal data brokers often aggregate data from multiple sources, and keeping the original source or supplier names could help the groups track data collections, remove duplicates, or package datasets for different buyers. The repository could also have belonged to an individual reseller or intermediary who acquired collections from numerous sources and maintained a private archive rather than operating a marketplace directly.\nThere are also possible legitimate explanations for why such a large collection of credentials was stored in one place. Cybersecurity researchers, threat-intelligence companies, anti-fraud organizations, academic researchers, and even some law enforcement agencies may collect compromised credentials to identify infostealer activity, notify victims, study criminal infrastructure, or monitor suspected criminal marketplaces. The folder structure appears to differ from that of the datasets involved in the 2025 Synthient discovery of 1.3 billion unique passwords circulating in multiple cybercriminal credential-stuffing datasets.\nIt is unknown exactly what the repository was used for or who owned and managed the database. Determining its actual purpose would require additional evidence, such as account ownership, access logs, payment records, cryptocurrency addresses, pricing information, customer lists, Telegram handles, research tools, scripts, documentation, or other artifacts that show how the data was acquired and how it was intended to be used. Unfortunately, this information was not clear, and we may never know the true purpose of the exposed dataset or who was responsible for the exposure. Regardless of the reason for the collection, the exposed credentials could put affected individuals and their accounts at risk.\nHow the exposed data could put users at risk\nThe exposed records included credentials associated with virtually every type of online service imaginable, including",
+ "id": "R1-2026-11-30",
+ "caption_final": "How to protect your business API keys and WhatsApp automations from credential leak database dumps. Cybersecurity researchers recently found an unencrypted database with nearly 2 billion credentials exposed, including session tokens and browser cookies stolen by infostealer malware. Say you run a hardware shop in Delhi and staff members save work passwords in personal browsers: stolen cookies can allow attackers to bypass passwords and access your Zapier webhooks or billing accounts. Audit your team passwords today. Have you forced 2FA across all business tools yet? Comment AUDIT for security checklist.\n\n#CyberSecurityIndia #SmallBusinessIndia #ZapierAutomation #DataProtection #BusinessSecurity"
+}
