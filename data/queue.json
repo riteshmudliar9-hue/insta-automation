@@ -7022,10 +7022,15 @@
    "brand_consistency": 10,
    "publish_readiness": 9
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1796017747,
-  "log": [],
+  "log": [
+   "2026-11-30T16:16:17.719090+05:30 published https://www.instagram.com/p/DgXOSYBFSCC/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18101990414668747",
+  "permalink": "https://www.instagram.com/p/DgXOSYBFSCC/",
+  "published_at": "2026-11-30T16:16:17.719090+05:30"
  }
 ]
