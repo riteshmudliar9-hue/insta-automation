@@ -1,0 +1,252 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Extracting handwritten stock notes using Gemini 4 Hydrogen",
+  "angle": "Stop typing, just point your camera at your stock register",
+  "audience_problem": "Entering physical stock data into Excel is a massive time sink",
+  "format": "manual_vs_auto",
+  "medium": "reel",
+  "source_ids": [
+   39
+  ],
+  "evergreen": true,
+  "keywords": [
+   "stock",
+   "Excel",
+   "Gemini",
+   "automation"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 10
+  },
+  "total": 9.23
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap abhi bhi stock register se Excel entry manually karte ho, ye dekho.",
+   "Handwritten stock notes ko structured tables mein kaise convert karein?",
+   "Google Search ka Gemini 4 Hydrogen update aapke stock queries ko simplify karta hai.",
+   "Messy handwritten notes aur complex questions ko tables me badlo.",
+   "Shop ka stock log manage karne ke liye ye Google Search feature dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets shop owners and traders dealing with physical stock registers using a proven problem-focused hook pattern.",
+  "title": "Automate Stock Data Entry with Gemini 4 Hydrogen in Search",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Agar aap abhi bhi stock register se Excel entry manually karte ho, ye dekho.",
+    "on_screen": "Manual Stock Entry Stop",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Entry",
+    "right_label": "Gemini Search",
+    "rows": [
+     {
+      "left": "Type line by line",
+      "right": "Ask natural query"
+     },
+     {
+      "left": "Takes long time",
+      "right": "Structured table view"
+     }
+    ]
+   },
+   {
+    "purpose": "Introduce tool update",
+    "narration": "Google Search mein Gemini 4 Hydrogen ab globally available hai.",
+    "on_screen": "Gemini 4 Hydrogen Live",
+    "visual_type": "screenshot",
+    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain how query works",
+    "narration": "Aap multi part questions aur typos ke saath natural flow mein pucho.",
+    "on_screen": "Multi Part Search",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Natural language input",
+     "Deep intent understanding",
+     "Multi-part query fan-out"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show structured table visual result",
+    "narration": "Ye tool complex detailed data ko visual structured tables mein display karta hai.",
+    "on_screen": "Structured Tables Result",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Structured responses",
+     "Visual information",
+     "Simultaneous subtopic query",
+     "Nuanced language support"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and Call to Action",
+    "narration": "Apne complex search tasks fast karo. Comment SEARCH, main setup guide DM kar dunga.",
+    "on_screen": "Comment SEARCH Below",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment SEARCH for Guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to use Gemini 4 Hydrogen in Google Search for structured business tables. Google Search me Gemini 4 Hydrogen global rollout ho chuka hai. Agar aap daily business tasks ke liye complex multi-part queries aur comparison tables chahte hain, toh Search ab direct visual tables display karta hai. Natural language aur typos ke sath bhi accurate detailed responses milte hain. Aap shop stock comparison ya price checking me daily kitna time lagate hain? Comment SEARCH for full details.",
+  "hashtags": [
+   "#GoogleGemini",
+   "#BusinessAutomation",
+   "#GoogleSearch",
+   "#TechForBusiness"
+  ],
+  "keywords": [
+   "Gemini 4 Hydrogen",
+   "Google Search update",
+   "structured tables",
+   "business automation",
+   "stock registers"
+  ],
+  "claims": [
+   {
+    "claim": "Gemini 4 Hydrogen is available globally in Google Search.",
+    "source_id": 39
+   },
+   {
+    "claim": "Google Search displays structured information like comparison tables and images using Gemini 4 Hydrogen.",
+    "source_id": 39
+   },
+   {
+    "claim": "The update handles multi-part questions, typos, and highly specific requests in natural language.",
+    "source_id": 39
+   },
+   {
+    "claim": "Hydrogen conducts simultaneous queries across relevant subtopics using query fan-out.",
+    "source_id": 39
+   }
+  ],
+  "dm_keyword": "SEARCH",
+  "dm_text": "Google Search me Gemini 4 Hydrogen feature use karne ke steps:\n\n1. Open Google Search on desktop or mobile.\n2. Natural flow me complex, multi-part questions type karein (typos ki tension mat lein).\n3. Gemini 4 Hydrogen multi-subtopic queries execute karke comparison tables aur structured responses show karega.\n\nOfficial details: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 6,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 7,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Gemini 4 Hydrogen is available globally in Google Search.",
+    "supported": true
+   },
+   {
+    "claim": "Google Search displays structured information like comparison tables and images using Gemini 4 Hydrogen.",
+    "supported": true
+   },
+   {
+    "claim": "The update handles multi-part questions, typos, and highly specific requests in natural language.",
+    "supported": true
+   },
+   {
+    "claim": "Hydrogen conducts simultaneous queries across relevant subtopics using query fan-out.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1: The comparison table is a bit generic; it doesn't show a real Google Search interface, which is a missed opportunity to show the 'visual' promise.",
+   "Scene 3: The diagram is very basic and lacks the 'premium' feel of the brand's navy/cream/saffron aesthetic.",
+   "Scene 4: The checklist is a bit redundant with the previous scene's information."
+  ],
+  "issues": [
+   "The connection between 'stock registers' and 'Gemini Search' is a bit of a stretch. The source material talks about general search, not specifically digitizing physical stock registers. Ensure the viewer understands this is a tool for *researching* stock data, not OCR-ing their paper register.",
+   "The narrative flow is slightly repetitive between scenes 3 and 4."
+  ],
+  "fix_instructions": "1. In Scene 1, replace the generic comparison table with a mock-up that looks more like a Google Search results page to increase visual trust. 2. Clarify in the narration that this helps with 'researching stock data' or 'comparing product prices' rather than implying it magically digitizes a paper register. 3. In Scene 4, instead of a checklist, show a mock-up of what a 'structured table' actually looks like in the search results to provide immediate visual proof of the benefit. 4. Ensure the font hierarchy remains consistent across all slides."
+ },
+ "rules": [
+  "scene 2: screenshot must be a product page from the sources, not an article"
+ ],
+ "reasons": [
+  "scene 2: screenshot must be a product page from the sources, not an article",
+  "originality 6/10 (<8)",
+  "practical_value 7/10 (<8)",
+  "narrative 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.2,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R2-2026-12-01/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R2-2026-12-01/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R2-2026-12-01/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R2-2026-12-01/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R2-2026-12-01/try2/scene_05.jpg"
+  ],
+  "fallback_visuals": 1,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.89,
+   3.06,
+   17.35,
+   5.15,
+   4.79
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R2-2026-12-01/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Agar aap abhi bhi stock register se Excel entry manually karte ho, ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'visual_integrity 6/10 (<8)', 'publish_readiness 6/10 (<7)']",
+  "attempt 2: fail {'hook': 8, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 2: screenshot must be a product page from the sources, not an article', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 3: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "material": "[39] Google AI Blog — Google Search gets a major upgrade with Gemini 4 Hydrogen\nURL: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/\nGoogle Search gets a major upgrade with Gemini 4 Hydrogen Nov 12, 2026\nYour browser does not support the audio element.\nWe are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more intuitive, visual, and precise answers. This update helps you navigate complex questions by understanding your intent, conducting simultaneous queries, and displaying structured information like tables and images. You can try these improved capabilities by visiting Google Search today to ask your most nuanced questions.\nWe are introducing Gemini 4 Hydrogen to provide more helpful and intuitive responses in Google Search.\nYou can now ask complex, multi-part questions because our model understands your intent with greater precision.\nOur improved reasoning capabilities connect you to a wider range of relevant websites and helpful links.\nYou will see more visual content, including structured responses, comparison tables, and custom tools for you.\nThese updates provide nuanced and accurate answers in all languages supported by our AI models today.\nWe are bringing Gemini 4 Hydrogen to Google Search to help you find exactly what you need. This update understands complex, multi-part questions and provides clear answers with helpful images, tables, and links. You can now ask about specific requirements for travel, shopping, or hobbies in your own natural language. It connects you to more relevant websites and tools to save you time during your daily searches.\nToday, Google Search is bringing cutting-edge intelligence to everyone with Gemini 4 Hydrogen . This is the biggest model upgrade to Search yet.\nHydrogen is now available globally in Google Search for all users, delivering more helpful, visual, and intuitive responses with improved model capabilities:\nBetter understanding of intent: Search can now handle even more nuanced and complicated questions, quickly understanding what you need. Just ask in your natural flow of thought — including questions with multiple parts, hard-to-understand typos, or highly specific requests. With deeper instruction following and tool calling, Search more precisely follows what you want and gives you relevant responses that address each part of your question.\nImproved query fan-out and linking: Hydrogen’s advanced reasoning supercharges our query fan-out technique in Search, connecting you to a broader range of helpful links than before. By more thoroughly understanding your question and conducting simultaneous queries across all the relevant subtopics, Search helps you find sites you previously might not have discovered.\nMore visual responses: You get highly adaptive, visual, and easy-to-scan responses that are uniquely relevant to your needs — at the speed of Search. You’ll see more images, structured responses, comparison tables, and custom tools built for you.\nRicher language understanding: No matter what language you ask in, you’ll now get more highly nuanced and helpful responses across all supported AI Mode languages.\nTry out Gemini 4 Hydrogen in Search today.\nGet the latest news from Google in your inbox\nSign up for our newsletters with product updates, event information, special offers, and more.\nCheck your inbox to confirm your subscription.\nYou can also subscribe with a different email address .\nYour information will be used in accordance with Google's privacy policy. You may opt out at any time.\nRobby Stein is Vice President of Product, Google Search, working on the development of generative AI products and experiences that help people search and access information effortlessly.\nBuild your audience and measure performance with new Search updates\nWhat this year’s Black Friday trends say about how people shop\nHow agents are reshaping software engineering\nWe're rolling out a new model training control for Search Services History.\nHow Gemini is changing the game for Golden State's organization and fans.\nSee what 5 builders are making with Gemini 4 Neon",
+ "id": "R2-2026-12-01",
+ "caption_final": "How to use Gemini 4 Hydrogen in Google Search for structured business tables. Google Search me Gemini 4 Hydrogen global rollout ho chuka hai. Agar aap daily business tasks ke liye complex multi-part queries aur comparison tables chahte hain, toh Search ab direct visual tables display karta hai. Natural language aur typos ke sath bhi accurate detailed responses milte hain. Aap shop stock comparison ya price checking me daily kitna time lagate hain? Comment SEARCH for full details.\n\n#GoogleGemini #BusinessAutomation #GoogleSearch #TechForBusiness"
+}

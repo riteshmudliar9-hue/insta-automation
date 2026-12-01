@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-01",
+ "tag": "2026-12-01",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "How to verify wholesale vendor websites recommended by AI",
+   "format": "problem_fix",
+   "total": 9.5,
+   "scores": {
+    "relevance": 10,
+    "novelty": 9,
+    "hook_potential": 10,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Extracting handwritten stock notes using Gemini 4 Hydrogen",
+   "format": "manual_vs_auto",
+   "total": 9.23,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Why you should never use AI agents for raw accounting",
+   "format": "myth_fact",
+   "total": 9.08,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 10,
+    "evidence": 8,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Connect your shop's WhatsApp to Zapier to prevent manual follow-ups",
+   "format": "tutorial",
+   "total": 9.01,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Turning site visit voice notes into structured client requirements",
+   "format": "tool_test",
+   "total": 8.95,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Checklist: 4 security steps to protect your merchant WhatsApp",
+   "format": "checklist",
+   "total": 8.9,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 10,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "The danger of AI agents leaking your supplier margins",
+   "format": "problem_fix",
+   "total": 8.81,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Using Gemini API Tool Retrieval to automate client price estimation",
+   "format": "demo",
+   "total": 8.67,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Why you shouldn't build on 'vibe-coding' AI platforms",
+   "format": "problem_fix",
+   "total": 8.66,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Don't pay for expensive AI PCs; use cloud API routing",
+   "format": "manual_vs_auto",
+   "total": 8.34,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "What to automate vs what to keep human: The Judgment Benchmark",
+   "format": "checklist",
+   "total": 8.3,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 10,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Using Google Search Personal Intelligence to find business documents",
+   "format": "demo",
+   "total": 8.23,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Stop paying for multiple AI subscriptions: Audit your team's usage",
+   "format": "checklist",
+   "total": 8.18,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 10,
+    "evidence": 7,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Using Zapier SDK for complex automated stock loops",
+   "format": "tutorial",
+   "total": 7.68,
+   "scores": {
+    "relevance": 7,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 7
+   }
+  }
+ ],
+ "rejected_ideas": [],
+ "items": [
+  {
+   "id": "R1-2026-12-01",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "How to verify wholesale vendor websites recommended by AI",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "log": [
+    "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  },
+  {
+   "id": "R2-2026-12-01",
+   "kind": "reel",
+   "format": "manual_vs_auto",
+   "topic": "Extracting handwritten stock notes using Gemini 4 Hydrogen",
+   "hook": "Agar aap abhi bhi stock register se Excel entry manually karte ho, ye dekho.",
+   "approved": false,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 6,
+    "practical_value": 7,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 7,
+    "visual_integrity": 7,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 7
+   },
+   "reasons": [
+    "scene 2: screenshot must be a product page from the sources, not an article",
+    "originality 6/10 (<8)",
+    "practical_value 7/10 (<8)",
+    "narrative 7/10 (<8)",
+    "visual_integrity 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'visual_integrity 6/10 (<8)', 'publish_readiness 6/10 (<7)']",
+    "attempt 2: fail {'hook': 8, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 2: screenshot must be a product page from the sources, not an article', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'narrative 7/10 (<8)']",
+    "attempt 3: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "dir": "output/2026-12-01/R2-2026-12-01/try2",
+   "duration": 34.2,
+   "voice": "gemini"
+  },
+  {
+   "id": "R3-2026-12-01",
+   "kind": "reel",
+   "format": "myth_fact",
+   "topic": "Why you should never use AI agents for raw accounting",
+   "hook": "Raw GST filing AI se karwana band karo. Iski jagah ye dekho.",
+   "approved": false,
+   "attempts": 4,
+   "scores": {
+    "hook": 7,
+    "originality": 6,
+    "practical_value": 6,
+    "natural_language": 7,
+    "accuracy": 8,
+    "narrative": 7,
+    "visual_integrity": 6,
+    "pacing": 7,
+    "brand_consistency": 8,
+    "publish_readiness": 6
+   },
+   "reasons": [
+    "scene 2: compare needs rows",
+    "hook 7/10 (<8)",
+    "originality 6/10 (<8)",
+    "practical_value 6/10 (<8)",
+    "natural_language 7/10 (<8)",
+    "narrative 7/10 (<8)",
+    "visual_integrity 6/10 (<8)",
+    "publish_readiness 6/10 (<7)"
+   ],
+   "log": [
+    "attempt 1: rules failed: ['scene 2 narration 19 words (want 4-14)', 'scene 3: compare needs rows']",
+    "attempt 2: fail {'hook': 6, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 4: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 2: compare needs rows', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)']"
+   ],
+   "dir": "output/2026-12-01/R3-2026-12-01/try4",
+   "duration": 34.5,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2026-12-01",
+   "kind": "carousel",
+   "format": "tutorial",
+   "topic": "Connect your shop's WhatsApp to Zapier to prevent manual follow-ups",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 1: writer failed (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "log": [
+    "attempt 1: writer failed (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 13,
+  "tts": 30,
+  "failed": 3
+ }
+}

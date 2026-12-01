@@ -1,0 +1,282 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Why you should never use AI agents for raw accounting",
+  "angle": "AI hallucinates math; use agentic tools for research, not for your GST filings",
+  "audience_problem": "Small business owners wrongly trusting AI to handle critical tax and accounting data",
+  "format": "myth_fact",
+  "medium": "reel",
+  "source_ids": [
+   42,
+   59
+  ],
+  "evergreen": true,
+  "keywords": [
+   "accounting",
+   "tax",
+   "AI safety",
+   "SMB"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 7,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 8,
+   "viral": 10
+  },
+  "total": 9.08
+ },
+ "piece": {
+  "hooks": [
+   "Raw GST filing AI se karwana band karo. Iski jagah ye dekho.",
+   "Kya aap bhi GST accounting AI se karwa rahe ho? Ye mat karo.",
+   "Accounting aur GST calculation ke liye AI agents use mat karo.",
+   "AI se GST calculation karwa rahe ho? Ye sabse badi galti hai.",
+   "Agar aap GST filing AI se kar rahe ho, ye risk dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Follows the high-converting pattern 'Stop doing X. Do this instead', directly addressing the risky habit of trusting AI with tax filings.",
+  "title": "Why Never To Use AI Agents For Raw Accounting",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Raw GST filing AI se karwana band karo. Iski jagah ye dekho.",
+    "on_screen": "GST Filing AI Warning",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "AI Accounting Risks",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Evidence",
+    "narration": "METR report ke mutabiq AI math aur coding jaise verifiable tasks me strong hai.",
+    "on_screen": "Verifiable vs Unverifiable",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Verifiable Tasks",
+    "right_label": "AI Performance",
+    "rows": [
+     {
+      "left": "Coding & Math",
+      "right": "High Accuracy"
+     }
+    ]
+   },
+   {
+    "purpose": "Problem",
+    "narration": "Lekin Open-ended real world accounting aur tax judgment me AI galti karta hai.",
+    "on_screen": "Real World Judgment",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Judgment Tasks Fail",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Source Proof",
+    "narration": "OpenAI bhi manata hai ki models real world tasks me utne achhe nahi hain.",
+    "on_screen": "OpenAI Real World Report",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Math tests: Accurate",
+     "Real-world tasks: Lower",
+     "Tax judgment: High risk"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Right Solution",
+    "narration": "AI ko schedule follow-up aur data verify karne ke liye use karo.",
+    "on_screen": "Right AI Usage",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Organize Schedule",
+     "Track Follow-ups",
+     "Human Verification"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Practical Rule",
+    "narration": "AI se draft summary lo, lekin final GST calculation human se verify karao.",
+    "on_screen": "Final Check Always Human",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Draft summaries: AI",
+     "Schedule tracking: AI",
+     "GST calculation: Human"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to Action",
+    "narration": "Comment CHECK, main aapko AI accounting safety rules DM kar dunga.",
+    "on_screen": "Comment CHECK Below",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get AI Safety Rules",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Raw GST calculation AI se karwana risk kyu hai aur AI ko accounting workflow me kaise sahi tarike se use karein. METR research report ke according AI systems coding aur verifiable math tasks me achhe hain. Lekin jab baat open-ended real-world judgment aur tax rules ki aati hai, AI models galti kar sakte hain. OpenAI ne bhi report kiya hai ki unke models employee-assigned real-world tasks me utna perform nahi karte jitna standardized tests me. Isliye business accounting me AI ko schedule tracking aur follow-up summarize karne ke liye rakhein, aur final tax filing hamesha human accountant se double-check karayein. Aap apne business me tax calculations ke liye kaun sa software use karte hain? Comment CHECK for AI accounting safety rules.",
+  "hashtags": [
+   "#GSTIndia",
+   "#SmallBusinessIndia",
+   "#AccountingTips",
+   "#BusinessAutomation",
+   "#GSTFiling"
+  ],
+  "keywords": [
+   "GST accounting AI",
+   "AI in accounting",
+   "METR AI report",
+   "GST filing automation",
+   "business tax safety"
+  ],
+  "claims": [
+   {
+    "claim": "METR research shows AI models excel at verifiable tasks like math and coding due to automated feedback, but lag behind on open-ended real-world judgment tasks.",
+    "source_id": 59
+   },
+   {
+    "claim": "OpenAI reported that its models do not perform as well on real-world employee-assigned tasks as on verifiable benchmark tasks.",
+    "source_id": 59
+   },
+   {
+    "claim": "AI dots and chief-of-staff setups are effective for sorting incoming requests, tracking follow-ups, organizing schedules, and summarizing issues for human review.",
+    "source_id": 42
+   }
+  ],
+  "dm_keyword": "CHECK",
+  "dm_text": "AI Accounting Safety Rules:\n1. Use AI for structured tasks like scheduling, follow-up tracking, and summarizing incoming requests (OpenAI Smart Biz iT study).\n2. AI models excel at verifiable code and basic math logic but struggle with complex open-ended real-world judgment (METR report 2026).\n3. Never submit GST filings or ledger entries directly from raw AI outputs without manual human verification.\n4. Always summarize and flag items where AI cannot confirm source data before updating your books."
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 6,
+   "natural_language": 7,
+   "accuracy": 8,
+   "narrative": 7,
+   "visual_integrity": 6,
+   "pacing": 7,
+   "brand_consistency": 8,
+   "publish_readiness": 6
+  },
+  "claims": [
+   {
+    "claim": "METR research shows AI models excel at verifiable tasks like math and coding due to automated feedback, but lag behind on open-ended real-world judgment tasks.",
+    "supported": true,
+    "note": "Supported by Source 59, which details METR evaluation results comparing coding/math against open-ended judgment tasks."
+   },
+   {
+    "claim": "OpenAI reported that its models do not perform as well on real-world employee-assigned tasks as on verifiable benchmark tasks.",
+    "supported": true,
+    "note": "Supported by Source 59, which cites OpenAI's blog post stating models perform worse on real-world employee tasks than verifiable tasks."
+   },
+   {
+    "claim": "AI dots and chief-of-staff setups are effective for sorting incoming requests, tracking follow-ups, organizing schedules, and summarizing issues for human review.",
+    "supported": true,
+    "note": "Supported by Source 42, which details Shawn Thornton's use of OpenAI dots at Smart Biz iT."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 2: The comparison box has only a single row under 'Verifiable Tasks' and 'AI Performance', leaving the visual container mostly empty.",
+   "Scene 3 and Scene 7: Main content box contains minimal text and large empty white space, making the graphic look unfinished."
+  ],
+  "issues": [
+   "Scene 2 compare graphic fails to visually contrast 'Verifiable' with 'Unverifiable' tasks, even though the slide title is 'Verifiable vs Unverifiable'."
+  ],
+  "fix_instructions": "1. In Scene 2 visual, add the second row to compare 'Unverifiable/Judgment' tasks against 'Low/Inconsistent Accuracy' so the visual pays off the slide title 'Verifiable vs Unverifiable'.\n2. Fill out the card content in Scene 3 and Scene 7 with bullet points or clearer visual icons so the center white box does not look sparse."
+ },
+ "rules": [
+  "scene 2: compare needs rows"
+ ],
+ "reasons": [
+  "scene 2: compare needs rows",
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 6/10 (<8)",
+  "natural_language 7/10 (<8)",
+  "narrative 7/10 (<8)",
+  "visual_integrity 6/10 (<8)",
+  "publish_readiness 6/10 (<7)"
+ ],
+ "meta": {
+  "duration": 34.5,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R3-2026-12-01/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R3-2026-12-01/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R3-2026-12-01/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R3-2026-12-01/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R3-2026-12-01/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R3-2026-12-01/try4/scene_06.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R3-2026-12-01/try4/scene_07.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.92,
+   5.52,
+   5.19,
+   4.81,
+   4.25,
+   5.29,
+   4.5
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-01/R3-2026-12-01/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Raw GST filing AI se karwana band karo. Iski jagah ye dekho.",
+ "log": [
+  "attempt 1: rules failed: ['scene 2 narration 19 words (want 4-14)', 'scene 3: compare needs rows']",
+  "attempt 2: fail {'hook': 6, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 2: compare needs rows', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)']"
+ ],
+ "material": "[42] OpenAI News — Smart Biz iT builds a cyber coach for small businesses with dots\nURL: https://openai.com/business/customer-stories/smart-biz-it-dots\nSmart Biz iT builds a cyber coach for small businesses with dots | OpenAI OpenAI November 30, 2026\nFounder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.\nShare Shawn Thornton is building a cybersecurity product while running the services business behind it. At Detroit-based ⁠ (opens in a new window) Smart Biz iT ⁠ (opens in a new window) , his team helps startups and small businesses protect their data and prepare for security reviews. Now they’re turning that expertise into SecuriNav ⁠ (opens in a new window) , their cyber coach that gives business owners a prioritized security plan.\nShawn uses his dot, which he named Alfred, as a chief of staff to help manage client work and SecuriNav development.\nUsing dots for client work and product development\nShawn says the team uses ChatGPT for client work, including security architecture, reviewing security controls and evidence, troubleshooting, and planning fixes.\nBefore dots, Shawn was often jumping between AI chats, tracking progress, and carrying information from one conversation to the next. Keeping work moving required too much manual work.\nNow Shawn uses his dot to sort incoming requests, organize his schedule, keep track of follow-ups, and coordinate SecuriNav product development.\nShawn still sets the priorities and makes the decisions. Alfred makes it easier by gathering information and bringing back what’s ready for review or needs Shawn’s judgment. He says, “I don’t have to keep checking five places to know what needs a decision or a follow-up.”\nFor example, Shawn asked Alfred to gather evidence for an internal security review. Alfred opened a separate task and came back with a clear summary of what it could verify and what still needed a human check. Shawn didn’t have to follow another chat or piece together the results himself.\nWhile the team was getting SecuriNav ready for launch, Alfred noticed that the payment flow assumed customers already had an account. A first-time customer couldn’t get all the way from signing up to paying. Alfred caught the bug before launch, giving the team a chance to fix the payment flow before new customers encountered it.\n“ChatGPT Business Premium and our dots made it easier for our small team to get SecuriNav to beta,” said Shawn. “They helped us shape the product, coordinate the work, and review what we built.”\nTurning cybersecurity expertise into a plan owners can follow\nSmart Biz iT asks clients practical questions like, “If someone got into your business email tomorrow, would you know what to do first?” Alfred helped turn those questions into a short checkup and a plan a business owner can actually work through.\nMost small businesses don’t have a security team to call. That’s why Smart Biz iT built SecuriNav, a cyber coach that helps owners decide what to tackle first and walks them through it in plain language.\nSecuriNav helps owners respond in the moment and handle the everyday work that makes security issues less likely, like securing email, removing access when someone leaves, or checking that backups actually work. Owners can work through one step at a time and come back to where they left off.\nWhat Smart Biz iT hopes to delegate to dots next\nShawn hopes to build on his setup in the future with dots dedicated to engineering, marketing, and security architecture, coordinated through his chief-of-staff dot. He also imagines a dedicated dot for each client, with the context and guidelines for that account.\nSmart Biz iT’s larger mission is to put strong cybersecurity within reach of small businesses, so they can protect their customers, earn trust, and pursue bigger opportunities. SecuriNav is a step toward that ambition: making practical security guidance available to more founders without a security team of their own. For Shawn, helping small businesses succeed also connects to Detroit’s future: “I believe when small businesses thrive, Detroit thrives.”\nProduct updates, practical guides, upcoming events, and more.\n\n[59] MIT Tech Review AI — The most misunderstood graph in AI just got a major update\nURL: https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/\nYou need to enable JavaScript to view this site. Skip to Content EXECUTIVE SUMMARY A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding.\nThe report is an update to the organization’s time horizon plot, which was widely shared— and widely misinterpreted , owing to the complexity of the measures it used. METR evaluated models by having them attempt a large suite of tasks, each of which had also been completed by humans. Each task’s difficulty was scored by how long it took the human testers to finish it—and then models were rated according to the length of the tasks that they could complete. That plot showed that AI systems were rapidly improving—every four months, the length of the tasks that frontier models could successfully complete doubled.\nThe updated plot adds more tasks—some that are estimated to take humans far longer than those in the original suite, and others that are more open-ended. One of the biggest questions in AI right now is the extent to which progress on “verifiable” tasks—where it’s possible to check automatically whether an AI system has succeeded or failed—carry over into tasks on which success or failure is harder to measure. We know how to teach neural networks how to do verifiable tasks: Researchers have the systems attempt one many times, strengthen the neural pathways that contribute to success, and weaken the pathways that contribute to failures. That’s why AI systems have become so good at coding and math, two domains where it’s possible to determine automatically whether a solution does or doesn’t work.\nIt’s much harder to apply this technique, known as reinforcement learning, to tasks where success is less well defined or takes longer to ascertain—such as choosing a new research direction. For the same reason, it’s tough to evaluate AI performance on these tasks, so METR’s original time horizon plot didn’t include any of them. But it’s precisely this type of task that will prove essential if AI systems are to automate research and development.\nAnd AI research and development is an especially hot topic right now. Parts of the AI community are still reeling from a different, heavily redacted METR report from earlier this month, which claimed that AI might be speeding up the pace of AI progress at Anthropic by a factor of two. That report sparked fears that the company (which just had a blockbuster IPO) could soon achieve full recursive self-improvement, a regime in which AI systems autonomously design their own successors with no human involvement.\nMETR researchers have worked to make sure their new suite of tasks includes some of the fuzzier, judgment-laden ones that could be most relevant to AI research and development. In one task, they ask models to design new AI evaluations that METR could use in its research and then have human METR employees score the results. Even though the most advanced models are now better than almost every human at software engineering, here they fall short: Not one of the AI-designed evaluations was good enough for METR employees to consider it useful for their research.\nIn another task, models have to score philosophical arguments. This task is intended to capture the extent to which models can exercise good judgment—though METR writes in the report that employees disagree about how relevant the task is for automation of AI R&D. On this task, too, models fell short of human performance.\nThough it’s difficult to score these new tasks—and even harder to determine what the scores mean—experts I spoke with appreciate that METR is incorporating new types of evaluations into its work. “We’re at the point where AI evaluations need to get more creative,” says Sayash Kapoor, a computer scientist and incoming professor at UC Berkeley. “Trying to push the envelope of the space of evaluations is a welcome change.”\nKapoor says he wasn’t surprised to see that models fall short of performance on more open-ended tasks, such as designing an AI evaluation—in a preprint from August , he and his collaborators reported that AI models are not yet able to reproduce human computer science research on their own. And in a Wednesday blog post, OpenAI reported that its models don’t do as well on the real-world tasks its employees assign them as they do on the easier, more verifiable tasks in METR’s original suite.\nStill, people disagree about how to interpret current performance differences on easily verifiable and hard-to-verify tasks, Kapoor says. Though he thinks that research taste—the ability to choose promising questions, hypotheses, and experiments—will prove a major bottleneck in automating AI R&D, others contend that models trained on easy-to-verify tasks will eventually be able to successfully complete open-ended tasks as well. And progress on verifiable tasks doesn’t seem to be slowing down.\nEven if the models do lag behind human performance on open-ended tasks right now, the new report suggests that they might be getting better. Some of the newest models, such as Opus 5.5, tend to achieve what METR calls “borderline above the bar” performance on the evaluation design tasks—not yet usable for METR's research, but promising. Just a year ago, every model was scoring in the “clearly below the bar” category.\nBut because these open-ended and judgment-heavy tasks are so tough to design and score, METR includes few of them in its report, and that makes it difficult to predict whether and how models might continue to progress in these areas. “The improvement we observe, I think that does tell us something for the current moment,” says Najoung Kim, a linguist and computer scientist at Boston University. “I’m not sure just yet how to think about how it would extrapolate.”\nMatt Putz, a member of the technical staff at METR, says that predicting progress on these kinds of tasks is likely to remain difficult. “By their nature, hard-to-verify or judgment-laden tasks are much harder to study, and especially to quantify,” he said in an email. “Ultimately, I don’t think we’ll be able to establish trends as clean and robust as for the easy-to-specify [tasks].”\nIn general, METR is clearly butting up against the practical difficulties of testing AI performance on difficult and underspecified tasks—precisely the ones most relevant to automating AI R&D. METR’s time horizon plots score task difficulty by evaluating how long it would take a human to complete the task, and for the original plot they measured this quantity by actually having people try each task.\nIn the new report, however, the completion times are mostly estimates, because paying people for tasks that might take hundreds of hours, or that only a few experts are qualified to complete, is prohibitively expensive and time-consuming. Other tasks have more specific shortcomings—for example, for ",
+ "id": "R3-2026-12-01",
+ "caption_final": "Raw GST calculation AI se karwana risk kyu hai aur AI ko accounting workflow me kaise sahi tarike se use karein. METR research report ke according AI systems coding aur verifiable math tasks me achhe hain. Lekin jab baat open-ended real-world judgment aur tax rules ki aati hai, AI models galti kar sakte hain. OpenAI ne bhi report kiya hai ki unke models employee-assigned real-world tasks me utna perform nahi karte jitna standardized tests me. Isliye business accounting me AI ko schedule tracking aur follow-up summarize karne ke liye rakhein, aur final tax filing hamesha human accountant se double-check karayein. Aap apne business me tax calculations ke liye kaun sa software use karte hain? Comment CHECK for AI accounting safety rules.\n\n#GSTIndia #SmallBusinessIndia #AccountingTips #BusinessAutomation #GSTFiling"
+}
