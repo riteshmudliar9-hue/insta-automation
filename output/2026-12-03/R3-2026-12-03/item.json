@@ -1,0 +1,240 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Why your AI chatbot might recommend fake wholesale websites",
+  "angle": "AI search tools are currently filled with low-quality SEO sites; always cross-verify recommended suppliers.",
+  "audience_problem": "Traders are finding bad suppliers via AI, leading to inventory losses.",
+  "format": "myth_fact",
+  "medium": "reel",
+  "source_ids": [
+   3,
+   11
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Wholesale",
+   "Fraud",
+   "AI Search",
+   "Business Safety"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.67
+ },
+ "piece": {
+  "hooks": [
+   "Instagram pe ab fake AI images chupa nahi paoge.",
+   "Agar aap AI generated content post karte ho, ye naye rules dekho.",
+   "Instagram ne AI content ke liye nayi warning jari ki hai.",
+   "Fake AI content post karna band karo, reach khatam ho rahi hai.",
+   "AI images ke liye ab disclosure zaruri hai, warna reach zero."
+  ],
+  "chosen_hook": 3,
+  "hook_reason": "It highlights a direct consequence (reach loss) which is the biggest pain point for business accounts trying to grow on Instagram.",
+  "title": "Instagram AI Disclosure Rules",
+  "scenes": [
+   {
+    "purpose": "Hook the audience",
+    "narration": "Instagram ne AI content ke liye nayi warning jari ki hai.",
+    "on_screen": "Naye AI Rules",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Instagram AI Update",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the stake",
+    "narration": "Ab realistic AI images ya videos bina label ke post nahi kar sakte.",
+    "on_screen": "Label lagana zaruri",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Rules Check",
+    "steps": [],
+    "items": [
+     "Photorealistic images",
+     "Realistic audio",
+     "AI generated videos"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain consequences",
+    "narration": "Bina label ke post kiya, toh Instagram apki reach restrict kar dega.",
+    "on_screen": "Reach ho sakti hai down",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "Result",
+    "steps": [],
+    "items": [],
+    "left_label": "Labeled Content",
+    "right_label": "Unlabeled Content",
+    "rows": [
+     {
+      "left": "Better reach",
+      "right": "Zero recommendations"
+     },
+     {
+      "left": "Account safe",
+      "right": "Reach penalty"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain exceptions",
+    "narration": "Stylized art jaise cartoons ya minor editing ke liye label ki zarurat nahi hai.",
+    "on_screen": "Exceptions bhi hain",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "No Label Needed",
+    "steps": [],
+    "items": [
+     "Cartoons",
+     "Digital artwork",
+     "Minor cropping",
+     "Brightness adjustment"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action",
+    "narration": "Comment AI, main aapko naye Instagram rules ki list DM kar dunga.",
+    "on_screen": "Comment AI",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "DM for Details",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Instagram new AI content rules for business owners explained. If you use AI for your marketing posts, you must label them properly. Instagram is now restricting reach for realistic AI images and videos that are not disclosed. Avoid account penalties by knowing exactly what needs a label and what doesn't. Always check your posts before publishing to ensure your content stays visible to new customers. Do you use AI tools for your shop's promotional content? Comment AI for the full list of rules.",
+  "hashtags": [
+   "#InstagramTips",
+   "#BusinessGrowth",
+   "#DigitalMarketingIndia",
+   "#SmallBusinessIndia"
+  ],
+  "keywords": [
+   "Instagram AI rules",
+   "AI disclosure",
+   "Instagram reach",
+   "Meta policy",
+   "Social media marketing"
+  ],
+  "claims": [
+   {
+    "claim": "Instagram restricts reach of realistic AI-generated content that isn't properly labeled.",
+    "source_id": 3
+   },
+   {
+    "claim": "Clearly stylized content like cartoons or digital artwork does not require AI disclosure.",
+    "source_id": 3
+   },
+   {
+    "claim": "Minor edits like cropping or brightness adjustment do not require AI disclosure.",
+    "source_id": 3
+   }
+  ],
+  "dm_keyword": "AI",
+  "dm_text": "Here are the new Instagram AI guidelines: 1. You must label any content that could be mistaken for a real photo, video, or audio recording. 2. Labels are required for photorealistic AI content. 3. Stylized content like cartoons or digital art does not need a label. 4. Minor edits like cropping, trimming, or adjusting brightness do not require a label. 5. If you fail to label, your reach will be restricted and your content may be excluded from recommendations. Keep your profile safe by always disclosing AI usage."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 6,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Instagram restricts reach of realistic AI-generated content that isn't properly labeled.",
+    "supported": true
+   },
+   {
+    "claim": "Clearly stylized content like cartoons or digital artwork does not require AI disclosure.",
+    "supported": true
+   },
+   {
+    "claim": "Minor edits like cropping or brightness adjustment do not require AI disclosure.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 2: The checklist items use green checkmarks, which might imply these are 'good' things to do, rather than categories that require a label. This is visually confusing.",
+   "Scene 3: The table layout is a bit cramped. The 'Zero recommendations' text is slightly misaligned with the 'Better reach' text."
+  ],
+  "issues": [
+   "The visual design in Scene 2 is misleading; it looks like a 'to-do' list rather than a 'warning' list.",
+   "The DM text provided in the JSON is slightly repetitive and could be more concise for a business owner."
+  ],
+  "fix_instructions": "1. In Scene 2, change the green checkmarks to a neutral icon (like an exclamation mark or a simple bullet point) to avoid the 'positive' connotation of a checkmark. 2. In Scene 3, ensure the text alignment in the table is perfectly centered to improve readability. 3. Update the DM text to be punchier: 'Here are the new Instagram AI guidelines: 1. Label any content that could be mistaken for a real photo, video, or audio. 2. Photorealistic AI content requires a label. 3. Stylized content (cartoons/art) and minor edits (cropping/brightness) are exempt. 4. Unlabeled realistic AI content will lose recommendation eligibility. Keep your reach safe by disclosing AI usage.'"
+ },
+ "rules": [],
+ "reasons": [
+  "originality 6/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 29.9,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R3-2026-12-03/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R3-2026-12-03/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R3-2026-12-03/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R3-2026-12-03/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R3-2026-12-03/try4/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.13,
+   6.06,
+   6.16,
+   6.37,
+   6.13
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R3-2026-12-03/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Fake AI content post karna band karo, reach khatam ho rahi hai.",
+ "log": [
+  "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: fail {'hook': 8, 'originality': 6, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 6/10 (<8)', 'visual_integrity 7/10 (<8)']"
+ ],
+ "material": "[3] TechCrunch AI — Instagram cracks down on undisclosed realistic AI-generated content\nURL: https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/\nImage Credits: Jonathan Raa/NurPhoto / Getty Images Apps Instagram cracks down on undisclosed realistic AI-generated content Aisha Malik 8:00 AM PST · December 2, 2026 Instagram announced on Wednesday that it’s making changes to help designate content that seems real but was made with AI. The platform is also going to limit the reach of realistic AI-generated content that isn’t properly disclosed.\nAI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the Meta-owned company says. Clearly stylized content doesn’t require disclosures, such as cartoons and digital artwork, or content that has undergone only minor AI modifications.\nThe change comes as AI-generated images are becoming harder to distinguish from real photos, which raises questions about how users can know whether what they’re seeing online is authentic. Instagram’s updated rules aim to make those distinctions clearer, while also supporting creators’ use of AI.\nThe social network notes that AI content labels are informational and don’t affect distribution.\nInstagram says that it’s going to restrict the reach of realistic AI-generated content that isn’t properly labeled, making it ineligible for recommendations to new audiences. Additionally, profiles that repeatedly post content without disclosing that it’s AI generated will no longer be eligible to appear in recommendations.\nCreators will be notified when a post of theirs may be excluded from recommendations for lacking an AI label. They can restore eligibility by adding the required disclosure or by requesting a review if they believe Meta flagged the content by mistake.\nInstagram will also begin notifying creators before they publish if their files contain industry-standard AI signals in order to give them a heads-up that their content may receive an AI label.\nThe company says it recently introduced a “Captured with a camera” label for photos and videos that it can confirm were captured by a camera and only edited in minor ways, such as cropping, trimming, or adjusting brightness.\nOver on Facebook, Meta is replacing the “AI creator” label with “AI-generated Page” for Pages that post content featuring AI-generated people. Pages that apply the label proactively won’t see any impact on their reach, while those that don’t apply the label may experience reduced distribution and lose eligibility for recommendations. If detected, unlabeled Pages will be notified and can see if they’re no longer eligible to appear in recommendations, Meta says.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nAWS is making Anthropic Claude available on-premises for the first time\nColossal Biosciences unveils 2 new dire wolf cubs as part of its de-extinction project\nOpenAI’s latest model cracked a historical mystery. That’s a warning for the future.\nSpaceX denies that Starlink was used by Iranian military against US\nRocket, an Indian rival to Lovable and Replit, is shutting down\nAnthropic denies that Claude is ‘trained to sabotage work’\nA month with the iPhone Duo has changed how I use my phone\n\n[11] The Verge AI — Instagram bans ‘unlabeled realistic AI content’ from recommendations\nURL: https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked\nInstagram bans ‘unlabeled realistic AI content’ from recommendations | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Tech\nBut can Meta detect unlabeled AI fakery well enough to actually remove it from your feed?﻿\nBut can Meta detect unlabeled AI fakery well enough to actually remove it from your feed?﻿\nJess Weatherbed Dec 2, 2026, 4:00 PM UTC Link\nJess Weatherbed is a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews. Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven’t been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making “unlabeled realistic AI content” ineligible to appear in recommendations.\nThe new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools. This is Meta’s latest attempt to tackle rising numbers of AI influencers , copycat content , and deepfaked misinformation, which are getting increasingly harder for Instagram users to differentiate with their own eyes.\n“A simple way to think about it is if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label,” Meta said in the announcement. “We’re focusing on realistic AI content because this is where there’s the greatest risk of confusion. If creators post content with only minor AI edits or that is clearly stylized, such as cartoons or animation, they aren’t required to add an AI label.”\nCreators are required to self-label their AI content to ensure it can appear in recommendations, and will be notified that their reach has been restricted if Instagram detects undisclosed AI content that requires a label. Similar changes are also coming to Facebook: the “AI creator” label is being replaced with “AI-generated Page,” and unlabeled Pages featuring an AI-generated person may see limits to their reach.\nIf a creator repeatedly shares unlabeled content, their profile along with all of their content on the platform may also be blocked from appearing in recommendations. To address concerns around creators finding that Instagram has automatically applied an AI label to content that seemingly hasn’t been created or edited with generative tools, an notice that flags if AI signals have been detected will now be displayed in the Instagram and Edits apps before a post or reel is published.\nAll of this leans on Meta’s ability to authentically identify when AI has been used to generate or manipulate content, however, and its current track record is far from ideal . Meta says it uses “industry-standard signals, such as C2PA and IPTC” to detect AI usage, but the full extent of its identification systems is unknown, and Instagram both routinely fails to label content that should contain those AI markers, and erroneously applies labels to posts that haven’t been manipulated using generative tools.\n“This is an evolving space, and as AI tools keep improving, it will become even harder for people to tell what was made with AI,” Meta said in the announcement blog. “Our technology also isn’t perfect. It can make mistakes, and it can miss content that should be labeled. We’ll keep improving it, and we’ll continue to refine our approach as we learn more from creators and the broader Instagram community.”\nUber and Lyft now required to pay Massachusetts rideshare drivers $32 an hour\nXbox finds a way forward for its Blade game and Arkane\nAnthropic seemed poised to end privacy — then its research dropped\nGTA VI is so big that I keep discovering new things even after beating it\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.",
+ "id": "R3-2026-12-03",
+ "caption_final": "Instagram new AI content rules for business owners explained. If you use AI for your marketing posts, you must label them properly. Instagram is now restricting reach for realistic AI images and videos that are not disclosed. Avoid account penalties by knowing exactly what needs a label and what doesn't. Always check your posts before publishing to ensure your content stays visible to new customers. Do you use AI tools for your shop's promotional content? Comment AI for the full list of rules.\n\n#InstagramTips #BusinessGrowth #DigitalMarketingIndia #SmallBusinessIndia"
+}

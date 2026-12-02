@@ -1,0 +1,233 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "The danger of linking your business bank accounts to AI agents",
+  "angle": "Linking bank accounts to AI agents is a security nightmare; here is how to use proxies instead.",
+  "audience_problem": "Owners are putting their business bank access at risk by plugging it into experimental AI agents.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   40,
+   48
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Security",
+   "Banking",
+   "AI Agents",
+   "Risk Management"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 9,
+   "hook_potential": 10,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 9,
+   "viral": 10
+  },
+  "total": 9.67
+ },
+ "piece": {
+  "hooks": [
+   "Bank accounts AI agents se link mat karo. Risk zyada hai.",
+   "Stop linking your business bank to AI. Security risk badh raha hai.",
+   "AI agents se payment kar rahe ho? Yeh galti mat karo.",
+   "90% owners AI agents ko zyada permission de rahe hain. Stop it.",
+   "AI agents ko bank access dena safe hai? Bilkul nahi."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It is direct, uses Hinglish as required by the persona, and immediately addresses the core safety risk for small business owners, which is a high-stakes topic.",
+  "title": "Stop AI Bank Access Risks",
+  "scenes": [
+   {
+    "purpose": "Hook the audience with the immediate danger.",
+    "narration": "Bank accounts AI agents se link mat karo. Risk zyada hai.",
+    "on_screen": "AI Bank Risk Warning",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Stop Linking Bank Accounts",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain why this is risky.",
+    "narration": "Agents ab computer-using ho gaye hain. Ye sensitive data access kar sakte hain.",
+    "on_screen": "Computer Using Agents",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Agents Can Control Systems",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the manual vs automated risk contrast.",
+    "narration": "Manual kaam control mein rehta hai. AI agents bina permission actions lete hain.",
+    "on_screen": "Risk Comparison",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "Manual vs AI Control",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Process",
+    "right_label": "AI Agents",
+    "rows": [
+     {
+      "left": "Owner controls action",
+      "right": "Agent acts alone"
+     },
+     {
+      "left": "Visible steps",
+      "right": "Invisible chain of events"
+     }
+    ]
+   },
+   {
+    "purpose": "Provide the fix: Guardrails.",
+    "narration": "Seedha bank access mat do. Ye security guardrails use karo.",
+    "on_screen": "Use Security Guardrails",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Essential Security Measures",
+    "steps": [],
+    "items": [
+     "Enforce access policies",
+     "Set AI firewalls",
+     "Monitor runtime actions",
+     "Trace agent activity"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Final payoff and CTA.",
+    "narration": "Data safe rakho. Comment GUARD, main aapko security checklist DM kar dunga.",
+    "on_screen": "Comment GUARD for Checklist",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment GUARD for Checklist",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Linking your business bank accounts to AI agents creates a massive security vulnerability for your shop or office. Modern AI agents are now 'computer-using,' meaning they can perform actions on your system just like a human user, often without you knowing which files or permissions they are accessing. Instead of giving them full access, you need to implement strict governance, monitor agent activity at runtime, and enforce AI firewalls to prevent data leaks. Don't trade your business security for convenience. Before you connect any AI agent to your financial systems, ensure you have these security guardrails in place. Comment GUARD for the security checklist.",
+  "hashtags": [
+   "#BusinessSecurity",
+   "#AITips",
+   "#SmallBusinessIndia",
+   "#DataProtection"
+  ],
+  "keywords": [
+   "AI agents risk",
+   "business bank security",
+   "data safety",
+   "AI guardrails",
+   "small business automation"
+  ],
+  "claims": [
+   {
+    "claim": "AI agents are now computer-using and can access files and perform actions on operating systems.",
+    "source_id": 48
+   },
+   {
+    "claim": "AI agents act through identities that already have access to sensitive systems.",
+    "source_id": 48
+   },
+   {
+    "claim": "Organizations must detect and respond to what agents actually do at runtime across endpoints.",
+    "source_id": 48
+   }
+  ],
+  "dm_keyword": "GUARD",
+  "dm_text": "Security Checklist for AI Agents: 1. Governance: Define exactly what data the agent can access. 2. Posture Management: Review permissions regularly. 3. AI Firewalls: Use these to set boundaries for agent actions. 4. Runtime Monitoring: Always trace agent activity across your endpoints to see if it crosses approved boundaries. 5. Access Controls: Never give an agent more permissions than a standard end-user requires. Remember, if an agent acts on your behalf, you are responsible for the security outcome. Stay safe!"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "AI agents are now computer-using and can access files and perform actions on operating systems.",
+    "supported": true,
+    "note": "Supported by Source 48."
+   },
+   {
+    "claim": "AI agents act through identities that already have access to sensitive systems.",
+    "supported": true,
+    "note": "Supported by Source 48."
+   },
+   {
+    "claim": "Organizations must detect and respond to what agents actually do at runtime across endpoints.",
+    "supported": true,
+    "note": "Supported by Source 48."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 5: The subtitle 'checklist DM kar dunga.' is missing the first half of the sentence 'Comment GUARD, main aapko' which was present in the script but is visually truncated in the frame."
+  ],
+  "issues": [
+   "The advice is high-level; while correct, it lacks specific 'how-to' for a small business owner who might not know what an 'AI firewall' is or how to implement one.",
+   "The transition between the danger of agents and the technical solution (firewalls/runtime monitoring) is a bit abrupt for a non-technical audience."
+  ],
+  "fix_instructions": "1. In Scene 5, ensure the full subtitle 'Comment GUARD, main aapko security checklist DM kar dunga.' fits on screen or adjust the timing so the full sentence is readable. 2. In the DM text, add one sentence explaining that 'AI firewalls' are often features found in modern enterprise security software (like CrowdStrike or similar endpoint protection) so the user isn't left wondering where to buy one. 3. The content is strong and ready for publication once the subtitle truncation is fixed."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 38.0,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R1-2026-12-03/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R1-2026-12-03/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R1-2026-12-03/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R1-2026-12-03/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R1-2026-12-03/try2/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   2.97,
+   14.36,
+   14.57,
+   2.75,
+   3.38
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R1-2026-12-03/try2",
+ "attempt": 2,
+ "approved": true,
+ "hook": "Bank accounts AI agents se link mat karo. Risk zyada hai.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} ['more than one exclamation mark']",
+  "attempt 2: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[40] OpenAI News — People must remain in control of the future\nURL: https://openai.com/index/people-must-remain-in-control-of-the-future\nPeople must remain in control of the future | OpenAI OpenAI November 30, 2026\nShare Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people.\nAI is already accelerating scientific discovery, enabling new businesses, helping us find treatments for diseases, and strengthening our national security—including our ability to defend against cyber threats. We believe it is imperative to continue building smarter AI. But as we look ahead to superintelligence, we must make deliberate choices about the kind of world we want to build. We must preserve individual agency, freedom, and humanity’s control over its own future.\nWe look at AI development through three overlapping lenses: commercial, national, and human. From a commercial perspective, competition drives progress, gives people choice, and helps prevent a concentration of power. From a national perspective, countries have a growing stake in developing the most capable systems as vital to their security and competitiveness. And as we approach superintelligence, we have a shared interest in ensuring its responsible development. AI developers must continue to compete commercially and nationally while also working together to establish common standards for superintelligence. We believe in a competitive AI ecosystem in which many companies can succeed, rather than a race in which one company should emerge as the sole winner.\nWe propose two principles for shaping such standards:\nFirst, there should be evolving limits on how smart superintelligence becomes relative to people. Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control. These limits can evolve as confidence in safety, security, and alignment techniques increases and as human capabilities grow.\nSecond, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place. Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage. These standards must be designed to accommodate different technical approaches, minimize opportunities for misuse by third parties, and promote consistent application, while recognizing that their interpretation will inevitably require some degree of judgment.\nWe currently believe that perplexity —our closest approximation of model IQ—used alongside other evaluations offers the most promising basis for establishing shared standards based on capability thresholds. Because models have become increasingly difficult to monitor as they have grown more capable, we believe the criteria for proceeding beyond the first threshold should focus on monitorability. Ultimately, determining how far superintelligence should exceed human intelligence is one of the most consequential questions of our time, and one that society must answer.\nIncreasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards. For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.\nWe would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make.\n\n[48] MIT Tech Review AI — Securing the enterprise with AI detection and response\nURL: https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/\nYou need to enable JavaScript to view this site. Skip to Content Sponsored\nA sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information.\nIn the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain.\nThe shift is already taking place. In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025. “These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.”\nAI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk.\nGovernance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms.\nAI detection and response (AIDR) enables organizations to discover AI, trace agent activity, enforce policy, and detect and respond to threats and risky actions during execution, with the endpoint as a foundational vantage point, as that’s where agents execute local processes. This endpoint telemetry can then be correlated with identity, SaaS, and cloud activity.\nThis content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.\n“We were looking at it wrong”: The explosive claim that’s upended the AI world\nAn exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\nI watched a humanoid robot clean my apartment. It felt like a taste of the future.\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\nAI is straining America’s open records systems\nStartups are mining public data for AI products, while citizens use chatbots to file more requests.\nGet the latest updates from MIT Technology Review\nDiscover special offers, top stories, upcoming events, and more.",
+ "id": "R1-2026-12-03",
+ "caption_final": "Linking your business bank accounts to AI agents creates a massive security vulnerability for your shop or office. Modern AI agents are now 'computer-using,' meaning they can perform actions on your system just like a human user, often without you knowing which files or permissions they are accessing. Instead of giving them full access, you need to implement strict governance, monitor agent activity at runtime, and enforce AI firewalls to prevent data leaks. Don't trade your business security for convenience. Before you connect any AI agent to your financial systems, ensure you have these security guardrails in place. Comment GUARD for the security checklist.\n\n#BusinessSecurity #AITips #SmallBusinessIndia #DataProtection"
+}

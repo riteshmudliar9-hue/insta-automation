@@ -1244,5 +1244,37 @@
   "status": "published",
   "media_id": "18101990414668747",
   "permalink": "https://www.instagram.com/p/DgXOSYBFSCC/"
+ },
+ {
+  "id": "R1-2026-12-03",
+  "date": "2026-12-03",
+  "kind": "reel",
+  "format": "problem_fix",
+  "topic": "The danger of linking your business bank accounts to AI agents",
+  "hook": "Bank accounts AI agents se link mat karo. Risk zyada hai.",
+  "keywords": [
+   "AI agents risk",
+   "business bank security",
+   "data safety",
+   "AI guardrails",
+   "small business automation"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-03",
+  "date": "2026-12-03",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Why you should check your Google settings before uploading invoices",
+  "hook": "Stop Google using your search history to train AI",
+  "keywords": [
+   "Google privacy settings",
+   "AI data training",
+   "search history control",
+   "protect business data",
+   "Google account settings"
+  ],
+  "status": "queued"
  }
 ]

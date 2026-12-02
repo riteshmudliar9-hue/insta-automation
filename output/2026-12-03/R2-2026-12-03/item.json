@@ -1,0 +1,277 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Turning messy site visit voice notes into structured client requirements",
+  "angle": "Don't type manually; use dictation tools to structure field notes instantly for your team.",
+  "audience_problem": "Contractors and field staff lose business by forgetting client details from site visits.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   10,
+   33
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Field Work",
+   "Voice Notes",
+   "Contractor Tools",
+   "Automation"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.78
+ },
+ "piece": {
+  "hooks": [
+   "Site visit ke baad client ki requirements bhool jate ho? Ye dekho.",
+   "Client se milke aate ho aur baatein bhool jate ho? Ye karo.",
+   "Site visit notes manually type karna band karo. Iski jagah ye dekho.",
+   "90% contractors site visit ki details bhool kar deal lose karte hain.",
+   "Main ne Gemini 4 ka naya live feature try kiya. Result surprise tha."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "It addresses a specific, painful problem for contractors (manual note-taking) and offers a direct, actionable tech-based solution (voice AI).",
+  "title": "Automating Site Visit Notes",
+  "scenes": [
+   {
+    "purpose": "State the problem clearly",
+    "narration": "Site visit notes manually type karna band karo. Iski jagah ye dekho.",
+    "on_screen": "Stop Manual Typing",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Stop Wasting Time On Manual Notes",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the time waste",
+    "narration": "Site se aane ke baad ghanto type karte ho? Ye time waste hai.",
+    "on_screen": "Hours Wasted Daily",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Typing Is Killing Your Productivity",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce the tool",
+    "narration": "Ab Gemini 4 Live use karo. Ye aapki awaaz turant process karta hai.",
+    "on_screen": "Gemini 4 Live Power",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Use AI Voice Models",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Contrast manual vs auto",
+    "narration": "Manual typing mein 30 minute lagte hain. AI se 3 guna fast hota hai.",
+    "on_screen": "Manual vs AI Speed",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "Save Your Time With AI",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Method",
+    "right_label": "AI Method",
+    "rows": [
+     {
+      "left": "Slow typing",
+      "right": "Voice processing"
+     },
+     {
+      "left": "High error",
+      "right": "3x faster"
+     }
+    ]
+   },
+   {
+    "purpose": "Mention specific feature benefits",
+    "narration": "Ye model ab faster hai aur live feed ko bhi samajh sakta hai.",
+    "on_screen": "Live Feed Analysis",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "New Smart Features",
+    "steps": [],
+    "items": [
+     "Faster voice response",
+     "Live camera feed",
+     "Local accents support"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Honest limitation",
+    "narration": "Bas yaad rakho, AI kabhi kabhi complex prompts mein time leta hai.",
+    "on_screen": "Know The Limits",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "AI Is Not Always Instant",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Final call to action",
+    "narration": "Comment NOTES, main aapko Gemini setup karne ke steps DM kar dunga.",
+    "on_screen": "Get The Steps",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment NOTES For Steps",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Stop wasting hours typing site visit notes manually. Use AI voice tools to structure client requirements faster. Contractors and field staff lose business by forgetting details, but Gemini 4 Live can process voice input three times faster than previous models. You can also use it to point your camera at notes or forms to learn or translate them instantly. Remember that while it is fast, the model may take more time to process complex, multi-step prompts. Start saving your time today by automating your documentation process properly. Comment NOTES for steps.",
+  "hashtags": [
+   "#ContractorTips",
+   "#SmallBusinessIndia",
+   "#ProductivityHacks",
+   "#BusinessAutomation"
+  ],
+  "keywords": [
+   "site visit notes",
+   "contractor tips",
+   "Gemini 4 Live",
+   "business automation",
+   "field staff productivity"
+  ],
+  "claims": [
+   {
+    "claim": "Gemini 4 Live can respond three times faster than the previous generation.",
+    "source_id": 10
+   },
+   {
+    "claim": "The proactive video option allows the AI to analyze a live camera feed.",
+    "source_id": 10
+   },
+   {
+    "claim": "Gemini Live supports more than 45 languages.",
+    "source_id": 33
+   },
+   {
+    "claim": "The model can take more time to process a multi-step prompt.",
+    "source_id": 10
+   }
+  ],
+  "dm_keyword": "NOTES",
+  "dm_text": "Here are the steps to use Gemini for your business site notes: 1. Download the Gemini app from the Google Play Store. 2. For lower-memory devices, ensure you are using the optimized version. 3. Use the voice input feature to dictate your site visit details immediately after leaving the location. 4. If you have physical site notes, use the camera feature to point at them to help the AI learn or translate the info. 5. If the prompt is complex, wait for the AI to process the multi-step instruction rather than interrupting. Source: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch and https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 8,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Gemini 4 Live can respond three times faster than the previous generation.",
+    "supported": true
+   },
+   {
+    "claim": "The proactive video option allows the AI to analyze a live camera feed.",
+    "supported": true
+   },
+   {
+    "claim": "Gemini Live supports more than 45 languages.",
+    "supported": true
+   },
+   {
+    "claim": "The model can take more time to process a multi-step prompt.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 5: The subtitle 'ko bhi samajh sakta hai.' is grammatically incomplete and awkward because it is cut off from the previous sentence in the narration.",
+   "Scene 6: The subtitle 'Al kabhi kabhi complex prompts mein time' is cut off mid-sentence, making it look like a technical error rather than a design choice.",
+   "Scene 7: The subtitle 'karne ke steps DM kar dunga.' is a fragment that doesn't make sense without the first half of the sentence."
+  ],
+  "issues": [
+   "The subtitle strategy is confusing. While you mentioned it is 'by design', it creates a poor user experience where the text on screen is grammatically broken or incomplete.",
+   "The comparison table in Scene 4 is a bit generic; it could be more impactful if it highlighted a specific 'contractor' pain point (e.g., 'Missing measurements' vs 'AI-captured specs')."
+  ],
+  "fix_instructions": "1. Fix the subtitles: Ensure each subtitle frame contains a complete, readable thought, even if it means shortening the narration slightly. Do not cut off sentences mid-phrase. 2. Improve Scene 4: Change 'Slow typing' to 'Missing details' and 'High error' to 'Manual errors' to better resonate with the small business owner persona. 3. Ensure the final CTA in Scene 7 is a complete sentence: 'Comment NOTES for the setup steps.'"
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)",
+  "reel is 46.0 s long (max 45 s; aim for 15-35 s)"
+ ],
+ "meta": {
+  "duration": 46.0,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R2-2026-12-03/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R2-2026-12-03/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R2-2026-12-03/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R2-2026-12-03/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R2-2026-12-03/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R2-2026-12-03/try1/scene_06.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R2-2026-12-03/try1/scene_07.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.69,
+   3.13,
+   3.19,
+   3.96,
+   13.61,
+   15.05,
+   3.33
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-03/R2-2026-12-03/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Site visit notes manually type karna band karo. Iski jagah ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'reel is 46.0 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['more than one exclamation mark', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'accuracy 7/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 4, 'natural_language': 8, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['dm_text link not from the sources: https://aistudio.google.com/).', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 4/10 (<8)']",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "material": "[10] The Verge AI — Google says its new Gemini 4 voice model is faster — and can speak before you do\nURL: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\nGoogle says its new Gemini 4 voice model is faster — and can speak before you do | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Tech\nA new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes.\nA new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes.\nEmma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO. Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a “proactive video” option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.\nGoogle says Aira, a service that connects blind or low-vision users with people who can remotely interpret visual information, is already testing Gemini 4 Live’s proactive video feature to describe a user’s surroundings and identify objects as they enter the frame. The feature is currently available within Google’s AI Studio and the Gemini Live API, and can help developers “build real-time assistants that can step in at the right moment without waiting to be asked.”\nThis update comes just ahead of the launch of Google’s lineup of smart glasses on December 10th, which will use Gemini to help wearers identify what they’re looking at, provide directions, translate speech, and more. In line with this release, Google has updated its Gemini 4 Live Translate model, making it respond with faster, more accurate translations. The model reduces translation wait times from over three seconds to two seconds, according to Google.\nAdditionally, developers can adjust Gemini 4 Live thinking levels as well, allowing the AI chatbot to respond faster for simpler requests, or take more time to process a multi-step prompt. Google notes that the model will “keep the conversation moving naturally” while it performs work in the background. Google will let developers choose from more than 2,000 preset voices for Gemini 4 Live, while users can access voices with local accents from the US, UK, India, Indonesia, South Korea, and Brazil available in the Gemini app.\nI tried Google’s AI glasses and Meta’s finally got real competition\nGoogle is making some changes to its Search Live feature, too, which lets you search for information using your voice and camera. In the coming weeks, Search Live will present you with an audio response alongside on-screen text and visuals with relevant information.\nGemini 4 Live is now available in the Gemini app and Search Live, while Gemini 4 Live Translate is coming to the Google Translate app on Android and iOS. Audio from both models will come with a SynthID watermark that flags it as AI-generated .\nUber and Lyft now required to pay Massachusetts rideshare drivers $32 an hour\nXbox finds a way forward for its Blade game and Arkane\nAnthropic seemed poised to end privacy — then its research dropped\nGTA VI is so big that I keep discovering new things even after beating it\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[33] Google AI Blog — The Gemini app is now available on lower-memory Android devices.\nURL: https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/\nThe Gemini app is now available on lower-memory Android devices. Angus Logan\nFor hundreds of millions of people globally, a lower-memory Android device is their everyday connection to the internet, education, and business.\nUntil recently, hardware limits meant those phones only had basic voice commands. Now, we’re bringing the Gemini app to eligible Android (Go edition) devices , putting Google’s personal AI assistant in the hands of hundreds of millions more people. We re-architected the app so the core Gemini experience runs smoothly on hardware with less memory.\nInstead of typing out long prompts, you can talk things through or practice for an interview out loud in more than 45 languages with Gemini Live , point your camera at notes or forms to learn and translate, or create custom images with Nano Banana — like a flyer for a weekend bakery sale. To get started, download the Gemini app on Google Play, press and hold the power button on supported phones, or look for it preloaded on upcoming devices from partners like Transsion.\n4 new updates in the Android 17 December release\nDecember Android Drop: Share moments with tap to share, video maker, and more\nAsk Family Link makes managing parental controls easier\nWhat this year’s Black Friday trends say about how people shop",
+ "id": "R2-2026-12-03",
+ "caption_final": "Stop wasting hours typing site visit notes manually. Use AI voice tools to structure client requirements faster. Contractors and field staff lose business by forgetting details, but Gemini 4 Live can process voice input three times faster than previous models. You can also use it to point your camera at notes or forms to learn or translate them instantly. Remember that while it is fast, the model may take more time to process complex, multi-step prompts. Start saving your time today by automating your documentation process properly. Comment NOTES for steps.\n\n#ContractorTips #SmallBusinessIndia #ProductivityHacks #BusinessAutomation"
+}
