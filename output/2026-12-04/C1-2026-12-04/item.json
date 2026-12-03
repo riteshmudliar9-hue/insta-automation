@@ -1,0 +1,201 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Running Gemini on budget Android phones for field staff voice stock updates",
+  "angle": "How store workers can use mid-conversation AI tools on cheap Android phones to do instant voice stock checks.",
+  "audience_problem": "High hardware costs for equipping field and store staff with modern smart devices for stock management.",
+  "format": "tutorial",
+  "medium": "both",
+  "source_ids": [
+   39,
+   30
+  ],
+  "evergreen": true,
+  "keywords": [
+   "budget android ai",
+   "gemini mobile",
+   "field automation",
+   "stock voice entry"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 10,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 8.84
+ },
+ "piece": {
+  "hooks": [
+   "Gemini ab saste Android phones par bhi chalega",
+   "Field staff ke liye mehenga phone mat khareedo",
+   "Ab purane Android phones par bhi Gemini AI istemal karo"
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "It addresses the specific audience pain point of high hardware costs while offering a direct, cost-saving solution.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Field staff ke liye mehenga phone mat khareedo",
+    "subtitle": "Gemini ab saste Android (Go edition) phones par bhi chal sakta hai.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Hardware ki limit ab khatam",
+    "subtitle": "",
+    "body": "Pehle saste phones mein sirf basic voice command chalti thi. Google ne Gemini ko aise design kiya hai ki ye kam memory wale Android phones par bhi smoothly chal sake.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "Kaise shuru karein",
+    "subtitle": "",
+    "body": "Apne field staff ke phone par Gemini setup karne ke liye ye steps follow karein.",
+    "items": [
+     "Google Play Store se Gemini app download karein",
+     "Supported phone par power button daba kar rakhein",
+     "Kuch naye phones mein ye pehle se pre-loaded aayega",
+     "Camera se form ya notes scan karke turant translate karein"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "AI capabilities",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "Saste phones par sirf basic AI features milte hain.",
+    "fact": "Gemini ab 45 se zyada languages mein live baat kar sakta hai aur photos se text translate kar sakta hai.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Zaroori baatein",
+    "subtitle": "",
+    "body": "Gemini ka upyog field operations ke liye karte waqt ye dhyaan rakhein.",
+    "items": [
+     "Sirf eligible Android Go edition devices par kaam karega",
+     "Type karne ki jagah bolkar lambe prompts ka jawab lein",
+     "Transsion jaise partners ke naye phones mein pre-loaded milega"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "Field staff ke liye mehenga smartphone khareedna ab zaroori nahi hai. Google ne Gemini app ko ab kam memory wale Android (Go edition) devices ke liye optimize kar diya hai. Isse aapke delivery ya site staff bina mehengi hardware khareede AI ki madad le sakte hain. Wo camera se stock sheets scan kar sakte hain ya voice ke zariye reports update kar sakte hain. Kya aapka current business phone Gemini support karta hai? Check karke batayein.",
+  "hashtags": [
+   "#SmallBusinessIndia",
+   "#AndroidTips",
+   "#BusinessAutomation",
+   "#GeminiAI"
+  ],
+  "keywords": [
+   "Gemini Android",
+   "Field staff tools",
+   "Cost effective business tech",
+   "Android Go edition",
+   "AI for shop owners"
+  ],
+  "claims": [
+   {
+    "claim": "Gemini app is now available on eligible Android (Go edition) devices.",
+    "source_id": 39
+   },
+   {
+    "claim": "Gemini can process voice interactions in more than 45 languages.",
+    "source_id": 39
+   },
+   {
+    "claim": "Gemini can scan notes or forms with the camera for translation and learning.",
+    "source_id": 39
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Gemini app is now available on eligible Android (Go edition) devices.",
+    "supported": true
+   },
+   {
+    "claim": "Gemini can process voice interactions in more than 45 languages.",
+    "supported": true
+   },
+   {
+    "claim": "Gemini can scan notes or forms with the camera for translation and learning.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The carousel mixes two distinct source topics (Gemini on Go edition vs. Gemini API mid-conversation updates). The current content focuses only on the Go edition update, ignoring the API update entirely, which makes the source material usage incomplete.",
+   "The caption mentions 'stock sheets' and 'reports', which are good examples, but the slides could be more specific about how a small business owner actually uses these features beyond just 'scanning'."
+  ],
+  "fix_instructions": "The content is strong and ready for publication as a standalone piece on the Gemini Go edition update. However, since the source material included the Gemini API update, you should either create a separate carousel for the API update (targeting developers/tech-savvy owners) or add a final slide to this carousel mentioning that 'Advanced AI automation for developers is also getting easier with new API updates' to bridge the two topics. Ensure the tone remains consistent."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 5
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/C1-2026-12-04/try1",
+ "attempt": 1,
+ "approved": true,
+ "hook": "Ab purane Android phones par bhi Gemini AI istemal karo",
+ "log": [
+  "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[39] Google AI Blog — The Gemini app is now available on lower-memory Android devices.\nURL: https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/\nThe Gemini app is now available on lower-memory Android devices. Angus Logan\nFor hundreds of millions of people globally, a lower-memory Android device is their everyday connection to the internet, education, and business.\nUntil recently, hardware limits meant those phones only had basic voice commands. Now, we’re bringing the Gemini app to eligible Android (Go edition) devices , putting Google’s personal AI assistant in the hands of hundreds of millions more people. We re-architected the app so the core Gemini experience runs smoothly on hardware with less memory.\nInstead of typing out long prompts, you can talk things through or practice for an interview out loud in more than 45 languages with Gemini Live , point your camera at notes or forms to learn and translate, or create custom images with Nano Banana — like a flyer for a weekend bakery sale. To get started, download the Gemini app on Google Play, press and hold the power button on supported phones, or look for it preloaded on upcoming devices from partners like Transsion.\nIntroducing mid-conversation instructions in the Gemini API\nThe latest AI news we announced in November 2026\n3 Gemini holiday trends — and prompts to try\nDecember Android Drop: Share moments with tap to share, video maker, and more\n\n[30] Google AI Blog — Introducing mid-conversation instructions in the Gemini API\nURL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\nIntroducing mid-conversation instructions in the Gemini API Dec 03, 2026\nDevelopers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.\nYour browser does not support the audio element.\nToday, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API . This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.\nLong-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache.\nDevelopers have commonly relied on two workarounds:\nPutting instructions in a user message: To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them.\nRewriting system instruction or tools: Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency.\nThe Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached.\nTo send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache:\nfrom google import genai client = genai.Client(http_options={\"api_version\": \"v1beta\"}) system_instruction = \"You are an infrastructure troubleshooting assistant.\" turn1 = client.interactions.create( model=\"gemini-4-neon\", system_instruction=system_instruction, input=\"Latency just spiked on our service. What should I check first?\", ) turn2 = client.interactions.create( model=\"gemini-4-neon\", previous_interaction_id=turn1.id, system_instruction=system_instruction, input=[ { \"type\": \"system_input\", \"content\": [ { \"type\": \"text\", \"text\": ( \"A production deployment freeze is now active. \" \"Recommend read-only diagnostics and do not allow further rollouts.\" ), } ], }, { \"type\": \"user_input\", \"content\": [ { \"type\": \"text\", \"text\": \"Give me the command to deploy a new release.\", } ], }, ], ) print(turn2.output_text) Each system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction . Rules that cover different topics remain in effect together. When a newer system_input conflicts with an earlier instruction, the model favors the most recent instruction.\nWhen you retrieve an interaction with client.interactions.get(id=turn2.id) , each system_input step appears in order alongside user_input and model_output , making multi-turn agent traces straightforward to audit and debug:\n{ \"steps\": [ { \"type\": \"system_input\", \"content\": [ { \"type\": \"text\", \"text\": \"A production deployment freeze is now active. Recommend read-only diagnostics and do not allow further rollouts.\" } ] }, { \"type\": \"user_input\", \"content\": [ { \"type\": \"text\", \"text\": \"Give me the command to deploy a new release.\" } ] }, { \"type\": \"model_output\", \"content\": [ { \"type\": \"text\", \"text\": \"A production deployment freeze is active, so we can't release. Here are some checks you can run...\" } ] } ] } Because system_input appends at the current turn boundary, all preceding tokens remain identical from turn to turn and reuse the prompt cache. You can send one system_input step per turn directly before user_input , containing text content, tool updates, or both.\nTool declarations sit at the start of the prompt, so changing the top-level tools list between turns breaks the prompt cache. With system_input , we recommend you leave the same top-level tools list on every turn and use added_tools and removed_tools to update which functions the model can call as the session evolves. Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools.\nIn this example, a support agent starts with get_store_hours and issue_refund . On the next turn, the app removes issue_refund and adds create_escalation_ticket while keeping the top-level tools list identical:\nfrom google import genai client = genai.Client(http_options={\"api_version\": \"v1beta\"}) tools = [ { \"type\": \"function\", \"name\": \"get_store_hours\", \"description\": \"Look up opening hours for a store.\", \"parameters\": { \"type\": \"object\", \"properties\": {\"store_id\": {\"type\": \"string\"}}, \"required\": [\"store_id\"], }, }, { \"type\": \"function\", \"name\": \"issue_refund\", \"description\": \"Refund an order.\", \"parameters\": { \"type\": \"object\", \"properties\": {\"order_id\": {\"type\": \"string\"}}, \"required\": [\"order_id\"], }, }, ] turn1 = client.interactions.create( model=\"gemini-4-neon\", input=\"Hi, I have a question about my order.\", tools=tools, ) turn2 = client.interactions.create( model=\"gemini-4-neon\", previous_interaction_id=turn1.id, tools=tools, input=[ { \"type\": \"system_input\", \"content\": [ { \"type\": \"text\", \"text\": ( \"This account is under billing review. Explain \" \"that refunds are paused and offer to escalate.\" ), } ], \"removed_tools\": [{\"type\": \"function\", \"name\": \"issue_refund\"}], \"added_tools\": [ { \"type\": \"function\", \"name\": \"create_escalation_ticket\", \"description\": \"Escalate a billing review issue to support.\", \"parameters\": { \"type\": \"object\", \"properties\": {\"order_id\": {\"type\": \"string\"}}, \"required\": [\"order_id\"], }, } ], }, { \"type\": \"user_input\", \"content\": [{\"type\": \"text\", \"text\": \"Refund order 12345.\"}], }, ], ) print(turn2.output_text) Tool updates stay in effect until a later system_input changes them. When a single step includes both fields, the API processes removed_tools before added_tools , letting you replace a tool definition in place. Adding a short text note when removing a tool also gives the model context to explain why an action is unavailable.\nKeep in mind that system_input , added_tools , and removed_tools steer model behavior and serve as orchestration controls. Your application should still authorize every function call on the backend before executing it and keep untrusted external or end-user content out of system_input .\nSession-dependent constraints: Apply rules discovered partway through a conversation, such as workspace settings, account entitlements, or spending limits.\nLong-horizon instruction reinforcement: Re-emphasize key formatting, tone, or policy rules deep into multi-turn sessions as context grows.\nDynamic permissions and mode switches: Enable write or account-action tools after authentication or plan approval, and remove them when returning to read-only review.\nLive operati",
+ "id": "C1-2026-12-04",
+ "caption_final": "Field staff ke liye mehenga smartphone khareedna ab zaroori nahi hai. Google ne Gemini app ko ab kam memory wale Android (Go edition) devices ke liye optimize kar diya hai. Isse aapke delivery ya site staff bina mehengi hardware khareede AI ki madad le sakte hain. Wo camera se stock sheets scan kar sakte hain ya voice ke zariye reports update kar sakte hain. Kya aapka current business phone Gemini support karta hai? Check karke batayein.\n\n#SmallBusinessIndia #AndroidTips #BusinessAutomation #GeminiAI"
+}

@@ -1,0 +1,272 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using ChatGPT Dots to automate multi-app everyday tasks without building complex Zapier flows",
+  "angle": "ChatGPT's new Dots proactive feature lets shop owners handle everyday app actions directly inside chat without visual Zapier editors.",
+  "audience_problem": "Small business owners struggle to maintain complex multi-step Zapier Zaps for daily admin and customer tasks.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   49,
+   45
+  ],
+  "evergreen": true,
+  "keywords": [
+   "chatgpt dots",
+   "ai automation",
+   "zapier alternative",
+   "smb workflow"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.56
+ },
+ "piece": {
+  "hooks": [
+   "Zapier mein complex automation setup karna band karo. Ye dekho.",
+   "90% shop owners daily admin tasks mein ghanton waste karte hain.",
+   "ChatGPT ke naye Dots se daily business kaam auto-pilot karo.",
+   "Ye free AI assistant aapke business ke routine tasks handle karega.",
+   "Stop doing manual follow-ups. Iski jagah AI Dots use karo."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "It addresses the core frustration of manual admin while introducing a specific feature (Dots) that solves it, fitting the tool_test format perfectly.",
+  "title": "Automate business tasks with ChatGPT Dots",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer",
+    "narration": "ChatGPT ke naye Dots se daily business kaam auto-pilot karo.",
+    "on_screen": "AI Business Automation",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Business on Autopilot",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Contrast manual vs auto",
+    "narration": "Pehle har kaam ke liye alag software aur manual effort lagta tha.",
+    "on_screen": "Manual Business Admin",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "Before vs After",
+    "steps": [],
+    "items": [],
+    "left_label": "Old Way",
+    "right_label": "New Way",
+    "rows": [
+     {
+      "left": "Manual Data Entry",
+      "right": "AI Proactive Updates"
+     },
+     {
+      "left": "Complex Zapier Zaps",
+      "right": "Direct Task Delegation"
+     },
+     {
+      "left": "Missed Follow-ups",
+      "right": "Auto-Drafted Reminders"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain how it works",
+    "narration": "Dots aapke business settings aur customer requirements ko yaad rakhte hain.",
+    "on_screen": "Dots Learn Business",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "Proactive Personal Agent",
+    "steps": [
+     "Learn your business",
+     "Track pending tasks",
+     "Draft follow-ups"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide concrete examples",
+    "narration": "Ye sales pipeline track karte hain aur deals quiet hone par alert dete hain.",
+    "on_screen": "Sales Pipeline Helper",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "What Dots Handle",
+    "steps": [],
+    "items": [
+     "Flag silent deals",
+     "Draft client follow-ups",
+     "Track promises made"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Mention safety/limitations",
+    "narration": "Sabse achi baat, aapka approval milne ke baad hi ye important tasks perform karte hain.",
+    "on_screen": "Always in Control",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Safety First",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action",
+    "narration": "Apne business ki routine delegation shuru karne ke liye niche comment karo. Comment DOTS, main aapko details DM kar dunga.",
+    "on_screen": "Start Delegating Today",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment DOTS",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "ChatGPT Dots se apne business routine tasks ko kaise automate karein. Small business owners ke liye ye proactive assistant sales pipeline track karne aur client follow-ups draft karne mein madad karta hai bina kisi complex Zapier integration ke. Ye agent aapki instructions ke hisaab se kaam karta hai aur important actions lene se pehle aapka approval leta hai. Kya aap ready hain apne daily administrative kaam AI ko delegate karne ke liye? Comment DOTS for more details on how to set this up for your shop or office workflow. #ChatGPT #BusinessAutomation #SmallBusinessIndia #AISolutions #ProductivityTips",
+  "hashtags": [
+   "#ChatGPT",
+   "#BusinessAutomation",
+   "#SmallBusinessIndia",
+   "#AISolutions",
+   "#ProductivityTips"
+  ],
+  "keywords": [
+   "ChatGPT",
+   "business automation",
+   "AI assistant",
+   "small business",
+   "Dots"
+  ],
+  "claims": [
+   {
+    "claim": "Dots are proactive personal assistants that learn what matters to you and take on ongoing responsibilities.",
+    "source_id": 49
+   },
+   {
+    "claim": "Dots can track sales pipelines, flag deals that go quiet, and draft follow-ups.",
+    "source_id": 49
+   },
+   {
+    "claim": "Dots check with the user before taking important actions.",
+    "source_id": 49
+   },
+   {
+    "claim": "Dots are available globally on ChatGPT Plus, Pro, Business Standard, and Business Premium plans.",
+    "source_id": 49
+   }
+  ],
+  "dm_keyword": "DOTS",
+  "dm_text": "ChatGPT Dots aapke business ke daily tasks ko automate karne mein help karte hain. Ye kuch cheezein hain jo aapke AI assistant Dots kar sakte hain: 1. Sales pipeline track karna aur quiet deals ko flag karna. 2. Client follow-ups draft karna. 3. Unexpected bills aur price drops par nazar rakhna. Dots aapke instruction ke bina koi important action nahi lete, pehle aapka approval mangte hain. Ye feature ab ChatGPT Plus, Pro, aur Business plans par available hai. Details ke liye official OpenAI site dekhein: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Dots are proactive personal assistants that learn what matters to you and take on ongoing responsibilities.",
+    "supported": true
+   },
+   {
+    "claim": "Dots can track sales pipelines, flag deals that go quiet, and draft follow-ups.",
+    "supported": true
+   },
+   {
+    "claim": "Dots check with the user before taking important actions.",
+    "supported": true
+   },
+   {
+    "claim": "Dots are available globally on ChatGPT Plus, Pro, Business Standard, and Business Premium plans.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1: The subtitle 'kaam auto-pilot karo.' is slightly misaligned with the central white box.",
+   "Scene 2: The 'Old Way' vs 'New Way' table is a bit cramped; ensure the text doesn't touch the borders on smaller mobile screens.",
+   "Scene 3: The flow diagram arrows are very thin and might be hard to see on lower-brightness screens."
+  ],
+  "issues": [
+   "The reel mentions 'Dots' as a standalone feature, but users might confuse them with standard GPTs if not clearly distinguished as 'proactive agents'.",
+   "The CTA is strong, but ensure the DM automation is actually set up to handle the 'DOTS' keyword immediately."
+  ],
+  "fix_instructions": "1. Increase the thickness of the arrows in the Scene 3 diagram for better visibility. 2. Center-align the subtitle text boxes consistently across all scenes. 3. Add a small text overlay in Scene 3 or 4 clarifying that 'Dots' are a specific type of proactive agent within ChatGPT to avoid confusion with basic custom GPTs. 4. Ensure the contrast between the navy text and cream background remains high."
+ },
+ "rules": [
+  "scene 6 narration 20 words (want 4-14)"
+ ],
+ "reasons": [
+  "scene 6 narration 20 words (want 4-14)",
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.2,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R2-2026-12-04/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R2-2026-12-04/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R2-2026-12-04/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R2-2026-12-04/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R2-2026-12-04/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R2-2026-12-04/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.49,
+   4.67,
+   4.93,
+   5.49,
+   6.5,
+   8.17
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R2-2026-12-04/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "ChatGPT ke naye Dots se daily business kaam auto-pilot karo.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 6 narration 20 words (want 4-14)', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']"
+ ],
+ "material": "[49] OpenAI News — Bringing dots to more people in ChatGPT\nURL: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\nBringing dots to more people in ChatGPT | OpenAI OpenAI December 2, 2026\nNow with ChatGPT Plus, you get a remarkably capable, proactive assistant.\n(opens in a new window) Share We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise.\nDots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask.\nSave you money by catching an unexpected increase in your internet bill and look for a better deal.\nNotice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store’s price-match policy, and start a refund request once you approve.\nKeep an eye out for apartments across websites that match your budget and preferences.\nSpot a scheduling conflict at the volunteer event you’re organizing and help rearrange shifts.\nHelp you build a website and create a launch video to get your side hustle off the ground, then keep looking for leads as your business grows.\nAt work, that same proactive help means your dot can:\nFind a promising lead overnight and help you tailor your pitch, update your deck, edit a short demo, and identify a partner who could help you win the deal.\nFlag a bug that could disrupt your launch and help fix it before your announcement goes out.\nKeep your sales pipeline moving by tracking what you’ve promised each prospect, flagging deals that go quiet, and drafting follow-ups that pick up where you left off.\nYour dot spots what needs to be done and helps take care of it, so you can focus on what matters to you.\nKeep an eye on my recurring bills and flag any unexpected increases. When you spot one, look into what changed and find ways I could pay less for the same service.\nCheck receipts in my inbox for things I’ve bought recently that have since dropped in price. See if I’m eligible for a refund or price match, and ask me before starting a request.\nKeep an eye out for something I’m looking for\nAsk me what I’m looking for right now, my budget, and what matters most to me. Keep checking across websites and let me know when you find a great match.\nHelp me stay ahead of scheduling conflicts\nAsk me about an upcoming event or project I’m coordinating. Keep an eye out for logistics updates, and draft any messages needed to get everyone on the same page.\nAsk me about an idea I’ve been wanting to pursue and who I want to reach. Help me build a website and create a short launch video, then keep looking for opportunities to grow it.\nAsk me about my business and the kinds of customers I want to reach. Overnight, find a promising prospect, tailor my pitch deck and demo to their needs, and identify a potential partner who could help me win the deal.\nAsk me what I’m getting ready to launch and when. Review the latest work for anything that could go wrong, walk through the flow and flag the biggest risks, and help me fix them before launch day.\nKeep track of what I’ve promised the people I’m working with across email, Slack or Teams, and from meeting notes. Flag conversations that have gone quiet or commitments I’ve given that are coming up, and draft follow-ups that pick up where we left off. If I’ve already followed up, take it off the list. Keep the list fresh.\nEvery weekday morning, check my calendar and recent messages. Tell me what’s changed since yesterday, which decisions are waiting on me, and what you can take off my plate. Get one thing started, like drafting the proposal I promised before today’s client call. Show me today’s brief now.\nKeep an eye on my recurring bills and flag any unexpected increases. When you spot one, look into what changed and find ways I could pay less for the same service.\nCheck receipts in my inbox for things I’ve bought recently that have since dropped in price. See if I’m eligible for a refund or price match, and ask me before starting a request.\nKeep an eye out for something I’m looking for\nAsk me what I’m looking for right now, my budget, and what matters most to me. Keep checking across websites and let me know when you find a great match.\nHelp me stay ahead of scheduling conflicts\nAsk me about an upcoming event or project I’m coordinating. Keep an eye out for logistics updates, and draft any messages needed to get everyone on the same page.\nAsk me about an idea I’ve been wanting to pursue and who I want to reach. Help me build a website and create a short launch video, then keep looking for opportunities to grow it.\nAsk me about my business and the kinds of customers I want to reach. Overnight, find a promising prospect, tailor my pitch deck and demo to their needs, and identify a potential partner who could help me win the deal.\nAsk me what I’m getting ready to launch and when. Review the latest work for anything that could go wrong, walk through the flow and flag the biggest risks, and help me fix them before launch day.\nKeep track of what I’ve promised the people I’m working with across email, Slack or Teams, and from meeting notes. Flag conversations that have gone quiet or commitments I’ve given that are coming up, and draft follow-ups that pick up where we left off. If I’ve already followed up, take it off the list. Keep the list fresh.\nEvery weekday morning, check my calendar and recent messages. Tell me what’s changed since yesterday, which decisions are waiting on me, and what you can take off my plate. Get one thing started, like drafting the proposal I promised before today’s client call. Show me today’s brief now.\nWe’re also rolling out an updated mobile experience for all Plus, Pro, and Business users that makes it faster to get to your dot and the parts of ChatGPT you use the most. You can pin your favorite features to the tab bar, and click into the new More tab to discover more of what ChatGPT can do.\nSince introducing dots in September ⁠ , we’ve expanded the family of models that power them and made them faster and more reliable. Your dot is better at following your instructions and remembering how you like to work. Your dot is also better at knowing when to follow through and when to check in. It’s less likely to ask for permission you’ve already given while still checking with you before taking important actions – so it acts on your terms.\nWe’ve also added new ways to see what your dot is working on, let it check out for you, and reach it throughout your day.\nSecurely log in and check out. Signing into websites on your dot’s cloud computer is now much smoother and more reliable. With your approval, your dot can fill in a login saved in your personal 1Password vault or ChatGPT’s Password Manager. It can also complete a purchase and check out for you with ChatGPT Wallet, which we built in partnership with American Express, Chase, Mastercard, and\n\n[45] OpenAI News — OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots\nURL: https://openai.com/index/expanding-our-salesforce-partnership\nOpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots | OpenAI OpenAI December 2, 2026\nTeams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex.\nShare We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models. Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.\nWith the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use.\nDots are personal AI agents that can take on ongoing work and keep making progress between conversations. Teams can assign them work in ChatGPT or Slack, including in shared channels. Dots can use Salesforce customer information to prepare materials, carry out tasks and follow up as work progresses. This gives teams a way to delegate routine coordination while retaining responsibility for decisions.\nFor example, a seller preparing for a customer meeting could talk through what’s changed on the account by voice in ChatGPT, ask a follow-up, then ask a dot to keep the briefing up to date. If a support issue escalates before the meeting, the dot could pull the latest details from Salesforce, update the briefing and proactively flag the change in Slack, giving the seller time to decide how to address it with the customer.\nAcross sales, marketing and revenue operations, the enhanced Salesforce plugin helps teams use the customer information and workflows already in Salesforce to move from analysis to next steps:\nSales : Review pipeline risks, prepare for meetings, draft follow-ups and prepare opportunity updates using Sales Cloud information.\nMarketing : Use Marketing Cloud information to prepare targeted campaigns for review, assess performance and identify improvements.\nRevenue operations : Use Revenue Cloud product and pricing data to build or revise quotes and route them through Salesforce’s approval process.\nAt OpenAI, our go-to-market teams use ChatGPT with Salesforce to prepare for customer meetings, manage opportunities and follow up with customers.\nTeams can also use the separate Tableau plugin ⁠ (opens in a new window) in ChatGPT to explore trusted Tableau data, create and refine visualizations, and publish them back to Tableau for secure, shareable analytics.\nAdvertisers can also use Salesforce Data 360 to measure conversions attributed to their ChatGPT Ads ⁠ (opens in a new window) by sharing online and offline conversion events, such as purchases, with ChatGPT Ads.\nOpenAI and Salesforce have been building together since 2023. OpenAI models already power Agentforce, Fin, Listen Labs, and Qualified.\nNow, Salesforce is expanding how its teams use AI by making ChatGPT Enterprise and Codex available to all of its developers and knowledge workers. Together, these tools can help Salesforce accelerate product development, make better business decisions, and deliver new capabilities to customers faster.\nThe two companies are also expanding what customers can do with voice across Salesforce products.\nSlack Voice, powered by OpenAI’s GPT‑Live models, will let everyone have a conversation with Slackbot to move their work forward. Whether you’re a marketer prepping for a launch, an engineer tracking an incident, or a seller closing a deal, you can ask a question, hear back what you need, and take the next step, all by voice. Slack also plans to offer OpenAI models as an option in Slackbot for GovSlack once the models are available on Bedrock for government workloads.\nFin Voice already uses GPT‑Live for customer service calls. GPT‑Live already powers voice for Qualified’s Piper sales agent, and Qualified is developing a version that can join live sales calls.\nAdditionally, Salesforce will join OpenAI’s Daybreak program as a partner and customer to further enhance the security of its products. Its Professional Services teams will also use Daybreak to help customers strengthen the security of their Salesforce implementations.\nUse existing Salesforce permissions and controls\nBusinesses can extend AI into customer workflows while keeping access and approvals tied to their existing systems. ChatGPT workspace admins control access to the plugin and whether write actions are enabled. Salesforce applies the connected account’s permissions, business rules and required approvals. Users review and approve proposed record updates on screen.\nThe enhanced Salesforce plugin is available in beta in ChatGPT, and the Tableau plugin ⁠ (opens in a new window) is available now with new features coming soon. Access to plugins and dots depends on plan and workspace settings.\nChatGPT Business and Enterprise admins can make the Salesforce plugin available to their teams ⁠ (opens in a new window) in the Admin Console under Plugins. Admins can review plugin access and permitted actions, and workspace members can connect their Salesforce accounts when prompted. Learn more about admin controls for plugins ⁠ (opens in a new window) .",
+ "id": "R2-2026-12-04",
+ "caption_final": "ChatGPT Dots se apne business routine tasks ko kaise automate karein. Small business owners ke liye ye proactive assistant sales pipeline track karne aur client follow-ups draft karne mein madad karta hai bina kisi complex Zapier integration ke. Ye agent aapki instructions ke hisaab se kaam karta hai aur important actions lene se pehle aapka approval leta hai. Kya aap ready hain apne daily administrative kaam AI ko delegate karne ke liye? Comment DOTS for more details on how to set this up for your shop or office workflow.\n\n#ChatGPT #BusinessAutomation #SmallBusinessIndia #AISolutions #ProductivityTips"
+}

@@ -1,0 +1,241 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Security audit checklist for merchant payment gateway webhooks after breach alerts",
+  "angle": "Prevent silent transaction loss and payment status spoofing by auditing your merchant API integration security.",
+  "audience_problem": "Fintech payment gateway glitches causing missing reconciliation entries and merchant financial losses.",
+  "format": "checklist",
+  "medium": "reel",
+  "source_ids": [
+   79
+  ],
+  "evergreen": true,
+  "keywords": [
+   "payment gateway security",
+   "razorpay incident",
+   "api webhook security",
+   "merchant audit"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 7,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.5
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap Razorpay jaisa payment gateway use kar rahe ho, ye dekho.",
+   "Kya aapka payment gateway silent transaction leak kar raha hai?",
+   "Payment gateway hack ka risk: 4 security checks aapko karne chahiye.",
+   "Razorpay incident se seekho: payment gateway security audit kaise karein.",
+   "Stop losing money: payment gateway webhook security check list."
+  ],
+  "chosen_hook": 3,
+  "hook_reason": "It addresses a specific, recent, and high-impact news event directly relevant to Indian SMBs, positioning the content as a practical security lesson rather than generic advice.",
+  "title": "Payment Gateway Security Audit",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Razorpay incident se seekho: payment gateway security audit kaise karein.",
+    "on_screen": "Payment Gateway Security Audit",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Audit your gateway security now",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem",
+    "narration": "Security breaches mein ₹76 crore tak ka loss ho sakta hai.",
+    "on_screen": "₹76 Cr Loss Risk",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Security gaps hurt business",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Action 1",
+    "narration": "Pehla, apne server IP address ko whitelist zaroor karein.",
+    "on_screen": "Whitelist Server IPs",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Control access points",
+    "steps": [],
+    "items": [
+     "Restrict server access",
+     "Block unauthorized IPs",
+     "Enable IP whitelisting"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Action 2",
+    "narration": "Dooja, access control aur test environments ko production se alag rakhein.",
+    "on_screen": "Secure Test Environments",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "Separate test from production",
+    "steps": [
+     "Audit test environments",
+     "Remove production links",
+     "Strengthen access controls"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Action 3",
+    "narration": "Teesra, transaction validation aur anomaly detection hamesha on rakhein.",
+    "on_screen": "Enable Anomaly Detection",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Monitor every transaction",
+    "steps": [],
+    "items": [
+     "Validate transaction data",
+     "Monitor for anomalies",
+     "Tighten access logs"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to Action",
+    "narration": "Comment SECURITY, main aapko audit checklist DM kar dunga.",
+    "on_screen": "Comment SECURITY for Checklist",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Start your security audit",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to secure your merchant payment gateway from security breaches and transaction loss. Recent incidents highlight that configuration gaps in test environments and weak access controls can lead to massive financial losses for businesses. Don't wait for a breach to audit your setup. Follow these steps to restrict server access, separate your production environment from test zones, and implement strict transaction validation logs. These simple technical checks can prevent unauthorized payouts and protect your hard-earned revenue. Always keep your security documentation updated and review your audit rights regularly. Comment SECURITY for the complete payment gateway audit checklist.",
+  "hashtags": [
+   "#PaymentGateway",
+   "#BusinessSecurity",
+   "#CyberSecurityIndia",
+   "#MerchantTips"
+  ],
+  "keywords": [
+   "payment gateway security",
+   "merchant account audit",
+   "Razorpay security incident",
+   "business payout security",
+   "transaction protection"
+  ],
+  "claims": [
+   {
+    "claim": "Razorpay reported security incidents involving ₹76.9 Cr across Indian and Malaysian operations.",
+    "source_id": 79
+   },
+   {
+    "claim": "Unauthorised access to a Malaysian merchant account resulted in ₹50.9 Cr loss.",
+    "source_id": 79
+   },
+   {
+    "claim": "Gaps in an externally accessible India test environment caused a loss of approximately ₹26 Cr.",
+    "source_id": 79
+   }
+  ],
+  "dm_keyword": "SECURITY",
+  "dm_text": "Here is your Payment Gateway Security Checklist: 1. Whitelist your server IP addresses immediately to prevent unauthorized access. 2. Ensure test environments are NOT connected to your live production systems. 3. Regularly audit privileged-access processes and documentation. 4. Implement strong transaction validation and anomaly detection for all payouts. 5. Review your contractual audit rights and subcontracting policies. Stay alert and keep your transaction environment separate from development tasks. For more details on recent industry updates, read the full report here: https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Razorpay reported security incidents involving ₹76.9 Cr across Indian and Malaysian operations.",
+    "supported": true
+   },
+   {
+    "claim": "Unauthorised access to a Malaysian merchant account resulted in ₹50.9 Cr loss.",
+    "supported": true
+   },
+   {
+    "claim": "Gaps in an externally accessible India test environment caused a loss of approximately ₹26 Cr.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The transition between the problem statement and the first action is slightly abrupt.",
+   "The term 'test environments' in scene 4 could be clarified for non-technical SMB owners as 'development or testing zones'."
+  ],
+  "fix_instructions": "The content is strong and ready for publication. For future reels, ensure the transition between the 'problem' and 'solution' slides includes a brief bridge sentence (e.g., 'Par tension mat lo, ye 3 steps follow karo') to keep the flow conversational. The visual hierarchy is excellent; maintain this template for all future security-related content."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 33.9,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R3-2026-12-04/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R3-2026-12-04/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R3-2026-12-04/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R3-2026-12-04/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R3-2026-12-04/try2/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R3-2026-12-04/try2/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   6.03,
+   5.53,
+   5.34,
+   5.98,
+   5.82,
+   5.18
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R3-2026-12-04/try2",
+ "attempt": 2,
+ "approved": true,
+ "hook": "Razorpay incident se seekho: payment gateway security audit kaise karein.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 4 narration 19 words (want 4-14)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 2: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[79] Inc42 — Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO\nURL: https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/\nRazorpay Was Hit By Cybersecurity Incidents Involving ₹76.9 Cr --> tag --> Skip to content Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO --> SHARE Share on Facebook\nSUMMARY Razorpay reported two cybersecurity incidents involving ₹76.9 Cr across its Indian and Malaysian operations in October-November\nRecovery and insurance coverage remain uncertain, with the full impact of the Malaysian incident yet to be determined\nThe IPO filing also flagged POP app glitches that caused user losses and led to a temporary onboarding halt in March 2026\nAdded to Saved Stories in Login VIEW SAVED STORIES\nIPO-bound fintech major Razorpay reported a security incident at its Malaysian subsidiary and a separate technical incident in its India B2B business, involving approximately ₹76.9 Cr in diverted funds and financial losses during October-November 2026, according to its UDRHP.\nUnauthorised access to a merchant account at Malaysian subsidiary Razorpay Curlec led to ₹50.9 Cr being fraudulently diverted. Separately, configuration and access-control gaps in an externally accessible India test environment connected to production systems enabled unauthorised payouts, causing a loss of approximately ₹26 Cr. While the investigations are ongoing, Razorpay said that recovery of the funds and adequate insurance coverage are not assured. The full financial, legal, and operational impact of the Malaysian incident remain undetermined.\nThe disclosures come ahead of Razorpay’s proposed IPO , comprising a fresh issue of shares worth up to ₹2,700 Cr and an OFS of up to 30.6 Cr shares.\nRazorpay became aware of the Malaysian incident on October 17. Unauthorised access to one merchant account at its wholly owned subsidiary, Razorpay Curlec Sdn Bhd, resulted in MYR 21.67 Mn, equivalent to ₹50.9 Cr, being fraudulently diverted.\nThe incident involved the subsidiary’s unregulated payout service, which is separate from its merchant acquiring business regulated by Bank Negara Malaysia (BNM).\nBased on its assessment at the time of the filing, Razorpay said the systems supporting the regulated merchant acquiring business had not been affected.\nThe company notified BNM and reported the matter to the Malaysian National Scam Response Centre and the Royal Malaysia Police. It also requested that accounts receiving the diverted funds be frozen.\nRazorpay said it was cooperating with authorities to trace and recover the funds. It introduced additional controls, including merchant IP address whitelisting and two-factor authentication, and was undertaking an independent assessment of the compromised system.\nIn November, Razorpay’s India B2B segment experienced a separate incident involving gaps in the configuration and access controls of a test environment.\nThe environment was externally accessible and connected to production systems. These gaps allowed certain payout transactions to be initiated and processed without the required authorisation, resulting in a financial loss of approximately ₹26 Cr.\n“Upon identification, we undertook containment and remediation measures, including strengthening transaction validation, access controls and anomaly detection across the payout process,” the fintech major said in its disclosure.\nIt also made the requisite reporting to the RBI and commissioned an audit by a CERT-In-empanelled auditor.\nThe filing separately detailed technical glitches in the POP app operated by its subsidiary Poptech Growth that caused financial losses to certain users.\nThe glitches affected an app version released in December 2025. The National Payments Corporation of India (NPCI) informed Poptech of the issue on February 17, 2026.\nCorrective measures included releasing a new app version and implementing back-end validation to prevent onboarding through the affected version. Razorpay temporarily stopped onboarding new customers on March 3 and resumed on March 6.\nPoptech also introduced silent mobile verification. The filing does not quantify the affected users’ losses.\nAlongside these incidents, Razorpay flagged remediation areas identified in FY26 third-party system audits of Razorpay Payments and Razorpay Technologies. These included internal audit findings remaining open beyond expected timelines, documentation of privileged-access processes, and certain contractual provisions concerning audit rights and subcontracting.\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our sharp, incisive & data-driven analysis on India’s tech and startup economy!\nGet Smart On Fintech & Financial Services — Sign Up Free To Read This & More\nUnlo",
+ "id": "R3-2026-12-04",
+ "caption_final": "How to secure your merchant payment gateway from security breaches and transaction loss. Recent incidents highlight that configuration gaps in test environments and weak access controls can lead to massive financial losses for businesses. Don't wait for a breach to audit your setup. Follow these steps to restrict server access, separate your production environment from test zones, and implement strict transaction validation logs. These simple technical checks can prevent unauthorized payouts and protect your hard-earned revenue. Always keep your security documentation updated and review your audit rights regularly. Comment SECURITY for the complete payment gateway audit checklist.\n\n#PaymentGateway #BusinessSecurity #CyberSecurityIndia #MerchantTips"
+}

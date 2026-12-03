@@ -1276,5 +1276,37 @@
    "Google account settings"
   ],
   "status": "queued"
+ },
+ {
+  "id": "R3-2026-12-04",
+  "date": "2026-12-04",
+  "kind": "reel",
+  "format": "checklist",
+  "topic": "Security audit checklist for merchant payment gateway webhooks after breach alerts",
+  "hook": "Razorpay incident se seekho: payment gateway security audit kaise karein.",
+  "keywords": [
+   "payment gateway security",
+   "merchant account audit",
+   "Razorpay security incident",
+   "business payout security",
+   "transaction protection"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-04",
+  "date": "2026-12-04",
+  "kind": "carousel",
+  "format": "tutorial",
+  "topic": "Running Gemini on budget Android phones for field staff voice stock updates",
+  "hook": "Ab purane Android phones par bhi Gemini AI istemal karo",
+  "keywords": [
+   "Gemini Android",
+   "Field staff tools",
+   "Cost effective business tech",
+   "Android Go edition",
+   "AI for shop owners"
+  ],
+  "status": "queued"
  }
 ]

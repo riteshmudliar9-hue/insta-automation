@@ -7260,5 +7260,245 @@
   "log": [],
   "dm_keyword": "",
   "dm_text": ""
+ },
+ {
+  "id": "R3-2026-12-04",
+  "kind": "reel",
+  "date": "2026-12-04",
+  "slot": "2026-12-04T21:00",
+  "dir": "output/2026-12-04/R3-2026-12-04/try2",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "How to secure your merchant payment gateway from security breaches and transaction loss. Recent incidents highlight that configuration gaps in test environments and weak access controls can lead to massive financial losses for businesses. Don't wait for a breach to audit your setup. Follow these steps to restrict server access, separate your production environment from test zones, and implement strict transaction validation logs. These simple technical checks can prevent unauthorized payouts and protect your hard-earned revenue. Always keep your security documentation updated and review your audit rights regularly. Comment SECURITY for the complete payment gateway audit checklist.\n\n#PaymentGateway #BusinessSecurity #CyberSecurityIndia #MerchantTips",
+  "topic": "Security audit checklist for merchant payment gateway webhooks after breach alerts",
+  "format": "checklist",
+  "hook": "Razorpay incident se seekho: payment gateway security audit kaise karein.",
+  "keywords": [
+   "payment gateway security",
+   "merchant account audit",
+   "Razorpay security incident",
+   "business payout security",
+   "transaction protection"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1796340185,
+  "log": [],
+  "dm_keyword": "SECURITY",
+  "dm_text": "Here is your Payment Gateway Security Checklist: 1. Whitelist your server IP addresses immediately to prevent unauthorized access. 2. Ensure test environments are NOT connected to your live production systems. 3. Regularly audit privileged-access processes and documentation. 4. Implement strong transaction validation and anomaly detection for all payouts. 5. Review your contractual audit rights and subcontracting policies. Stay alert and keep your transaction environment separate from development tasks. For more details on recent industry updates, read the full report here: https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Razorpay incident se seekho, kya aapke business ka payment gateway security audit complete ho chuka hai?",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points directly at the camera with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Razorpay incident se seekho, kya aapke business ka payment gateway security audit complete ho chuka hai?\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Security breaches mein ₹76 crore tak ka loss ho sakta hai, toh pehle server IP whitelist karein.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Shakes his head slowly as if emphasizing the gravity of the loss. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Security breaches mein ₹76 crore tak ka loss ho sakta hai, toh pehle server IP whitelist karein.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Production aur test environment alag rakhein, aur transaction validation on karein, comment SECURITY, main list bhejunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his right (about 20 degrees), camera steady. Smiles warmly and gestures with both hands towards the screen. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Production aur test environment alag rakhein, aur transaction validation on karein, comment SECURITY, main list bhejunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[79] Inc42 — Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO\nURL: https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/\nRazorpay Was Hit By Cybersecurity Incidents Involving ₹76.9 Cr --> tag --> Skip to content Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO --> SHARE Share on Facebook\nSUMMARY Razorpay reported two cybersecurity incidents involving ₹76.9 Cr across its Indian and Malaysian operations in October-November\nRecovery and insurance coverage remain uncertain, with the full impact of the Malaysian incident yet to be determined\nThe IPO filing also flagged POP app glitches that caused user losses and led to a temporary onboarding halt in March 2026\nAdded to Saved Stories in Login VIEW SAVED STORIES\nIPO-bound fintech major Razorpay reported a security incident at its Malaysian subsidiary and a separate technical incident in its India B2B business, involving approximately ₹76.9 Cr in diverted funds and financial losses during October-November 2026, according to its UDRHP.\nUnauthorised access to a merchant account at Malaysian subsidiary Razorpay Curlec led to ₹50.9 Cr being fraudulently diverted. Separately, configuration and access-control gaps in an externally accessible India test environment connected to production systems enabled unauthorised payouts, causing a loss of approximately ₹26 Cr. While the investigations are ongoing, Razorpay said that recovery of the funds and adequate insurance coverage are not assured. The full financial, legal, and operational impact of the Malaysian incident remain undetermined.\nThe disclosures come ahead of Razorpay’s proposed IPO , comprising a fresh issue of shares worth up to ₹2,700 Cr and an OFS of up to 30.6 Cr shares.\nRazorpay became aware of the Malaysian incident on October 17. Unauthorised access to one merchant account at its wholly owned subsidiary, Razorpay Curlec Sdn Bhd, resulted in MYR 21.67 Mn, equivalent to ₹50.9 Cr, being fraudulently diverted.\nThe incident involved the subsidiary’s unregulated payout service, which is separate from its merchant acquiring business regulated by Bank Negara Malaysia (BNM).\nBased on its assessment at the time of the filing, Razorpay said the systems supporting the regulated merchant acquiring business had not been affected.\nThe company notified BNM and reported the matter to the Malaysian National Scam Response Centre and the Royal Malaysia Police. It also requested that accounts receiving the diverted funds be frozen.\nRazorpay said it was cooperating with authorities to trace and recover the funds. It introduced additional controls, including merchant IP address whitelisting and two-factor authentication, and was undertaking an independent assessment of the compromised system.\nIn November, Razorpay’s India B2B segment experienced a separate incident involving gaps in the configuration and access controls of a test environment.\nThe environment was externally accessible and connected to production systems. These gaps allowed certain payout transactions to be initiated and processed without the required authorisation, resulting in a financial loss of approximately ₹26 Cr.\n“Upon identification, we undertook containment and remediation measures, including strengthening transaction validation, access controls and anomaly detection across the payout process,” the fintech major said in its disclosure.\nIt also made the requisite reporting to the RBI and commissioned an audit by a CERT-In-empanelled auditor.\nThe filing separately detailed technical glitches in the POP app operated by its subsidiary Poptech Growth that caused financial losses to certain users.\nThe glitches affected an app version released in December 2025. The National Payments Corporation of India (NPCI) informed Poptech of the issue on February 17, 2026.\nCorrective measures included releasing a new app version and implementing back-end validation to prevent onboarding through the affected version. Razorpay temporarily stopped onboarding new customers on March 3 and resumed on March 6.\nPoptech also introduced silent mobile verification. The filing does not quantify the affected users’ losses.\nAlongside these incidents, Razorpay flagged remediation areas identified in FY26 third-party system audits of Razorpay Payments and Razorpay Technologies. These included internal audit findings remaining open beyond expected timelines, documentation of privileged-access processes, and certain contractual provisions concerning audit rights and subcontracting.\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our sharp, incisive & data-driven analysis on India’s tech and startup economy!\nGet Smart On Fintech & Financial Services — Sign Up Free To Read This & More\nUnlo",
+   "scenes": [
+    {
+     "purpose": "Hook",
+     "narration": "Razorpay incident se seekho: payment gateway security audit kaise karein.",
+     "on_screen": "Payment Gateway Security Audit",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Audit your gateway security now",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Problem",
+     "narration": "Security breaches mein ₹76 crore tak ka loss ho sakta hai.",
+     "on_screen": "₹76 Cr Loss Risk",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Security gaps hurt business",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Action 1",
+     "narration": "Pehla, apne server IP address ko whitelist zaroor karein.",
+     "on_screen": "Whitelist Server IPs",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "Control access points",
+     "steps": [],
+     "items": [
+      "Restrict server access",
+      "Block unauthorized IPs",
+      "Enable IP whitelisting"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Action 2",
+     "narration": "Dooja, access control aur test environments ko production se alag rakhein.",
+     "on_screen": "Secure Test Environments",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "Separate test from production",
+     "steps": [
+      "Audit test environments",
+      "Remove production links",
+      "Strengthen access controls"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Action 3",
+     "narration": "Teesra, transaction validation aur anomaly detection hamesha on rakhein.",
+     "on_screen": "Enable Anomaly Detection",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "Monitor every transaction",
+     "steps": [],
+     "items": [
+      "Validate transaction data",
+      "Monitor for anomalies",
+      "Tighten access logs"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Call to Action",
+     "narration": "Comment SECURITY, main aapko audit checklist DM kar dunga.",
+     "on_screen": "Comment SECURITY for Checklist",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Start your security audit",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "Payment Gateway Security Audit",
+   "cta": "Comment SECURITY for the list"
+  }
+ },
+ {
+  "id": "C1-2026-12-04",
+  "kind": "carousel",
+  "date": "2026-12-04",
+  "slot": "2026-12-04T09:00",
+  "dir": "output/2026-12-04/C1-2026-12-04/try1",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg"
+  ],
+  "caption": "Field staff ke liye mehenga smartphone khareedna ab zaroori nahi hai. Google ne Gemini app ko ab kam memory wale Android (Go edition) devices ke liye optimize kar diya hai. Isse aapke delivery ya site staff bina mehengi hardware khareede AI ki madad le sakte hain. Wo camera se stock sheets scan kar sakte hain ya voice ke zariye reports update kar sakte hain. Kya aapka current business phone Gemini support karta hai? Check karke batayein.\n\n#SmallBusinessIndia #AndroidTips #BusinessAutomation #GeminiAI",
+  "topic": "Running Gemini on budget Android phones for field staff voice stock updates",
+  "format": "tutorial",
+  "hook": "Ab purane Android phones par bhi Gemini AI istemal karo",
+  "keywords": [
+   "Gemini Android",
+   "Field staff tools",
+   "Cost effective business tech",
+   "Android Go edition",
+   "AI for shop owners"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1796340185,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]
