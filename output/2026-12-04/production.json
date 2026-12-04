@@ -6,14 +6,44 @@
  "ideas": 14,
  "idea_list": [
   {
-   "idea": "Opting out of Google AI training on business search history while retaining Search and Maps data",
+   "idea": "Ditching post-it notes and Excel for free AI-powered CRM systems",
+   "format": "checklist",
+   "total": 9.13,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 10,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "How to opt out of Google using your Search and Maps business data to train AI models",
    "format": "tutorial",
-   "total": 8.84,
+   "total": 9.06,
    "scores": {
     "relevance": 9,
-    "novelty": 8,
+    "novelty": 9,
     "hook_potential": 9,
     "retention": 8,
+    "save_share": 9,
+    "feasibility": 10,
+    "evidence": 10,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Manual Google Docs invoicing vs automated payment chasing software in 2027",
+   "format": "manual_vs_auto",
+   "total": 8.99,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 9,
     "save_share": 9,
     "feasibility": 10,
     "evidence": 9,
@@ -21,23 +51,53 @@
    }
   },
   {
-   "idea": "Running Gemini on budget Android phones for field staff voice stock updates",
-   "format": "tutorial",
-   "total": 8.84,
+   "idea": "Using ChatGPT dots as a proactive assistant across desktop apps for daily task management",
+   "format": "demo",
+   "total": 8.89,
    "scores": {
     "relevance": 9,
-    "novelty": 8,
+    "novelty": 9,
     "hook_potential": 9,
     "retention": 8,
     "save_share": 9,
-    "feasibility": 10,
+    "feasibility": 9,
     "evidence": 9,
     "viral": 9
    }
   },
   {
-   "idea": "Using ChatGPT Dots to automate multi-app everyday tasks without building complex Zapier flows",
+   "idea": "n8n vs Power Automate: choosing the right AI workflow engine for your business",
+   "format": "manual_vs_auto",
+   "total": 8.7,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Testing top AI personal assistant apps to clean up fragmented SMB calendar and inbox chaos",
    "format": "tool_test",
+   "total": 8.67,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Audit your vibe-coded SMB web app for hidden ad scripts and unwanted popups",
+   "format": "problem_fix",
    "total": 8.56,
    "scores": {
     "relevance": 9,
@@ -51,39 +111,9 @@
    }
   },
   {
-   "idea": "Security audit checklist for merchant payment gateway webhooks after breach alerts",
+   "idea": "Safety audit checklist before launching customer-facing AI bots in your business",
    "format": "checklist",
-   "total": 8.5,
-   "scores": {
-    "relevance": 9,
-    "novelty": 7,
-    "hook_potential": 9,
-    "retention": 8,
-    "save_share": 9,
-    "feasibility": 9,
-    "evidence": 9,
-    "viral": 8
-   }
-  },
-  {
-   "idea": "Why AI checkout agents fail on live stock orders and how to add human verification checkpoints",
-   "format": "problem_fix",
-   "total": 8.28,
-   "scores": {
-    "relevance": 8,
-    "novelty": 9,
-    "hook_potential": 8,
-    "retention": 8,
-    "save_share": 8,
-    "feasibility": 9,
-    "evidence": 9,
-    "viral": 8
-   }
-  },
-  {
-   "idea": "Fixing unorganized business data before upgrading to expensive AI models",
-   "format": "myth_fact",
-   "total": 8.28,
+   "total": 8.45,
    "scores": {
     "relevance": 9,
     "novelty": 8,
@@ -92,32 +122,62 @@
     "save_share": 9,
     "feasibility": 9,
     "evidence": 9,
-    "viral": 7
+    "viral": 8
    }
   },
   {
-   "idea": "Automating inbound sales lead replies without opening visual Zapier workflow editors",
+   "idea": "How non-coders build custom engineering & estimation tools using solo LLM coding agents",
    "format": "case_study",
-   "total": 8.24,
+   "total": 8.39,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 9,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Why open-source AI models like Qwen4 protect your business from vendor price hikes",
+   "format": "myth_fact",
+   "total": 8.36,
    "scores": {
     "relevance": 8,
     "novelty": 9,
     "hook_potential": 8,
     "retention": 8,
     "save_share": 9,
-    "feasibility": 9,
+    "feasibility": 8,
     "evidence": 9,
-    "viral": 7
+    "viral": 8
    }
   },
   {
-   "idea": "Avoiding hidden ad scripts and spam code in vibe-coded small business web tools",
-   "format": "problem_fix",
-   "total": 8.17,
+   "idea": "The 42% LinkedIn AI post spike: why copy-pasting raw ChatGPT text harms B2B client reach",
+   "format": "myth_fact",
+   "total": 8.33,
    "scores": {
     "relevance": 8,
-    "novelty": 9,
-    "hook_potential": 8,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Why automated AI purchase agents fail during flash sales and how to set safety fallbacks",
+   "format": "problem_fix",
+   "total": 8.22,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 9,
     "retention": 8,
     "save_share": 8,
     "feasibility": 9,
@@ -126,22 +186,7 @@
    }
   },
   {
-   "idea": "Auto-detecting outdated catalog files and internal policy docs using proactive AI dots in Slack",
-   "format": "demo",
-   "total": 8.1,
-   "scores": {
-    "relevance": 8,
-    "novelty": 9,
-    "hook_potential": 8,
-    "retention": 8,
-    "save_share": 8,
-    "feasibility": 9,
-    "evidence": 9,
-    "viral": 7
-   }
-  },
-  {
-   "idea": "Automating internal workflow security log checks using AI security bots",
+   "idea": "Connecting Salesforce and CRM workflows to ChatGPT dots for proactive sales management",
    "format": "demo",
    "total": 8.0,
    "scores": {
@@ -156,59 +201,14 @@
    }
   },
   {
-   "idea": "Self-hosted n8n vs Cloud Power Automate for heavy small business automation",
-   "format": "manual_vs_auto",
-   "total": 7.87,
-   "scores": {
-    "relevance": 8,
-    "novelty": 8,
-    "hook_potential": 7,
-    "retention": 8,
-    "save_share": 9,
-    "feasibility": 9,
-    "evidence": 8,
-    "viral": 7
-   }
-  },
-  {
-   "idea": "Preparing local service businesses for direct AI agent bookings over traditional websites",
-   "format": "myth_fact",
+   "idea": "Automating website broken-link and pricing-page bug detection with AI testing agents",
+   "format": "tool_test",
    "total": 7.83,
    "scores": {
     "relevance": 8,
     "novelty": 8,
     "hook_potential": 8,
     "retention": 8,
-    "save_share": 8,
-    "feasibility": 8,
-    "evidence": 8,
-    "viral": 7
-   }
-  },
-  {
-   "idea": "Cleaning AI-generated B2B LinkedIn posts to avoid client outreach fatigue",
-   "format": "tutorial",
-   "total": 7.78,
-   "scores": {
-    "relevance": 8,
-    "novelty": 7,
-    "hook_potential": 8,
-    "retention": 7,
-    "save_share": 8,
-    "feasibility": 9,
-    "evidence": 9,
-    "viral": 7
-   }
-  },
-  {
-   "idea": "Preparing your small business for local Anthropic frontier AI labs in India",
-   "format": "checklist",
-   "total": 7.61,
-   "scores": {
-    "relevance": 8,
-    "novelty": 7,
-    "hook_potential": 8,
-    "retention": 7,
     "save_share": 8,
     "feasibility": 8,
     "evidence": 8,
@@ -222,84 +222,14 @@
    "id": "R1-2026-12-04",
    "kind": "reel",
    "format": "tutorial",
-   "topic": "Opting out of Google AI training on business search history while retaining Search and Maps data",
-   "hook": "Supplier searches AI train kar rahi hain? Naya Google toggle dekho.",
+   "topic": "How to opt out of Google using your Search and Maps business data to train AI models",
+   "hook": "Kya aapki confidential supplier searches public AI models train kar rahi hain?",
    "approved": false,
-   "attempts": 1,
+   "attempts": 4,
    "scores": {
     "hook": 8,
     "originality": 7,
-    "practical_value": 8,
-    "natural_language": 9,
-    "accuracy": 9,
-    "narrative": 8,
-    "visual_integrity": 7,
-    "pacing": 8,
-    "brand_consistency": 9,
-    "publish_readiness": 8
-   },
-   "reasons": [
-    "originality 7/10 (<8)",
-    "visual_integrity 7/10 (<8)",
-    "reel is 58.4 s long (max 45 s; aim for 15-35 s)"
-   ],
-   "log": [
-    "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'reel is 58.4 s long (max 45 s; aim for 15-35 s)']",
-    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 6/10 (<8)', 'reel is 51.8 s long (max 45 s; aim for 15-35 s)']",
-    "attempt 3: rules failed: ['scene 3 narration 19 words (want 4-14)', 'scene 3: compare needs rows']",
-    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 7} ['scene 3: screenshot must be a product page from the sources, not an article', 'originality 7/10 (<8)', 'visual_integrity 6/10 (<8)', 'reel is 45.1 s long (max 45 s; aim for 15-35 s)']"
-   ],
-   "dir": "output/2026-12-04/R1-2026-12-04/try1",
-   "duration": 58.4,
-   "voice": "gemini"
-  },
-  {
-   "id": "R2-2026-12-04",
-   "kind": "reel",
-   "format": "tool_test",
-   "topic": "Using ChatGPT Dots to automate multi-app everyday tasks without building complex Zapier flows",
-   "hook": "ChatGPT ke naye Dots se daily business kaam auto-pilot karo.",
-   "approved": false,
-   "attempts": 1,
-   "scores": {
-    "hook": 8,
-    "originality": 7,
-    "practical_value": 8,
-    "natural_language": 9,
-    "accuracy": 9,
-    "narrative": 8,
-    "visual_integrity": 7,
-    "pacing": 8,
-    "brand_consistency": 9,
-    "publish_readiness": 7
-   },
-   "reasons": [
-    "scene 6 narration 20 words (want 4-14)",
-    "originality 7/10 (<8)",
-    "visual_integrity 7/10 (<8)"
-   ],
-   "log": [
-    "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 6 narration 20 words (want 4-14)', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
-    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
-    "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'narrative 7/10 (<8)']",
-    "attempt 4: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']"
-   ],
-   "dir": "output/2026-12-04/R2-2026-12-04/try1",
-   "duration": 34.2,
-   "voice": "edge"
-  },
-  {
-   "id": "R3-2026-12-04",
-   "kind": "reel",
-   "format": "checklist",
-   "topic": "Security audit checklist for merchant payment gateway webhooks after breach alerts",
-   "hook": "Razorpay incident se seekho: payment gateway security audit kaise karein.",
-   "approved": true,
-   "attempts": 2,
-   "scores": {
-    "hook": 8,
-    "originality": 7,
-    "practical_value": 8,
+    "practical_value": 7,
     "natural_language": 8,
     "accuracy": 9,
     "narrative": 8,
@@ -308,28 +238,94 @@
     "brand_consistency": 9,
     "publish_readiness": 8
    },
-   "reasons": [],
-   "log": [
-    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 4 narration 19 words (want 4-14)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'narrative 7/10 (<8)']",
-    "attempt 2: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   "reasons": [
+    "scene 2 narration 19 words (want 4-14)",
+    "originality 7/10 (<8)",
+    "practical_value 7/10 (<8)",
+    "reel is 52.2 s long (max 45 s; aim for 15-35 s)"
    ],
-   "dir": "output/2026-12-04/R3-2026-12-04/try2",
-   "duration": 33.9,
-   "voice": "edge"
+   "log": [
+    "attempt 1: rules failed: ['scene 2 narration 19 words (want 4-14)', 'scene 3 narration 21 words (want 4-14)', 'scene 4 narration 22 words (want 4-14)']",
+    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+    "attempt 3: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'reel is 53.2 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['scene 2 narration 19 words (want 4-14)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'reel is 52.2 s long (max 45 s; aim for 15-35 s)']"
+   ],
+   "dir": "output/2026-12-04/R1-2026-12-04/try4",
+   "duration": 52.2,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-12-04",
+   "kind": "reel",
+   "format": "manual_vs_auto",
+   "topic": "Manual Google Docs invoicing vs automated payment chasing software in 2027",
+   "hook": "Google Docs invoice template use karna band karo. Ye automatic tarika dekho.",
+   "approved": false,
+   "attempts": 2,
+   "scores": {
+    "hook": 7,
+    "originality": 6,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 6,
+    "pacing": 7,
+    "brand_consistency": 8,
+    "publish_readiness": 6
+   },
+   "reasons": [
+    "total narration 104 words (want 40-85, i.e. 15-35 s)",
+    "hook 7/10 (<8)",
+    "originality 6/10 (<8)",
+    "visual_integrity 6/10 (<8)",
+    "publish_readiness 6/10 (<7)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['total narration 104 words (want 40-85, i.e. 15-35 s)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'visual_integrity 6/10 (<8)']",
+    "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": "output/2026-12-04/R2-2026-12-04/try2",
+   "duration": 40.7,
+   "voice": "gemini"
+  },
+  {
+   "id": "R3-2026-12-04",
+   "kind": "reel",
+   "format": "demo",
+   "topic": "Using ChatGPT dots as a proactive assistant across desktop apps for daily task management",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "log": [
+    "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
   },
   {
    "id": "C1-2026-12-04",
    "kind": "carousel",
-   "format": "tutorial",
-   "topic": "Running Gemini on budget Android phones for field staff voice stock updates",
-   "hook": "Ab purane Android phones par bhi Gemini AI istemal karo",
+   "format": "checklist",
+   "topic": "Ditching post-it notes and Excel for free AI-powered CRM systems",
+   "hook": "Before switching from Excel to a free CRM, check these 5 things",
    "approved": true,
    "attempts": 1,
    "scores": {
     "hook": 8,
     "originality": 7,
-    "practical_value": 8,
-    "natural_language": 9,
+    "practical_value": 9,
+    "natural_language": 8,
     "accuracy": 9,
     "narrative": 8,
     "visual_integrity": 9,
@@ -339,7 +335,7 @@
    },
    "reasons": [],
    "log": [
-    "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+    "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
    ],
    "dir": "output/2026-12-04/C1-2026-12-04/try1",
    "duration": null,
@@ -347,8 +343,8 @@
   }
  ],
  "llm_calls": {
-  "text": 22,
-  "tts": 21,
+  "text": 20,
+  "tts": 27,
   "failed": 0
  }
 }

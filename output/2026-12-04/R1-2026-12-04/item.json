@@ -1,53 +1,54 @@
 {
  "kind": "reel",
  "idea": {
-  "idea": "Opting out of Google AI training on business search history while retaining Search and Maps data",
-  "angle": "Turn off one hidden Google privacy toggle to stop your commercial supplier searches and maps history from training public AI models.",
-  "audience_problem": "Business owners unknowingly leak private vendor searches and client movement logs to public AI training datasets.",
+  "idea": "How to opt out of Google using your Search and Maps business data to train AI models",
+  "angle": "Google introduced a Search History AI training toggle; turn it off to keep confidential supplier research private.",
+  "audience_problem": "Business owners unknowingly train public AI models on their local supplier searches and trade history.",
   "format": "tutorial",
-  "medium": "reel",
+  "medium": "both",
   "source_ids": [
    34
   ],
   "evergreen": true,
   "keywords": [
-   "google search settings",
+   "Google search privacy",
+   "AI training opt out",
    "data privacy",
-   "ai training opt out",
-   "smb security"
+   "Google account settings",
+   "SMB data guard"
   ],
   "scores": {
    "relevance": 9,
-   "novelty": 8,
+   "novelty": 9,
    "hook_potential": 9,
    "retention": 8,
    "save_share": 9,
    "feasibility": 10,
-   "evidence": 9,
+   "evidence": 10,
    "viral": 9
   },
-  "total": 8.84
+  "total": 9.06
  },
  "piece": {
   "hooks": [
-   "Google Search history delete kiye bina AI training ko aise roko.",
-   "Supplier searches AI train kar rahi hain? Naya Google toggle dekho.",
-   "Google Maps aur Search data se AI training turn off kaise karein?",
-   "Search history maintain rakho, par Google AI training ko opt out karo.",
-   "Google ke naye Search control se AI training band karo."
+   "Google search par supplier dhoondte ho? Ye privacy setting badlo.",
+   "Kya aapki confidential supplier searches public AI models train kar rahi hain?",
+   "Google Search aur Maps ki history se AI training kaise rokein?",
+   "Aapki business Search history AI training ke liye use ho sakti hai.",
+   "Google ne Search history ke liye naya AI opt-out toggle diya."
   ],
   "chosen_hook": 1,
-  "hook_reason": "Directly highlights the core dilemma business owners face between keeping search logs and preventing commercial data from training public AI models.",
-  "title": "Opt out of Google AI training without deleting Search history",
+  "hook_reason": "Directly targets business owners concerned about trade secrets and supplier search privacy with a strong specific question.",
+  "title": "Stop Google using Search and Maps history to train AI",
   "scenes": [
    {
     "purpose": "Hook",
-    "narration": "Supplier searches AI train kar rahi hain? Naya Google toggle dekho.",
-    "on_screen": "Google AI Training Opt-Out",
+    "narration": "Kya aapki confidential supplier searches public AI models train kar rahi hain?",
+    "on_screen": "AI Data Leak Risk",
     "visual_type": "text",
     "url": "",
     "query": "",
-    "headline": "Google Data Control",
+    "headline": "Search History Privacy Risk",
     "steps": [],
     "items": [],
     "left_label": "",
@@ -55,16 +56,17 @@
     "rows": []
    },
    {
-    "purpose": "Problem explanation",
-    "narration": "Google Search, Maps aur Shopping history generative AI models ko train karti hai.",
-    "on_screen": "Your History Used For AI",
+    "purpose": "Stakes and Problem",
+    "narration": "Jab aap Google Search, Maps ya Shopping par secret rates dhoondte hain, wo data AI train kar sakta hai.",
+    "on_screen": "Search Data In Training",
     "visual_type": "diagram",
     "url": "",
     "query": "",
     "headline": "",
     "steps": [
-     "Search & Maps Data",
-     "AI Model Training"
+     "Search Wholesale Rates",
+     "Google Saves History",
+     "AI Models Get Trained"
     ],
     "items": [],
     "left_label": "",
@@ -72,168 +74,169 @@
     "rows": []
    },
    {
-    "purpose": "Solution explanation",
-    "narration": "Ab aap history ON rakh kar bhi future activity ko AI training se opt-out kar sakte ho.",
-    "on_screen": "Keep History Opt-Out AI",
+    "purpose": "Solution Introduction",
+    "narration": "Google ab ek naya Search Services History toggle global level par roll out kar raha hai.",
+    "on_screen": "New Control Toggle",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "New Search History Controls",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Practical Setting Rules",
+    "narration": "Is setting se aapki Search history bachi rahegi, lekin future AI training turant band ho jayegi.",
+    "on_screen": "History ON, AI OFF",
     "visual_type": "compare",
     "url": "",
     "query": "",
     "headline": "",
     "steps": [],
     "items": [],
-    "left_label": "Old Setting",
-    "right_label": "New Toggle",
+    "left_label": "Purana Rule",
+    "right_label": "Naya Toggle",
     "rows": [
      {
-      "left": "Delete History",
-      "right": "Keep History"
+      "left": "History active hai",
+      "right": "History active hai"
      },
      {
-      "left": "No AI Control",
-      "right": "Opt Out AI"
+      "left": "AI model training ON",
+      "right": "AI model training OFF"
      }
     ]
    },
    {
-    "purpose": "Action step",
-    "narration": "Search Services History page par jao aur naye model training control ko off karo.",
-    "on_screen": "Search Services History Page",
+    "purpose": "Call to action",
+    "narration": "Is setting ko update karne ke steps ke liye Comment OPTOUT, main DM kar dunga.",
+    "on_screen": "Direct Steps Link",
     "visual_type": "checklist",
     "url": "",
     "query": "",
     "headline": "",
     "steps": [],
     "items": [
-     "Open Search History",
-     "Locate AI Controls",
-     "Opt Out AI Training"
+     "Visit Search History Page",
+     "Locate AI Training Control",
+     "Opt Out Future Activity"
     ],
     "left_label": "",
     "right_label": "",
     "rows": []
-   },
-   {
-    "purpose": "Limitation and CTA",
-    "narration": "Ye global rollout ho raha hai. Comment TOGGLE, main exact steps DM kar dunga.",
-    "on_screen": "Comment TOGGLE For Steps",
-    "visual_type": "text",
-    "url": "",
-    "query": "",
-    "headline": "Comment TOGGLE Below",
-    "steps": [],
-    "items": [],
-    "left_label": "",
-    "right_label": "",
-    "rows": []
    }
   ],
-  "caption": "How to stop Google Search and Maps history from training generative AI models.\n\nIf you use Google Search, Maps, or Shopping for vendor research and business logistics, Google is rolling out a new control setting. You can now keep your Search Services History active for your own logs while opting out of having future activity used to train generative AI models. This setting is rolling out globally over the coming months via your Search Services History page.\n\nDo you currently keep your search history enabled or paused?\n\nComment TOGGLE for direct setup steps.",
+  "caption": "How to stop Google Search and Maps history from training AI models.\n\nGoogle is rolling out a new control setting for Search Services History globally. If you use Google Search, Maps, or Shopping for business research or finding local suppliers, this lets you keep your search history active while opting out of having future search activity train generative AI models.\n\nHave you checked your Google account privacy settings recently?\n\nComment OPTOUT for steps.",
   "hashtags": [
-   "#GooglePrivacy",
-   "#DataProtection",
-   "#BusinessTools",
-   "#TechTips",
-   "#SmallBusinessIndia"
+   "#GoogleSearch",
+   "#DataPrivacy",
+   "#BusinessTech",
+   "#AITraining"
   ],
   "keywords": [
-   "Google AI training opt out",
+   "Google Search history",
+   "AI model training opt out",
+   "Google Maps privacy",
    "Search Services History",
-   "Google Maps data privacy",
-   "Google Search settings",
-   "AI model data control"
+   "business privacy settings"
   ],
   "claims": [
    {
-    "claim": "Google is introducing a new model training control setting for Search Services History that allows users to opt out of having future activity in Google Search, Maps, and Shopping used to train generative AI models.",
+    "claim": "Google is introducing a new setting allowing users to keep Search Services History on while opting out of having future activity in Search, Maps, and Shopping used to train generative AI models.",
     "source_id": 34
    },
    {
-    "claim": "The new control lets users keep their Search Services History enabled while opting out of model training.",
+    "claim": "This new setting will be rolling out globally over the coming months.",
     "source_id": 34
    },
    {
-    "claim": "The setting will be rolling out globally over the coming months and is managed via the Search Services History page.",
+    "claim": "To review and manage settings, users can visit their Search Services History page.",
     "source_id": 34
    }
   ],
-  "dm_keyword": "TOGGLE",
-  "dm_text": "Here is how to manage Google AI training controls for Search Services:\n\n1. Visit your Google Search Services History page.\n2. Look for the new model training control setting.\n3. Turn off future activity (Search, Maps, Shopping) from being used for generative AI model training while keeping your history active.\n\nNote: Google is rolling this setting out globally over the coming months.\nSource: https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  "dm_keyword": "OPTOUT",
+  "dm_text": "Google Search Services History setting badalne ke steps:\n\n1. Google Search Services History page par jayein.\n2. Rollout ke saath wahan naya AI model training control setting dikhega.\n3. Setting update karke opt out select karein.\n\nIsse Search, Maps aur Shopping ki future activity AI models train karne me use nahi hogi.\n\nOfficial Source: https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
  },
  "review": {
   "scores": {
    "hook": 8,
    "originality": 7,
-   "practical_value": 8,
-   "natural_language": 9,
+   "practical_value": 7,
+   "natural_language": 8,
    "accuracy": 9,
    "narrative": 8,
-   "visual_integrity": 7,
+   "visual_integrity": 9,
    "pacing": 8,
    "brand_consistency": 9,
    "publish_readiness": 8
   },
   "claims": [
    {
-    "claim": "Google is introducing a new model training control setting for Search Services History that allows users to opt out of having future activity in Google Search, Maps, and Shopping used to train generative AI models.",
-    "supported": true
+    "claim": "Google is introducing a new setting allowing users to keep Search Services History on while opting out of having future activity in Search, Maps, and Shopping used to train generative AI models.",
+    "supported": true,
+    "note": "Supported directly by the source material."
    },
    {
-    "claim": "The new control lets users keep their Search Services History enabled while opting out of model training.",
-    "supported": true
+    "claim": "This new setting will be rolling out globally over the coming months.",
+    "supported": true,
+    "note": "Supported directly by the source text."
    },
    {
-    "claim": "The setting will be rolling out globally over the coming months and is managed via the Search Services History page.",
-    "supported": true
+    "claim": "To review and manage settings, users can visit their Search Services History page.",
+    "supported": true,
+    "note": "Supported directly by the source text."
    }
   ],
   "spelling_errors": [],
-  "visual_issues": [
-   "Scene 3: The text 'activity ko AI training se opt-out kar' in the subtitle box is cut off mid-sentence.",
-   "Scene 4: The checklist items are presented as completed (with green checkmarks) before the user has actually performed the action, which is slightly misleading for a tutorial."
-  ],
+  "visual_issues": [],
   "issues": [
-   "The reel relies on a DM automation (Comment TOGGLE) which is effective but can feel slightly 'spammy' if not handled with high-quality DM follow-up.",
-   "The visual design is clean but lacks a 'human' element or screen recording, which would increase trust for small business owners."
+   "The reel provides a solid breakdown of the new Search History AI opt-out feature, with good framing specifically tailored for SMB business privacy."
   ],
-  "fix_instructions": "1. Fix the subtitle in Scene 3 so the full sentence 'Ab aap history ON rakh kar bhi future activity ko AI training se opt-out kar sakte ho' is visible or split across two frames. 2. In Scene 4, remove the green checkmarks from the list items; use empty checkboxes or bullet points instead, as these are instructions for the user to follow, not tasks already completed. 3. Ensure the DM automation response is warm and includes a direct link to the 'Search Services History' page to minimize friction for the business owner."
+  "fix_instructions": "This draft is ready to publish. Ensure the automated DM flow with keyword OPTOUT is active prior to posting."
  },
- "rules": [],
+ "rules": [
+  "scene 2 narration 19 words (want 4-14)"
+ ],
  "reasons": [
+  "scene 2 narration 19 words (want 4-14)",
   "originality 7/10 (<8)",
-  "visual_integrity 7/10 (<8)",
-  "reel is 58.4 s long (max 45 s; aim for 15-35 s)"
+  "practical_value 7/10 (<8)",
+  "reel is 52.2 s long (max 45 s; aim for 15-35 s)"
  ],
  "meta": {
-  "duration": 58.4,
+  "duration": 52.2,
   "voice": "gemini",
   "scene_previews": [
-   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try1/scene_01.jpg",
-   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try1/scene_02.jpg",
-   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try1/scene_03.jpg",
-   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try1/scene_04.jpg",
-   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try1/scene_05.jpg"
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try4/scene_05.jpg"
   ],
   "fallback_visuals": 0,
   "ai_visuals": false,
   "scene_durations": [
    3.26,
-   14.36,
-   14.59,
-   12.56,
-   13.59
+   15.23,
+   3.43,
+   15.52,
+   14.72
   ]
  },
- "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try1",
- "attempt": 1,
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/R1-2026-12-04/try4",
+ "attempt": 4,
  "approved": false,
- "hook": "Supplier searches AI train kar rahi hain? Naya Google toggle dekho.",
+ "hook": "Kya aapki confidential supplier searches public AI models train kar rahi hain?",
  "log": [
-  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'reel is 58.4 s long (max 45 s; aim for 15-35 s)']",
-  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 6/10 (<8)', 'reel is 51.8 s long (max 45 s; aim for 15-35 s)']",
-  "attempt 3: rules failed: ['scene 3 narration 19 words (want 4-14)', 'scene 3: compare needs rows']",
-  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 7} ['scene 3: screenshot must be a product page from the sources, not an article', 'originality 7/10 (<8)', 'visual_integrity 6/10 (<8)', 'reel is 45.1 s long (max 45 s; aim for 15-35 s)']"
+  "attempt 1: rules failed: ['scene 2 narration 19 words (want 4-14)', 'scene 3 narration 21 words (want 4-14)', 'scene 4 narration 22 words (want 4-14)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'reel is 53.2 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['scene 2 narration 19 words (want 4-14)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'reel is 52.2 s long (max 45 s; aim for 15-35 s)']"
  ],
  "material": "[34] Google AI Blog — We're rolling out a new model training control for Search Services History.\nURL: https://blog.google/products-and-platforms/products/search/search-services-history-controls/\nWe're rolling out a new model training control for Search Services History. Nov 30, 2026\nWe’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months.\nTo review and manage your settings, visit your Search Services History page .\nIntroducing mid-conversation instructions in the Gemini API\nThe latest AI news we announced in November 2026\n3 Gemini holiday trends — and prompts to try\nIntroducing Gemini 4 Live and Gemini 4 Live Translate",
  "id": "R1-2026-12-04",
- "caption_final": "How to stop Google Search and Maps history from training generative AI models.\n\nIf you use Google Search, Maps, or Shopping for vendor research and business logistics, Google is rolling out a new control setting. You can now keep your Search Services History active for your own logs while opting out of having future activity used to train generative AI models. This setting is rolling out globally over the coming months via your Search Services History page.\n\nDo you currently keep your search history enabled or paused?\n\nComment TOGGLE for direct setup steps.\n\n#GooglePrivacy #DataProtection #BusinessTools #TechTips #SmallBusinessIndia"
+ "caption_final": "How to stop Google Search and Maps history from training AI models.\n\nGoogle is rolling out a new control setting for Search Services History globally. If you use Google Search, Maps, or Shopping for business research or finding local suppliers, this lets you keep your search history active while opting out of having future search activity train generative AI models.\n\nHave you checked your Google account privacy settings recently?\n\nComment OPTOUT for steps.\n\n#GoogleSearch #DataPrivacy #BusinessTech #AITraining"
 }

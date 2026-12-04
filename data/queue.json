@@ -7500,5 +7500,48 @@
   "log": [],
   "dm_keyword": "",
   "dm_text": ""
+ },
+ {
+  "id": "C1-2026-12-04",
+  "kind": "carousel",
+  "date": "2026-12-04",
+  "slot": "2026-12-04T09:00",
+  "dir": "output/2026-12-04/C1-2026-12-04/try1",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "Free CRM software guide for Indian small businesses moving away from manual Excel ledgers and paper post-it notes. Tracking sales leads across paper notebooks, WhatsApp messages, and unorganized spreadsheets often causes forgotten follow-ups. A free CRM centralizes customer records, deal pipelines, and support features into one dashboard. However, free plans come with strict limits. For instance, EngageBay caps free contacts at 250, Brevo limits free email sends to 300 per day, and Vtiger caps AI feature usage at 1,000 monthly credits. Before moving your team off spreadsheets, check if your contact list fits these specific free caps or if self-hosted options like Twenty suit your setup better. Are you currently tracking your active customer leads on Excel spreadsheets or WhatsApp chats?\n\n#SmallBusinessIndia #CRMSoftware #SalesManagement #BusinessAutomation",
+  "topic": "Ditching post-it notes and Excel for free AI-powered CRM systems",
+  "format": "checklist",
+  "hook": "Before switching from Excel to a free CRM, check these 5 things",
+  "keywords": [
+   "free crm software",
+   "excel to crm transition",
+   "lead management india",
+   "sales pipeline tracking",
+   "small business crm limits"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1796387819,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

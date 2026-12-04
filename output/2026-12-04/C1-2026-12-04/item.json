@@ -1,48 +1,82 @@
 {
  "kind": "carousel",
  "idea": {
-  "idea": "Running Gemini on budget Android phones for field staff voice stock updates",
-  "angle": "How store workers can use mid-conversation AI tools on cheap Android phones to do instant voice stock checks.",
-  "audience_problem": "High hardware costs for equipping field and store staff with modern smart devices for stock management.",
-  "format": "tutorial",
-  "medium": "both",
+  "idea": "Ditching post-it notes and Excel for free AI-powered CRM systems",
+  "angle": "Managing leads in loose spreadsheets causes 30% lead drop-off; free CRMs automatically track customer interactions and send reminders.",
+  "audience_problem": "Small business sales leads get forgotten when tracked across paper notes, WhatsApp chats, and unorganized spreadsheets.",
+  "format": "checklist",
+  "medium": "carousel",
   "source_ids": [
-   39,
-   30
+   66
   ],
   "evergreen": true,
   "keywords": [
-   "budget android ai",
-   "gemini mobile",
-   "field automation",
-   "stock voice entry"
+   "free CRM",
+   "lead tracking",
+   "sales automation",
+   "Excel vs CRM",
+   "trader sales pipeline"
   ],
   "scores": {
-   "relevance": 9,
-   "novelty": 8,
+   "relevance": 10,
+   "novelty": 7,
    "hook_potential": 9,
-   "retention": 8,
-   "save_share": 9,
+   "retention": 9,
+   "save_share": 10,
    "feasibility": 10,
    "evidence": 9,
    "viral": 9
   },
-  "total": 8.84
+  "total": 9.13
  },
  "piece": {
   "hooks": [
-   "Gemini ab saste Android phones par bhi chalega",
-   "Field staff ke liye mehenga phone mat khareedo",
-   "Ab purane Android phones par bhi Gemini AI istemal karo"
+   "Before switching from Excel to a free CRM, check these 5 things",
+   "How to pick a free CRM without hitting hidden limits",
+   "5 checks before replacing your sales Excel sheet with a free CRM"
   ],
-  "chosen_hook": 2,
-  "hook_reason": "It addresses the specific audience pain point of high hardware costs while offering a direct, cost-saving solution.",
+  "chosen_hook": 0,
+  "hook_reason": "It directly addresses small business owners managing leads on Excel, framing the decision as a practical, step-by-step checklist without hype.",
   "slides": [
    {
     "kind": "cover",
-    "title": "Field staff ke liye mehenga phone mat khareedo",
-    "subtitle": "Gemini ab saste Android (Go edition) phones par bhi chal sakta hai.",
+    "title": "Before switching from Excel to a free CRM, check these 5 things",
+    "subtitle": "Avoid hit-or-miss setups and hidden limits when organizing sales leads.",
     "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "checklist",
+    "title": "5 critical checks for free CRM software",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Visual pipeline to track active deals step by step",
+     "Contact record caps that fit your actual lead database",
+     "Free native app integrations to connect your software stack",
+     "Daily email or chat sending limits for customer follow-ups",
+     "Free plan AI conversation or credit caps"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Check deal pipelines and contact limits",
+    "subtitle": "",
+    "body": "Basic free CRMs give you contact management and visual sales pipelines. But check contact caps first: EngageBay limits free plans to 250 contacts, while Zoho CRM offers freemium options.",
     "items": [],
     "left_label": "",
     "right_label": "",
@@ -54,9 +88,9 @@
    },
    {
     "kind": "point",
-    "title": "Hardware ki limit ab khatam",
+    "title": "Watch out for AI and messaging caps",
     "subtitle": "",
-    "body": "Pehle saste phones mein sirf basic voice command chalti thi. Google ne Gemini ko aise design kiya hai ki ye kam memory wale Android phones par bhi smoothly chal sake.",
+    "body": "Free AI tools have exact boundaries. Vtiger offers unlimited seats with 1,000 monthly AI credits, while EngageBay caps free AI chatbot usage at 20 conversations a month.",
     "items": [],
     "left_label": "",
     "right_label": "",
@@ -67,47 +101,46 @@
     "attribution": ""
    },
    {
-    "kind": "steps",
-    "title": "Kaise shuru karein",
-    "subtitle": "",
-    "body": "Apne field staff ke phone par Gemini setup karne ke liye ye steps follow karein.",
-    "items": [
-     "Google Play Store se Gemini app download karein",
-     "Supported phone par power button daba kar rakhein",
-     "Kuch naye phones mein ye pehle se pre-loaded aayega",
-     "Camera se form ya notes scan karke turant translate karein"
-    ],
-    "left_label": "",
-    "right_label": "",
-    "rows": [],
-    "myth": "",
-    "fact": "",
-    "quote": "",
-    "attribution": ""
-   },
-   {
-    "kind": "mythfact",
-    "title": "AI capabilities",
+    "kind": "compare",
+    "title": "Free CRM plan limits compared",
     "subtitle": "",
     "body": "",
     "items": [],
-    "left_label": "",
-    "right_label": "",
-    "rows": [],
-    "myth": "Saste phones par sirf basic AI features milte hain.",
-    "fact": "Gemini ab 45 se zyada languages mein live baat kar sakta hai aur photos se text translate kar sakta hai.",
+    "left_label": "CRM Tool",
+    "right_label": "Free Plan Limit / Feature",
+    "rows": [
+     {
+      "left": "EngageBay",
+      "right": "250 contacts, 20 AI chats/mo"
+     },
+     {
+      "left": "Vtiger",
+      "right": "1,000 monthly AI credits"
+     },
+     {
+      "left": "Brevo",
+      "right": "300 email sends per day"
+     },
+     {
+      "left": "HubSpot",
+      "right": "Nearly 1,000 free integrations"
+     }
+    ],
+    "myth": "",
+    "fact": "",
     "quote": "",
     "attribution": ""
    },
    {
     "kind": "summary",
-    "title": "Zaroori baatein",
+    "title": "Summary: How to pick your free CRM",
     "subtitle": "",
-    "body": "Gemini ka upyog field operations ke liye karte waqt ye dhyaan rakhein.",
+    "body": "",
     "items": [
-     "Sirf eligible Android Go edition devices par kaam karega",
-     "Type karne ki jagah bolkar lambe prompts ka jawab lein",
-     "Transsion jaise partners ke naye phones mein pre-loaded milega"
+     "Audit your total contact count against free tier limits",
+     "Test visual pipeline editing for your specific sales process",
+     "Verify native integrations with your core business software",
+     "Check monthly email and AI credit boundaries before setup"
     ],
     "left_label": "",
     "right_label": "",
@@ -118,32 +151,48 @@
     "attribution": ""
    }
   ],
-  "caption": "Field staff ke liye mehenga smartphone khareedna ab zaroori nahi hai. Google ne Gemini app ko ab kam memory wale Android (Go edition) devices ke liye optimize kar diya hai. Isse aapke delivery ya site staff bina mehengi hardware khareede AI ki madad le sakte hain. Wo camera se stock sheets scan kar sakte hain ya voice ke zariye reports update kar sakte hain. Kya aapka current business phone Gemini support karta hai? Check karke batayein.",
+  "caption": "Free CRM software guide for Indian small businesses moving away from manual Excel ledgers and paper post-it notes. Tracking sales leads across paper notebooks, WhatsApp messages, and unorganized spreadsheets often causes forgotten follow-ups. A free CRM centralizes customer records, deal pipelines, and support features into one dashboard. However, free plans come with strict limits. For instance, EngageBay caps free contacts at 250, Brevo limits free email sends to 300 per day, and Vtiger caps AI feature usage at 1,000 monthly credits. Before moving your team off spreadsheets, check if your contact list fits these specific free caps or if self-hosted options like Twenty suit your setup better. Are you currently tracking your active customer leads on Excel spreadsheets or WhatsApp chats?",
   "hashtags": [
    "#SmallBusinessIndia",
-   "#AndroidTips",
-   "#BusinessAutomation",
-   "#GeminiAI"
+   "#CRMSoftware",
+   "#SalesManagement",
+   "#BusinessAutomation"
   ],
   "keywords": [
-   "Gemini Android",
-   "Field staff tools",
-   "Cost effective business tech",
-   "Android Go edition",
-   "AI for shop owners"
+   "free crm software",
+   "excel to crm transition",
+   "lead management india",
+   "sales pipeline tracking",
+   "small business crm limits"
   ],
   "claims": [
    {
-    "claim": "Gemini app is now available on eligible Android (Go edition) devices.",
-    "source_id": 39
+    "claim": "Zapier evaluated about 80 free CRM systems and conducted in-depth testing on top contenders.",
+    "source_id": 66
    },
    {
-    "claim": "Gemini can process voice interactions in more than 45 languages.",
-    "source_id": 39
+    "claim": "Basic free CRM apps help organize contacts, provide visual sales pipelines, and offer simple reports and dashboards.",
+    "source_id": 66
    },
    {
-    "claim": "Gemini can scan notes or forms with the camera for translation and learning.",
-    "source_id": 39
+    "claim": "EngageBay caps its free plan at 250 contacts, 1,000 branded emails, and up to 20 AI conversations per month.",
+    "source_id": 66
+   },
+   {
+    "claim": "Vtiger offers autonomous AI features with unlimited seats, capped at around 1,000 AI credits per month.",
+    "source_id": 66
+   },
+   {
+    "claim": "Brevo provides 300 free email sends per day on its core CRM and marketing plan.",
+    "source_id": 66
+   },
+   {
+    "claim": "HubSpot CRM offers nearly 1,000 native integrations for free.",
+    "source_id": 66
+   },
+   {
+    "claim": "Twenty is an open-source CRM that is free when self-hosted, with no free cloud plan.",
+    "source_id": 66
    }
   ]
  },
@@ -151,8 +200,8 @@
   "scores": {
    "hook": 8,
    "originality": 7,
-   "practical_value": 8,
-   "natural_language": 9,
+   "practical_value": 9,
+   "natural_language": 8,
    "accuracy": 9,
    "narrative": 8,
    "visual_integrity": 9,
@@ -162,40 +211,44 @@
   },
   "claims": [
    {
-    "claim": "Gemini app is now available on eligible Android (Go edition) devices.",
+    "claim": "EngageBay caps its free plan at 250 contacts, 1,000 branded emails, and up to 20 AI conversations per month.",
     "supported": true
    },
    {
-    "claim": "Gemini can process voice interactions in more than 45 languages.",
+    "claim": "Vtiger offers autonomous AI features with unlimited seats, capped at around 1,000 AI credits per month.",
     "supported": true
    },
    {
-    "claim": "Gemini can scan notes or forms with the camera for translation and learning.",
+    "claim": "Brevo provides 300 free email sends per day on its core CRM and marketing plan.",
+    "supported": true
+   },
+   {
+    "claim": "HubSpot CRM offers nearly 1,000 native integrations for free.",
     "supported": true
    }
   ],
   "spelling_errors": [],
   "visual_issues": [],
   "issues": [
-   "The carousel mixes two distinct source topics (Gemini on Go edition vs. Gemini API mid-conversation updates). The current content focuses only on the Go edition update, ignoring the API update entirely, which makes the source material usage incomplete.",
-   "The caption mentions 'stock sheets' and 'reports', which are good examples, but the slides could be more specific about how a small business owner actually uses these features beyond just 'scanning'."
+   "The carousel is technically sound and accurate, but it lacks a strong 'Indian SMB' flavor in the copy. It feels a bit generic. Adding a small nod to the 'Excel/WhatsApp' chaos common in Indian small businesses would make it more relatable.",
+   "The comparison slide (5/6) is clear, but the 'HubSpot' row is slightly misleading because it lists 'integrations' while others list 'usage caps'. It creates an apples-to-oranges comparison."
   ],
-  "fix_instructions": "The content is strong and ready for publication as a standalone piece on the Gemini Go edition update. However, since the source material included the Gemini API update, you should either create a separate carousel for the API update (targeting developers/tech-savvy owners) or add a final slide to this carousel mentioning that 'Advanced AI automation for developers is also getting easier with new API updates' to bridge the two topics. Ensure the tone remains consistent."
+  "fix_instructions": "1. On slide 3, add a brief mention of how Indian SMBs often juggle leads on WhatsApp to make it more contextually relevant. 2. On slide 5, change the HubSpot row to reflect a more comparable metric if possible, or add a small asterisk noting that HubSpot's strength is its ecosystem/integrations rather than a restrictive usage cap like the others. 3. Otherwise, this is ready for publication."
  },
  "rules": [],
  "reasons": [],
  "meta": {
   "ai_visuals": false,
-  "slides": 5
+  "slides": 6
  },
  "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-04/C1-2026-12-04/try1",
  "attempt": 1,
  "approved": true,
- "hook": "Ab purane Android phones par bhi Gemini AI istemal karo",
+ "hook": "Before switching from Excel to a free CRM, check these 5 things",
  "log": [
-  "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+  "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
  ],
- "material": "[39] Google AI Blog — The Gemini app is now available on lower-memory Android devices.\nURL: https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/\nThe Gemini app is now available on lower-memory Android devices. Angus Logan\nFor hundreds of millions of people globally, a lower-memory Android device is their everyday connection to the internet, education, and business.\nUntil recently, hardware limits meant those phones only had basic voice commands. Now, we’re bringing the Gemini app to eligible Android (Go edition) devices , putting Google’s personal AI assistant in the hands of hundreds of millions more people. We re-architected the app so the core Gemini experience runs smoothly on hardware with less memory.\nInstead of typing out long prompts, you can talk things through or practice for an interview out loud in more than 45 languages with Gemini Live , point your camera at notes or forms to learn and translate, or create custom images with Nano Banana — like a flyer for a weekend bakery sale. To get started, download the Gemini app on Google Play, press and hold the power button on supported phones, or look for it preloaded on upcoming devices from partners like Transsion.\nIntroducing mid-conversation instructions in the Gemini API\nThe latest AI news we announced in November 2026\n3 Gemini holiday trends — and prompts to try\nDecember Android Drop: Share moments with tap to share, video maker, and more\n\n[30] Google AI Blog — Introducing mid-conversation instructions in the Gemini API\nURL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\nIntroducing mid-conversation instructions in the Gemini API Dec 03, 2026\nDevelopers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.\nYour browser does not support the audio element.\nToday, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API . This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.\nLong-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache.\nDevelopers have commonly relied on two workarounds:\nPutting instructions in a user message: To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them.\nRewriting system instruction or tools: Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency.\nThe Interactions API now allows you to send a system_input step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached.\nTo send an instruction mid-conversation, pass the previous turn's ID in previous_interaction_id and place a system_input step directly before user_input in the input array. Keep your top-level system_instruction unchanged across turns so the prompt prefix stays valid in the cache:\nfrom google import genai client = genai.Client(http_options={\"api_version\": \"v1beta\"}) system_instruction = \"You are an infrastructure troubleshooting assistant.\" turn1 = client.interactions.create( model=\"gemini-4-neon\", system_instruction=system_instruction, input=\"Latency just spiked on our service. What should I check first?\", ) turn2 = client.interactions.create( model=\"gemini-4-neon\", previous_interaction_id=turn1.id, system_instruction=system_instruction, input=[ { \"type\": \"system_input\", \"content\": [ { \"type\": \"text\", \"text\": ( \"A production deployment freeze is now active. \" \"Recommend read-only diagnostics and do not allow further rollouts.\" ), } ], }, { \"type\": \"user_input\", \"content\": [ { \"type\": \"text\", \"text\": \"Give me the command to deploy a new release.\", } ], }, ], ) print(turn2.output_text) Each system_input appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level system_instruction . Rules that cover different topics remain in effect together. When a newer system_input conflicts with an earlier instruction, the model favors the most recent instruction.\nWhen you retrieve an interaction with client.interactions.get(id=turn2.id) , each system_input step appears in order alongside user_input and model_output , making multi-turn agent traces straightforward to audit and debug:\n{ \"steps\": [ { \"type\": \"system_input\", \"content\": [ { \"type\": \"text\", \"text\": \"A production deployment freeze is now active. Recommend read-only diagnostics and do not allow further rollouts.\" } ] }, { \"type\": \"user_input\", \"content\": [ { \"type\": \"text\", \"text\": \"Give me the command to deploy a new release.\" } ] }, { \"type\": \"model_output\", \"content\": [ { \"type\": \"text\", \"text\": \"A production deployment freeze is active, so we can't release. Here are some checks you can run...\" } ] } ] } Because system_input appends at the current turn boundary, all preceding tokens remain identical from turn to turn and reuse the prompt cache. You can send one system_input step per turn directly before user_input , containing text content, tool updates, or both.\nTool declarations sit at the start of the prompt, so changing the top-level tools list between turns breaks the prompt cache. With system_input , we recommend you leave the same top-level tools list on every turn and use added_tools and removed_tools to update which functions the model can call as the session evolves. Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools.\nIn this example, a support agent starts with get_store_hours and issue_refund . On the next turn, the app removes issue_refund and adds create_escalation_ticket while keeping the top-level tools list identical:\nfrom google import genai client = genai.Client(http_options={\"api_version\": \"v1beta\"}) tools = [ { \"type\": \"function\", \"name\": \"get_store_hours\", \"description\": \"Look up opening hours for a store.\", \"parameters\": { \"type\": \"object\", \"properties\": {\"store_id\": {\"type\": \"string\"}}, \"required\": [\"store_id\"], }, }, { \"type\": \"function\", \"name\": \"issue_refund\", \"description\": \"Refund an order.\", \"parameters\": { \"type\": \"object\", \"properties\": {\"order_id\": {\"type\": \"string\"}}, \"required\": [\"order_id\"], }, }, ] turn1 = client.interactions.create( model=\"gemini-4-neon\", input=\"Hi, I have a question about my order.\", tools=tools, ) turn2 = client.interactions.create( model=\"gemini-4-neon\", previous_interaction_id=turn1.id, tools=tools, input=[ { \"type\": \"system_input\", \"content\": [ { \"type\": \"text\", \"text\": ( \"This account is under billing review. Explain \" \"that refunds are paused and offer to escalate.\" ), } ], \"removed_tools\": [{\"type\": \"function\", \"name\": \"issue_refund\"}], \"added_tools\": [ { \"type\": \"function\", \"name\": \"create_escalation_ticket\", \"description\": \"Escalate a billing review issue to support.\", \"parameters\": { \"type\": \"object\", \"properties\": {\"order_id\": {\"type\": \"string\"}}, \"required\": [\"order_id\"], }, } ], }, { \"type\": \"user_input\", \"content\": [{\"type\": \"text\", \"text\": \"Refund order 12345.\"}], }, ], ) print(turn2.output_text) Tool updates stay in effect until a later system_input changes them. When a single step includes both fields, the API processes removed_tools before added_tools , letting you replace a tool definition in place. Adding a short text note when removing a tool also gives the model context to explain why an action is unavailable.\nKeep in mind that system_input , added_tools , and removed_tools steer model behavior and serve as orchestration controls. Your application should still authorize every function call on the backend before executing it and keep untrusted external or end-user content out of system_input .\nSession-dependent constraints: Apply rules discovered partway through a conversation, such as workspace settings, account entitlements, or spending limits.\nLong-horizon instruction reinforcement: Re-emphasize key formatting, tone, or policy rules deep into multi-turn sessions as context grows.\nDynamic permissions and mode switches: Enable write or account-action tools after authentication or plan approval, and remove them when returning to read-only review.\nLive operati",
+ "material": "[66] Zapier Blog — The best free CRM software in 2027\nURL: https://zapier.com/blog/best-free-crm\nChoose the free CRM app that works best for your business.\nWe independently review every app we recommend in our best apps lists. When you click some of the links on this page, we may earn a commission. Learn more .\nIn business, relationships drive everything, from cold lead all the way to closed won. While you may have everything under control in an Excel file—or in a forest of Post-its around your monitor—using customer relationship management (CRM) software will make it easier to manage and nurture more complex relationships. It'll also introduce opportunities for automation and help standardize processes in your company, leading to more consistent touchpoints across channels.\nIt sounds huge, but you don't have to pay a huge price to start. I've been updating this list for a few years, and this year, I considered about 80 free CRM systems and then did in-depth testing on the top contenders.\nAfter dozens of hours of testing, these are the 13 best free CRMs.\nEngageBay for built-in help desk and live chat\nZoho CRM for automation and suite integrations\nHubSpot CRM for lots of native integration options\nVtiger for following up and closing deals\nBest CRMs with AI features on the free plan\nTwenty for an open-source, self-hosted CRM\nBrevo for free daily email marketing sends daily\nOur best apps roundups are written by humans who've spent much of their careers using, testing, and writing about software. Unless explicitly stated, we spend dozens of hours researching and testing apps, using each app as it's intended to be used and evaluating it against the criteria we set for the category. We're never paid for placement in our articles from any app or for links to any site—we value the trust readers put in us to offer authentic evaluations of the categories and apps we review. For more details on our process, read the full rundown of how we select apps to feature on the Zapier blog .\nCRM software is a lead management solution that keeps track of your contacts—both their personal and business information. It lets you classify each one based on your contact history and the deals you're building and negotiating.\nThe more basic free CRM apps help you organize your contacts , have a sales pipeline to keep track of the deal process, and provide simple reports and dashboards to let you know how you and your team are performing. You can do this in a project-management-first platform like ClickUp , but more advanced platforms pack extra functionality in areas like marketing, help desk, content management, and SEO; offer automation and integration opportunities to save time and streamline processes; and let you create your own reports and access game-changing analytics. Even some of the big hitters like Salesforce offer free starter CRMs.\nWith that in mind, here's what I was looking for as I tested each free CRM app:\nEase of use. Using your CRM system should be as easy as using your email client. It should also make repetitive actions easier, like adding new contact details or tracking deals.\nContact and sales management. For contacts, I was looking at how many fields there were and if you could create filtered lists for segmentation; for sales, I looked for at least one visual sales pipeline that you could customize for your particular sales process.\nReporting and analytics. I paid attention to how the dashboards work: how informative they are, how many reports you can run (and if you can create your own), and any analytics that give you insight into how to improve your processes.\nIntegration with other apps. The more integrations and the more seamless they are, the better. Your CRM is your information hub, so it needs to be able to send data to and receive information from your other business-critical apps.\nUnique features. I tested anything that's not strictly tied to CRM functionality but that could be an interesting advantage—things like traffic analytics, project management, or internal team collaboration features.\nTo test these CRMs, I signed up for each one and followed the suggested onboarding procedure. Then I added a few contacts and businesses, created deals, and advanced them through the pipeline. I then took a look at the reporting and analytics features to see what had changed with my data. Where available, I tested marketing features by sending out an email campaign to myself; managed projects, adding tasks and milestones; asked myself for help in service desk portals; and tested some integrations with other apps. I spent anywhere from 40 minutes to several hours with each app, depending on the breadth of features.\nHere are the best CRM apps with a solid free plan.\nIntegrating your CRM with other apps helps you get the most out of your investment. Learn how to get started with CRM integration and ways to add automation to help your team be even more productive in your system.\nI divided this free CRM list into three broad categories to help you find the best app for your circumstances and objectives. Here's what to expect:\nBest free all-in-one CRMs offer a complete feature set, with sales tools at the core, plus customer service, marketing, or finance capabilities, depending on the app you choose.\nBest CRMs with AI features on the free plan leverage AI to automate repetitive tasks and surface insights, with stronger capabilities than other free plans.\nBest CRMs for niche use cases focus on specific needs like open-source self-hosting, Outlook integration, project management, prospecting, email marketing, or personal relationship management. These are ideal if you already use other sales tools and just need a simple CRM to complement them, not replace your entire stack.\nSales, marketing, customer support, and chat features on a freemium plan\nMix and match features by integrating other Zoho apps\nNearly 1,000 native integrations available for free (and even more on paid plans)\nRobust features with a well-organized mega menu\nAutonomous AI features and unlimited seats (capped at around 1,000 AI credits/month)\n3 seats, 50,000 records, AI attributes, and 250 workspace AI credits/month\nFree when self-hosted (no free cloud plan)\nAdds features inside Outlook for contact and project management\nFree plan for 300 email sends/day and core features for email marketing, CRM, eCommerce and multichannel\nProactively updates you on contacts' activities\nBest free CRM software with all-in-one features\n1. Best free CRM with built-in help desk and live chat\nAll-in-one platform with sales, marketing, live chat, and help desk included\nAI chatbot available on free plan (up to 20 AI conversations a month)\nFree plan capped at 250 contacts, 1,000 branded emails\nMost free CRM plans give you contact management and maybe some basic email features. EngageBay gives you a complete customer service operation instead: ticketing, live chat, canned responses, and even an AI chatbot to handle basic inquiries. Competitors treat support features as premium add-ons, but EngageBay builds them into the core platform",
  "id": "C1-2026-12-04",
- "caption_final": "Field staff ke liye mehenga smartphone khareedna ab zaroori nahi hai. Google ne Gemini app ko ab kam memory wale Android (Go edition) devices ke liye optimize kar diya hai. Isse aapke delivery ya site staff bina mehengi hardware khareede AI ki madad le sakte hain. Wo camera se stock sheets scan kar sakte hain ya voice ke zariye reports update kar sakte hain. Kya aapka current business phone Gemini support karta hai? Check karke batayein.\n\n#SmallBusinessIndia #AndroidTips #BusinessAutomation #GeminiAI"
+ "caption_final": "Free CRM software guide for Indian small businesses moving away from manual Excel ledgers and paper post-it notes. Tracking sales leads across paper notebooks, WhatsApp messages, and unorganized spreadsheets often causes forgotten follow-ups. A free CRM centralizes customer records, deal pipelines, and support features into one dashboard. However, free plans come with strict limits. For instance, EngageBay caps free contacts at 250, Brevo limits free email sends to 300 per day, and Vtiger caps AI feature usage at 1,000 monthly credits. Before moving your team off spreadsheets, check if your contact list fits these specific free caps or if self-hosted options like Twenty suit your setup better. Are you currently tracking your active customer leads on Excel spreadsheets or WhatsApp chats?\n\n#SmallBusinessIndia #CRMSoftware #SalesManagement #BusinessAutomation"
 }
