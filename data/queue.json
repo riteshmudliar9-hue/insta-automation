@@ -7065,7 +7065,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1796240923,
   "log": [],
   "dm_keyword": "GUARD",
@@ -7255,7 +7255,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1796240923,
   "log": [],
   "dm_keyword": "",
