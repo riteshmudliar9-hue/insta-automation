@@ -7293,7 +7293,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1796340185,
   "log": [],
   "dm_keyword": "SECURITY",
@@ -7545,7 +7545,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1796387819,
   "log": [],
   "dm_keyword": "",
@@ -7588,10 +7588,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1796449489,
-  "log": [],
+  "log": [
+   "2026-12-05T15:26:29.743232+05:30 published https://www.instagram.com/p/DgkAktRIPbZ/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18124698719000024",
+  "permalink": "https://www.instagram.com/p/DgkAktRIPbZ/",
+  "published_at": "2026-12-05T15:26:29.743232+05:30"
  }
 ]
