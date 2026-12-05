@@ -1,0 +1,219 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Preventing AI Research Agents from Accessing Confidential Files",
+  "angle": "Custom AI agents connected to Google Drive can unintentionally expose staff salaries or supplier margins to front-line sales reps.",
+  "audience_problem": "Shop owners sharing full business Drive access with AI tools without scoping folder permissions.",
+  "format": "problem_fix",
+  "medium": "carousel",
+  "source_ids": [
+   53
+  ],
+  "evergreen": true,
+  "keywords": [
+   "data privacy",
+   "google drive security",
+   "ai agent safety",
+   "confidential files",
+   "internal data leak"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.54
+ },
+ "piece": {
+  "hooks": [
+   "Did you connect an AI agent to Google Drive?",
+   "Stop your AI agent reading staff salary sheets",
+   "How AI agents leak confidential business files"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It names a specific, alarming fear that any small-business owner or contractor understands immediately: internal payroll or margin data leaking to staff.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Stop your AI agent reading staff salary sheets",
+    "subtitle": "Connecting AI tools to company drives creates silent data risks.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "The hidden file access problem",
+    "subtitle": "",
+    "body": "Say a sales rep asks an AI agent to draft a client quotation. The agent scans connected cloud folders and can pull purchase margins or payroll sheets without anyone realizing.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "quote",
+    "title": "",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "These agents are now computer-using agents. They can access many of the same things and perform many of the same actions that we can.",
+    "attribution": "Oliver Friedrichs, CrowdStrike"
+   },
+   {
+    "kind": "point",
+    "title": "Agents act on your identity",
+    "subtitle": "",
+    "body": "Standard chatbots only return text answers. Agents take autonomous actions across applications. Because the tool inherits full user permissions, traditional file logs see only fragments of what was opened.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "How to lock down agent access",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Create a separate drive strictly for AI research",
+     "Move only approved product catalogs and FAQs there",
+     "Store ledgers and salary sheets in restricted owner-only folders",
+     "Audit third-party tool permissions every thirty days"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Drive security rules for AI",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Agents inherit the login rights of whoever runs them",
+     "Single prompts trigger chains of file queries",
+     "Never link root business drives to external tools",
+     "Strict folder isolation prevents internal leaks"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How to stop business AI agents from accessing confidential Google Drive files.\n\nWhen you connect custom research agents to your business cloud storage, they do not just read the single document you are working on. They inherit account-level permissions and can index supplier rate contracts, bank ledgers, and staff pay slips.\n\nBefore you let staff use autonomous research agents, isolate your storage. Move public catalogs and standard operating procedures to an isolated folder and grant the tool access only to that path. Never link your root Google Drive or admin email directly to research tools.\n\nHave you checked which folders your connected AI tools currently have permission to read?",
+  "hashtags": [
+   "#GoogleDriveSecurity",
+   "#AIAgents",
+   "#SmallBusinessSecurity",
+   "#DataPrivacyIndia"
+  ],
+  "keywords": [
+   "AI agent permissions",
+   "Google Drive security",
+   "confidential file protection",
+   "AI data leakage",
+   "business automation security"
+  ],
+  "claims": [
+   {
+    "claim": "AI agents can access internal files, CRM systems, and email threads to prepare summaries and briefings, acting through existing identities.",
+    "source_id": 53
+   },
+   {
+    "claim": "AI agents act across systems rather than just generating answers, meaning a single prompt triggers a chain of events where security controls see only fragments.",
+    "source_id": 53
+   },
+   {
+    "claim": "Oliver Friedrichs noted that computer-using agents can access many of the same things and perform many of the same actions as end users on Windows, Mac, and Linux systems.",
+    "source_id": 53
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 9,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "AI agents can access internal files, CRM systems, and email threads to prepare summaries and briefings, acting through existing identities.",
+    "supported": true,
+    "note": "Directly stated in the source article's opening scenario."
+   },
+   {
+    "claim": "AI agents act across systems rather than just generating answers, meaning a single prompt triggers a chain of events where security controls see only fragments.",
+    "supported": true,
+    "note": "Supported by the source discussion on multi-step agent actions versus traditional controls."
+   },
+   {
+    "claim": "Oliver Friedrichs noted that computer-using agents can access many of the same things and perform many of the same actions as end users on Windows, Mac, and Linux systems.",
+    "supported": true,
+    "note": "Exact quote and attribution from Oliver Friedrichs in the source text."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "Slide 2 and Slide 4 are both pure text blocks; adding a small visual cue or icon could further enhance scanning speed, though the current layout remains legible and clean.",
+   "Slide 5 provides practical advice (folder isolation, owner-only permissions), but could explicitly remind users to check Google Workspace third-party app permissions under Admin Console."
+  ],
+  "fix_instructions": "The carousel is in great shape and ready for publication. For future iterations, consider including specific navigation paths (e.g., 'Google Admin Console > Security > API Controls') on practical slides to make execution even faster for non-technical business owners."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/C1-2026-12-05/try1",
+ "attempt": 1,
+ "approved": true,
+ "hook": "Stop your AI agent reading staff salary sheets",
+ "log": [
+  "attempt 1: PASS {'hook': 9, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[53] MIT Tech Review AI — Securing the enterprise with AI detection and response\nURL: https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/\nYou need to enable JavaScript to view this site. Skip to Content Sponsored\nA sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information.\nIn the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain.\nThe shift is already taking place. In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025. “These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.”\nAI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk.\nGovernance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms.\nAI detection and response (AIDR) enables organizations to discover AI, trace agent activity, enforce policy, and detect and respond to threats and risky actions during execution, with the endpoint as a foundational vantage point, as that’s where agents execute local processes. This endpoint telemetry can then be correlated with identity, SaaS, and cloud activity.\nThis content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.\n“We were looking at it wrong”: The explosive claim that’s upended the AI world\nAn exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\nI watched a humanoid robot clean my apartment. It felt like a taste of the future.\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\nAI is straining America’s open records systems\nStartups are mining public data for AI products, while citizens use chatbots to file more requests.\nGet the latest updates from MIT Technology Review\nDiscover special offers, top stories, upcoming events, and more.",
+ "id": "C1-2026-12-05",
+ "caption_final": "How to stop business AI agents from accessing confidential Google Drive files.\n\nWhen you connect custom research agents to your business cloud storage, they do not just read the single document you are working on. They inherit account-level permissions and can index supplier rate contracts, bank ledgers, and staff pay slips.\n\nBefore you let staff use autonomous research agents, isolate your storage. Move public catalogs and standard operating procedures to an isolated folder and grant the tool access only to that path. Never link your root Google Drive or admin email directly to research tools.\n\nHave you checked which folders your connected AI tools currently have permission to read?\n\n#GoogleDriveSecurity #AIAgents #SmallBusinessSecurity #DataPrivacyIndia"
+}

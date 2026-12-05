@@ -7550,5 +7550,48 @@
   "log": [],
   "dm_keyword": "",
   "dm_text": ""
+ },
+ {
+  "id": "C1-2026-12-05",
+  "kind": "carousel",
+  "date": "2026-12-05",
+  "slot": "2026-12-05T09:00",
+  "dir": "output/2026-12-05/C1-2026-12-05/try1",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "How to stop business AI agents from accessing confidential Google Drive files.\n\nWhen you connect custom research agents to your business cloud storage, they do not just read the single document you are working on. They inherit account-level permissions and can index supplier rate contracts, bank ledgers, and staff pay slips.\n\nBefore you let staff use autonomous research agents, isolate your storage. Move public catalogs and standard operating procedures to an isolated folder and grant the tool access only to that path. Never link your root Google Drive or admin email directly to research tools.\n\nHave you checked which folders your connected AI tools currently have permission to read?\n\n#GoogleDriveSecurity #AIAgents #SmallBusinessSecurity #DataPrivacyIndia",
+  "topic": "Preventing AI Research Agents from Accessing Confidential Files",
+  "format": "problem_fix",
+  "hook": "Stop your AI agent reading staff salary sheets",
+  "keywords": [
+   "AI agent permissions",
+   "Google Drive security",
+   "confidential file protection",
+   "AI data leakage",
+   "business automation security"
+  ],
+  "scores": {
+   "hook": 9,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1796449489,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

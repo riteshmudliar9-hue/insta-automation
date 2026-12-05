@@ -1,0 +1,282 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Protecting Business Credentials Against AI-Automated Phishing Attacks",
+  "angle": "Hackers are using automated AI scripts to breach merchant login portals—4 essential security steps for business accounts.",
+  "audience_problem": "Small business WhatsApp Business and payment portal accounts getting compromised by automated credential attacks.",
+  "format": "checklist",
+  "medium": "reel",
+  "source_ids": [
+   11
+  ],
+  "evergreen": true,
+  "keywords": [
+   "cybersecurity",
+   "ai attacks",
+   "account security",
+   "2fa enforcement",
+   "data breach prevention"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 8.78
+ },
+ "piece": {
+  "hooks": [
+   "Hackers ab automated AI tools se business data chura rahe hain.",
+   "DoorDash breach se seekho: automated phishing se kaise bachein.",
+   "Agar aap online order lete ho, ye security check zaroor dekho.",
+   "AI tools se customer data leak hone par ye 3 steps lo.",
+   "Customer contact details leak hone ke baad phishing attacks badh gaye."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It opens with a direct, urgent risk highlighting that hackers are deploying automated AI tools, immediately engaging business owners without misrepresenting the breach incident.",
+  "title": "Protecting Business Credentials from Automated AI Phishing",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with the automated AI breach threat",
+    "narration": "Hackers ab automated AI tools se business data chura rahe hain.",
+    "on_screen": "AI Attack Alert",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "DoorDash breach reported",
+     "Automated AI tools used",
+     "Customer contacts exposed"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the specific details exposed in the breach",
+    "narration": "DoorDash mein phone numbers aur addresses leak huye, par passwords safe rahe.",
+    "on_screen": "Exposed Customer Data",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Phone numbers leaked",
+     "Email & delivery addresses",
+     "No passwords stolen"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Highlight the operational risk for merchants and clients",
+    "narration": "Is data se hackers aapko aur clients ko fake messages bhejenge.",
+    "on_screen": "Phishing Risk Rising",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "AI Phishing Targets Store Owners",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide the first concrete defence step against credential harvesting",
+    "narration": "Email links par click mat karo, portal direct open karke check karo.",
+    "on_screen": "Verify Login Links",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Suspicious Link",
+     "Direct Portal Login",
+     "Verify Sender"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Actionable security hygiene relevant to retail and trade SaaS",
+    "narration": "Apne POS aur store portal par two factor authentication zaroor lagao.",
+    "on_screen": "Lock Admin Accounts",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "High Risk",
+    "right_label": "Protected",
+    "rows": [
+     {
+      "left": "Only simple passwords",
+      "right": "2FA on all logins"
+     },
+     {
+      "left": "Outdated POS plugins",
+      "right": "Auto-updated software"
+     }
+    ]
+   },
+   {
+    "purpose": "Deliver payoff checklist and comment call to action",
+    "narration": "Comment SECURE, main aapko account safety checklist DM kar dunga.",
+    "on_screen": "Safety Checklist",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "2FA on merchant apps",
+     "Verify payment emails",
+     "Update store plugins"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to protect business accounts from AI-automated phishing and data breaches. DoorDash recently confirmed hackers accessed systems using automated AI tools, leaking customer contact details including phone numbers and delivery addresses. While passwords remained intact, exposed contact details fuel hyper-targeted phishing scams against vendors and customers. Secure your merchant accounts by enforcing two-factor authentication, keeping store plugins updated, and never logging in via links sent in messages.\n\nHave you received suspicious WhatsApp messages pretending to be payment gateways recently?\n\nComment SECURE for our complete merchant account defense checklist.",
+  "hashtags": [
+   "#CyberSecurityTips",
+   "#SmallBusinessSecurity",
+   "#PhishingAwareness",
+   "#OnlineBusinessSafety"
+  ],
+  "keywords": [
+   "phishing protection",
+   "business cybersecurity",
+   "merchant account safety",
+   "automated AI breach",
+   "two factor authentication"
+  ],
+  "claims": [
+   {
+    "claim": "Hackers accessed DoorDash systems using automated AI tools.",
+    "source_id": 11
+   },
+   {
+    "claim": "The DoorDash cyberattack exposed contact information including addresses and phone numbers.",
+    "source_id": 11
+   },
+   {
+    "claim": "No full banking information or passwords were accessed during the DoorDash breach.",
+    "source_id": 11
+   },
+   {
+    "claim": "DoorDash advised users to stay alert for phishing and suspicious activity.",
+    "source_id": 11
+   },
+   {
+    "claim": "DoorDash responded immediately to contain and patch affected systems and uses AI to find and fix vulnerabilities.",
+    "source_id": 11
+   }
+  ],
+  "dm_keyword": "SECURE",
+  "dm_text": "Here is your 4-step merchant account security checklist based on recent automated attack patterns:\n\n1. Enforce Two-Factor Authentication (2FA): Turn on app-based 2FA on WhatsApp Business, payment gateways, and store dashboards so leaked passwords cannot grant access.\n2. Beware of Targeted Phishing: When contact details leak, hackers use AI to write realistic payment failure or order update alerts. Always verify sender identity.\n3. Never Click Embedded Login Links: Navigate to your store portal by typing the URL directly or using official mobile apps.\n4. Patch Plugins & Apps: Regularly update your POS software, Shopify plugins, and merchant tools to apply critical vendor security patches."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Hackers accessed DoorDash systems using automated AI tools.",
+    "supported": true,
+    "note": "Supported by the source."
+   },
+   {
+    "claim": "The DoorDash cyberattack exposed contact information including addresses and phone numbers.",
+    "supported": true,
+    "note": "Supported by the source."
+   },
+   {
+    "claim": "No full banking information or passwords were accessed during the DoorDash breach.",
+    "supported": true,
+    "note": "Supported by the source."
+   },
+   {
+    "claim": "DoorDash advised users to stay alert for phishing and suspicious activity.",
+    "supported": true,
+    "note": "Supported by the source."
+   },
+   {
+    "claim": "DoorDash responded immediately to contain and patch affected systems and uses AI to find and fix vulnerabilities.",
+    "supported": true,
+    "note": "Supported by the source."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4: The diagram logic shows an arrow pointing from 'Suspicious Link' down to 'Direct Portal Login', which visually implies clicking the suspicious link leads to portal login instead of showing them as separate/contrasting choices."
+  ],
+  "issues": [
+   "The actionable security advice (2FA and direct URL typing) is standard security hygiene; grounding it with a specific example of an Indian merchant portal (e.g., Shopify, WhatsApp Business admin) makes it more practical for the target audience."
+  ],
+  "fix_instructions": "Adjust Scene 4 diagram visually so 'Suspicious Link' is marked with an X or separated from 'Direct Portal Login', preventing confusion that the user should click the link."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "practical_value 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 33.9,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R2-2026-12-05/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R2-2026-12-05/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R2-2026-12-05/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R2-2026-12-05/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R2-2026-12-05/try3/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R2-2026-12-05/try3/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.31,
+   6.29,
+   5.63,
+   5.75,
+   5.59,
+   5.35
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R2-2026-12-05/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Hackers ab automated AI tools se business data chura rahe hain.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['opening line too long for a 2-second hook (max 12 words)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'accuracy 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 4: fail {'hook': 6, 'originality': 6, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 7/10 (<8)']"
+ ],
+ "material": "[11] The Verge AI — DoorDash systems were hacked using ‘automated AI tools’\nURL: https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach\nDoorDash systems were hacked using ‘automated AI tools’ | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Tech\nThe cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers.\nThe cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers.\nJess Weatherbed Dec 4, 2026, 1:57 PM UTC Link\nJess Weatherbed is a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using “automated AI tools,” and users who have had their information exposed have been directly contacted.\n“The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,” DoorDash said. “For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding certain referral bonus amounts may have been accessed.”\nNo full banking information or passwords were accessed during the incident. DoorDash said it “responded immediately” to contain and patch the affected systems after the attack was identified. DoorDash didn’t indicate the scale of how many users were impacted, or how long their data had been exposed prior to detecting the breach. We have reached out to DoorDash for clarification.\nDoorDash users are being advised to “stay alert for phishing and suspicious activity” on their accounts, but the company says there’s no need to update passwords, and that it’s working with law enforcement and an independent cybersecurity firm to further respond to the incident and bolster the security of its systems. It’s also using AI to further its security efforts:\n“AI is changing how attacks happen and how companies defend against them. We were already using AI to find and fix vulnerabilities, and we’re expanding that work and applying lessons from this incident to help make our systems more secure.”\nAI video can now reframe reality, making it harder than ever to tell what’s real\nSony is offering preorders for refurbished PS5s — this is where we’re at\nChamberlain is giving itself a permanent license to your data and may use it to train AI\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.",
+ "id": "R2-2026-12-05",
+ "caption_final": "How to protect business accounts from AI-automated phishing and data breaches. DoorDash recently confirmed hackers accessed systems using automated AI tools, leaking customer contact details including phone numbers and delivery addresses. While passwords remained intact, exposed contact details fuel hyper-targeted phishing scams against vendors and customers. Secure your merchant accounts by enforcing two-factor authentication, keeping store plugins updated, and never logging in via links sent in messages.\n\nHave you received suspicious WhatsApp messages pretending to be payment gateways recently?\n\nComment SECURE for our complete merchant account defense checklist.\n\n#CyberSecurityTips #SmallBusinessSecurity #PhishingAwareness #OnlineBusinessSafety"
+}

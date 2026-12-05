@@ -1,0 +1,253 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Eliminating Time Wasted Cleaning Up AI Workslop",
+  "angle": "Vague AI output takes longer to fix than writing manually—use structured output schemas to get usable business documents on step one.",
+  "audience_problem": "Small business staff spending more time editing messy AI responses than completing the actual task.",
+  "format": "myth_fact",
+  "medium": "reel",
+  "source_ids": [
+   61
+  ],
+  "evergreen": true,
+  "keywords": [
+   "ai productivity",
+   "workslop",
+   "prompt engineering",
+   "output structure",
+   "time saving"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.5
+ },
+ "piece": {
+  "hooks": [
+   "48% log AI ka messy output theek karne mein ghante gawa rahe hain.",
+   "AI tools se time bach raha hai ya extra cleanup badh gaya?",
+   "AI drafts bina review bhejna band karo. 68% businesses nuksan jhel chuke hain.",
+   "Kya aapka staff AI work theek karne mein ghante waste kar raha hai?",
+   "AI lagane ke baad bhi productivity kam kyon hui? Ye data dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Opens with an exact measured stat from the Zapier study that directly validates a daily frustration: fixing messy AI drafts instead of saving time.",
+  "title": "Stop Wasting Hours Fixing AI Workslop",
+  "scenes": [
+   {
+    "purpose": "Hook scroll-stoppers with exact stat on AI cleanup time",
+    "narration": "48% log AI ka messy output theek karne mein ghante gawa rahe hain.",
+    "on_screen": "AI Cleanup Trap",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "48% spend 3+ hrs fixing AI",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show consequences of AI workslop from survey",
+    "narration": "Zapier survey ke hisaab se, 68% logon ne AI mistakes se real problems dekhi hain.",
+    "on_screen": "68% Face AI Mistakes",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Security issues 20%",
+     "Customer complaints 19%",
+     "Compliance issues 19%"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Highlight the myth of hands-off AI",
+    "narration": "Myth hai ki AI draft bina review direct customer ko bhej sakte hain.",
+    "on_screen": "Myth: Hands-Off AI",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Assumption",
+    "right_label": "Survey Fact",
+    "rows": [
+     {
+      "left": "AI output is ready",
+      "right": "48% spend 3+ hrs fixing"
+     },
+     {
+      "left": "Zero review needed",
+      "right": "68% face consequences"
+     }
+    ]
+   },
+   {
+    "purpose": "Actionable workflow fix",
+    "narration": "Workflows mein reusable prompt guidelines daalo aur human review step compulsory banao.",
+    "on_screen": "Add Human Checkpoints",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Reusable guideline",
+     "AI generated draft",
+     "Mandatory staff review"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and comment CTA",
+    "narration": "AI ko new hire jaisa treat karo. Comment CLEAN, main review guide DM kar dunga.",
+    "on_screen": "Comment CLEAN",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Treat AI like a new hire",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How small businesses can stop wasting hours fixing AI workslop and bad drafts.\n\nZapier survey data reveals that 48% of workers spend 3 or more hours every week repairing low-quality AI output. Even worse, 68% report negative consequences like customer complaints (19%) or compliance errors (19%).\n\nThe fix is not banning AI, but setting guardrails. Stop letting staff copy-paste raw AI outputs directly to clients or invoices. Use reusable prompt guidelines, connect verified internal data, and enforce a mandatory human review checkpoint before anything leaves the office.\n\nComment CLEAN for our 3-step AI review checklist.",
+  "hashtags": [
+   "#BusinessAutomation",
+   "#AIWorkflows",
+   "#Zapier",
+   "#SmallBusinessIndia",
+   "#ProductivityTips"
+  ],
+  "keywords": [
+   "AI workslop",
+   "AI productivity survey",
+   "AI review checklist",
+   "business automation guardrails",
+   "reduce AI errors"
+  ],
+  "claims": [
+   {
+    "claim": "48% of workers spend three or more hours a week fixing low-quality AI output (down from 58% in 2025)",
+    "source_id": 61
+   },
+   {
+    "claim": "68% of workers say low-quality AI output caused at least one negative consequence in their work",
+    "source_id": 61
+   },
+   {
+    "claim": "Top negative consequences include security or privacy incidents (20%), customer complaints (19%), and compliance, legal, or accuracy issues (19%)",
+    "source_id": 61
+   },
+   {
+    "claim": "27% of workers say their team has a light review checklist or no formal review process at all",
+    "source_id": 61
+   }
+  ],
+  "dm_keyword": "CLEAN",
+  "dm_text": "AI Workslop Review Guide for Small Business Teams:\n\nZapier ke survey ke hisaab se, 48% workers hafte mein 3 ya zyada ghante low-quality AI output theek karne mein kharch karte hain, aur 68% logon ne mistakes se nuksan dekha hai.\n\nAI errors rokne ke 3 core checks:\n1. Reusable instructions set karo: AI ko clear task guidelines aur format rules do taaki consistent output mile.\n2. Mandatory human review: 27% teams bina formal review ke AI drafts bhejti hain. Har draft ke liye ek staff reviewer assign karo.\n3. Treat AI like a new hire: High-stakes client communication ya compliance tasks AI par akele mat chhodiye.\n\nSource: https://zapier.com/blog/ai-workslop"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "48% of workers spend 3 or more hours a week fixing low-quality AI output.",
+    "supported": true,
+    "note": "Directly confirmed by Zapier 2026 workslop survey."
+   },
+   {
+    "claim": "68% of workers report negative consequences from AI workslop.",
+    "supported": true,
+    "note": "Accurate, down from 74% in 2025 according to the source."
+   },
+   {
+    "claim": "Top negative consequences are security/privacy incidents (20%), customer complaints (19%), and compliance/legal issues (19%).",
+    "supported": true,
+    "note": "Matches the survey breakdown exactly."
+   },
+   {
+    "claim": "27% of workers report having a light review checklist or no formal review process at all.",
+    "supported": true,
+    "note": "Mentioned in DM text/claims list; matches Zapier survey (13% light checklist + 14% nothing formal)."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 2: Uses bright green checkmarks for severe negative consequences (Security issues, Customer complaints, Compliance issues), sending a confusing positive visual signal.",
+   "Scene 1 & Scene 5: Disproportionate empty white space inside the central card component below the single headline."
+  ],
+  "issues": [
+   "Scene 3 repeats the exact same two statistics shown in Scenes 1 and 2 ('48% spend 3+ hrs' and '68% face consequences'), leading to mild visual redundancy mid-reel.",
+   "The actionable takeaway in Scene 4 is somewhat high-level; adding an Indian SMB context (e.g., client WhatsApp updates, invoice generation, quotation drafts) would increase relevance."
+  ],
+  "fix_instructions": "1. In Scene 2 visual, change the green checkmark icons to warning icons (e.g., alert exclamation or red/amber bullets) because these represent negative business risks, not completed tasks. 2. In Scene 3, diversify the 'Survey Fact' column instead of repeating the identical stats from scenes 1 and 2 (e.g., use '19% customer complaints' or '27% have zero/light review'). 3. Tighten padding or add a small supportive detail on Scenes 1 and 5 to balance the large empty card area."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "practical_value 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 33.9,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R3-2026-12-05/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R3-2026-12-05/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R3-2026-12-05/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R3-2026-12-05/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R3-2026-12-05/try1/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   6.44,
+   7.94,
+   5.59,
+   6.6,
+   7.33
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R3-2026-12-05/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "48% log AI ka messy output theek karne mein ghante gawa rahe hain.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 6, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 3: rules failed: ['scene 2 narration 20 words (want 4-14)', 'scene 2: compare needs rows']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 6/10 (<8)', 'publish_readiness 6/10 (<7)']"
+ ],
+ "material": "[61] Zapier Blog — Workers spend less time fixing AI workslop than a year ago, but fewer say AI boosts their productivity\nURL: https://zapier.com/blog/ai-workslop\nMy standard for a self-cleaning appliance is embarrassingly literal: I would like it to clean itself. If I have to scrub it afterward, we'll be negotiating the meaning of \"self.\"\nAI productivity tools have spent a lot of time in that negotiation. They produce a report in seconds, then you spend the afternoon investigating its suspicious statistics. The meeting summary is ready before everyone leaves the call, except someone still needs to add the decisions. The work gets done, but there's an unpaid side job attached.\nThat cleanup burden appears to be shrinking. In Zapier's latest survey, 48% of workers say they spend three or more hours a week fixing low-quality AI output, a 10-point decline from 2025. Yet the share who say AI increases their productivity also fell, from 92% to 83%.\nMost workers still feel they're benefiting. But a 9-point drop during a year of better output suggests there's more to getting value from AI than reducing the amount of nonsense it produces.\nFor the second year running, Zapier surveyed U.S. AI users at companies with at least 50 employees about AI workslop: AI-generated work that looks finished but needs revising or a complete redo before anyone can use it. We asked how much time workers spend fixing it, what happens when mistakes get through, what their review process for AI-generated work is, and whether AI helps them get more done.\nIn one year, the share of workers spending 3+ hours a week fixing AI workslop fell from 58% to 48%\nMishaps are less common than a year ago, but 68% have still seen consequences from AI workslop\nFewer workers say that AI boosts their productivity: 83% in 2026, down from 92% in 2025\nIn one year, the share of workers spending 3+ hours a week fixing AI workslop fell from 58% to 48%\nAnyone who's used ChatGPT or Gemini for more than a few months could have called this one. AI output has gotten better, and workers have noticed. Nearly three in four (74%) say their AI-generated work is better than it was a year ago, and 41% call it significantly better.\nThe improvement shows up on the clock, too. The share of workers who spent less than an hour a week cleaning up AI output nearly doubled, climbing from 12% to 21%. The heaviest cleanup loads shrank as well—the share of people stuck fixing AI work for seven or more hours a week dropped from 20% to 13%.\nFewer people are losing most of a workday to repairs, although nearly half still spend at least three hours a week on them.\nWe asked workers who saw better output to rank what drove the change, and the top three answers are about what you'd expect.\nThe top two answers both credit the AI itself, and they scored well ahead of the rest. Better prompting, formal training, automated workflows, and connected company knowledge all ranked behind them, nearly tied. This indicates that better tools drove most of this year's improvement, with people and processes playing a supporting role.\nWhat improved AI outputs: From most to least impactful\nThe AI was trained over time, through saved memory and feedback on its answers.\nWorkers learned to write clearer, more context-rich prompts.\nMy company put formal AI training or resources in place for employees.\nAI steps were automated into company workflows, so there's more consistency.\nReusable instructions, skills, or guidelines were created that tell the AI how to handle specific tasks.\nThe AI tools were given access to internal company knowledge sources.\nMishaps are less common than a year ago, but 68% have still seen consequences from AI workslop\nSaving a few hours on cleanup doesn't count for much if the mistakes that slip through still cause the same damage. On that front, the 2026 numbers look better across the board.\nJust over two-thirds of workers (68%) say low-quality AI output has caused at least one negative consequence in their work, down from 74% in 2025. Nearly every consequence we tracked became less common over the past year.\nInternal rejections fell the furthest, which tracks with the jump in output quality. A better first draft means fewer conversations that open with \"Walk me through where this number came from.\"\nCompliance, legal, or accuracy issue requiring correction\nNegative impact on performance review or role status\nDamaged credibility or professional reputation\nSecurity or privacy incidents (20%) now top the list, followed by customer complaints (19%) and compliance, legal, or accuracy issues (19%).\nThose problems take more than another round of edits to resolve. Correcting an answer after a customer receives it means dealing with the confusion it caused, too. Sensitive data is even less cooperative about returning to wherever it belonged.\nRisks like these need rules that apply wherever AI touches company data, which gets messy fast when every team picks its own tools. On Zapier, governance happens in one place. You can decide which apps, actions, and AI models run across every workflow, block personal accounts from connecting to business apps, and track every run, app interaction, and model call. All of it runs on Zapier's enterprise-grade security and compliance standards.\nBetter output also seems to be correlated with how closely people check AI-generated work. Compared to last year:\n27% say their team's AI review process is a light checklist (13%) or nothing formal at all (14%), up from 21% in 2025.\n15% of workers use AI output directly with minimal or no review, compared to 13% in 2025.\n22% say a manager or team lead reviews AI output as part of their job, down from 32%.\n9% aren't sure what their team's review process even looks like, up from 2%.\nLighter review is still worth a closer look if you manage a team that uses AI every day. When output looks right most of the time, it's tempting to trust it by default, and the mistakes that still get through are the ones that reach customers, regulators, or the security team.\nConsistent checkpoints help here, because nobody remembers to double-check everything. You can build that responsibility into the process by requiring human oversight . The request reaches someone at the point where their judgment is needed, instead of relying on a general agreement to \"be careful with AI.\"\n\"A mistake I see a lot is treating AI as exempt by default,\" says Emily Mabie, AI Innovation Lead at Zapier. \"A team hands high-stakes work to a brand-new agent because 'it's just AI,' and when it goes sideways, 'the AI did it' becomes the explanation. That would never fly with a new hire. It shouldn't fly with an agent either.\"\nFewer workers say AI boosts their productivity: 83% in 2026, down from 92% in 2025\nOn paper, 2026 should've been AI's best year yet for productivity. AI output got better, cleanup time dropped, and mishaps fell. But workers tell a different story.\nMost still feel AI helps them get more done, so AI isn't getting voted off the island anytime soon. But the share who say AI increases their productivity fell 9 points in a year, and most of that slide came from the workers",
+ "id": "R3-2026-12-05",
+ "caption_final": "How small businesses can stop wasting hours fixing AI workslop and bad drafts.\n\nZapier survey data reveals that 48% of workers spend 3 or more hours every week repairing low-quality AI output. Even worse, 68% report negative consequences like customer complaints (19%) or compliance errors (19%).\n\nThe fix is not banning AI, but setting guardrails. Stop letting staff copy-paste raw AI outputs directly to clients or invoices. Use reusable prompt guidelines, connect verified internal data, and enforce a mandatory human review checkpoint before anything leaves the office.\n\nComment CLEAN for our 3-step AI review checklist.\n\n#BusinessAutomation #AIWorkflows #Zapier #SmallBusinessIndia #ProductivityTips"
+}

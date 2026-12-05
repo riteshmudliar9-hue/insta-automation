@@ -1310,5 +1310,21 @@
   "status": "published",
   "media_id": "18120224543021316",
   "permalink": "https://www.instagram.com/p/Dgh15PcFFbf/"
+ },
+ {
+  "id": "C1-2026-12-05",
+  "date": "2026-12-05",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Preventing AI Research Agents from Accessing Confidential Files",
+  "hook": "Stop your AI agent reading staff salary sheets",
+  "keywords": [
+   "AI agent permissions",
+   "Google Drive security",
+   "confidential file protection",
+   "AI data leakage",
+   "business automation security"
+  ],
+  "status": "queued"
  }
 ]

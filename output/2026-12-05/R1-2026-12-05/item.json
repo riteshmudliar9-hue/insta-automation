@@ -1,0 +1,274 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Automating Invoice Tracking and Payment Reminders",
+  "angle": "Manual PDF invoicing in Excel leads to delayed cash flow; automated tracking tools send instant payment links and follow-ups.",
+  "audience_problem": "Contractors and traders lose hours every week chasing unpaid invoices manually.",
+  "format": "tutorial",
+  "medium": "reel",
+  "source_ids": [
+   68
+  ],
+  "evergreen": true,
+  "keywords": [
+   "invoicing software",
+   "payment tracking",
+   "whatsapp reminders",
+   "gst billing",
+   "cash flow"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 7,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 8.82
+ },
+ "piece": {
+  "hooks": [
+   "Excel spreadsheet se invoice track karna band karo. Ye dekho.",
+   "Client se unpaid invoice ka payment follow-up manually mat karo.",
+   "Agar aap abhi bhi Google Docs se invoice bhej rahe ho, ye dekho.",
+   "Spreadsheet mein payment status check karne mein time waste mat karo.",
+   "Invoice reminders manually bhejna band karo. Ye simple step dekho."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "Addresses the specific bad habit of using manual document templates for invoices and chasing payments manually.",
+  "title": "Automate Invoice Tracking and Payment Reminders",
+  "scenes": [
+   {
+    "purpose": "Hook scene identifying the common manual habit.",
+    "narration": "Agar aap abhi bhi Google Docs se invoice bhej rahe ho, ye dekho.",
+    "on_screen": "Manual Invoice Band Karo",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Google Docs vs Dedicated Invoicing",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the pain of manual invoicing and tracking.",
+    "narration": "Manual template se time waste hota hai aur late payers ko reminders khud bhejne padte hain.",
+    "on_screen": "Chasing Payments Manually",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Manual PDF template filling",
+     "Chasing unpaid invoices manually",
+     "Excel tracking at tax time"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Demonstrate the workflow solution using invoicing software.",
+    "narration": "Dedicated invoicing apps automated follow-ups aur real-time cash flow view deti hain.",
+    "on_screen": "Automated Invoicing Flow",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Create Digital Invoice",
+     "Auto Payment Reminders",
+     "Real-Time Cash Flow View"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Give a practical setting check before buying new tools.",
+    "narration": "Pehle apni accounting app ki settings check karo, wahan invoicing disabled ho sakta hai.",
+    "on_screen": "Check App Settings First",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Enable Invoicing in Settings",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Compare specific tool options and state explicit limitations.",
+    "narration": "Zoho Invoice 500 invoices per year free deta hai, par PayPal par account block ka risk rehta hai.",
+    "on_screen": "Tool Comparison and Limits",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Zoho Invoice",
+    "right_label": "PayPal",
+    "rows": [
+     {
+      "left": "Free for 500 invoices/yr",
+      "right": "Strong brand trust"
+     },
+     {
+      "left": "Includes time tracking",
+      "right": "Risk of account block"
+     }
+    ]
+   },
+   {
+    "purpose": "Call to action with comment hook.",
+    "narration": "Comment INVOICE, main aapko exact apps list aur setup guide DM kar dunga.",
+    "on_screen": "Comment INVOICE",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Free Invoicing Guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to automate payment follow ups and invoice tracking for small business in India.\n\nCreating PDF invoices in Google Docs or Word feels fast, but it leaves you chasing late payments manually across spreadsheets. Dedicated invoicing apps automate follow-up reminders and keep your cash flow clear in real time.\n\nBefore spending money on a new tool, open your existing accounting app. Many apps have invoicing built in but disabled by default in settings. If you need a separate app, Zoho Invoice offers up to 500 free invoices per year.\n\nHow do you currently track which client invoices are overdue?\n\nComment INVOICE for the complete breakdown.",
+  "hashtags": [
+   "#Invoicing",
+   "#SmallBusinessIndia",
+   "#PaymentReminders",
+   "#BusinessAutomation",
+   "#ZohoInvoice"
+  ],
+  "keywords": [
+   "invoice automation",
+   "payment reminders",
+   "zoho invoice free plan",
+   "track client payments",
+   "small business invoicing software"
+  ],
+  "claims": [
+   {
+    "claim": "Filling out Google Docs templates forces business owners to manually chase late payers and track status across spreadsheets.",
+    "source_id": 68
+   },
+   {
+    "claim": "Dedicated invoicing apps automate follow-ups, track payments, and provide a real-time cash flow view without spreadsheets.",
+    "source_id": 68
+   },
+   {
+    "claim": "Some accounting apps have invoicing disabled by default, requiring users to activate it in settings.",
+    "source_id": 68
+   },
+   {
+    "claim": "Zoho Invoice offers a free plan for 2 users, 3 projects, and up to 500 invoices per year.",
+    "source_id": 68
+   },
+   {
+    "claim": "PayPal accounts can get restricted or blocked if suspicious activity is detected.",
+    "source_id": 68
+   }
+  ],
+  "dm_keyword": "INVOICE",
+  "dm_text": "Here is the invoicing tool checklist and breakdown:\n\n1. Check your current accounting software: Invoicing features are sometimes disabled by default. Search settings to turn them on before buying new software.\n2. Zoho Invoice: Free plan available for up to 2 users, 3 projects, and 500 invoices per year (includes Zoho branding).\n3. PayPal: Great for brand trust and online payment links, but watch out: suspicious activity can cause your account to get restricted or blocked. Transaction fees apply.\n4. Dedicated paid tools: Billdu starts at $7.99/month for unlimited invoices, while InvoiceBerry starts at $15/month for up to 35 clients."
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Filling out Google Docs templates forces business owners to manually chase late payers and track status across spreadsheets.",
+    "supported": true,
+    "note": "Supported by source."
+   },
+   {
+    "claim": "Dedicated invoicing apps automate follow-ups, track payments, and provide a real-time cash flow view without spreadsheets.",
+    "supported": true,
+    "note": "Supported by source."
+   },
+   {
+    "claim": "Some accounting apps have invoicing disabled by default, requiring users to activate it in settings.",
+    "supported": true,
+    "note": "Supported by source."
+   },
+   {
+    "claim": "Zoho Invoice offers a free plan for 2 users, 3 projects, and up to 500 invoices per year.",
+    "supported": true,
+    "note": "Supported by source."
+   },
+   {
+    "claim": "PayPal accounts can get restricted or blocked if suspicious activity is detected.",
+    "supported": true,
+    "note": "Supported by source."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The hook card text in Scene 1 ('Google Docs vs Dedicated Invoicing') repeats the concept instead of echoing the punchy spoken callout directly."
+  ],
+  "fix_instructions": "Make Scene 1 on-screen headline match the hook core promise more punchily (e.g., 'Stop Google Docs Invoicing'). Otherwise, the reel is clean and ready for publication."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 29.6,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R1-2026-12-05/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R1-2026-12-05/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R1-2026-12-05/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R1-2026-12-05/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R1-2026-12-05/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R1-2026-12-05/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.58,
+   4.75,
+   5.27,
+   5.27,
+   6.07,
+   4.67
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-05/R1-2026-12-05/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Agar aap abhi bhi Google Docs se invoice bhej rahe ho, ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: fail {'hook': 6, 'originality': 5, 'practical_value': 5, 'natural_language': 7, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 6, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 5} ['scene 6 narration 19 words (want 4-14)', 'hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 5/10 (<8)']"
+ ],
+ "material": "[68] Zapier Blog — The best invoicing software in 2027\nURL: https://zapier.com/blog/best-invoicing-software\nWe independently review every app we recommend in our best apps lists. When you click some of the links on this page, we may earn a commission. Learn more .\nWork's done, time to get paid—so you fill out a Google Docs template and pack it into a neat email. What feels like a quick win is actually a lot of work in disguise: you'll have to chase late payers yourself, tick off which were paid, and wrangle them all together when tax time comes around. The time you spent doing this could've been used for actual billable work.\nThat's why using an invoicing app is so much better. You can create new invoices easily, automate the follow-ups, and keep tabs on the big picture without squinting at a spreadsheet app.\nI've considered over 100 invoicing apps and ran in-depth testing to help you get paid with peace of mind.\nBilldu for generating your own sales page\nInvoiceBerry for payment processing options (including crypto)\nOur best apps roundups are written by humans who've spent much of their careers using, testing, and writing about software. Unless explicitly stated, we spend dozens of hours researching and testing apps, using each app as it's intended to be used and evaluating it against the criteria we set for the category. We're never paid for placement in our articles from any app or for links to any site—we value the trust readers put in us to offer authentic evaluations of the categories and apps we review. For more details on our process, read the full rundown of how we select apps to feature on the Zapier blog .\nInvoicing apps make your payment workflows easier and more consistent. Generate invoices as needed, track payments, send reminders to late payers, and get a real-time view of your cash flow. No spreadsheets. No guesswork. No chasing down payment status across three or four apps.\nHere's what I looked for in the best invoicing software.\nSpeed and ease of use. Your invoice maker app has to be faster than filling out a document template and easy to figure out in five minutes or less. If it's only for invoicing, it better be simple to use.\nFocus on invoicing. All the apps on this list have their invoicing features front and center, even if they offer a wider range of possibilities. I don't want you to be digging around complex menus to find that Create invoice button.\nAbility to receive payments online. I chose apps that have online payment platform integrations, letting your clients pay you online. If you don't need this functionality, you can just use an invoice generator instead of a dedicated invoicing app.\nDesign. Clean, beautiful invoices make a better impression on your clients, helping you stand out. Not an essential, but a huge plus.\nUnique features. Keeping the focus on invoicing, I looked for extras that expand this core use case, without making it too complex. Examples are sales features , handy integrations with other platforms, or unique ways to send your invoices.\nBeyond two that I use every month as a freelancer, I signed up for each of these invoicing apps (and dozens of others) and spent between one and two hours testing each. I walked through the core flows of creating invoices, browsing dashboards, and judging whether the extra features were genuinely useful.\nBefore we get into it: if you're already using an accounting app , it may have invoicing features embedded in it. While it's pretty obvious in most cases, a couple of well-known solutions have invoices disabled by default, which means you have to search for and activate the feature in the settings section. Take a quick look at your own accounting app to see if that's the case.\nNote: Quoted payment processing and transaction fees apply only to payments sent to and received from individuals within the United States. International fees may vary by both provider and location.\nFee charged on processed payments, starting at 1% for Pay by Bank (ACH) rate on invoices capped at $10 per transaction, and 2.99% + $0.49 for credit cards.\nFree plan available for basic platform features, with 2.6% + $0.15 for each tap/dip/swipe transaction and 3.3% + $0.30 online; paid plans form $49/month\nFrom $7.99/month for unlimited invoices; transaction fees depend on the payment processor\nPaid plans start at $19/month; transaction fees depend on the payment processor\nPayment processor options (including crypto)\nPlans start at $15/month for unlimited invoices and 35 clients; transaction fees depend on the payment processor\nFree for 2 users, 3 projects, and 500 invoices per year, with Zoho Invoice branding on your invoices\nFree plan available; Starter plan starts at $9.99/month\nSince invoicing often requires a specific feature, I put together this table to help you jump quickly to the apps that actually have what you need.\nContactless in-person payments (phone as card reader)\nPayPal (via PayPal POS/Zettle), Square (via Square payment terminal), Bookipi (via NFC-enabled devices, such as compatible smartphones)\nWork management (time tracking & projects)\nZoho Invoice, Square (staff management only)\nBilldu, InvoiceQuick, InvoiceBerry, Zoho Invoice\nPayPal, Billdu, InvoiceQuick, InvoiceBerry\nPayPal, Square, Billdu, InvoiceBerry, Zoho Invoice\nBest invoicing software for brand recognition\nYour account can get restricted or blocked out of nowhere if PayPal detects suspicious activity\nAs a freelancer or small business still building a reputation, getting clients to pay quickly can be an uphill battle. PayPal solves this by lending you its brand recognition. Launched in 1999, it's become synonymous with secure online payments—and when your invoice arrives with that familiar logo, clients are more likely to trust and pay without hesitation.\nInvoicing is one of the many possibilities it offers. To get there, log in to your account and click the Create an invoice link on the right side. The invoice creation screen is simple, helping you focus on what you need to do. It feels like a banking app—serious vibe and all—which makes it pretty intuitive if you do most of your banking online.\nPayPal also processes all online payments itself. When you create an invoice and send it to a client who has a PayPal account, they'll receive a notification on their app, making it easier to pay you in a couple of taps. If that's not the case, your clients can still pay by entering their credit card details. If you do business in person, you can generate a QR code link and show it to your client or get the PayPal POS app to accept them with your smartphone (or via other available POS devices).\nOne note: the payment processing fees are a bit complicated to figure out, as they vary depending on the payment method, type, and currency. As a rule, you can expect that there's a fixed cost per transaction (usually cents) and a percentage over the total amount. Be sure you understand all the fees before you dive in.\nOnce you finish that invoice, you can add it to a Google Sheet or sync your client roster to your email marketing tool. And when you connect PayPal",
+ "id": "R1-2026-12-05",
+ "caption_final": "How to automate payment follow ups and invoice tracking for small business in India.\n\nCreating PDF invoices in Google Docs or Word feels fast, but it leaves you chasing late payments manually across spreadsheets. Dedicated invoicing apps automate follow-up reminders and keep your cash flow clear in real time.\n\nBefore spending money on a new tool, open your existing accounting app. Many apps have invoicing built in but disabled by default in settings. If you need a separate app, Zoho Invoice offers up to 500 free invoices per year.\n\nHow do you currently track which client invoices are overdue?\n\nComment INVOICE for the complete breakdown.\n\n#Invoicing #SmallBusinessIndia #PaymentReminders #BusinessAutomation #ZohoInvoice"
+}
