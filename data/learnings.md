@@ -1,4 +1,4 @@
-# Learnings (auto-generated 2026-12-03)
+# Learnings (auto-generated 2026-12-05)
 
 ## reels (n=30, median reach 19)
 - format checklist: 3.70x account median (n=2)
@@ -14,11 +14,11 @@
 - weakest hooks: Client proposals manually banane mein hours waste mat karo. Ye dekho. | AI kaam ke liye ₹1.5 Lakh ka mehanga laptop mat khareedo.
 - median avg watch time: 2.6s
 
-## carousels (n=33, median reach 1)
+## carousels (n=34, median reach 1)
 - format problem_fix: 1.28x account median (n=6)
 - format manual_vs_auto: 1.00x account median (n=1)
 - format myth_fact: 0.83x account median (n=4)
-- format checklist: 0.77x account median (n=14)
+- format checklist: 0.72x account median (n=15)
 - format tutorial: 0.67x account median (n=5)
 - format audience_q: 0.67x account median (n=1)
 - format case_study: 0.50x account median (n=1)
