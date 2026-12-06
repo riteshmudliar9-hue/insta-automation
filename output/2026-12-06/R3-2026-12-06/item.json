@@ -1,0 +1,269 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Setting up 60-second inbound lead auto-qualification so hot client enquiries never go cold",
+  "angle": "How small service businesses qualify inbound trade leads instantly without manually checking inbox every hour.",
+  "audience_problem": "High-value client enquiries sit unread for hours while the owner is on-site or with customers, losing sales to competitors.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   69
+  ],
+  "evergreen": true,
+  "keywords": [
+   "lead qualification",
+   "inbound sales",
+   "speed to lead",
+   "sales automation"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 7,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.33
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap abhi bhi client emails manually check kar rahe ho, ye dekho.",
+   "Site pe busy hone se hot client leads miss hoti hain? Ye dekho.",
+   "Stop checking your business inbox every hour. Iski jagah ye karo.",
+   "Hot customer enquiry unread chhodna band karo. Iski jagah ye setup karo.",
+   "Client enquiry aate hi 60 second mein auto-draft kaise karein? Ye dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly uses the proven 'Agar aap abhi bhi ___ manually kar rahe ho, ye dekho' viral pattern, hitting the daily pain of inbox checking for trade and service owners.",
+  "title": "60-Second Inbound Lead Auto-Qualification Workflow",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Agar aap abhi bhi client emails manually check kar rahe ho, ye dekho.",
+    "on_screen": "Manual inbox checking band karo",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Stop checking inbox manually",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem and Stakes",
+    "narration": "Har enquiry pe 15 minute lagte hain aur site work rukta hai.",
+    "on_screen": "15 minute per lead",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual way",
+    "right_label": "AI workflow",
+    "rows": [
+     {
+      "left": "15 min per mail",
+      "right": "Instant auto-draft"
+     },
+     {
+      "left": "Inbox refresh daily",
+      "right": "Instant alert"
+     }
+    ]
+   },
+   {
+    "purpose": "First technical step",
+    "narration": "Ek AI call lead context samjhega, aur dusra reply draft karega.",
+    "on_screen": "Two narrow AI steps",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "New email arrives",
+     "Route thread context",
+     "Draft reply copy"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Safety guardrail",
+    "narration": "AI direct send nahi karega. Phone par draft approve karo, tab jayega.",
+    "on_screen": "Human approval first",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "AI drafts reply",
+     "Draft alert received",
+     "You approve first"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Core architecture rule",
+    "narration": "Rule simple hai: AI ko chhota kaam do aur control apne paas rakho.",
+    "on_screen": "Narrow AI jobs only",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Split prompts into two",
+     "Code handles logic",
+     "No blind auto-sends"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and comment hook",
+    "narration": "Comment LEAD, main aapko exact 2-step setup workflow DM kar dunga.",
+    "on_screen": "Comment LEAD for setup",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get workflow guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to set up instant inbound lead qualification without manually checking client emails all day. When you are out on site visits or supervising jobs, high-intent client enquiries often sit unread for hours. Drew Sadik at Proof solved this by breaking lead triage into two narrow AI tasks instead of one giant prompt: the first step parses the thread context, and the second drafts the response. The safety rule is mandatory human approval: you review and approve the draft on your phone before anything sends out. Comment LEAD for the step-by-step workflow template.",
+  "hashtags": [
+   "#LeadAutomation",
+   "#SmallBusinessIndia",
+   "#ZapierAutomation",
+   "#WorkflowAutomation"
+  ],
+  "keywords": [
+   "inbound lead qualification",
+   "email automation workflow",
+   "zapier ai draft",
+   "client lead response",
+   "lead triage automation"
+  ],
+  "claims": [
+   {
+    "claim": "Drew Sadik built an automation workflow that routes inbound replies, drafts a response, and waits for approval before sending.",
+    "source_id": 69
+   },
+   {
+    "claim": "The workflow runs two separate AI steps rather than one big prompt: first call for routing context, second call for drafting reply copy.",
+    "source_id": 69
+   },
+   {
+    "claim": "The user receives a notification with what was said and the proposed draft, and the email only sends after approval.",
+    "source_id": 69
+   },
+   {
+    "claim": "Giving AI narrow jobs and handling logic in code produces more predictable automation output.",
+    "source_id": 69
+   }
+  ],
+  "dm_keyword": "LEAD",
+  "dm_text": "Here is the exact 2-step inbound lead qualification setup:\n\n1. Do not ask one AI prompt to route and write at the same time. Split it into two narrow steps:\n- Step 1 (Routing): AI reads the full incoming thread to assess what the lead needs and if questions are required.\n- Step 2 (Drafting): AI pulls your product details and drafts the reply message.\n\n2. Mandatory human check: Wire the draft to a notification in Slack or mobile messaging. The email never goes out automatically; you tap approve first.\n\n3. Keep logic in code and prompts versioned so output remains predictable.\n\nWorkflow documentation: https://github.com/zapier/awesome-zaps/tree/main/zaps/route-and-draft-nurture-replies-with-slack-approval"
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Drew Sadik built an automation workflow that routes inbound replies, drafts a response, and waits for approval before sending.",
+    "supported": true,
+    "note": "Fully supported by the case study."
+   },
+   {
+    "claim": "The workflow runs two separate AI steps rather than one big prompt: first call for routing context, second call for drafting reply copy.",
+    "supported": true,
+    "note": "Matches the Zapier source material exactly."
+   },
+   {
+    "claim": "The user receives a notification with what was said and the proposed draft, and the email only sends after approval.",
+    "supported": true,
+    "note": "Accurate to the Slack notification and approval mechanism in the source."
+   },
+   {
+    "claim": "Giving AI narrow jobs and handling logic in code produces more predictable automation output.",
+    "supported": true,
+    "note": "Directly quotes Drew Sadik's design rule from the Clay event mentioned in the source."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The reel uses abstract generic cards (text boxes/checklists) instead of real screenshots or interface mocks of Slack/Zapier, which would slightly increase practical trust."
+  ],
+  "fix_instructions": "The content is accurate, clear, and well-structured for Indian SMBs. To push it to a 9/10, replace or supplement the abstract diagram card in Scene 3 with a simple UI mockup of the two Zapier AI steps or the Slack notification interface."
+ },
+ "rules": [
+  "dm_text link not from the sources: https://github.com/zapier/awesome-zaps/tree/main/zaps/route-"
+ ],
+ "reasons": [
+  "dm_text link not from the sources: https://github.com/zapier/awesome-zaps/tree/main/zaps/route-",
+  "hook 7/10 (<8)",
+  "originality 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.0,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R3-2026-12-06/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R3-2026-12-06/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R3-2026-12-06/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R3-2026-12-06/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R3-2026-12-06/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R3-2026-12-06/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.32,
+   5.43,
+   5.61,
+   6.47,
+   5.52,
+   5.63
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R3-2026-12-06/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Agar aap abhi bhi client emails manually check kar rahe ho, ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['dm_text link not from the sources: https://github.com/zapier/awesome-zaps/tree/main/zaps/route-', 'hook 7/10 (<8)', 'originality 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['dm_text link not from the sources: https://github.com/zapier/awesome-zaps/tree/main/zaps/route-', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['dm_text link not from the sources: https://github.com/zapier/awesome-zaps/tree/main/zaps/route-', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 4: rules failed: ['total narration 99 words (want 40-85, i.e. 15-35 s)', 'scene 2: screenshot must be a product page from the sources, not an article', 'scene 3 narration 23 words (want 4-14)', 'dm_text link not from the sources: https://github.com/zapier/awesome-zaps/tree/main/zaps/route-']"
+ ],
+ "material": "[69] Zapier Blog — How a GTM engineer at Proof runs inbound sales replies without opening the Zapier editor\nURL: https://zapier.com/blog/proof-next-gen-zaps\nDrew Sadik built a Zap that routes nurture replies, drafts a response and waits for his approval in Slack. Then he had Claude rebuild it as a Next-Gen Zap from the CLI.\nDrew Sadik is a GTM Engineer at Proof , the online notarization company for financial institutions that's now pushing into digital identity and agentic commerce.\nHis mandate: automate the inbound sales motion for Proof's established product line, the steady business the company still wants to grow, without consuming resources that could be spent on new go-to-market initiatives.\nThat's how he ended up building an AI-assisted workflow for inbound replies.\nLike many software businesses, Proof gets contact-sales interest that doesn't immediately qualify for a human rep. The team routes those leads through a nurture track instead of pushing everyone into a sales conversation.\nWhen someone replies to one of those nurture emails, the message used to land in Drew's inbox.\n\"There's too many people responding,\" he told Noah Manger on a product feedback call in October. \"I can't take 15 minutes out of my day every time I get an email.\"\nHe needed a system that could ultimately help route people to the right place by understanding the full thread context, what they were looking for, if any qualifying questions needed to be asked, and drafting an actual reply.\nThe live workflow starts on a new email. It pulls the thread, looks up context in Salesforce and Clay , and runs two separate AI steps rather than one big prompt that tries to route and write at once.\nFirst call: routing. What's going on in this thread? Should this person talk to sales, or stay on the PLG path?\nSecond call: copywriting. Drew keeps prompts and product context in GitHub so the team can version them. The Zap loads the right context file for the product line, loads the prompt, and asks the model to draft the reply.\nBefore anything goes out, Drew gets a Slack notification: here's what was said, here's what we'd send. He approves, and the email goes.\nA second, simpler Zap logs what was actually sent back, so the team can compare suggested copy to the final message and improve prompts over time.\nDrew came to Zapier after hitting limits elsewhere. He'd tried to wire the same idea in another automation tool first. Then, in the classic Zap editor, mapping one AI step's output into the next was painful, because the model's response isn't deterministic.\n\"I had a really hard time,\" he said, especially waiting on the response from the LLM API call and not knowing whether the UI was stuck or the step was still running.\nBreaking the work into smaller steps, and keeping prompts in Git, fixed the architecture. Next-Gen Zaps fixed how he wanted to work.\nDrew got the Next-Gen Zaps beta note in his inbox. \"This is exactly what I was waiting for,\" he recalled. The note said he could now build and edit Zaps from the CLI. \"And I was like, thank you!\"\nHe pointed Claude at the existing classic Zap and asked for a Next-Gen version. Back and forth in the CLI, test runs with his own email standing in for a lead, a handful of scenarios to cover the main branches. End to end, he estimated three to four hours: not a full day, but not a weekend project either.\nThen something telling happened. Noah asked him to open the new automation in the product UI. Drew had actually never done that. \"I literally haven't even seen this yet,\" he said on the call. \"I think that means it's working well.\"\nHis goal was explicit: \"I want to be able to tell you to make the update and then it just happens. I don't want to have to go into the Zapier UX and change anything.\" For this workflow, he got there.\nSmall jobs for AI, everything else in code\nDrew's design bias matches how Zapier talks about Next-Gen builds: shrink what you ask the model to do. At a Clay event the week before the call, he said his advice to other builders was to make anything that can be a code step a code step, and give the AI a narrow job. \"Then you're going to get more predictable output.\"\nThat's how the workflow stays maintainable. Prompt changes can flow through Git. Logic changes, Drew expects, should flow through the CLI the same way the first migration did.\nThis isn't a side experiment. Drew described himself as in one of the most AI-forward roles at the company, and his workflows are complex and multi-step, not simple if-this-then-that triggers.\nWith Next-Gen Zaps, Zapier is meeting builders where they already work: in the terminal, in Claude, in MCP. Drew is the case where the product did what he'd always hoped it could. He built the hard workflow in the editor first. He moved it to Next-Gen so he wouldn't have to live there again.\nOn the call, Drew put the timing this way: \"If we had this call before Next Gen Zaps, everything that I asked or requested would be about Next Gen Zaps… It was timely. It was needed. And yeah, it definitely keeps me on Zapier much longer than it would have otherwise. No doubt.\"\nYou don't need Drew's exact stack to try the pattern. Connect Zapier to the AI agent you already use, then paste this prompt. It's a simpler version of the same idea: one AI step to route, one to write, and a person who approves before anything sends.\nCopy Build me this Zap, read how here: https://github.com/zapier/awesome-zaps/tree/main/zaps/route-and-draft-nurture-replies-with-slack-approval Add Zapier to your AI agent Drew Sadik is a GTM Engineer at Proof , the online notarization company for financial institutions.\nGet AI and automation tips, delivered straight to your inbox\nWe’ll email you 1-2 times per week—and never share your information.\nRob Ayre is Customer Advocacy Marketing Manager at Zapier. After 10+ years helping companies turn customers into champions, he still gets excited by a great builder story. Have one? He wants to hear it.\nHow Panoramic Properties caught a missing field in its leasing workflow\nHow Panoramic Properties caught a missing...\nThe jiu-jitsu coach who told Claude what he wanted and never opened the Zap\nThe jiu-jitsu coach who told Claude what he...\nHow a part-time finance manager transformed a Toronto theatre's back office with Zapier\nHow a part-time finance manager transformed...\nHow a Nassau tour operator rebuilt his back office with Claude and Next-Gen Zaps\nHow a Nassau tour operator rebuilt his back...\nHow a three-person hiring startup built its go-to-market engine before the rush\nHow a three-person hiring startup built its...\nHow a recruiting agency uses Claude and Zapier MCP to find the candidates who aren't looking\nHow a recruiting agency uses Claude and...\nFrom a garage and a pickup truck to $3.8 million\nFrom a garage and a pickup truck to $3.8...\nHow Alpine Roofing uses Zapier to make sure nothing slips through\nHow Alpine Roofing uses Zapier to make sure...\nYour agent builds it. Zapier keeps it running. Build automations across 10,000+ apps.",
+ "id": "R3-2026-12-06",
+ "caption_final": "How to set up instant inbound lead qualification without manually checking client emails all day. When you are out on site visits or supervising jobs, high-intent client enquiries often sit unread for hours. Drew Sadik at Proof solved this by breaking lead triage into two narrow AI tasks instead of one giant prompt: the first step parses the thread context, and the second drafts the response. The safety rule is mandatory human approval: you review and approve the draft on your phone before anything sends out. Comment LEAD for the step-by-step workflow template.\n\n#LeadAutomation #SmallBusinessIndia #ZapierAutomation #WorkflowAutomation"
+}

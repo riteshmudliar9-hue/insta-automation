@@ -1,0 +1,244 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Spotting AI-edited site videos and fake renovation progress reports from contractors",
+  "angle": "AI video tools can now reframe real footage to hide construction flaws or fabricate work progress.",
+  "audience_problem": "Clients and project managers are receiving misleading site visit clips that hide unfinished work using AI reframing.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   15
+  ],
+  "evergreen": true,
+  "keywords": [
+   "ai video fraud",
+   "site verification",
+   "contractor inspection",
+   "deepfake inspection"
+  ],
+  "scores": {
+   "relevance": 8,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 8,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.43
+ },
+ "piece": {
+  "hooks": [
+   "Contractors, site videos ko aankh band karke trust mat karo.",
+   "AI video tools ab site videos ko fake bana rahe hain.",
+   "Kya aapka site progress video asli hai? AI se bachne ke tips.",
+   "Site visit video mein AI ka khel: kaise pehchanein asli progress.",
+   "Renovation progress reports mein AI editing se bachne ka tarika."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It addresses a specific pain point (trusting site videos) for contractors and project managers directly with a warning, prompting them to watch how to verify.",
+  "title": "Spotting AI-edited site videos",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with a warning.",
+    "narration": "Contractors, site videos ko aankh band karke trust mat karo.",
+    "on_screen": "Site videos ho sakte hain FAKE",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "AI Video Scam Check",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the risk.",
+    "narration": "Naye AI tools real footage ko reframe karke naye angles bana sakte hain.",
+    "on_screen": "AI reframe karta hai real footage",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Reality Reframed",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the manual vs AI outcome.",
+    "narration": "Asli video mein ek hi angle hota hai, AI video mein background badal sakta hai.",
+    "on_screen": "Asli vs AI video",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "Difference Check",
+    "steps": [],
+    "items": [],
+    "left_label": "Asli Video",
+    "right_label": "AI Generated",
+    "rows": [
+     {
+      "left": "Fixed camera angle",
+      "right": "Multiple fake angles"
+     },
+     {
+      "left": "Consistent background",
+      "right": "Garbled or shifting details"
+     },
+     {
+      "left": "Natural movement",
+      "right": "AI hallucinated actions"
+     }
+    ]
+   },
+   {
+    "purpose": "List signs of AI manipulation.",
+    "narration": "Video mein in cheezon par dhyan do, AI ke tools hamesha galti karte hain.",
+    "on_screen": "AI video ke red flags",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Spot The Fake",
+    "steps": [],
+    "items": [
+     "Ghost objects in frame",
+     "Mismatching lighting conditions",
+     "Garbled text on signs",
+     "Inconsistent object placement"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Actionable advice and comment hook.",
+    "narration": "AI se bachne ke liye check karo, aur comment mein VIDEO likho, main aapko full checklist DM kar dunga.",
+    "on_screen": "Comment VIDEO for checklist",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Verify Your Site Progress",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to verify site progress videos and avoid AI-edited renovation reports. Many contractors and clients are now seeing AI tools that can reframe footage to hide flaws or show fake work progress. If you are receiving site visit clips, look for shifting backgrounds, text that looks garbled when zoomed, or objects that appear and disappear between shots. These are common signs that the footage has been manipulated by generative AI. Always ask for raw footage or multiple angles if the video looks suspicious. Do not rely on a single, perfectly reframed video as proof of work. Stay alert and verify your project data to save money and time. Comment VIDEO for our AI-detection checklist.",
+  "hashtags": [
+   "#SiteManagement",
+   "#ConstructionSafety",
+   "#ContractorTips",
+   "#AIVerification"
+  ],
+  "keywords": [
+   "AI video editing",
+   "site progress report",
+   "construction site management",
+   "AI manipulation detection",
+   "contractor site audit"
+  ],
+  "claims": [
+   {
+    "claim": "AI video tools can reframe real footage to create multiple angles and aerial shots from a single source.",
+    "source_id": 15
+   },
+   {
+    "claim": "AI-generated video often contains artifacts like garbled text on backgrounds.",
+    "source_id": 15
+   },
+   {
+    "claim": "AI tools may hallucinate objects or inconsistently place items in different video angles.",
+    "source_id": 15
+   }
+  ],
+  "dm_keyword": "VIDEO",
+  "dm_text": "AI Detection Checklist for Site Videos: 1. Check for 'ghost' objects that appear in one shot but vanish in another. 2. Look for garbled text on signs or walls when zooming in. 3. Watch for inconsistent placement of equipment or walls relative to the background. 4. Check for lighting mismatches between different camera angles within the same clip. If you suspect a video is AI-reframed, always request raw footage or a live video call to confirm real progress. Stay safe!"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 6,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "AI video tools can reframe real footage to create multiple angles and aerial shots from a single source.",
+    "supported": true,
+    "note": "Supported by Source [15], which describes Seedance/Higgsfield creating multiple camera angles from a single clip and World Labs Atlas generating new perspectives."
+   },
+   {
+    "claim": "AI-generated video often contains artifacts like garbled text on backgrounds.",
+    "supported": true,
+    "note": "Supported by Source [15], which highlights 'garbled text on the books and posters behind me' when reframing footage."
+   },
+   {
+    "claim": "AI tools may hallucinate objects or inconsistently place items in different video angles.",
+    "supported": true,
+    "note": "Supported by Source [15], which gives examples of a ghost customer appearing in one angle and kitchen layout shifting between angles."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1: Main card graphic is just static text inside a white container, lacking visual context or imagery.",
+   "Scene 2: Main card graphic duplicates title text without adding visual value or UI elements.",
+   "Scene 5: Main card container is visually plain with text only."
+  ],
+  "issues": [
+   "Scenes 1, 2, and 5 rely heavily on plain text inside white cards instead of showing real/mock video UI frames or site video thumbnails to ground the practical advice."
+  ],
+  "fix_instructions": "Enhance visual slides 1, 2, and 5 by replacing plain text white containers with mobile UI mockups showing construction site video thumbnails, video player controls, or framing icons to make the video visually engaging."
+ },
+ "rules": [
+  "scene 5 narration 19 words (want 4-14)"
+ ],
+ "reasons": [
+  "scene 5 narration 19 words (want 4-14)",
+  "visual_integrity 6/10 (<8)"
+ ],
+ "meta": {
+  "duration": 33.4,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R2-2026-12-06/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R2-2026-12-06/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R2-2026-12-06/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R2-2026-12-06/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R2-2026-12-06/try2/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.63,
+   6.33,
+   7.29,
+   6.33,
+   7.81
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-06/R2-2026-12-06/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Contractors, site videos ko aankh band karke trust mat karo.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 7} ['narrative 7/10 (<8)', 'visual_integrity 7/10 (<8)', \"spelling: Scene 1 subtitle uses 'Al' (capital A, lowercase l) instead of 'AI'.\"]",
+  "attempt 2: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['scene 5 narration 19 words (want 4-14)', 'visual_integrity 6/10 (<8)']",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "material": "[15] The Verge AI — AI video can now reframe reality, making it harder than ever to tell what’s real\nURL: https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat\nAI video can now reframe reality, making it harder than ever to tell what’s real | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Tech\nWhen creators can blend real and imaginary video, how much can you trust what you see?﻿\nAI-generated video isn’t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles?\nIn 2026, that’s not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera.\nFor better and for worse, these videos feel a lot more real than something generated from a text prompt alone.\nWith more than one phone, new tools can even appear to slow down time, like those famous bullet-dodging, jump-kicking scenes in The Matrix that originally required 120 cameras to film . Ever filmed a slow-motion video of some cool, complex movement, like a domino tower falling or a watermelon exploding on the sidewalk? Imagine being able to pause the action and control a fly-through camera filming close up, underneath, to the side, or rotating 360 degrees around, before picking up the action again.\nIs this reality if it captures the moment the way it happened and generative AI was only used to fill in what a single camera couldn’t quite see? The obvious answer is no; it’s no more real than the advanced visual effects that have been part of “Hollywood magic” for decades. But after noodling around with one such reframing technique and investigating two more, I think the nature of these creations is more complicated than that.\nThere’s a large opportunity for tech companies to get people hooked on seemingly “magical’ video editing features as these tools become more accessible. AMD just spent $8.2 billion on World Labs, one of the companies behind some of these new tools, and it’s not hard to imagine a future where not-quite-real video floods the internet. If it does, the real faces and real details will make it even harder to tell the difference.\nSoon, the question might not be “is this video real,” but rather “how much was real?” And the answer may depend as much on which tool a creator used as their artistic vision. Some techniques don’t necessarily require gen AI to fill in the gaps.\nThe camera opens on a man eating ramen in a Japanese izakaya. It cuts from shot to shot fast: up close with the steaming noodles dangling from his chopsticks, a wide shot from behind the ramen bar, a side shot of the man sitting next to him, then one from behind showing chefs working the kitchen. The video ends with a tight shot looking up from the steaming bowl, almost as if the camera was barely submerged in the broth.\nOnly one of these camera angles is real, the AI influencer claims . “This was all made from one front-on video. I gave Seedance a single prompt and it created all these other angles.”\nHiggsfield is an entire AI video production platform that contains multiple AI models, including Seedance, and in my early tests, it really can produce a true-to-life result if you provide enough reality up front. Like most generative-AI tools, Higgsfield is controlled with a text prompt where you describe what you’d like the system to generate, but it’s layered with additional controls and input options: You can provide anything from a crude stick-figure drawing to photographs or a short video.\nI started with a single video clip shot on my phone and asked the AI editor to refilm the footage from a new angle back and to the right. The first few tries felt very AI. They re-created my hand movements and speech just fine, but any gaps it filled had all the hallmarks of gen AI, like garbled text on the books and posters behind me.\nIt’s not just small details; Higgsfield has to hallucinate anything it can’t see. Pay close enough attention in the ramen shop video above, and you’ll notice a third customer who only appears in one shot. You might also notice that the kitchen is off to the side of the bar in one angle, and directly behind the bar in another. While the ramen video claims all these angles came from a single prompt, they don’t seem to be consistent with each other.\nIf you add another pinch of reality, it won’t need to hallucinate as much: Once I added an additional photo of my living room from a different angle, I was impressed by the model’s ability to reframe my original footage into a “new” scene with mostly accurate background details, even if some fine print still appears garbled if you zoom in and check. I think it could fool people who know me, even if they’ve been to my apartment.\nUltimately, no matter how much reality I fed in as a reference, I still had to press a “Generate” button to create each new camera angle, at which point an AI model took its best guess at what I wanted. Some choices were still wrong, like having me walk in from another room when I was actually standing still, or placing me at an entire desk that doesn’t exist.\nWhile the final product looked mostly real, it wasn’t, and AI could have manipulated it in all sorts of other ways — it could have just as easily had my digital marionette perform a different set of actions, say something else, or do so in an entirely different setting.\nWhat if you had more cameras, and thus fewer gaps to fill? Weeks before AMD bought World Labs, the AI firm announced Atlas, a “next-generation omni model” capable of a variety of “spatial intelligence” tasks. One of them freezes video to create bullet-time-like shots, with a significantly simpler camera setup than the Wachowskis.\nOne of World Labs’ example videos starts with a wide shot of a man holding a jar full of a liquid that appears to be strawberry lemonade. As he takes a lunging step forward, forcefully tossing the liquid from the jar in slow motion, the video freezes completely. The camera rotates around and under the gushing arc of liquid and strawberries frozen in midair, flying around the action as if it were strapped to the back of a tiny drone.\nThis is the kind of shot that would once have required a complex, precisely calibrated, and undoubtedly expensive multi-camera array. Here, it took four iPhones. (You can see each of them as the camera rotates around the flying liquid.)\nAtlas builds 3D scenes through still images. Starting with a single picture, it can generate views outside what you see in the actual frame, similar to how outpainting works. But Atlas can also estimate the depth of objects in a still 2D photo, imagining how far away they’d",
+ "id": "R2-2026-12-06",
+ "caption_final": "How to verify site progress videos and avoid AI-edited renovation reports. Many contractors and clients are now seeing AI tools that can reframe footage to hide flaws or show fake work progress. If you are receiving site visit clips, look for shifting backgrounds, text that looks garbled when zoomed, or objects that appear and disappear between shots. These are common signs that the footage has been manipulated by generative AI. Always ask for raw footage or multiple angles if the video looks suspicious. Do not rely on a single, perfectly reframed video as proof of work. Stay alert and verify your project data to save money and time. Comment VIDEO for our AI-detection checklist.\n\n#SiteManagement #ConstructionSafety #ContractorTips #AIVerification"
+}
