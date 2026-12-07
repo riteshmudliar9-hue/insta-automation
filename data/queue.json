@@ -7598,5 +7598,48 @@
   "media_id": "18124698719000024",
   "permalink": "https://www.instagram.com/p/DgkAktRIPbZ/",
   "published_at": "2026-12-05T15:26:29.743232+05:30"
+ },
+ {
+  "id": "C1-2026-12-07",
+  "kind": "carousel",
+  "date": "2026-12-07",
+  "slot": "2026-12-07T09:00",
+  "dir": "output/2026-12-07/C1-2026-12-07/try1",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "How to set boundary rules for autonomous AI agents and automated workflows. When setting up automated bots for WhatsApp client follow-ups or ledger drafting, leaving them without review triggers is risky. In a survey of 548 U.S. executives by Zapier, 57% blamed central AI teams, 51% blamed operators, and 46% blamed builders when AI workflows failed. When everyone owns it, nobody does. Always set a single human owner, keep human approval on high-risk emails or pricing quotes, and establish a clear emergency off switch. What rule do you use before letting a bot handle client communication?\n\n#AIAgents #ZapierAutomation #BusinessAutomation #WorkflowAutomation",
+  "topic": "Setting strict boundary rules for autonomous AI agents to prevent rogue execution",
+  "format": "checklist",
+  "hook": "4 boundary rules to stop AI agents going rogue",
+  "keywords": [
+   "AI agent boundaries",
+   "Zapier workflow owner",
+   "AI bot accountability",
+   "autonomous AI safety",
+   "small business automation"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1796622688,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

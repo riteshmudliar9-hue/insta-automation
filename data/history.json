@@ -1328,5 +1328,21 @@
   "status": "published",
   "media_id": "18124698719000024",
   "permalink": "https://www.instagram.com/p/DgkAktRIPbZ/"
+ },
+ {
+  "id": "C1-2026-12-07",
+  "date": "2026-12-07",
+  "kind": "carousel",
+  "format": "checklist",
+  "topic": "Setting strict boundary rules for autonomous AI agents to prevent rogue execution",
+  "hook": "4 boundary rules to stop AI agents going rogue",
+  "keywords": [
+   "AI agent boundaries",
+   "Zapier workflow owner",
+   "AI bot accountability",
+   "autonomous AI safety",
+   "small business automation"
+  ],
+  "status": "queued"
  }
 ]

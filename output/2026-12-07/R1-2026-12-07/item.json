@@ -1,0 +1,279 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Building a zero-code internal AI knowledge base for shop staff queries",
+  "angle": "Using OpenAI Codex or custom knowledge tools allows shop workers to query past quotations and supplier catalogs instantly without calling the owner.",
+  "audience_problem": "Business owners get constantly interrupted during the day by staff asking basic questions about product specs, pricing, or stock terms.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   42
+  ],
+  "evergreen": true,
+  "keywords": [
+   "internal AI bot",
+   "Codex",
+   "knowledge base",
+   "staff automation",
+   "shop operations"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 9.03
+ },
+ "piece": {
+  "hooks": [
+   "Dev team internal AI bot banane me mahine laga rahi hai? Ye dekho.",
+   "Software developer se internal AI agent banwana hai? Pehle ye dekho.",
+   "Custom internal AI bot banane me 3 mahine mat lagao. Ye dekho.",
+   "Custom AI agent build karne me kitna time lagna chahiye? Ye dekho.",
+   "Dev team se pehle ye OpenAI Codex setup karwao. Time bachega."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly addresses tech-enabled business owners or founders whose development teams are taking months to build custom internal AI agents, framing the correct developer context immediately without misleading non-technical users.",
+  "title": "Build Internal AI Agents Faster With OpenAI Codex",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Dev team internal AI bot banane me mahine laga rahi hai? Ye dekho.",
+    "on_screen": "Internal AI Bot Fast Build",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Internal AI Tooling",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain context",
+    "narration": "Sierra ne custom internal agent harness aur platform OpenAI Codex se build kiya.",
+    "on_screen": "Sierra Built With Codex",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Codex App Server",
+     "Agent Harness",
+     "Internal AI Bot"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show build speed",
+    "narration": "Zero se harness likhne ke bajaye, 1 week me cloud agent ready ho gaya.",
+    "on_screen": "1 Week vs 3 Months",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Without Codex",
+    "right_label": "With Codex",
+    "rows": [
+     {
+      "left": "3 months build",
+      "right": "1 week launch"
+     },
+     {
+      "left": "Manual coding",
+      "right": "Sub-agent workflow"
+     }
+    ]
+   },
+   {
+    "purpose": "Demonstrate platform scaling",
+    "narration": "80 permissions aur access control jaisa bada overhaul bas 2 din me poora hua.",
+    "on_screen": "80 Permissions In 2 Days",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Define roles and access",
+     "Parallel pull requests",
+     "Automated browser testing"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "State limitation",
+    "narration": "Lekin dhyan rahe, ye non-coders ke liye nahi hai. Dev team zaroori hai.",
+    "on_screen": "Requires Dev Team",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Developer Setup Required",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and call to action",
+    "narration": "3 months me 90 percent staff adoption mila. Comment CODEX, main case breakdown DM karunga.",
+    "on_screen": "Comment CODEX For Breakdown",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Dev Team Sets Codex",
+     "Parallel Sub-Agents",
+     "90% Staff Adoption"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How dev teams build custom internal AI agents using OpenAI Codex. If your tech team or freelance developers are building custom internal bots for staff queries and workflow automation, building agent harnesses from scratch takes months. Sierra used the OpenAI Codex app server to get an internal AI agent running in one week. They even completed a major 80-permission access control overhaul in just two days using parallel sub-agents and automated browser testing. Note that Codex requires software engineering expertise and developer oversight. Do your developers use AI coding tools for internal software? Comment CODEX for the full technical breakdown DM.",
+  "hashtags": [
+   "#OpenAICodex",
+   "#SoftwareDevelopment",
+   "#TechFounders",
+   "#AIAgents",
+   "#DevOps"
+  ],
+  "keywords": [
+   "OpenAI Codex",
+   "internal AI agent",
+   "custom developer tools",
+   "AI coding agent",
+   "Sierra AI case study"
+  ],
+  "claims": [
+   {
+    "claim": "Sierra built an internal AI platform called Pinecone using OpenAI Codex.",
+    "source_id": 42
+   },
+   {
+    "claim": "Using the Codex app server, Sierra had an end-to-end cloud agent running in one week.",
+    "source_id": 42
+   },
+   {
+    "claim": "Sierra completed an 80-permission role-based access control overhaul in two days with Codex, which was estimated to take three months without it.",
+    "source_id": 42
+   },
+   {
+    "claim": "Three months after launch, over 90% of Sierra was using the internal platform.",
+    "source_id": 42
+   },
+   {
+    "claim": "Codex delegated work to sub-agents that produced pull requests in parallel and verified them using browser tools.",
+    "source_id": 42
+   }
+  ],
+  "dm_keyword": "CODEX",
+  "dm_text": "Here is the technical case breakdown of how Sierra used OpenAI Codex to build their internal AI platform: 1. Harness Setup: Sierra connected their platform Pinecone to Codex via the Codex app server, skipping months of building an agent harness from scratch. 2. Initial Launch: Mapped sandbox infrastructure in two days and launched an end-to-end cloud agent in one week. 3. Major Upgrades: Overhauled role-based access control across 80 permissions in 2 days (estimated 3 months without Codex). 4. Execution: Codex generated architecture plans, delegated parallel pull requests to sub-agents, and generated browser test matrix reports. 5. Requirement: Codex is designed for software developers, not non-code users. URL: https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Sierra built an internal AI platform called Pinecone using OpenAI Codex.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "Using the Codex app server, Sierra had an end-to-end cloud agent running in one week.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "Sierra completed an 80-permission role-based access control overhaul in two days with Codex, which was estimated to take three months without it.",
+    "supported": true,
+    "note": "Supported directly by the source material (quarter/3 months estimate)."
+   },
+   {
+    "claim": "Three months after launch, over 90% of Sierra was using the internal platform.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "Codex delegated work to sub-agents that produced pull requests in parallel and verified them using browser tools.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1: Text box contains minimal plain text on a large blank white card, which looks slightly sparse compared to the diagram scenes.",
+   "Scene 5: Simple text card is quite empty; adding a small warning/developer icon would improve visual hierarchy."
+  ],
+  "issues": [
+   "The reel specifically targets businesses with in-house or contracted development teams; ensure caption framing clearly maintains this audience targeting so non-technical SMB owners are not confused."
+  ],
+  "fix_instructions": "The content and claims are accurate and well-framed. To polish prior to publishing, consider adding minimal visual icons or code interface graphics to Scene 1 and Scene 5 slides to keep visual engagement consistent with the diagram and table scenes."
+ },
+ "rules": [],
+ "reasons": [
+  "practical_value 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 43.4,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-07/R1-2026-12-07/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-07/R1-2026-12-07/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-07/R1-2026-12-07/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-07/R1-2026-12-07/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-07/R1-2026-12-07/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-07/R1-2026-12-07/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.7,
+   13.01,
+   3.34,
+   4.48,
+   3.65,
+   15.2
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-07/R1-2026-12-07/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Dev team internal AI bot banane me mahine laga rahi hai? Ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 5, 'practical_value': 4, 'natural_language': 7, 'accuracy': 5, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 4} ['hook 7/10 (<8)', 'originality 5/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['hook 7/10 (<8)', 'practical_value 7/10 (<8)', 'reel is 55.0 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 3: fail {'hook': 6, 'originality': 5, 'practical_value': 3, 'natural_language': 7, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 3/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['practical_value 7/10 (<8)']"
+ ],
+ "material": "[42] OpenAI News — Sierra completes 3 months of work in 2 days with Codex\nURL: https://openai.com/business/customer-stories/sierra-internal-ai-codex\nSierra completes 3 months of work in 2 days with Codex | OpenAI OpenAI December 4, 2026\nSierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.\nTo get an end-to-end cloud agent running with Codex\nOf the team using Pinecone within 3 months of launch\nTo build role-based access control vs. an estimated 3 months without Codex\nShare Sierra ⁠ (opens in a new window) builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work.\nAllen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it.\nGetting a cloud agent running in a week with Codex\nSierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers.\nAllen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep internal and customer data separate and custom tools for testing and evaluating agents.\nThe team connected Pinecone to Codex’s agent harness through the Codex app server. Pinecone relies on the app server to manage tools, MCP connections and skills, start and stop threads, create side threads, and steer work in progress.\nThe team mapped out much of the sandbox infrastructure and product in a couple of days. Using the Codex app server, it had an end-to-end cloud agent running in just one week. The team then used Pinecone to accelerate further development.\nBringing agents into everyday work at Sierra\nTeams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.\nAs adoption grew, requests for features and reliability improvements followed. Pinecone was becoming essential to daily operations, and its permissions needed to keep pace. “Our whole company now depends on it,” Allen says.\nShipping a major platform upgrade in two days\nBuilding role-based access control for Pinecone was essential but would require major changes throughout the platform. Allen needed to define roles and permissions, apply them at each relevant point, give employees a way to request access, and let administrators manage users.\nHe estimates that this work would have taken at least a quarter without Codex. Refactoring the entire product and manually checking that nothing had been missed could itself have taken weeks, before accounting for the code changes.\nBut with Codex, Allen says he completed the role-based access-control overhaul in two days. Pinecone and Codex helped him draw architecture diagrams and lay out the hundreds of steps. Once he approved the plan, Codex delegated work to sub-agents that produced the pull requests in parallel.\nAllen then asked the Codex orchestrator to verify each pull request using browser tools in Sierra’s development environment. It returned a report with a testing matrix showing the scenarios it had checked. Allen directed the workflow through planning, implementation, and verification.\nThe two-day overhaul covered 80 permissions, major code changes, access-request and administration tools, testing, and rollout across Sierra.\nCodex helped Sierra get Pinecone running quickly, and then helped Allen deliver the changes it needed as adoption grew. “Pinecone and Codex have completely transformed the way that everybody at Sierra works,” Allen says. “So it’s hard to imagine what work used to be like before agents.”\n(opens in a new window) Get OpenAI for Business updates\nProduct updates, practical guides, upcoming events, and more.",
+ "id": "R1-2026-12-07",
+ "caption_final": "How dev teams build custom internal AI agents using OpenAI Codex. If your tech team or freelance developers are building custom internal bots for staff queries and workflow automation, building agent harnesses from scratch takes months. Sierra used the OpenAI Codex app server to get an internal AI agent running in one week. They even completed a major 80-permission access control overhaul in just two days using parallel sub-agents and automated browser testing. Note that Codex requires software engineering expertise and developer oversight. Do your developers use AI coding tools for internal software? Comment CODEX for the full technical breakdown DM.\n\n#OpenAICodex #SoftwareDevelopment #TechFounders #AIAgents #DevOps"
+}
