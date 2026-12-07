@@ -7636,10 +7636,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1796622688,
-  "log": [],
+  "log": [
+   "2026-12-07T16:12:10.784283+05:30 published https://www.instagram.com/p/DgpPYvqEaf8/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18053034233818303",
+  "permalink": "https://www.instagram.com/p/DgpPYvqEaf8/",
+  "published_at": "2026-12-07T16:12:10.784283+05:30"
  }
 ]
