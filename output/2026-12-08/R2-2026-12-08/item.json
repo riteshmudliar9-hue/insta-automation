@@ -1,0 +1,288 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using open-weight speech transcription models with speech-cleaning modes for noisy shop floor dictation",
+  "angle": "Clean noisy site background voice notes into structured text automatically using open-weight speech models.",
+  "audience_problem": "Shop owners and contractors waste time typing out site notes or sending messy voice notes filled with background noise.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   5,
+   26
+  ],
+  "evergreen": true,
+  "keywords": [
+   "dictation",
+   "cohere transcribe",
+   "voice to text",
+   "site notes",
+   "speech recognition"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 8,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.47
+ },
+ "piece": {
+  "hooks": [
+   "Noisy shop floor par voice notes bolte ho? Naya AI model dekho.",
+   "Site audio notes mein background noise text kharab kar rahi hai?",
+   "Shor wale environment mein voice dictation ke liye ye open AI model dekho.",
+   "Factory noise ke sath clean voice transcription chahiye?",
+   "Site voice notes se structured text banane mein background noise aata hai?"
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "Directly targets contractors and shop owners dictating in noisy environments with a clear solution angle without repeating recent hook phrases.",
+  "title": "Clean Noisy Voice Dictation with Open Speech AI",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Shor wale environment mein voice dictation ke liye ye open AI model dekho.",
+    "on_screen": "Noisy Voice Dictation Solution",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Cohere Transcribe 2",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem definition",
+    "narration": "Factory noise ya far-field speech voice notes standard transcription models ko confuse karta hai.",
+    "on_screen": "Background Noise Problem",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Standard Model",
+    "right_label": "Cohere Transcribe 2",
+    "rows": [
+     {
+      "left": "Background noise issue",
+      "right": "Noise robust"
+     },
+     {
+      "left": "Messy verbatim text",
+      "right": "Clean mode option"
+     }
+    ]
+   },
+   {
+    "purpose": "Technical capability",
+    "narration": "Cohere Transcribe 2 model background noise, echo aur far-field audio ko handle karta hai.",
+    "on_screen": "Acoustic Robustness",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Background noise handling",
+     "Far-field audio support",
+     "Echo resistance"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Practical app integration",
+    "narration": "Iska dedicated clean model dictation apps jaise Superwhisper ya TypeWhisper ke sath kaam karta hai.",
+    "on_screen": "Clean Dictation Mode",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Voice Audio",
+     "Clean Mode",
+     "Structured Text"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "On-device option",
+    "narration": "Iska 450M parameter Nano version consumer devices par direct chalta hai Apache 2.0 license ke sath.",
+    "on_screen": "Nano Model On-Device",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "450M Nano parameters",
+     "Runs on consumer device",
+     "Apache 2.0 open weight"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Honest trade-off",
+    "narration": "Lekin dhyan rakhein, complex multilingual code-switching ya regional accents par output check karna zaroori hai.",
+    "on_screen": "Honest Limitation",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Verify Dialect Accuracy",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action",
+    "narration": "Comment TRANSCRIBE, main aapko model setup and app links DM kar dunga.",
+    "on_screen": "Comment TRANSCRIBE",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Links in DM",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Noisy shop floor dictation for site voice notes using open weight AI model Cohere Transcribe 2.\n\nIf background factory noise or echo ruins your voice notes, open-weight speech models like Cohere Transcribe 2 can clean up your dictation. It comes with a 450M Nano version that runs locally on consumer devices under Apache 2.0 license. Built-in clean transcript mode filters out noise, making it ideal for dictation apps like Superwhisper or TypeWhisper.\n\nHave you tried using local voice dictation for site updates?\n\nComment TRANSCRIBE for setup details.",
+  "hashtags": [
+   "#SpeechToText",
+   "#DictationAI",
+   "#ShopFloorAutomation",
+   "#OpenSourceAI",
+   "#VoiceNotes"
+  ],
+  "keywords": [
+   "transcription AI",
+   "voice dictation",
+   "Cohere Transcribe 2",
+   "open weight speech model",
+   "shop floor voice notes"
+  ],
+  "claims": [
+   {
+    "claim": "Cohere launched Transcribe 2 and Transcribe 2 Nano with 450 million parameters that can run on consumer devices.",
+    "source_id": 5
+   },
+   {
+    "claim": "Transcribe 2 supports verbatim and clean model options natively, which are useful for dictation apps like Superwhisper and TypeWhisper.",
+    "source_id": 5
+   },
+   {
+    "claim": "The model is trained to handle background noise, far-field speech, echo, and acoustic variations.",
+    "source_id": 5
+   },
+   {
+    "claim": "Transcribe 2 models are released under the Apache 2.0 license with weights on Hugging Face.",
+    "source_id": 26
+   }
+  ],
+  "dm_keyword": "TRANSCRIBE",
+  "dm_text": "Here is how to use open-weight models for noisy shop floor voice notes:\n\n1. Cohere Transcribe 2 Nano (450M parameters) runs locally on consumer devices under Apache 2.0.\n2. Dictation Apps: Integrates with apps like Superwhisper, TypeWhisper, and Handy.\n3. Mode Selection: Use the native 'clean' transcription mode to remove noise and dictation stutters automatically.\n4. Hugging Face weights & details: https://cohere.com/blog/transcribe-2"
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Cohere launched Transcribe 2 and Transcribe 2 Nano with 450 million parameters that can run on consumer devices.",
+    "supported": true,
+    "note": "Supported by Source 5 and Source 26."
+   },
+   {
+    "claim": "Transcribe 2 supports verbatim and clean model options natively, which are useful for dictation apps like Superwhisper and TypeWhisper.",
+    "supported": true,
+    "note": "Supported by Source 5 and Source 26."
+   },
+   {
+    "claim": "The model is trained to handle background noise, far-field speech, echo, and acoustic variations.",
+    "supported": true,
+    "note": "Supported by Source 5 and Source 26."
+   },
+   {
+    "claim": "Transcribe 2 models are released under the Apache 2.0 license with weights on Hugging Face.",
+    "supported": true,
+    "note": "Supported by Source 26."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The audio hook in scene 1 ('Shor wale environment mein voice dictation ke liye ye open AI model dekho') is slightly passive compared to hook option 1 ('Noisy shop floor par voice notes bolte ho?')."
+  ],
+  "fix_instructions": "Consider using hook option 1 or 5 for stronger emotional relevance with factory/shop floor owners in the opening 2 seconds."
+ },
+ "rules": [
+  "total narration 99 words (want 40-85, i.e. 15-35 s)"
+ ],
+ "reasons": [
+  "total narration 99 words (want 40-85, i.e. 15-35 s)",
+  "hook 7/10 (<8)",
+  "originality 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 38.4,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R2-2026-12-08/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R2-2026-12-08/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R2-2026-12-08/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R2-2026-12-08/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R2-2026-12-08/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R2-2026-12-08/try1/scene_06.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R2-2026-12-08/try1/scene_07.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.53,
+   5.47,
+   5.41,
+   5.6,
+   6.85,
+   5.99,
+   4.51
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R2-2026-12-08/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Shor wale environment mein voice dictation ke liye ye open AI model dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['total narration 99 words (want 40-85, i.e. 15-35 s)', 'hook 7/10 (<8)', 'originality 7/10 (<8)']",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: rules failed: ['scene 4: compare needs rows', 'scene 6: compare needs rows']",
+  "attempt 4: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 6 narration 19 words (want 4-14)', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)']"
+ ],
+ "material": "[5] TechCrunch AI — Cohere updates its open source transcription model, launches a nano version\nURL: https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/\nImage Credits: Thomas Fuller/SOPA Images/LightRocket / Getty Images AI Cohere updates its open source transcription model, launches a nano version Ivan Mehta 6:00 AM PST · December 7, 2026 On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version. It also launched a new Nano version of the model with 450 million parameters, which can run on consumer devices.\nThe company released its first transcription model in March with support for 14 languages . The company then released an Arabic version of the model in July .\nThe Transcribe 2 is still a 2-billion-parameter model, but Cohere said it has a lower word error rate (WER) than its predecessor. Plus, the new model gains word-level timestamps and automatic language detection. It also has a verbatim and clean model, with the latter being useful for dictation apps like Superwhisper, Handy, and TypeWhisper that allow users to use their own models.\nThe company claimed that the Transcribe 2 model is the highest-ranked open model on HuggingFace’s OpenASR leaderboard and that it also beats closed models like ElevenLabs’ Scribe v3 .\nCohere said that the Transcribe 2 model was also adequately trained to handle background noise, far-field speech, and echo.\nThere are a growing number of open speech recognition models that can be used for dictation, voice notes, meeting notetaking, and more. Nvidia launched Nemotron Transcribe 3.5 in October with support for 40 languages . Google added its Gemma series of on-device models to its AI edge gallery app in November. Startups like Underdog are also releasing open text-to-speech models.\nAs these open transcription models become more competitive with their proprietary counterparts, developers have increased options for integrating speech recognition into their apps, while also gaining more control over costs, performance, and how users’ audio data is handled.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nIvan Mehta Ivan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web.\nYou can contact or verify outreach from Ivan by emailing [email protected] or via encrypted message at ivan.42 on Signal.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nVibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation\nUS banks are sharing Social Security numbers with advertising giants Reddit and X\nCognition reaches $78B valuation just 3 months after hitting $48B\nSomeone made a website to help you find your Spotify Wrapped Audio Twin\nNvidia CEO Jensen Huang’s hearing in a word: Yikes\nAmbani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture\nSpotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine\n\n[26] Hacker News — Cohere Transcribe 2: Open-Weight Speech Recognition\nURL: https://cohere.com/blog/transcribe-2\nCohere Transcribe 2: Open-Weight Speech Recognition | Cohere Skip to content Transcribe 2 is here: the most accurate open-weight speech recognition model. Now available in Nano.\nMore accurate, nuanced audio transcription that runs wherever you need it. Now available in Nano for greater speed and flexibility.\nA milestone for open-weight ASR: Transcribe 2 is the most accurate open-weight model on the Open ASR Leaderboard, with leadership extending across diverse real-world speech conditions.\nMeet Transcribe 2 Nano: a 450M-parameter option that brings rapid, accurate transcription to the edge.\nMajor gains in inference throughput: both models set a new Pareto frontier for offline processing and achieve state-of-the-art serving throughput on vLLM.\nNew built-in capabilities: word-level timestamps, automatic language detection and verbatim or clean transcripts are now natively supported. Just as you asked.\nDeploy where you want, how you want: released under Apache 2.0, with weights on Hugging Face and broad day-one ecosystem compatibility. Available to North and Compass users. Access through the Cohere API and Model Vault for managed inference.\nReady in your dictation app: use Transcribe 2 in your favorite voice dictation apps, including Superwhisper, Handy, Spokenly, and more.\nThe next frontier in automatic speech recognition (ASR) is accuracy in real-world conditions — where people speak across languages, accents and variable acoustic environments. Today, we’re releasing Cohere Transcribe 2 and Transcribe 2 Nano , two open-weight models that set a new standard for transcription accuracy and efficiency.\nTranscribe 2 achieves the lowest word error rate (WER) of any open model across English and multilingual benchmarks, including evaluations of far-field audio, long-form transcription, accented English and code-switching. It also delivers best-in-class word-level timestamp accuracy.\nTranscribe 2 Nano matches the accuracy of the original Transcribe at just a quarter of its size, frequently matching or outperforming leading proprietary APIs.\nBoth models deliver significant throughput improvements and introduce several features requested by our community and enterprise partners: best-in-class word-level timestamps, automatic language detection and configurable verbatim and clean transcription modes. Both models are released under Apache 2.0, with the flexibility to run them on-device, in your own cloud environment or through Cohere Model Vault . Try Transcribe 2 on your own audio in our Hugging Face Space or download the weights to run it yourself.\nEuropean: English, French, German, Italian, Spanish, Portuguese, Greek, Dutch, Polish\nAPAC: Chinese (Mandarin), Japanese, Korean, Vietnamese\nTranscribe 2 is now the highest-ranked open-weight model on the Hugging Face Open ASR Leaderboard, across both English and multilingual evaluation tracks. On the seven public English datasets, Transcribe 2 achieves a WER of 4.39% — a 1.87 percentage point reduction from the original Cohere Transcribe (03-2026) and 3.45 percentage points from open-source heavyweights like OpenAI Whisper large-v3. Across six European languages, it achieves a WER of 2.55%, even edging out MAI-Transcribe-2.\nTranscribe 2 Nano also manages to outperform commercial APIs including ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3 on English, with a WER of 5.22%.\nFigure 2. Multilingual transcription accuracy. Hugging Face Open ASR Leaderboard for six European languages. Word error rate (%), lower is better.\nOn FLEURS, Transcribe 2 averages 2.99% WER across 14 languages — more than 40% lower than both OpenAI Whisper large-v3 and NVIDIA Nemotron 3.5 Transcribe, and within just 0.3 percentage points of Microsoft MAI-Transcribe-2 and ElevenLabs Scribe v3. For Arabic — one of the hardest languages to transcribe because of its many regional dialects — Transcribe 2 and Nano score 19.96% and 22.29% respectively on the Open Universal Arabic ASR Leaderboard, each surpassing Cohere Transcribe Arabic, which led the leaderboard when it launched in July. For Arabic-language users, this means you no longer need a dedicated model for premium performance.\n“Transcribe 2 delivers impressive accuracy across the diversity of Arabic speech, from Saudi dialects to Modern Standard Arabic… Its robustness makes it a compelling foundation for Arabic speech applications. We’re excited to build our next diacritization model on it.”\nOmar Najar, Founder, NAMAA (Network for Advancing Modern Arabic NLP & AI)\n“No other open-weights model in our benchmark transcribes German, French, Spanish, Italian, Portuguese and Dutch as accurately as Transcribe 2. That’s why TypeWhisper now recommends it for local dictation in those languages.”\n“Cohere Transcribe 2 is the most accurate open model we've ever tested. On real voice memos in 10 languages, it made about a third of the mistakes of other open models, and it comes very close to the best closed ones.”\n“In our testing, Transcribe 2 was by far the best model in the non-English language categories. In English, it was the top open-weights model and performed very competitively against large proprietary audio models.”\nBeyond WER reporting, we ran head-to-head human evaluations against leading open-weight and commercial models. Evaluators preferred Transcribe 2 in every open-weight comparison, and over several proprietary models including Voxtral Mini Transcribe 3 and Gemini 3.5 Transcribe.\nRobust to acoustic and linguistic diversity\nReal-world speech rarely sounds like clean benchmark audio. Transcribe 2 is built to stay accurate through challenging acoustics, long recordings, diverse accents and conversations that switch between languages.\nOn CHiME-6, natural multi-speaker conversations recorded with distant microphones, Transcribe 2 outperforms every model we evaluated, including commercial APIs. Its 13.26% WER is 38% lower than ElevenLabs Scribe v3 and 35% lower than OpenAI Whisper large-v3. On Voices-in-the-Wild-Bench, both Transcribe 2 and Transcribe 2 Nano outperform NVIDIA Nemotron 3.5 Transcribe and OpenAI Whisper large-v3.\nFigure 6. Noisy and far-field transcription robustness. URGENT 2024 evaluates speech degraded by noise, reverberation, clipping and bandwidth limits. CHiME-6 evaluates natural, multi-speaker conversations recorded in domestic environments using distant microphones. Voices-in-the-Wild-Bench evaluates English transcription across eight acoustic conditions, including background noise, far-field speech, distortion, echo and audio dropouts. Word error rate (WER %), lower is better.\nTranscribe 2 takes the top spot on the Far-Field ASR Leaderboard, which evaluates speech recognition on audio captured at a distance from the speaker. Transcribe 2 marks a 2.21 percentage point lead over the next competitor, Ishiki Labs’ Ishiki-ASR-1.0, and an almost 7 percentage point improvement over Cohere Transcribe (03-2026), which led the leaderboard on its debut earlier this year.\nTranscribe 2 and Tr",
+ "id": "R2-2026-12-08",
+ "caption_final": "Noisy shop floor dictation for site voice notes using open weight AI model Cohere Transcribe 2.\n\nIf background factory noise or echo ruins your voice notes, open-weight speech models like Cohere Transcribe 2 can clean up your dictation. It comes with a 450M Nano version that runs locally on consumer devices under Apache 2.0 license. Built-in clean transcript mode filters out noise, making it ideal for dictation apps like Superwhisper or TypeWhisper.\n\nHave you tried using local voice dictation for site updates?\n\nComment TRANSCRIBE for setup details.\n\n#SpeechToText #DictationAI #ShopFloorAutomation #OpenSourceAI #VoiceNotes"
+}

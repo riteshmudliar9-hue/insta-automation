@@ -1346,5 +1346,53 @@
   "status": "published",
   "media_id": "18053034233818303",
   "permalink": "https://www.instagram.com/p/DgpPYvqEaf8/"
+ },
+ {
+  "id": "R3-2026-12-08",
+  "date": "2026-12-08",
+  "kind": "reel",
+  "format": "problem_fix",
+  "topic": "Fixing common data validation bugs before deploying vibe-coded internal apps to field staff",
+  "hook": "Custom business app testing mein sahi thi, live hote hi crash ho gayi?",
+  "keywords": [
+   "custom app crash fix",
+   "no code app builder",
+   "vibe coding bugs",
+   "internal field staff app",
+   "app validation guardrails"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "R1-2026-12-08",
+  "date": "2026-12-08",
+  "kind": "reel",
+  "format": "tutorial",
+  "topic": "Switching from static printed shop QR codes to dynamic URL tools with scan analytics",
+  "hook": "Banner par static QR code print kar rahe ho? Ye mat karo.",
+  "keywords": [
+   "dynamic QR code shop",
+   "URL shortener India business",
+   "track QR scans store",
+   "printed banner QR update",
+   "WhatsApp link shortener"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-08",
+  "date": "2026-12-08",
+  "kind": "carousel",
+  "format": "myth_fact",
+  "topic": "Verifying product showcase videos in an era of AI reality reframing and visual angle manipulation",
+  "hook": "Is that supplier video real? AI can now fake angles.",
+  "keywords": [
+   "supplier verification",
+   "AI video fraud",
+   "wholesale business",
+   "digital trust",
+   "business security"
+  ],
+  "status": "queued"
  }
 ]

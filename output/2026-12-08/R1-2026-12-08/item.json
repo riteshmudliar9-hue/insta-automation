@@ -1,0 +1,254 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Switching from static printed shop QR codes to dynamic URL tools with scan analytics",
+  "angle": "Static printed QR codes waste customer traffic; use dynamic links with tracking to direct leads to active WhatsApp offers.",
+  "audience_problem": "Retailers print permanent QR codes on banners that break when WhatsApp numbers or promotional landing pages change.",
+  "format": "tutorial",
+  "medium": "reel",
+  "source_ids": [
+   69
+  ],
+  "evergreen": true,
+  "keywords": [
+   "dynamic qr codes",
+   "url shorteners",
+   "retail marketing",
+   "whatsapp marketing",
+   "lead tracking"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 7,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.57
+ },
+ "piece": {
+  "hooks": [
+   "Dukan ke printed QR code baar baar badalna padta hai?",
+   "Banner par static QR code print kar rahe ho? Ye mat karo.",
+   "WhatsApp offer change hote hi QR code reprint kar rahe ho?",
+   "Customer QR code scan karke kahan gaya, check nahi karte?",
+   "Har naye discount poster ke liye naya QR code chhapna band karo."
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "Directly addresses a wasteful practice common among retail shop owners who reprint banners whenever WhatsApp links change.",
+  "title": "Stop Printing Static QR Codes on Shop Banners",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Banner par static QR code print kar rahe ho? Ye mat karo.",
+    "on_screen": "Static QR banner galti?",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Static QR vs Dynamic Links",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem explanation",
+    "narration": "WhatsApp link badla toh printed banner har baar waste ho jata hai.",
+    "on_screen": "Banner link breaks",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Static QR",
+    "right_label": "Dynamic QR",
+    "rows": [
+     {
+      "left": "Fixed destination link",
+      "right": "Editable target link"
+     },
+     {
+      "left": "Zero scan tracking",
+      "right": "Track device and clicks"
+     }
+    ]
+   },
+   {
+    "purpose": "Solution step 1",
+    "narration": "URL shorteners se dynamic link aur unique QR code banao.",
+    "on_screen": "Step 1 Make dynamic QR",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Create short URL link",
+     "Generate dynamic QR code"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Solution step 2",
+    "narration": "Banner wahi rahega, dashboard se link edit kar lo.",
+    "on_screen": "Step 2 Update link anytime",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Print QR code on poster",
+     "Edit Target URL in Dashboard"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Value add",
+    "narration": "Tool se click count aur device analytics check kar sakte ho.",
+    "on_screen": "Track scan metrics",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Total link click counts",
+     "Device type information",
+     "Conversion click tracking"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and CTA",
+    "narration": "TinyURL ya Rebrandly use karo. Comment QR, list DM kar dunga.",
+    "on_screen": "Comment QR for link tools",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment QR for setup steps",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Banner aur shop posters par static QR code print karna costly padta hai. URL shortener tools se dynamic links aur QR code create kar ke offline-to-online scans easily track kar sakte ho. Landing page ya WhatsApp link change hone par poster reprint nahi karna padega, bas dashboard se target URL edit kar do. Have you ever faced broken links on printed shop banners? Comment QR for link tools",
+  "hashtags": [
+   "#RetailTech",
+   "#ShopAutomation",
+   "#SmallBusinessIndia",
+   "#MarketingTools",
+   "#QRCode"
+  ],
+  "keywords": [
+   "dynamic QR code shop",
+   "URL shortener India business",
+   "track QR scans store",
+   "printed banner QR update",
+   "WhatsApp link shortener"
+  ],
+  "claims": [
+   {
+    "claim": "URL shorteners allow users to create branded links and integrated QR codes while tracking link clicks and device types.",
+    "source_id": 69
+   },
+   {
+    "claim": "TinyURL offers free fast short links and Rebrandly provides all-around shortener services.",
+    "source_id": 69
+   },
+   {
+    "claim": "URL shortener tools drive offline-to-online interactions like scanning QR codes to view menus or event details.",
+    "source_id": 69
+   }
+  ],
+  "dm_keyword": "QR",
+  "dm_text": "Here is the dynamic QR code setup guide: 1. Select a URL shortener tool such as TinyURL for basic free links or Rebrandly for dynamic custom links. 2. Shorten your long target destination link and download the generated QR code. 3. Print this QR code on your shop banners or flyers. 4. When your offer or WhatsApp number changes, edit the destination URL in the tool dashboard without reprinting. 5. View click counts, customer device types, and link performance inside the tool analytics."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "URL shorteners allow users to create branded links and integrated QR codes while tracking link clicks and device types.",
+    "supported": true,
+    "note": "Directly supported by the Zapier source text."
+   },
+   {
+    "claim": "TinyURL offers free fast short links and Rebrandly provides all-around shortener services.",
+    "supported": true,
+    "note": "Directly supported by the Zapier best-of list summary."
+   },
+   {
+    "claim": "URL shortener tools drive offline-to-online interactions like scanning QR codes to view menus or event details.",
+    "supported": true,
+    "note": "Directly supported by the source text."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "Note for audience clarity: while basic TinyURL links are free, dynamic link editing usually requires a registered account on tools like Rebrandly or TinyURL dashboard, which could be highlighted briefly in the DM workflow."
+  ],
+  "fix_instructions": "The content is well-structured and ready for publication. Ensure the automated DM text explicitly reminds users to create a free account on Rebrandly or TinyURL so they can access the dashboard feature to edit target URLs later."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 34.4,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R1-2026-12-08/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R1-2026-12-08/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R1-2026-12-08/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R1-2026-12-08/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R1-2026-12-08/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R1-2026-12-08/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   2.99,
+   17.05,
+   3.71,
+   3.05,
+   3.17,
+   4.45
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/R1-2026-12-08/try4",
+ "attempt": 4,
+ "approved": true,
+ "hook": "Banner par static QR code print kar rahe ho? Ye mat karo.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 4 narration 19 words (want 4-14)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', \"spelling: Scene 4: 'Edit Target URL Dashboard' is missing a preposition ('in' or 'via').\"]",
+  "attempt 4: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[69] Zapier Blog — The 7 best URL shorteners in 2027\nURL: https://zapier.com/blog/best-url-shorteners\nWe independently review every app we recommend in our best apps lists. When you click some of the links on this page, we may earn a commission. Learn more .\nA good URL shortener doesn't just take a long and unwieldy URL and turn it into a shorter link anymore. That's a problem that was solved years ago. Instead, link shorteners allow you to create branded links and QR codes that are easier for your users and customers to follow, tell you who has clicked your link and where they're coming from, and potentially track whether a link click converts into a sale or signup.\nFor years, the Google URL Shortener was a simple and free way to shorten URLs, but it was shut down back in 2019 —though some links are still live . The good news is, there are still plenty of alternatives out there.\nWith well over a decade of experience reviewing tech and web apps, I can tell you there's almost never one perfect solution to any given problem. (The only exception to this is takeout: the best answer is always pizza.) The best URL shortening service depends on what you need and want it to do. There are simple, fast, and free URL shortening apps, marketing- and analytics-focused ones aimed at multinational enterprises, and everything in between.\nI've been updating this article for several years. This year, to help you find the right URL shortener, I tested close to 50 different options. These are the best—and what makes them great.\nRebrandly for the best all-around URL shortener\nTinyURL for free, fast, and anonymous short URLs\nURL Shortener by Zapier for automatically creating short links\nLooking to shorten Google Drive or Google Docs links ? Our tutorial shows you how to do this automatically, using Zapier.\nOur best apps roundups are written by humans who've spent much of their careers using, testing, and writing about software. Unless explicitly stated, we spend dozens of hours researching and testing apps, using each app as it's intended to be used and evaluating it against the criteria we set for the category. We're never paid for placement in our articles from any app or for links to any site—we value the trust readers put in us to offer authentic evaluations of the categories and apps we review. For more details on our process, read the full rundown of how we select apps to feature on the Zapier blog .\nAt its most basic, a URL shortener takes some long, unwieldy link and turns it into a shorter link. One advantage of this is that these short links are easier to share. For example, if you're making an ad for a roommate, you can take something like http://www.example.com/my-super-awesome-blog-about-squirrels/2022/10/23/live-with-a-squirrel-fan--they%27re-awesome/?utm_source=zapier&utm_medium=paid-social&utm_term=squirrels&utm_content=big-banner-a, and turn it into https://tinyurl.com/live-with-me.\nThis shortened link means it's easier to share in group chats, and your friends can tell their friends who need a place to live the URL over a voice note. They don't have to type some long, unintelligible string of text where they're almost guaranteed to make a mistake (and they certainly won't include your tracking information). The best URL shorteners also integrate QR codes so people don't even have to type or click a short link to follow it.\nAnd let's be honest, this is the smallest use case for link shorteners—it's just a handy example to put them in context. The reality is they're mostly used for link tracking and analytics as part of marketing campaigns, podcast interviews, and the like, and for driving offline-to-online interactions, like scanning a QR code to see a menu or get a ticket to an event. (The pandemic really taught a lot of people how to use QR codes.)\nURL shorteners have developed a lot since they first became popular for shortening longer links to fit character limits on social media and messaging apps. Platforms take care of that side of things for you, and have done for years. X, for example, automatically shortens any shared links with its t.co shortening service (ironically, the now-rebranded company doesn't seem to own X.co, so it's still using the old Twitter shortening domain), while iMessage obscures any links behind a preview card. If you're just sending things to your friends, you only really need to worry about URL shortening if you're exclusively using SMS.\nSo, even though URL shorteners really just take a long link and make it smaller, the best of them have a lot of extra features that make them more relevant to the modern web. In my testing, I was looking for tools that also included:\nAnalytics, click tracking, and conversion tracking. If you share a link to a product on Amazon with your audience, for example, you won't know much about how many people—and who—click through; all that data will be in Amazon's analytics account. If you use a URL shortener, however, you'll have a unique short URL, so you'll also be able to see how many clicks the link gets, where they're coming from, and what devices people are using. More advanced versions of this include conversion tracking, where you can see whether clicks from particular sites or ads lead to signups or purchases.\nCustomization of your links. The best URL shorteners all allow you to customize your shortened URLs, create QR codes, and make them do different things, like link to particular pages of an app or send a different link to Android and iOS devices so they can download the correct app version. This means you can make your URLs more relevant, or use different links in multiple ads or social media posts to compare click-through rates. Many basic or free plans for a short link generator only let you change the last part of the URL (so you get https://tinyurl.com/awesome-squirrels), while the more business-focused services enable you to use a custom domain (so you get squirre.ls/awesome) and have more advanced link customization features.\nStandalone app. There are lots of different URL shortening options out there, and I limited my search to easy-to-set-up, standalone services. There are self-hosted versions, like Polr and YOURLS , that, while free and powerful, require too much technical knowledge to easily recommend. There are also URL shorteners built into other apps that I didn't consider. For example, Ow.ly is fully integrated into Hootsuite , and most newsletter services have some kind of URL shortening and tracking. I also didn't consider link in bio services that give you a single updateable URL to get around a social media profile's limits on the number of links you can have in your description, although many link shorteners are now starting to offer a similar feature.\nValue for price. I paid particular attention to pricing tables and what each short URL generator offered at the different tiers. Some free plans are almost better than other apps' paid plans, at least if you don't want incredibly detailed analytics.\nA lot of these apps are also adding AI features, though I didn't find any of them espe",
+ "id": "R1-2026-12-08",
+ "caption_final": "Banner aur shop posters par static QR code print karna costly padta hai. URL shortener tools se dynamic links aur QR code create kar ke offline-to-online scans easily track kar sakte ho. Landing page ya WhatsApp link change hone par poster reprint nahi karna padega, bas dashboard se target URL edit kar do. Have you ever faced broken links on printed shop banners? Comment QR for link tools\n\n#RetailTech #ShopAutomation #SmallBusinessIndia #MarketingTools #QRCode"
+}

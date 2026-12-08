@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-08",
+ "tag": "2026-12-08",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Switching from static printed shop QR codes to dynamic URL tools with scan analytics",
+   "format": "tutorial",
+   "total": 8.57,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Using open-weight speech transcription models with speech-cleaning modes for noisy shop floor dictation",
+   "format": "tool_test",
+   "total": 8.47,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Fixing common data validation bugs before deploying vibe-coded internal apps to field staff",
+   "format": "problem_fix",
+   "total": 8.36,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Verifying product showcase videos in an era of AI reality reframing and visual angle manipulation",
+   "format": "myth_fact",
+   "total": 8.32,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Implementing human-in-the-loop escalation rules for customer-facing AI bots",
+   "format": "myth_fact",
+   "total": 8.1,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Setting up automated AI document reviewers to flag outdated quotes and client decks before sending",
+   "format": "demo",
+   "total": 8.1,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Using AI video summaries for initial candidate ranking while leaving final hiring decisions to human managers",
+   "format": "checklist",
+   "total": 8.03,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Connecting sales pipelines to AI assistants to automatically update deal stages via prompt messaging",
+   "format": "tutorial",
+   "total": 7.97,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Automating weekly security sweeps across connected no-code apps to catch unauthorized API key usage",
+   "format": "problem_fix",
+   "total": 7.97,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Safeguarding small business customer portals against automated AI scraper breaches",
+   "format": "problem_fix",
+   "total": 7.95,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Leveraging interoperable context standards so AI tools share business background without constant re-prompting",
+   "format": "manual_vs_auto",
+   "total": 7.82,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Testing AI model reliability over hundreds of repeated automated runs instead of single benchmark scores",
+   "format": "manual_vs_auto",
+   "total": 7.77,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 7,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "Preparing an emergency backup strategy for low-code business automations when workflow services shutter",
+   "format": "checklist",
+   "total": 7.7,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "Building mandatory multi-level approval check-stops into automated vendor procurement workflows",
+   "format": "checklist",
+   "total": 7.59,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 7,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 6
+   }
+  }
+ ],
+ "rejected_ideas": [],
+ "items": [
+  {
+   "id": "R1-2026-12-08",
+   "kind": "reel",
+   "format": "tutorial",
+   "topic": "Switching from static printed shop QR codes to dynamic URL tools with scan analytics",
+   "hook": "Banner par static QR code print kar rahe ho? Ye mat karo.",
+   "approved": true,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 4 narration 19 words (want 4-14)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)']",
+    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+    "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', \"spelling: Scene 4: 'Edit Target URL Dashboard' is missing a preposition ('in' or 'via').\"]",
+    "attempt 4: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-08/R1-2026-12-08/try4",
+   "duration": 34.4,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-12-08",
+   "kind": "reel",
+   "format": "tool_test",
+   "topic": "Using open-weight speech transcription models with speech-cleaning modes for noisy shop floor dictation",
+   "hook": "Shor wale environment mein voice dictation ke liye ye open AI model dekho.",
+   "approved": false,
+   "attempts": 1,
+   "scores": {
+    "hook": 7,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "total narration 99 words (want 40-85, i.e. 15-35 s)",
+    "hook 7/10 (<8)",
+    "originality 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['total narration 99 words (want 40-85, i.e. 15-35 s)', 'hook 7/10 (<8)', 'originality 7/10 (<8)']",
+    "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 3: rules failed: ['scene 4: compare needs rows', 'scene 6: compare needs rows']",
+    "attempt 4: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 6 narration 19 words (want 4-14)', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)']"
+   ],
+   "dir": "output/2026-12-08/R2-2026-12-08/try1",
+   "duration": 38.4,
+   "voice": "edge"
+  },
+  {
+   "id": "R3-2026-12-08",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Fixing common data validation bugs before deploying vibe-coded internal apps to field staff",
+   "hook": "Custom business app testing mein sahi thi, live hote hi crash ho gayi?",
+   "approved": true,
+   "attempts": 1,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 8,
+    "natural_language": 9,
+    "accuracy": 10,
+    "narrative": 9,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 9
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 9, 'accuracy': 10, 'narrative': 9, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 9} []"
+   ],
+   "dir": "output/2026-12-08/R3-2026-12-08/try1",
+   "duration": 34.0,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2026-12-08",
+   "kind": "carousel",
+   "format": "myth_fact",
+   "topic": "Verifying product showcase videos in an era of AI reality reframing and visual angle manipulation",
+   "hook": "Is that supplier video real? AI can now fake angles.",
+   "approved": true,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 9,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 5, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 5} ['practical_value 7/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 5/10 (<8)', 'visual_integrity 7/10 (<8)']",
+    "attempt 2: PASS {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-08/C1-2026-12-08/try2",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 21,
+  "tts": 29,
+  "failed": 0
+ }
+}

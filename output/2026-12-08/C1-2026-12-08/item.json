@@ -1,0 +1,203 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Verifying product showcase videos in an era of AI reality reframing and visual angle manipulation",
+  "angle": "Generative video can reframe existing footage from fake angles; why verified live video tours matter for wholesale buyers.",
+  "audience_problem": "Traders and buyers relying on supplier video samples risk buying goods based on AI-manipulated footage.",
+  "format": "myth_fact",
+  "medium": "carousel",
+  "source_ids": [
+   19
+  ],
+  "evergreen": true,
+  "keywords": [
+   "ai video reframing",
+   "deepfake video",
+   "wholesale verification",
+   "visual proof",
+   "product verification"
+  ],
+  "scores": {
+   "relevance": 8,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 8,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.32
+ },
+ "piece": {
+  "hooks": [
+   "Supplier video reviews? AI can now fake the angles.",
+   "Is that supplier video real? AI can now fake angles.",
+   "Warning: AI can reframe real supplier videos into fakes."
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It directly addresses the audience's primary trust issue (supplier interactions) and introduces the specific technical threat (fake angles) in a clear, non-hyped way.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Is that supplier video real? AI can now fake angles.",
+    "subtitle": "How new generative tools can reframe simple footage into fake demonstrations.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "The new reality of video",
+    "subtitle": "Just because a video starts with real footage doesn't mean it's authentic.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "If the video shows a real person, the whole scene is genuine.",
+    "fact": "Tools can now use one real video to generate multiple fake camera angles, aerial shots, or even change the background setting.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Why it breaks",
+    "subtitle": "AI fills in what it cannot see.",
+    "body": "When AI reframes a video, it guesses the environment. Look for inconsistent backgrounds, moving objects appearing in only one shot, or distorted details when you zoom in.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "checklist",
+    "title": "How to verify supplier tours",
+    "subtitle": "Practical checks before you trust a video sample.",
+    "body": "",
+    "items": [
+     "Check if kitchen or layout matches across all angles",
+     "Look for garbled text on signs or posters",
+     "Verify if people appear in multiple consistent shots",
+     "Ask for a live video call instead of pre-recorded clips",
+     "Request a slow-pan shot without cuts or edits"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Final takeaway",
+    "subtitle": "Trust the live, not the edit.",
+    "body": "",
+    "items": [
+     "One iPhone video can now create multiple fake angles",
+     "AI hallucinations show up as inconsistent environment details",
+     "Always demand raw, unedited footage or live video calls",
+     "Don't rely on cinematic 'fly-through' samples for quality checks"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "Traders, be careful. That wholesale supplier video showing 360-degree views of their factory or stock might not be real. New AI tools allow anyone to take a single, simple video clip and generate fake camera angles and aerial shots. It’s getting harder to distinguish between reality and AI-generated reframing. If a supplier sends you a video that looks like a high-budget movie, ask for a simple, shaky-cam live video call instead. Don't base your bulk orders on edited samples. Have you noticed strange inconsistencies in supplier video tours lately? Let me know in the comments.",
+  "hashtags": [
+   "#wholesaletrader",
+   "#businesssafety",
+   "#supplierverification",
+   "#importexporttips"
+  ],
+  "keywords": [
+   "supplier verification",
+   "AI video fraud",
+   "wholesale business",
+   "digital trust",
+   "business security"
+  ],
+  "claims": [
+   {
+    "claim": "AI video tools can use real footage to generate multiple camera angles and aerial shots without moving a camera.",
+    "source_id": 19
+   },
+   {
+    "claim": "AI models hallucinate background details and environmental consistency, leading to errors like inconsistent room layouts.",
+    "source_id": 19
+   },
+   {
+    "claim": "High-quality 'bullet-time' or rotating shots that previously required complex camera arrays can now be generated using a few iPhones.",
+    "source_id": 19
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "AI video tools can use real footage to generate multiple camera angles and aerial shots without moving a camera.",
+    "supported": true
+   },
+   {
+    "claim": "AI models hallucinate background details and environmental consistency, leading to errors like inconsistent room layouts.",
+    "supported": true
+   },
+   {
+    "claim": "High-quality 'bullet-time' or rotating shots that previously required complex camera arrays can now be generated using a few iPhones.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The content is excellent and highly relevant for the target audience. The only minor issue is that the 'Myth vs Fact' slide (2/5) could be slightly more punchy to match the high-stakes tone of the hook."
+  ],
+  "fix_instructions": "The carousel is ready for publication. No structural changes are required. Ensure the caption is posted exactly as drafted to maintain the professional yet urgent tone."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 5
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-08/C1-2026-12-08/try2",
+ "attempt": 2,
+ "approved": true,
+ "hook": "Is that supplier video real? AI can now fake angles.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 5, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 5} ['practical_value 7/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 5/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: PASS {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[19] The Verge AI — AI video can now reframe reality, making it harder than ever to tell what’s real\nURL: https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat\nAI video can now reframe reality, making it harder than ever to tell what’s real | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Tech\nWhen creators can blend real and imaginary video, how much can you trust what you see?﻿\nAI-generated video isn’t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles?\nIn 2026, that’s not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera.\nFor better and for worse, these videos feel a lot more real than something generated from a text prompt alone.\nWith more than one phone, new tools can even appear to slow down time, like those famous bullet-dodging, jump-kicking scenes in The Matrix that originally required 120 cameras to film . Ever filmed a slow-motion video of some cool, complex movement, like a domino tower falling or a watermelon exploding on the sidewalk? Imagine being able to pause the action and control a fly-through camera filming close up, underneath, to the side, or rotating 360 degrees around, before picking up the action again.\nIs this reality if it captures the moment the way it happened and generative AI was only used to fill in what a single camera couldn’t quite see? The obvious answer is no; it’s no more real than the advanced visual effects that have been part of “Hollywood magic” for decades. But after noodling around with one such reframing technique and investigating two more, I think the nature of these creations is more complicated than that.\nThere’s a large opportunity for tech companies to get people hooked on seemingly “magical’ video editing features as these tools become more accessible. AMD just spent $8.2 billion on World Labs, one of the companies behind some of these new tools, and it’s not hard to imagine a future where not-quite-real video floods the internet. If it does, the real faces and real details will make it even harder to tell the difference.\nSoon, the question might not be “is this video real,” but rather “how much was real?” And the answer may depend as much on which tool a creator used as their artistic vision. Some techniques don’t necessarily require gen AI to fill in the gaps.\nThe camera opens on a man eating ramen in a Japanese izakaya. It cuts from shot to shot fast: up close with the steaming noodles dangling from his chopsticks, a wide shot from behind the ramen bar, a side shot of the man sitting next to him, then one from behind showing chefs working the kitchen. The video ends with a tight shot looking up from the steaming bowl, almost as if the camera was barely submerged in the broth.\nOnly one of these camera angles is real, the AI influencer claims . “This was all made from one front-on video. I gave Seedance a single prompt and it created all these other angles.”\nHiggsfield is an entire AI video production platform that contains multiple AI models, including Seedance, and in my early tests, it really can produce a true-to-life result if you provide enough reality up front. Like most generative-AI tools, Higgsfield is controlled with a text prompt where you describe what you’d like the system to generate, but it’s layered with additional controls and input options: You can provide anything from a crude stick-figure drawing to photographs or a short video.\nI started with a single video clip shot on my phone and asked the AI editor to refilm the footage from a new angle back and to the right. The first few tries felt very AI. They re-created my hand movements and speech just fine, but any gaps it filled had all the hallmarks of gen AI, like garbled text on the books and posters behind me.\nIt’s not just small details; Higgsfield has to hallucinate anything it can’t see. Pay close enough attention in the ramen shop video above, and you’ll notice a third customer who only appears in one shot. You might also notice that the kitchen is off to the side of the bar in one angle, and directly behind the bar in another. While the ramen video claims all these angles came from a single prompt, they don’t seem to be consistent with each other.\nIf you add another pinch of reality, it won’t need to hallucinate as much: Once I added an additional photo of my living room from a different angle, I was impressed by the model’s ability to reframe my original footage into a “new” scene with mostly accurate background details, even if some fine print still appears garbled if you zoom in and check. I think it could fool people who know me, even if they’ve been to my apartment.\nUltimately, no matter how much reality I fed in as a reference, I still had to press a “Generate” button to create each new camera angle, at which point an AI model took its best guess at what I wanted. Some choices were still wrong, like having me walk in from another room when I was actually standing still, or placing me at an entire desk that doesn’t exist.\nWhile the final product looked mostly real, it wasn’t, and AI could have manipulated it in all sorts of other ways — it could have just as easily had my digital marionette perform a different set of actions, say something else, or do so in an entirely different setting.\nWhat if you had more cameras, and thus fewer gaps to fill? Weeks before AMD bought World Labs, the AI firm announced Atlas, a “next-generation omni model” capable of a variety of “spatial intelligence” tasks. One of them freezes video to create bullet-time-like shots, with a significantly simpler camera setup than the Wachowskis.\nOne of World Labs’ example videos starts with a wide shot of a man holding a jar full of a liquid that appears to be strawberry lemonade. As he takes a lunging step forward, forcefully tossing the liquid from the jar in slow motion, the video freezes completely. The camera rotates around and under the gushing arc of liquid and strawberries frozen in midair, flying around the action as if it were strapped to the back of a tiny drone.\nThis is the kind of shot that would once have required a complex, precisely calibrated, and undoubtedly expensive multi-camera array. Here, it took four iPhones. (You can see each of them as the camera rotates around the flying liquid.)\nAtlas builds 3D scenes through still images. Starting with a single picture, it can generate views outside what you see in the actual frame, similar to how outpainting works. But Atlas can also estimate the depth of objects in a still 2D photo, imagining how far away they’d",
+ "id": "C1-2026-12-08",
+ "caption_final": "Traders, be careful. That wholesale supplier video showing 360-degree views of their factory or stock might not be real. New AI tools allow anyone to take a single, simple video clip and generate fake camera angles and aerial shots. It’s getting harder to distinguish between reality and AI-generated reframing. If a supplier sends you a video that looks like a high-budget movie, ask for a simple, shaky-cam live video call instead. Don't base your bulk orders on edited samples. Have you noticed strange inconsistencies in supplier video tours lately? Let me know in the comments.\n\n#wholesaletrader #businesssafety #supplierverification #importexporttips"
+}
