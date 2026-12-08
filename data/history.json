@@ -1377,7 +1377,9 @@
    "printed banner QR update",
    "WhatsApp link shortener"
   ],
-  "status": "queued"
+  "status": "published",
+  "media_id": "18080361566474425",
+  "permalink": "https://www.instagram.com/reel/DgsA7iyMqYa/"
  },
  {
   "id": "C1-2026-12-08",
@@ -1393,6 +1395,8 @@
    "digital trust",
    "business security"
   ],
-  "status": "queued"
+  "status": "published",
+  "media_id": "18109146647641271",
+  "permalink": "https://www.instagram.com/p/DgsA5fxm7ZJ/"
  }
 ]

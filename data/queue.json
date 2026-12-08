@@ -7870,11 +7870,16 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1796722369,
-  "log": [],
+  "log": [
+   "2026-12-08T18:03:22.636972+05:30 published https://www.instagram.com/reel/DgsA7iyMqYa/"
+  ],
   "dm_keyword": "QR",
-  "dm_text": "Here is the dynamic QR code setup guide: 1. Select a URL shortener tool such as TinyURL for basic free links or Rebrandly for dynamic custom links. 2. Shorten your long target destination link and download the generated QR code. 3. Print this QR code on your shop banners or flyers. 4. When your offer or WhatsApp number changes, edit the destination URL in the tool dashboard without reprinting. 5. View click counts, customer device types, and link performance inside the tool analytics."
+  "dm_text": "Here is the dynamic QR code setup guide: 1. Select a URL shortener tool such as TinyURL for basic free links or Rebrandly for dynamic custom links. 2. Shorten your long target destination link and download the generated QR code. 3. Print this QR code on your shop banners or flyers. 4. When your offer or WhatsApp number changes, edit the destination URL in the tool dashboard without reprinting. 5. View click counts, customer device types, and link performance inside the tool analytics.",
+  "media_id": "18080361566474425",
+  "permalink": "https://www.instagram.com/reel/DgsA7iyMqYa/",
+  "published_at": "2026-12-08T18:03:22.636972+05:30"
  },
  {
   "id": "C1-2026-12-08",
@@ -7912,10 +7917,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1796722369,
-  "log": [],
+  "log": [
+   "2026-12-08T18:03:22.636972+05:30 published https://www.instagram.com/p/DgsA5fxm7ZJ/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18109146647641271",
+  "permalink": "https://www.instagram.com/p/DgsA5fxm7ZJ/",
+  "published_at": "2026-12-08T18:03:22.636972+05:30"
  }
 ]
