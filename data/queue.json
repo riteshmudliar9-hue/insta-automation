@@ -7927,5 +7927,249 @@
   "media_id": "18109146647641271",
   "permalink": "https://www.instagram.com/p/DgsA5fxm7ZJ/",
   "published_at": "2026-12-08T18:03:22.636972+05:30"
+ },
+ {
+  "id": "R2-2026-12-09",
+  "kind": "reel",
+  "date": "2026-12-09",
+  "slot": "2026-12-09T21:00",
+  "dir": "output/2026-12-09/R2-2026-12-09/try3",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "How to edit catalog product photos using Google Nano Banana 3 in Google Search without Photoshop.\n\nIf you run a small business or shop, editing catalog photos often takes hours or costs money for graphic designers. Google Nano Banana 3 lets you upload product photos directly in Google Search or Gemini. You can remove backgrounds, isolate object layers, swap object colors using hex codes, and change text styles without affecting the rest of the image. Keep in mind that all output images will carry a Synth ID watermark.\n\nComment EDIT for the step-by-step guide sent to your DM.\n\n#ProductCatalog #NanoBanana3 #GoogleAI #SmallBusinessIndia #EcommerceTips",
+  "topic": "Google Nano Banana 3: Step-by-step multi-layer product image editing in Search without Photoshop",
+  "format": "tutorial",
+  "hook": "Product catalog photos ke edit ke liye designer ko paise dena band karo.",
+  "keywords": [
+   "Google Nano Banana 3",
+   "catalog photo editing",
+   "transparent background AI",
+   "product photo background removal",
+   "Google Search AI image edit"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 10,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1796807555,
+  "log": [],
+  "dm_keyword": "EDIT",
+  "dm_text": "Here is how to edit product catalog photos using Google Nano Banana 3:\n\n1. Access Tool: Open Google Search or Gemini app (signed-in users 18+).\n2. Upload Photo: Tap the plus (+) menu in the Search box, AI Mode, or select Create in Google Lens.\n3. Layer & Background Edits: Prompt the tool to separate image objects into layers or create transparent PNG backgrounds.\n4. Precision Edits: Change specific object colors using hex codes or rewrite text in custom font styles.\n5. Note Limit: Every image edited or created will include a Google Synth ID watermark.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Product catalog photos edit karne ke liye ab designer ko alag se paise dena band kar do.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans forward slightly and raises his eyebrows with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Product catalog photos edit karne ke liye ab designer ko alag se paise dena band kar do.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Google Search me Nano Banana 3 se image layers me baant kar transparent background bana sakte ho.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his right (about 20 degrees), camera steady. Taps his index finger on his palm to emphasize the process. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Google Search me Nano Banana 3 se image layers me baant kar transparent background bana sakte ho.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of hands placing a craft box on a wooden desk beside a laptop screen displaying photo edits",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of hands placing a craft box on a wooden desk beside a laptop screen displaying photo edits. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Dhyan rakho saari images par Synth ID watermark rahega, Comment EDIT, main aapko exact steps DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Smiles warmly and points toward the screen with both thumbs. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Dhyan rakho saari images par Synth ID watermark rahega, Comment EDIT, main aapko exact steps DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[8] TechCrunch AI — Google’s Nano Banana 3 adds layers to take on pro image editing\nURL: https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/\nImage Credits: Google AI Google’s Nano Banana 3 adds layers to take on pro image editing Ivan Mehta 9:00 AM PST · December 8, 2026 Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers. The company says the model is better than its predecessors at differentiating between objects and can also add transparent backgrounds and handle edits over multiple turns.\nThe search, AI, and cloud giant said Nano Banana 3 is especially good at differentiating between objects in an image, which means you can pick and edit any object in pictures by tapping, sketching, or prompting. The model also lets users change the color of objects and font styles without affecting other parts of an image.\nGoogle said the model is also able to separate an image into multiple layers, make images with transparent backgrounds, or separate a subject into icons and stickers.\nUsing Nano Banana 3, users can export SVG files to edit or rewrite text in various styles. Shadows in a picture can also be dynamically shaped according to changes in an object’s shape or position.\nThe model is also supposed to have better knowledge of real-world objects and is more able to adhere to style guidelines.\nAll images generated using Nano Banana 3 will have a Synth ID watermark.\nNano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook.\nThe company also said it is creating a redesigned editor within the Gemini app that will let users fully tap Nano Banana 3’s capabilities. Users can create multiple versions of an image at once to compare them and can even create custom styles and reference them later by mentioning them.\nSubscribers to the company’s Ultra and Pro plans can use the new model in Google Pics, Docs, and Slides. The model will also be available in the company’s creative tool, Flow, as well as through the Gemini API in Google AI Studio and in other tools such as Adobe, Figma, Comfy, and Unreal Engine.\nGoogle said users have so far generated more than 50 billion images using its Nano Banana models. The company released the first version of the Nano Banana in August 2025 and the second version earlier this year .\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nIvan Mehta Ivan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web.\nYou can contact or verify outreach from Ivan by emailing [email protected] or via encrypted message at ivan.42 on Signal.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nThe Commodore Callback is the coolest and most functional flip phone\nAllstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’\nNvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up\nVibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation\nUS banks are sharing Social Security numbers with advertising giants Reddit and X\nCognition reaches $78B valuation just 3 months after hitting $48B\nSomeone made a website to help you find your Spotify Wrapped Audio Twin\n\n[14] The Verge AI — Google’s Nano Banana 3 AI image generator can match your custom style\nURL: https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator\nGoogle’s Nano Banana 3 AI image generator can match your custom style | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Tech\nGoogle’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva.\nGoogle’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva.\nJay Peters is a senior reporter covering technology, gaming, and more. He joined The Verge in 2019 after nearly two years at Techmeme. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app . As part of the changes, you can now build a “custom style” to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva.\nOne big change with Nano Banana 3 is that the new model lets you edit single objects, and you can change an object’s color with a hex code or update text to be a specific font. You can make backgrounds transparent and make your images work for different aspect ratios. Google also says that Nano Banana 3 has improved multi-turn consistency, subject consistency, and text rendering.\nThe new model is rolling out globally beginning today, including inside the Gemini App, Google Search, Google’s Antigravity vibe-coding tool, and Gemini Notebook. Google AI Pro and Ultra subscribers can also use Nano Banana 3 in the company’s Google Pics AI image-editing tool and in Docs, Slides, and Drive.\nXbox brings GTA VI to Samsung’s smart TVs, no console required\nLego is beginning to ship 3D-printed parts, like this working clock gearbox\nLaptops in 2026 are all about the haves and the have-nots\nReddit is now using age prediction globally\nGoogle’s Nano Banana 3 AI image generator can match your custom style\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[30] Google AI Blog — Create and edit images in Search with Nano Banana 3, our best image model yet.\nURL: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/\nCreate and edit images in Search with Nano Banana 3, our best image model yet. Dec 08, 2026\nStarting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search. 1\nNano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right. It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds — making it easier than ever to get the exact image you want, right in Search.\nTo get started, simply ask Search to create an image. You can also tap the plus (+) menu in the Search box (or within AI Mode ) to upload an image and make edits, or select the Create option in Google Lens.\nFrom mocking up a room refresh to visualizing a tricky concept, Search can help you bring your ideas to life.\nImage creation and editing in Search is available to signed-in users 18 or older, in all supported AI Mode locations and languages .\nYear in Search 2026: Explore this year’s top trending searches.\nSee what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.\nJoin Google and Kaggle’s new AI Evaluation Intensive",
+   "scenes": [
+    {
+     "purpose": "Hook",
+     "narration": "Product catalog photos ke edit ke liye designer ko paise dena band karo.",
+     "on_screen": "Save Designer Charges",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "No Photoshop Needed",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Introduce tool and entry point",
+     "narration": "Google Search mein Nano Banana 3 se direct product photos edit ho sakti hain.",
+     "on_screen": "Google Search Nano Banana 3",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "Upload product photo",
+      "Open Google Search +",
+      "Type edit prompt"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Feature 1 - Layers and Transparent Background",
+     "narration": "Ye image ko layers mein baant kar background ko transparent bana deta hai.",
+     "on_screen": "Transparent PNG Background",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Separate object layers",
+      "Transparent background",
+      "Export stickers or icons"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Feature 2 - Precise Edits",
+     "narration": "Kisi specific item ka color hex code se badlo aur font styling rewrite karo.",
+     "on_screen": "Color and Text Edits",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Manual Designer",
+     "right_label": "Nano Banana 3",
+     "rows": [
+      {
+       "left": "Paid Photoshop app",
+       "right": "Direct Search prompt"
+      },
+      {
+       "left": "Manual masking",
+       "right": "Hex code color swap"
+      },
+      {
+       "left": "Manual font design",
+       "right": "Direct text style update"
+      }
+     ]
+    },
+    {
+     "purpose": "Honest Limit",
+     "narration": "Lekin dhyan rakho, saari AI images par Synth ID watermark hoga.",
+     "on_screen": "SynthID Watermark Included",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Synth ID Watermark Added",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Payoff and comment hook",
+     "narration": "Apne product photos bina Photoshop fast edit karo. Comment EDIT, steps DM kar dunga.",
+     "on_screen": "Comment EDIT For Steps",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Google Search plus menu",
+      "Tap Create or Lens",
+      "Prompt layers and hex color",
+      "Export PNG background"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "FREE PRODUCT PHOTO EDITING",
+   "cta": "Comment EDIT for full guide"
+  }
+ },
+ {
+  "id": "C1-2026-12-09",
+  "kind": "carousel",
+  "date": "2026-12-09",
+  "slot": "2026-12-09T09:00",
+  "dir": "output/2026-12-09/C1-2026-12-09/try2",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg"
+  ],
+  "caption": "How to audit AI subscription costs for small business teams. Many business owners purchase standard business AI seats for every clerk, billing executive, and store manager. But data shows that admin staff rarely use frontier reasoning daily. If your team only extracts data from vendor invoices or drafts quotation emails, connecting the API to a no-code tool like Make or Zapier costs a tiny fraction of a monthly seat license. Save fixed seats strictly for roles that do complex daily work. How many paid software seats in your office went unused last month?\n\n#SmallBusinessIndia #BusinessAutomation #CostControl #NoCodeTools",
+  "topic": "Cost Audit: Enterprise per-user AI software tiers vs API pay-as-you-go pricing for growing SMB teams",
+  "format": "checklist",
+  "hook": "Stop buying monthly AI seats for every employee",
+  "keywords": [
+   "AI subscription audit",
+   "business software per seat pricing",
+   "ChatGPT enterprise cost",
+   "small business automation API",
+   "reduce SaaS spending"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "status": "queued",
+  "produced_at": 1796807555,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

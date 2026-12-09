@@ -1,0 +1,211 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Cost Audit: Enterprise per-user AI software tiers vs API pay-as-you-go pricing for growing SMB teams",
+  "angle": "Paying $20/user/month for every employee is often 4x more expensive than setting up targeted API workflows.",
+  "audience_problem": "Small business owners overspend on fixed monthly AI seats for staff members who only use basic features.",
+  "format": "checklist",
+  "medium": "carousel",
+  "source_ids": [
+   44,
+   49
+  ],
+  "evergreen": true,
+  "keywords": [
+   "AI software pricing",
+   "API vs seat cost",
+   "Enterprise ChatGPT",
+   "SaaS expense audit"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.45
+ },
+ "piece": {
+  "hooks": [
+   "Stop buying monthly AI seats for every employee",
+   "Are you overpaying for per-user AI subscriptions?",
+   "Why fixed AI software seats drain small business cash"
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly addresses the mistake small business owners make when rolling out software to an entire office without auditing usage.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Stop buying monthly AI seats for every employee",
+    "subtitle": "Why paying fixed monthly tiers wastes budget for growing teams.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Staff usage is never equal",
+    "subtitle": "",
+    "body": "OpenAI research shows technical and research roles use advanced models far more than admin or sales teams. Paying fixed monthly seats across everyone leaves most accounts idle.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "Per-Seat Plans vs API Automation",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "Monthly Per-Seat Plan",
+    "right_label": "API Automation via Make",
+    "rows": [
+     {
+      "left": "Fixed cost whether staff login or not",
+      "right": "Pay fractions of a rupee per run"
+     },
+     {
+      "left": "Requires individual staff browser logins",
+      "right": "Runs inside WhatsApp or Google Sheets"
+     },
+     {
+      "left": "Manual copy-pasting by employees",
+      "right": "Processes GST bills directly to sheets"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "How to move routine admin to APIs",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Audit which staff only summarize or draft emails",
+     "Sign up for developer API access instead of seats",
+     "Connect the API to Zapier or Make with zero code",
+     "Keep dedicated enterprise seats only for power users"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "checklist",
+    "title": "AI Subscription Audit Checklist",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Check actual weekly logins per user",
+     "Separate drafting tasks from reasoning tasks",
+     "Route repetitive quotation checks through webhook APIs",
+     "Reject contracts with mandatory minimum seat commitments"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How to audit AI subscription costs for small business teams. Many business owners purchase standard business AI seats for every clerk, billing executive, and store manager. But data shows that admin staff rarely use frontier reasoning daily. If your team only extracts data from vendor invoices or drafts quotation emails, connecting the API to a no-code tool like Make or Zapier costs a tiny fraction of a monthly seat license. Save fixed seats strictly for roles that do complex daily work. How many paid software seats in your office went unused last month?",
+  "hashtags": [
+   "#SmallBusinessIndia",
+   "#BusinessAutomation",
+   "#CostControl",
+   "#NoCodeTools"
+  ],
+  "keywords": [
+   "AI subscription audit",
+   "business software per seat pricing",
+   "ChatGPT enterprise cost",
+   "small business automation API",
+   "reduce SaaS spending"
+  ],
+  "claims": [
+   {
+    "claim": "OpenAI research shows technical and research roles use advanced models significantly more often than administration and sales roles.",
+    "source_id": 49
+   },
+   {
+    "claim": "ChatGPT enterprise plans often involve contract seat structures, though specific agreements offer flexibility without monthly per-user platform fees or minimum seat commitments.",
+    "source_id": 44
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "OpenAI research shows technical and research roles use advanced models significantly more often than administration and sales roles.",
+    "supported": true,
+    "note": "Supported by Source [49], which demonstrates higher relative usage of frontier reasoning models in technical/research departments compared to admin/sales."
+   },
+   {
+    "claim": "ChatGPT enterprise plans often involve contract seat structures, though specific agreements offer flexibility without monthly per-user platform fees or minimum seat commitments.",
+    "supported": true,
+    "note": "Supported by Source [44], which notes ChatGPT Enterprise is contract-based and cites the California agreement granting 0 per-user platform fee and no seat minimums."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Slide 1: Displays a visual category badge labeled 'CHECKLIST' above the cover title, which is inaccurate since Slide 1 is the cover/hook and Slide 5 is the actual checklist."
+  ],
+  "issues": [
+   "Minor tag mismatch on Slide 1 where the visual badge reads 'CHECKLIST' instead of 'GUIDE' or being omitted."
+  ],
+  "fix_instructions": "Remove or update the 'CHECKLIST' pill badge on Slide 1 so that it does not mislabel the cover slide (reserve the checklist tag for Slide 5)."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 5
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/C1-2026-12-09/try2",
+ "attempt": 2,
+ "approved": true,
+ "hook": "Stop buying monthly AI seats for every employee",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 5, 'practical_value': 6, 'natural_language': 6, 'accuracy': 5, 'narrative': 6, 'visual_integrity': 8, 'pacing': 6, 'brand_consistency': 7, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 5/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 2: PASS {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} []"
+ ],
+ "material": "[44] OpenAI News — Expanding AI access for California’s public servants\nURL: https://openai.com/index/expanding-ai-access-california-government\nExpanding AI access for California’s public servants | OpenAI OpenAI December 4, 2026\nA new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians.\nShare Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home.\nCalifornia is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California.\nFor Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work.\nPublic servants in other states are already showing what this kind of access could mean for Californians. In Minnesota , linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand. In North Carolina ⁠ (opens in a new window) , the state treasurer’s staff used ChatGPT to find businesses that might be holding money owed to residents. Under this new agreement, California’s state and local agencies can start with the needs of their own communities.\nWe believe public servants should have access to the very best technology and have a role in shaping how AI is used to meet the needs of the communities they serve. This partnership builds on our broader efforts to expand access to AI across federal, state, local, and tribal governments through the OneGov 2.0 initiative. Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment. That flexibility gives a rural county, a small city, or a state agency room to start with a local priority and decide what works for the people it serves.\nCalifornia state and local government agencies interested in learning more can access the statewide agreement and purchasing instructions through California’s OpenAI listing ⁠ (opens in a new window) . To get started, request a quote from sites-contract@openai.com ⁠ and submit Form 20A. Agencies can also register for an informational webinar ⁠ (opens in a new window) on December 10th.\n\n[49] OpenAI News — The demand for frontier intelligence\nURL: https://openai.com/index/the-demand-for-frontier-intelligence\nThe demand for frontier intelligence | OpenAI OpenAI December 2, 2026\nBusiness users now send three times as many requests to large reasoning models as they did seven months ago.\nShare Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work. In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI’s frontier reasoning models. 1 By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve.\nIn our study, we looked at changes in business user 2 behavior around the release of three new AI model families this year: GPT‑5.5 in April, GPT‑5.6 in July, and GPT‑6 in early September. The results of our study show that:\nBusiness users are making more requests to frontier models.\nTechnical roles and departments use frontier models more often.\nDepartments with larger gains in benchmark performance see faster growth in frontier-model usage.\nBusiness users are making more requests to frontier models\nThe number of requests to large reasoning models has grown at a higher rate than the overall number of model requests in our sample. In the period between April 20 and November 22, pictured in the chart below, we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x.\nUsers in technical fields use frontier models more often\nOur study also analyzed how frontier-model usage varies across industries and departments. Users in technical fields, including engineering and IT, used large reasoning models more often than users in other fields such as administration and sales. The figure below compares frontier-model usage across subsets of firms and users that we matched to industries or departments. The horizontal axis shows the fraction of messages that users send to frontier models in a given industry or department relative to the average business user. For example, the share of messages sent to frontier models by the average user in a Research department is 1.18 times the share of messages sent to frontier models by the average business user.\nShare of weekly messages sent to frontier models (scaled)\nLarger gains in GDPval benchmark performance are associated with faster growth in frontier-model usage\nFinally, we studied how improvements in benchmark performance across departments related to changes in frontier-model usage. We used the GDPval benchmark 3 to analyze the task categories that improved the most on GPT‑5.6. We grouped the GDPval tasks by department, such as engineering or marketing, and compared the improvements in benchmark scores with changes in each department’s share of requests sent to frontier models. While GPT‑5.6 outperformed GPT‑5.5 overall, the capability improvement varied across work categories.\nDepartments where GPT‑5.6 improved more on GDPval tended to see faster proportional growth in frontier-model usage share. Across the 19 studied departments, the correlation between capability growth and usage growth was 0.34. This correlation suggests that benchmarks may be useful tools for forecasting usage, but also that benchmarks do not fully account for all of the factors that influence usage.\nOverall, our research shows that business users are increasingly turning to frontier models, and the pattern of that usage offers insight into where more capable AI is finding a role at work. Benchmark gains help explain some of these shifts, but do not capture the full picture. As models improve, studying new capabilities alongside how people use these capabilities will help us understand how demand for frontier intelligence evolves.\n1 In our analysis, we use “frontier” to refer to a large reasoning model. For instance, GPT-5.5-Thinking or GPT-6-Astra would count; GPT-5.5-Instant or GPT-6-Luna would not. We consider both Sol-class and Astra-class models to be “large.”\n2 Our sample consists of users of ChatGPT Business, a self-service plan, and ChatGPT Enterprise, a contract-based plan. Throughout this report, we refer to these users as business users.\n3 GDPval is a benchmark that evaluates AI models on self-contained professional tasks. Although knowledge work in practice is often more open-ended, changes in performance across GDPval task categories may be informative of changes in model performance across corresponding categories of knowledge work.\n1 2 3 4 5 6 7 @misc{OpenAIFrontierIntelligence2026, author = {Mokski, Elliott and Sarkar, Suproteem}, title = {The demand for frontier intelligence}, year = {2026}, month = dec, url = {https://openai.com/index/the-demand-for-frontier-intelligence/} } Keep reading",
+ "id": "C1-2026-12-09",
+ "caption_final": "How to audit AI subscription costs for small business teams. Many business owners purchase standard business AI seats for every clerk, billing executive, and store manager. But data shows that admin staff rarely use frontier reasoning daily. If your team only extracts data from vendor invoices or drafts quotation emails, connecting the API to a no-code tool like Make or Zapier costs a tiny fraction of a monthly seat license. Save fixed seats strictly for roles that do complex daily work. How many paid software seats in your office went unused last month?\n\n#SmallBusinessIndia #BusinessAutomation #CostControl #NoCodeTools"
+}

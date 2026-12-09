@@ -1398,5 +1398,37 @@
   "status": "published",
   "media_id": "18109146647641271",
   "permalink": "https://www.instagram.com/p/DgsA5fxm7ZJ/"
+ },
+ {
+  "id": "R2-2026-12-09",
+  "date": "2026-12-09",
+  "kind": "reel",
+  "format": "tutorial",
+  "topic": "Google Nano Banana 3: Step-by-step multi-layer product image editing in Search without Photoshop",
+  "hook": "Product catalog photos ke edit ke liye designer ko paise dena band karo.",
+  "keywords": [
+   "Google Nano Banana 3",
+   "catalog photo editing",
+   "transparent background AI",
+   "product photo background removal",
+   "Google Search AI image edit"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-09",
+  "date": "2026-12-09",
+  "kind": "carousel",
+  "format": "checklist",
+  "topic": "Cost Audit: Enterprise per-user AI software tiers vs API pay-as-you-go pricing for growing SMB teams",
+  "hook": "Stop buying monthly AI seats for every employee",
+  "keywords": [
+   "AI subscription audit",
+   "business software per seat pricing",
+   "ChatGPT enterprise cost",
+   "small business automation API",
+   "reduce SaaS spending"
+  ],
+  "status": "queued"
  }
 ]

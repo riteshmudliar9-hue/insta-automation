@@ -1,0 +1,284 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Creating 3D room models from site photos using Niantic Spatial Vega for contractor estimation",
+  "angle": "Turn phone photos into accurate 3D spatial models instantly to generate material estimates for clients.",
+  "audience_problem": "Interior contractors spend hours measuring sites with tapes and drawing manual floor plans for cost estimates.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   50
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Niantic Vega",
+   "3D site mapping",
+   "spatial AI",
+   "interior contractor estimation"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 8.83
+ },
+ "piece": {
+  "hooks": [
+   "Lidar scanning par weeks waste karna band karo. Iski jagah ye dekho.",
+   "Construction site survey months tak manually chal raha hai? Ye dekho.",
+   "360 camera walk-through se 3D site map minutes mein kaise banayein.",
+   "Industrial site audit mein time waste karna band karo. Ye dekho.",
+   "Site mapping ke liye mehenga Lidar setup khareedna band karo."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets civil contractors and infrastructure survey teams spending weeks on manual Lidar mapping, introducing spatial AI as a practical alternative.",
+  "title": "Turn Site Walk-throughs into 3D Spatial Maps with Vega AI",
+  "scenes": [
+   {
+    "purpose": "Hook - Challenge traditional slow Lidar scanning process",
+    "narration": "Lidar scanning par weeks waste karna band karo. Iski jagah ye dekho.",
+    "on_screen": "Stop Slow Site Scanning",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Traditional Lidar",
+    "right_label": "Vega AI Scanning",
+    "rows": [
+     {
+      "left": "Weeks of site scanning",
+      "right": "Minutes walk-through"
+     },
+     {
+      "left": "Expensive Lidar hardware",
+      "right": "Off-the-shelf 360 camera"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain the technology",
+    "narration": "Niantic ne Vega AI launch kiya hai jo photo aur video se 3D map banata hai.",
+    "on_screen": "3D Neural Mapping AI",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "360 Video Walk-through",
+     "Vega AI Engine Processing",
+     "Searchable 3D Neural Map"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "State the speed improvement metric from source",
+    "narration": "1-minute 360 video se 3D reconstruction pehle se 25 times fast ho jata hai.",
+    "on_screen": "25x Faster Reconstruction",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "1-min 360 camera footage",
+     "25x faster site processing",
+     "Minutes instead of months"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Highlight text search feature inside 3D scan",
+    "narration": "Is 3D scan mein aap plain text se fire extinguisher jaise objects dhoond sakte ho.",
+    "on_screen": "Text Search Inside 3D Map",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Search plain text queries",
+     "Locate fire extinguishers",
+     "Pinpoint photos within 17 cm"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Honest limitation and target audience check",
+    "narration": "Dhyan rahe, ye koi simple mobile app nahi balki developer API hai.",
+    "on_screen": "Requires Developer Integration",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Who It Is For",
+    "right_label": "Who It Is Not For",
+    "rows": [
+     {
+      "left": "EPC contractors & teams",
+      "right": "Small room decorators"
+     },
+     {
+      "left": "Dev API integrators",
+      "right": "Off-the-shelf app seekers"
+     }
+    ]
+   },
+   {
+    "purpose": "Payoff and comment trigger",
+    "narration": "Comment VEGA, main aapko Vega AI ke feature details DM kar dunga.",
+    "on_screen": "Comment VEGA for Info",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment VEGA For Full Breakdown",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How civil contractors and site survey teams can use spatial AI digital twins for site mapping. If you manage large civil construction sites or infrastructure projects, traditional Lidar scanning can take weeks or months. Niantic Spatial launched Vega, an AI model that turns 1-minute 360-degree walk-through videos into accurate 3D neural maps in just minutes. You can even search physical scans with plain text like fire extinguisher. Keep in mind: Vega is currently available as a developer API, so it requires custom technical integration rather than a plug-and-play phone app. Are your site survey teams testing 360-degree video captures yet? Comment VEGA for the complete feature breakdown.",
+  "hashtags": [
+   "#ConstructionTech",
+   "#SiteMapping",
+   "#SpatialAI",
+   "#CivilContractor",
+   "#DigitalTwin"
+  ],
+  "keywords": [
+   "spatial AI site mapping",
+   "360 camera construction scan",
+   "Niantic Vega digital twin",
+   "civil contractor tech",
+   "3D neural map Lidar alternative"
+  ],
+  "claims": [
+   {
+    "claim": "Niantic Spatial launched Vega to turn photos and sensor data into accurate 3D real-world maps.",
+    "source_id": 50
+   },
+   {
+    "claim": "Vega reconstructs a scene from 1-minute 360-degree video 25x faster than previous systems.",
+    "source_id": 50
+   },
+   {
+    "claim": "Vega can pinpoint photo locations inside a mapped scene to within 17 cm on average.",
+    "source_id": 50
+   },
+   {
+    "claim": "Scanned sites can be searched with plain text queries like fire extinguisher.",
+    "source_id": 50
+   },
+   {
+    "claim": "Vega is accessible via developer API, rolling out widely in January.",
+    "source_id": 50
+   }
+  ],
+  "dm_keyword": "VEGA",
+  "dm_text": "Niantic Spatial Vega AI Breakdown:\n1. Reconstructs 3D neural maps from 1-minute 360-degree video up to 25x faster than prior tools.\n2. Pinpoints location within 17 cm on average inside mapped sites.\n3. Plain text search allows searching unlabelled physical scans (e.g., typing fire extinguisher).\n4. Available via developer API rolling out in January (requires custom technical integration, not a simple mobile app).\nSource: MIT Tech Review."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Niantic Spatial launched Vega to turn photos and sensor data into accurate 3D real-world maps.",
+    "supported": true,
+    "note": "Backed by source article detailing Niantic Spatial's release of the Vega model."
+   },
+   {
+    "claim": "Vega reconstructs a scene from 1-minute 360-degree video 25x faster than previous systems.",
+    "supported": true,
+    "note": "Directly supported by the text mentioning 25x faster scene reconstruction from 1-minute 360 video."
+   },
+   {
+    "claim": "Vega can pinpoint photo locations inside a mapped scene to within 17 cm on average.",
+    "supported": true,
+    "note": "Supported by the source statement: 'figure out to within 17 centimeters, on average, where a photo from inside it was taken'."
+   },
+   {
+    "claim": "Scanned sites can be searched with plain text queries like fire extinguisher.",
+    "supported": true,
+    "note": "Explicitly stated in the article regarding natural language search inside unlabelled 3D scans."
+   },
+   {
+    "claim": "Vega is accessible via developer API, rolling out widely in January.",
+    "supported": true,
+    "note": "Supported by source detailing early-access API availability and wider January rollout."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The utility is targeted specifically at EPC/construction/survey tech teams; making sure the caption clearly frames this developer API requirement is essential so general retail/service SMBs don't expect a plug-and-play phone app."
+  ],
+  "fix_instructions": "The content and visuals are well-executed, accurate, and visually clean. Ready to publish as is. Ensure community management is prepared for technical DM inquiries regarding the API availability."
+ },
+ "rules": [],
+ "reasons": [
+  "practical_value 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.3,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R3-2026-12-09/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R3-2026-12-09/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R3-2026-12-09/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R3-2026-12-09/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R3-2026-12-09/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R3-2026-12-09/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.34,
+   5.96,
+   6.94,
+   5.85,
+   5.22,
+   4.99
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R3-2026-12-09/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Lidar scanning par weeks waste karna band karo. Iski jagah ye dekho.",
+ "log": [
+  "attempt 1: rules failed: ['scene 2 narration 20 words (want 4-14)', 'scene 4 narration 21 words (want 4-14)']",
+  "attempt 2: fail {'hook': 6, 'originality': 7, 'practical_value': 4, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 5} ['scene 3: compare needs rows', 'hook 6/10 (<8)', 'originality 7/10 (<8)', 'practical_value 4/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 7, 'practical_value': 5, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 5/10 (<8)', 'visual_integrity 6/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['practical_value 7/10 (<8)']"
+ ],
+ "material": "[50] MIT Tech Review AI — The creator of Pokémon Go has built an AI model that mirrors the real world\nURL: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/\nYou need to enable JavaScript to view this site. Skip to Content EXECUTIVE SUMMARY Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.\nToday’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be.\nThat’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.”\nIn the past, a company that wanted to map out one of its factories would have had to spend months scanning with lidar and stitching the data into a 3D model. With Vega, it can film a walk-through with an off-the-shelf 360-degree camera and get a reconstruction in minutes. That means sites can be regularly re-scanned to see what has changed. Although neural maps are designed to be read by other AIs, their understanding of the world also connects to language. Vega knows both where things are and what they are, so scanned sites can be searched with plain text: You can type in “fire extinguisher” or “pressure valve” to find such objects even if no one has labeled the scan.\nNiantic Spatial says Vega can reconstruct a scene from a minute of 360-degree video about 25 times faster than its previous system. The company was able to build San Francisco from aerial and street-level imagery over the course of a weekend. Once a neural map has been built, Vega can figure out to within 17 centimeters, on average, where a photo from inside it was taken—even if it was taken in different weather conditions, from an unusual angle, or years earlier.\nThe most obvious uses for this technology are in industrial infrastructure, Citron says: refineries, construction sites, data centers. Combined with other data, a neural map could reveal trends over time—that a hole in the roof of a building is getting bigger, for instance, or how construction traffic for a new data center is affecting the quality of the local roads.\nBut Niantic Spatial is also pitching Vega to robotics companies, which could cheaply map a location, train robots in a simulation built from that map, and then use the map to guide them around without having to rely on GPS. Any data the robots collect from their sensors or cameras could also be fed into the map to keep it current.\nThis could be one approach to tackling the “sim-to-real gap” —the difficulty that robots trained in simulation have achieving some tasks in the real world, which differs from their simulated world in tiny ways. In a pilot with the robotics company Flexion, Niantic Spatial says, a navigation model trained on its data succeeded 98% of the time, compared with 94% for the same model trained on synthetic data. Since May, the company has also been running a pilot with Coco Robotics, which operates wheeled delivery robots in cities across the US and Europe.\nBill Lakeland, the CEO of Spexi, a drone imaging company that has been working with Niantic Spatial for the last couple of years, says the technology has sped up the process of converting footage from drone flights into maps that his customers can use to solve problems. “Google Earth is pretty to look at, but from a business perspective, you don’t need to look at it,” Lakeland says. “You just need the answer to the question.” Eventually, he says, humans might never need to look at a map again. Instead, they’ll simply ask an AI model to show all the roofs in the city that need replacing, or the buildings damaged in last night’s storm, or the cracks in the sidewalk wider than three millimeters.\n“The problem is a data gap, and particularly a real-time data gap,” says Neil Barbour, an analyst at S&P Global who covers virtual 3D spaces. “As far as AI has come, it is missing an eye on the real world.” Barbour says Vega amounts to a “constantly updating digital twin that has layers of data that weren’t available to it before.”\nVega is now available to early-access customers through an API and will be rolled out more widely in January. Early users include the government of Singapore and the city of Rancho Cordova in California, which has mapped four square kilometers of its downtown by drone to use in a traffic simulation.\nSome of Vega’s roots lie in the augmented-reality mobile game Pokémon Go, which at one time let players opt in to donate scans of their surroundings for research. Citron says some of the ideas spawned during that period of the company’s history made their way into Vega. Even when the technology was focused on mobile gaming, it was always rooted in the real world. “Niantic would not be in the position it is right now had they not had that five-to-10-year experiment with Pokémon Go,” Barbour says.\n“We were looking at it wrong”: The explosive claim that’s upended the AI world\nAn exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\nI watched a humanoid robot clean my apartment. It felt like a taste of the future.\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\nAI is straining America’s open records systems\nStartups are mining public data for AI products, while citizens use chatbots to file more requests.\nGet the latest updates from MIT Technology Review\nDiscover special offers, top stories, upcoming events, and more.",
+ "id": "R3-2026-12-09",
+ "caption_final": "How civil contractors and site survey teams can use spatial AI digital twins for site mapping. If you manage large civil construction sites or infrastructure projects, traditional Lidar scanning can take weeks or months. Niantic Spatial launched Vega, an AI model that turns 1-minute 360-degree walk-through videos into accurate 3D neural maps in just minutes. You can even search physical scans with plain text like fire extinguisher. Keep in mind: Vega is currently available as a developer API, so it requires custom technical integration rather than a plug-and-play phone app. Are your site survey teams testing 360-degree video captures yet? Comment VEGA for the complete feature breakdown.\n\n#ConstructionTech #SiteMapping #SpatialAI #CivilContractor #DigitalTwin"
+}

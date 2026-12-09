@@ -1,0 +1,263 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Step-by-step guide to opting out of Google Search AI model training without losing search history",
+  "angle": "Protecting business web searches and shopping history from public model training using Google's new history setting.",
+  "audience_problem": "Business owners fear confidential market research and supplier queries will be used to train search models.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   37
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Google privacy setting",
+   "AI data training opt-out",
+   "Search Services History",
+   "business privacy"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 10,
+   "viral": 9
+  },
+  "total": 9.03
+ },
+ "piece": {
+  "hooks": [
+   "Business market research search karte ho Google par? Ye setting badlo.",
+   "Search history delete kiye bina Google AI training OFF kaise karein?",
+   "Google Search history ON rakho aur AI training STOP karo.",
+   "Google Maps aur Shopping history se AI train ho raha hai?",
+   "Confidential supplier queries ko Google AI training se aise bachayein."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly addresses business owners doing market research and supplier queries who want data privacy without losing history.",
+  "title": "Opt out of Google Search AI training",
+  "scenes": [
+   {
+    "purpose": "Hook - highlight business risk of search privacy",
+    "narration": "Business market research search karte ho Google par? Ye setting badlo.",
+    "on_screen": "Google Search Privacy Check",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Protect Your Business Searches",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the search services affected",
+    "narration": "Google Search, Maps aur Shopping ki future history AI models train karne me use hoti hai.",
+    "on_screen": "Services Used For Training",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Google Search",
+     "Google Maps",
+     "Google Shopping"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the change from old to new options",
+    "narration": "Pehle privacy ke liye poori search history turn off karni padti thi.",
+    "on_screen": "Old vs New Control",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Pehle",
+    "right_label": "Naya Option",
+    "rows": [
+     {
+      "left": "Delete History",
+      "right": "Keep History"
+     },
+     {
+      "left": "No AI Control",
+      "right": "Opt-out AI"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain the new granular feature",
+    "narration": "Ab Google naya control roll out kar raha hai. History ON rahegi, AI training OFF.",
+    "on_screen": "Granular Privacy Control",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Search History ON",
+     "AI Training Opt Out",
+     "Data Kept Private"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Action step for the user",
+    "narration": "Bas Search Services History page par jao aur opt out toggle select karo.",
+    "on_screen": "Steps To Opt Out",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Open Search History",
+     "Find Model Training",
+     "Select Opt Out"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and comment hook",
+    "narration": "Isse aapka research safe rahega. Comment GOOGLE, main direct link DM kar dunga.",
+    "on_screen": "Comment GOOGLE for Link",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment GOOGLE below",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to opt out of Google Search AI model training without losing search history. If you use Google Search, Maps, or Shopping for supplier research and market trends, Google is rolling out a new setting. You can now keep your search history active for convenient lookups while opting out of having future activity used to train generative AI models. Manage your privacy controls easily via your Search Services History page. How do you handle privacy when researching new suppliers online? Comment GOOGLE for direct steps.",
+  "hashtags": [
+   "#GoogleSearch",
+   "#DataPrivacy",
+   "#SmallBusinessIndia",
+   "#TechForBusiness"
+  ],
+  "keywords": [
+   "Google Search AI training opt out",
+   "Search Services History settings",
+   "Google Maps data privacy",
+   "Business search privacy",
+   "Google AI model training"
+  ],
+  "claims": [
+   {
+    "claim": "Google is introducing a setting to keep Search Services History on while opting out of AI model training.",
+    "source_id": 37
+   },
+   {
+    "claim": "This control applies to future activity in Google Search, Maps, and Shopping.",
+    "source_id": 37
+   },
+   {
+    "claim": "The setting can be managed on the Search Services History page as it rolls out globally.",
+    "source_id": 37
+   }
+  ],
+  "dm_keyword": "GOOGLE",
+  "dm_text": "Here is how to manage your Google Search AI training settings: 1. Visit your Google Search Services History page. 2. Look for the new model training control setting. 3. Keep Search Services History ON to save your search history. 4. Select opt-out so future activity in Google Search, Maps, and Shopping is not used to train generative AI models. Official details link: https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 7,
+   "visual_integrity": 6,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 6
+  },
+  "claims": [
+   {
+    "claim": "Google is introducing a setting to keep Search Services History on while opting out of AI model training.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "This control applies to future activity in Google Search, Maps, and Shopping.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "The setting can be managed on the Search Services History page as it rolls out globally.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 2 to Scene 5 rely entirely on generic text boxes and bullet cards rather than showing real or mocked UI screenshots of the Google Search Services History page."
+  ],
+  "issues": [
+   "The reel explains a setting toggle clearly in audio, but visually lacks UI references showing viewers what the Search Services History page actually looks like."
+  ],
+  "fix_instructions": "Add actual UI screen recordings or UI mockups of the Google Search Services History page in scenes 4 and 5 so users visually recognize where to tap."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 7/10 (<8)",
+  "narrative 7/10 (<8)",
+  "visual_integrity 6/10 (<8)",
+  "publish_readiness 6/10 (<7)"
+ ],
+ "meta": {
+  "duration": 35.5,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R1-2026-12-09/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R1-2026-12-09/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R1-2026-12-09/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R1-2026-12-09/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R1-2026-12-09/try3/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R1-2026-12-09/try3/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   2.86,
+   15.06,
+   3.13,
+   6.88,
+   3.48,
+   4.11
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-09/R1-2026-12-09/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Business market research search karte ho Google par? Ye setting badlo.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 6, 'originality': 5, 'practical_value': 6, 'natural_language': 6, 'accuracy': 7, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 4: rules failed: ['need 3-5 hashtags, got 1', 'scene 4: screenshot must be a product page from the sources, not an article']"
+ ],
+ "material": "[37] Google AI Blog — We're rolling out a new model training control for Search Services History.\nURL: https://blog.google/products-and-platforms/products/search/search-services-history-controls/\nWe're rolling out a new model training control for Search Services History. Nov 30, 2026\nWe’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months.\nTo review and manage your settings, visit your Search Services History page .\nYear in Search 2026: Explore this year’s top trending searches.\nCreate and edit images in Search with Nano Banana 3, our best image model yet.\nSee what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+ "id": "R1-2026-12-09",
+ "caption_final": "How to opt out of Google Search AI model training without losing search history. If you use Google Search, Maps, or Shopping for supplier research and market trends, Google is rolling out a new setting. You can now keep your search history active for convenient lookups while opting out of having future activity used to train generative AI models. Manage your privacy controls easily via your Search Services History page. How do you handle privacy when researching new suppliers online? Comment GOOGLE for direct steps.\n\n#GoogleSearch #DataPrivacy #SmallBusinessIndia #TechForBusiness"
+}
