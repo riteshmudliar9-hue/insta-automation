@@ -7679,7 +7679,7 @@
    "brand_consistency": 9,
    "publish_readiness": 9
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1796722369,
   "log": [],
   "dm_keyword": "APP",
@@ -7975,7 +7975,7 @@
      "line": "Product catalog photos edit karne ke liye ab designer ko alag se paise dena band kar do.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans forward slightly and raises his eyebrows with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Product catalog photos edit karne ke liye ab designer ko alag se paise dena band kar do.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 903,
      "file": null,
      "got_msg": null
     },
@@ -7986,7 +7986,7 @@
      "line": "Google Search me Nano Banana 3 se image layers me baant kar transparent background bana sakte ho.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his right (about 20 degrees), camera steady. Taps his index finger on his palm to emphasize the process. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Google Search me Nano Banana 3 se image layers me baant kar transparent background bana sakte ho.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 904,
      "file": null,
      "got_msg": null
     },
@@ -8166,10 +8166,15 @@
    "brand_consistency": 9,
    "publish_readiness": 7
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1796807555,
-  "log": [],
+  "log": [
+   "2026-12-09T19:23:52.659143+05:30 published https://www.instagram.com/p/Dguu7rmICW2/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18133153759866785",
+  "permalink": "https://www.instagram.com/p/Dguu7rmICW2/",
+  "published_at": "2026-12-09T19:23:52.659143+05:30"
  }
 ]
