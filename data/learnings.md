@@ -1,18 +1,18 @@
-# Learnings (auto-generated 2026-12-08)
+# Learnings (auto-generated 2026-12-09)
 
-## reels (n=30, median reach 19)
-- format checklist: 3.70x account median (n=2)
-- format case_study: 2.53x account median (n=1)
-- format problem_fix: 2.21x account median (n=10)
-- format tutorial: 1.86x account median (n=2)
-- format myth_fact: 1.41x account median (n=4)
+## reels (n=31, median reach 17)
+- format checklist: 3.73x account median (n=2)
+- format case_study: 2.55x account median (n=1)
+- format problem_fix: 2.23x account median (n=10)
+- format myth_fact: 1.42x account median (n=4)
+- format tutorial: 1.31x account median (n=3)
 - format tool_test: 1.03x account median (n=3)
-- format audience_q: 0.89x account median (n=1)
-- format demo: 0.61x account median (n=4)
+- format audience_q: 0.90x account median (n=1)
+- format demo: 0.62x account median (n=4)
 - format manual_vs_auto: 0.59x account median (n=3)
 - best hooks: Accounting aur GST sheets ke liye ChatGPT mat use karo. | Most AI agents crash when they hit real business data. Here is how to test. | Major banks aur airlines AI agents ko block kyon kar rahe hain?
-- weakest hooks: Client proposals manually banane mein hours waste mat karo. Ye dekho. | AI kaam ke liye ₹1.5 Lakh ka mehanga laptop mat khareedo.
-- median avg watch time: 2.6s
+- weakest hooks: Client proposals manually banane mein hours waste mat karo. Ye dekho. | Banner par static QR code print kar rahe ho? Ye mat karo.
+- median avg watch time: 2.8s
 
 ## carousels (n=34, median reach 1)
 - format problem_fix: 1.28x account median (n=6)
