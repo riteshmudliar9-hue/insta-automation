@@ -1,11 +1,11 @@
-# Learnings (auto-generated 2026-12-09)
+# Learnings (auto-generated 2026-12-10)
 
 ## reels (n=31, median reach 17)
 - format checklist: 3.73x account median (n=2)
 - format case_study: 2.55x account median (n=1)
 - format problem_fix: 2.23x account median (n=10)
 - format myth_fact: 1.42x account median (n=4)
-- format tutorial: 1.31x account median (n=3)
+- format tutorial: 1.28x account median (n=3)
 - format tool_test: 1.03x account median (n=3)
 - format audience_q: 0.90x account median (n=1)
 - format demo: 0.62x account median (n=4)
@@ -14,13 +14,13 @@
 - weakest hooks: Client proposals manually banane mein hours waste mat karo. Ye dekho. | Banner par static QR code print kar rahe ho? Ye mat karo.
 - median avg watch time: 2.8s
 
-## carousels (n=34, median reach 1)
-- format problem_fix: 1.28x account median (n=6)
+## carousels (n=38, median reach 1)
+- format problem_fix: 1.10x account median (n=7)
 - format manual_vs_auto: 1.00x account median (n=1)
-- format myth_fact: 0.83x account median (n=4)
-- format checklist: 0.72x account median (n=15)
 - format tutorial: 0.67x account median (n=5)
 - format audience_q: 0.67x account median (n=1)
+- format myth_fact: 0.67x account median (n=5)
+- format checklist: 0.64x account median (n=17)
 - format case_study: 0.50x account median (n=1)
 - format demo: 0.25x account median (n=1)
 - best hooks: Your invoices are visible to Google's ad algorithms | Why your AI subscriptions aren't increasing your shop's profit. | Are your AI chat links exposing your business data?
