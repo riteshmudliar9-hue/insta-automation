@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using Canva's new Cora AI agent to instantly convert client quotes into brand-styled pitch presentations",
+  "angle": "Stop manually transferring text into pitch decks—let AI build customized, branded presentations automatically.",
+  "audience_problem": "Spending hours formatting client quotes and proposals into visual slides for corporate buyers.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   18
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Canva Cora",
+   "proposal design",
+   "sales presentation",
+   "automation"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.45
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "log": [
+  "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "id": "R2-2026-12-10",
+ "caption_final": ""
+}

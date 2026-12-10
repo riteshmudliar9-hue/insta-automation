@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Preventing internal search AI agents from exposing unreleased pricing and salary files to staff",
+  "angle": "AI search agents pulling from business drives can accidentally leak confidential files to unauthorized employees.",
+  "audience_problem": "Business owners giving AI agents broad access to Google Drive or CRM without defining role-based read permissions.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   58
+  ],
+  "evergreen": true,
+  "keywords": [
+   "AI security",
+   "data privacy",
+   "permission audit",
+   "internal agents"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.67
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "log": [
+  "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "id": "R1-2026-12-10",
+ "caption_final": ""
+}

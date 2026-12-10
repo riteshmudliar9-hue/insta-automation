@@ -1,0 +1,41 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Digitizing family business trade secrets and traditional formulas into a searchable internal AI knowledge base",
+  "angle": "Don't let decades of specialized trade knowledge disappear—turn master recipes and formulas into a digital AI manual.",
+  "audience_problem": "Traditional Indian family businesses losing critical product formulas and vendor contacts during generational shifts.",
+  "format": "case_study",
+  "medium": "carousel",
+  "source_ids": [
+   84,
+   82
+  ],
+  "evergreen": true,
+  "keywords": [
+   "family business AI",
+   "heritage preservation",
+   "knowledge base",
+   "SME transition"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.38
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "log": [
+  "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "id": "C1-2026-12-10",
+ "caption_final": ""
+}

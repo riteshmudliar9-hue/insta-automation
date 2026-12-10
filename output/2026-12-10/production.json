@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-10",
+ "tag": "2026-12-10",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Preventing internal search AI agents from exposing unreleased pricing and salary files to staff",
+   "format": "problem_fix",
+   "total": 8.67,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Using Canva's new Cora AI agent to instantly convert client quotes into brand-styled pitch presentations",
+   "format": "tool_test",
+   "total": 8.45,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Linking Excel sheets dynamically to feed real-time sales data into AI analysis tools without copy-pasting",
+   "format": "tutorial",
+   "total": 8.44,
+   "scores": {
+    "relevance": 10,
+    "novelty": 6,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 10,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Digitizing family business trade secrets and traditional formulas into a searchable internal AI knowledge base",
+   "format": "case_study",
+   "total": 8.38,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Setting up automated customer feedback and review collection loops using Zapier and ChatGPT",
+   "format": "demo",
+   "total": 8.35,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Identifying and blocking malicious AI scrapers and bad bots draining your store bandwidth",
+   "format": "problem_fix",
+   "total": 8.24,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "When to automate customer service vs keeping human approvals to avoid losing client trust",
+   "format": "manual_vs_auto",
+   "total": 8.1,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Sharing interactive business calculators and tools across your team using Claude Explore Artifacts",
+   "format": "demo",
+   "total": 8.04,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Setting up custom Google Gemini 'Minis' to handle routine staff tasks inside Gmail and Drive",
+   "format": "tutorial",
+   "total": 8.01,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "How Sierra built an internal operational knowledge bot in 2 days using AI code agents",
+   "format": "case_study",
+   "total": 7.67,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Using AI document scanners to audit trade compliance paperwork and reduce regulatory red tape",
+   "format": "checklist",
+   "total": 7.62,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Connecting Claude Code directly to your business apps using Zapier MCP server",
+   "format": "tutorial",
+   "total": 7.57,
+   "scores": {
+    "relevance": 7,
+    "novelty": 9,
+    "hook_potential": 7,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "How to audit your business AI API query costs before scaling autonomous agents across operations",
+   "format": "checklist",
+   "total": 7.45,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "How to audit and back up your business webhooks before workflow platforms shut down",
+   "format": "checklist",
+   "total": 7.18,
+   "scores": {
+    "relevance": 7,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 5
+   }
+  }
+ ],
+ "rejected_ideas": [
+  [
+   "Linking Excel sheets dynamically to feed real-time sales data into AI analysis tools without copy-pasting",
+   "low relevance or novelty"
+  ]
+ ],
+ "items": [
+  {
+   "id": "R1-2026-12-10",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Preventing internal search AI agents from exposing unreleased pricing and salary files to staff",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "log": [
+    "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  },
+  {
+   "id": "R2-2026-12-10",
+   "kind": "reel",
+   "format": "tool_test",
+   "topic": "Using Canva's new Cora AI agent to instantly convert client quotes into brand-styled pitch presentations",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "log": [
+    "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  },
+  {
+   "id": "R3-2026-12-10",
+   "kind": "reel",
+   "format": "demo",
+   "topic": "Setting up automated customer feedback and review collection loops using Zapier and ChatGPT",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "log": [
+    "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  },
+  {
+   "id": "C1-2026-12-10",
+   "kind": "carousel",
+   "format": "case_study",
+   "topic": "Digitizing family business trade secrets and traditional formulas into a searchable internal AI knowledge base",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "log": [
+    "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 5,
+  "tts": 17,
+  "failed": 4
+ }
+}

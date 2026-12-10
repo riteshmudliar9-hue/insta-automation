@@ -1,0 +1,40 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Setting up automated customer feedback and review collection loops using Zapier and ChatGPT",
+  "angle": "Turn completed orders into Google reviews and repeat sales automatically without typing manual follow-up messages.",
+  "audience_problem": "Business owners forgetting to collect feedback or send care instructions after delivering customer products.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   67
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Zapier ChatGPT",
+   "customer feedback",
+   "review automation",
+   "post-sale workflow"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 7,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.35
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "log": [
+  "attempt 1: review unavailable (Gemini unavailable (gemini-3.1-flash-lite: HTTP 503))"
+ ],
+ "id": "R3-2026-12-10",
+ "caption_final": ""
+}
