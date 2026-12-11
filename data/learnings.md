@@ -1,4 +1,4 @@
-# Learnings (auto-generated 2026-12-10)
+# Learnings (auto-generated 2026-12-11)
 
 ## reels (n=31, median reach 17)
 - format checklist: 3.73x account median (n=2)
