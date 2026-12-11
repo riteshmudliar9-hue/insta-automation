@@ -1,0 +1,44 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Automating inbound customer telephone inquiries using low-latency Indian voice AI models",
+  "angle": "Deploy ultra-fast Hindi and regional voice AI to handle store order calls and appointment bookings 24/7 without extra phone staff.",
+  "audience_problem": "Traders miss lucrative incoming telephone orders during peak business hours or after closing time.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   82
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Voice AI",
+   "Smallest AI",
+   "Call automation",
+   "Inbound sales",
+   "Regional voice"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.83
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "log": [
+  "attempt 1: rules failed: ['total narration 104 words (want 40-85, i.e. 15-35 s)', 'scene 4 narration 22 words (want 4-14)', 'scene 5 narration 22 words (want 4-14)']",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "id": "R2-2026-12-11",
+ "caption_final": ""
+}

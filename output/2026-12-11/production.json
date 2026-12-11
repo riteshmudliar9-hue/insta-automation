@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-11",
+ "tag": "2026-12-11",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Verifying fake wholesale payment screenshots and vendor certificates using C2PA tools",
+   "format": "problem_fix",
+   "total": 9.55,
+   "scores": {
+    "relevance": 10,
+    "novelty": 9,
+    "hook_potential": 10,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Preparing your WhatsApp customer support bots for WhatsApp AI agent bans and RCS fallbacks",
+   "format": "problem_fix",
+   "total": 8.85,
+   "scores": {
+    "relevance": 10,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Automating inbound customer telephone inquiries using low-latency Indian voice AI models",
+   "format": "tool_test",
+   "total": 8.83,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Eliminating manual inventory errors by dynamically linking Excel stock ledgers across files",
+   "format": "manual_vs_auto",
+   "total": 8.71,
+   "scores": {
+    "relevance": 10,
+    "novelty": 6,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 10,
+    "evidence": 10,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Monetizing unused commercial property parking spaces using IoT barriers and rental apps",
+   "format": "case_study",
+   "total": 8.69,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Using Google Analytics Ask Advisor for instant store sales insights without complex custom reporting",
+   "format": "tutorial",
+   "total": 8.61,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Preventing AI research agents from leaking confidential salary and margin sheets during daily searches",
+   "format": "checklist",
+   "total": 8.45,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Upskilling shop staff with free official AI & tech courses from IBM and Microsoft",
+   "format": "checklist",
+   "total": 8.43,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 10,
+    "feasibility": 10,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Setting up computer-based calling and AI transcribing to record phone orders accurately",
+   "format": "tutorial",
+   "total": 8.31,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Building dynamic digital storefronts for contractors using text-prompt vibe-coding AI tools",
+   "format": "tool_test",
+   "total": 8.23,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Reducing overdue B2B receivables using automated cash intelligence and smart reminder schedules",
+   "format": "problem_fix",
+   "total": 8.23,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Connecting Claude Code to Zapier MCP server to automate shop backend tasks using simple English",
+   "format": "demo",
+   "total": 8.18,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Determining when to use full customer bot automation vs keeping human staff in the loop",
+   "format": "checklist",
+   "total": 7.78,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Automating marketing creative and e-commerce syncing across Shopify, HubSpot, and Slack",
+   "format": "tutorial",
+   "total": 7.73,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  }
+ ],
+ "rejected_ideas": [
+  [
+   "Eliminating manual inventory errors by dynamically linking Excel stock ledgers across files",
+   "low relevance or novelty"
+  ]
+ ],
+ "items": [
+  {
+   "id": "R1-2026-12-11",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Verifying fake wholesale payment screenshots and vendor certificates using C2PA tools",
+   "hook": "Kya wo supplier photo real hai? AI provenance check karo.",
+   "approved": false,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 7,
+    "visual_integrity": 6,
+    "pacing": 7,
+    "brand_consistency": 8,
+    "publish_readiness": 6
+   },
+   "reasons": [
+    "dm_text has 28 words (want 60-150)",
+    "originality 7/10 (<8)",
+    "narrative 7/10 (<8)",
+    "visual_integrity 6/10 (<8)",
+    "publish_readiness 6/10 (<7)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 5, 'originality': 5, 'practical_value': 2, 'natural_language': 7, 'accuracy': 3, 'narrative': 4, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 2} ['hook 5/10 (<8)', 'originality 5/10 (<8)', 'practical_value 2/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 3: fail {'hook': 6, 'originality': 6, 'practical_value': 3, 'natural_language': 8, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 3} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 3/10 (<8)', 'accuracy 4/10 (<8)']",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['dm_text has 28 words (want 60-150)', 'originality 7/10 (<8)', 'narrative 7/10 (<8)', 'visual_integrity 6/10 (<8)']"
+   ],
+   "dir": "output/2026-12-11/R1-2026-12-11/try4",
+   "duration": 33.9,
+   "voice": "edge"
+  },
+  {
+   "id": "R2-2026-12-11",
+   "kind": "reel",
+   "format": "tool_test",
+   "topic": "Automating inbound customer telephone inquiries using low-latency Indian voice AI models",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "log": [
+    "attempt 1: rules failed: ['total narration 104 words (want 40-85, i.e. 15-35 s)', 'scene 4 narration 22 words (want 4-14)', 'scene 5 narration 22 words (want 4-14)']",
+    "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  },
+  {
+   "id": "R3-2026-12-11",
+   "kind": "reel",
+   "format": "tutorial",
+   "topic": "Using Google Analytics Ask Advisor for instant store sales insights without complex custom reporting",
+   "hook": "Website par sales kyun giri? Ab Google Analytics se seedhe poochho.",
+   "approved": false,
+   "attempts": 1,
+   "scores": {
+    "hook": 7,
+    "originality": 7,
+    "practical_value": 6,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 7,
+    "visual_integrity": 6,
+    "pacing": 7,
+    "brand_consistency": 8,
+    "publish_readiness": 6
+   },
+   "reasons": [
+    "scene 5 narration 21 words (want 4-14)",
+    "hook 7/10 (<8)",
+    "originality 7/10 (<8)",
+    "practical_value 6/10 (<8)",
+    "narrative 7/10 (<8)",
+    "visual_integrity 6/10 (<8)",
+    "publish_readiness 6/10 (<7)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 5 narration 21 words (want 4-14)', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)']",
+    "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 3: rules failed: ['scene 4: compare needs rows', 'scene 5 narration 19 words (want 4-14)']",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": "output/2026-12-11/R3-2026-12-11/try1",
+   "duration": 34.2,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2026-12-11",
+   "kind": "carousel",
+   "format": "problem_fix",
+   "topic": "Preparing your WhatsApp customer support bots for WhatsApp AI agent bans and RCS fallbacks",
+   "hook": "WhatsApp cracking down on AI bots: what merchants must fix",
+   "approved": false,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 7,
+    "natural_language": 7,
+    "accuracy": 8,
+    "narrative": 7,
+    "visual_integrity": 9,
+    "pacing": 7,
+    "brand_consistency": 8,
+    "publish_readiness": 6
+   },
+   "reasons": [
+    "originality 7/10 (<8)",
+    "practical_value 7/10 (<8)",
+    "natural_language 7/10 (<8)",
+    "narrative 7/10 (<8)",
+    "publish_readiness 6/10 (<7)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 6, 'originality': 5, 'practical_value': 5, 'natural_language': 6, 'accuracy': 6, 'narrative': 6, 'visual_integrity': 8, 'pacing': 6, 'brand_consistency': 7, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 6/10 (<8)']",
+    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 9, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 7/10 (<8)']",
+    "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 7, 'accuracy': 6, 'narrative': 6, 'visual_integrity': 8, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 7/10 (<8)', 'accuracy 6/10 (<8)']"
+   ],
+   "dir": "output/2026-12-11/C1-2026-12-11/try2",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 24,
+  "tts": 25,
+  "failed": 0
+ }
+}
