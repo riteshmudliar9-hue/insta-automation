@@ -1,0 +1,280 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "How to verify if a competitor's visual proof or supplier invoice image is AI-generated",
+  "angle": "Protect your trade business from fake machinery photos and altered payment screenshots using free C2PA metadata verification tools.",
+  "audience_problem": "Contractors and traders receiving digital images of materials or receipts can get scammed by AI-edited images.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   11,
+   30
+  ],
+  "evergreen": true,
+  "keywords": [
+   "C2PA metadata",
+   "SynthID Detector",
+   "fake invoice detection",
+   "business fraud prevention"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.61
+ },
+ "piece": {
+  "hooks": [
+   "Supplier ki machinery photo real hai ya AI edited? Aise check karo.",
+   "Fake supplier photos se fraud mat hone do. Ye check karo.",
+   "WhatsApp par supplier photo aayi? Pehle C2PA metadata check karo.",
+   "Supplier photo fake lag rahi hai? Google SynthID Detector use karo.",
+   "AI edited payment proof ya stock photo ko aise pakdo."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly addresses a real risk (fake machinery photos from suppliers) and promises a concrete verification technique without hype.",
+  "title": "How to Verify Supplier Photos with C2PA and SynthID",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Supplier ki machinery photo real hai ya AI edited? Aise check karo.",
+    "on_screen": "Detect Fake Photos",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Check Fake Supplier Photos",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "WhatsApp Caveat",
+    "narration": "Dhyaan rahe, WhatsApp par photo as document mangvao. Normal photo se metadata delete hota hai.",
+    "on_screen": "WhatsApp Document Rule",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Ask for Document format",
+     "Preserves C2PA metadata",
+     "Normal photo strips EXIF"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain C2PA",
+    "narration": "C2PA credentials se image ki edit history aur apps ka pata chalta hai.",
+    "on_screen": "C2PA Metadata Scan",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Image Upload",
+     "C2PA Metadata Scan",
+     "Edit History Revealed"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "SynthID Tool",
+    "narration": "Google SynthID Detector images mein C2PA credentials aur AI watermarking check karta hai.",
+    "on_screen": "SynthID Detector",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Standard Image",
+    "right_label": "SynthID Check",
+    "rows": [
+     {
+      "left": "No verification",
+      "right": "Checks C2PA"
+     },
+     {
+      "left": "Hidden edits",
+      "right": "Detects watermark"
+     }
+    ]
+   },
+   {
+    "purpose": "Supported Ecosystem",
+    "narration": "SynthID OpenAI, Apple aur NVIDIA ke AI content ko bhi spot karta hai.",
+    "on_screen": "Supported Platforms",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "OpenAI",
+     "NVIDIA",
+     "Apple",
+     "Canon & Sony"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "API and Call to Action",
+    "narration": "Verify AI API digital signatures scan karta hai. Comment C2PA, main guide DM kar dunga.",
+    "on_screen": "Comment C2PA Now",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment C2PA For Steps",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to check if supplier photos or material bills are fake using C2PA metadata tools. When suppliers send photos of machinery or stock, AI editing can hide defects or create fake visual proofs. You can verify image authenticity using C2PA Content Credentials and Google SynthID Detector. C2PA tracks editing history, tools used like Photoshop, and camera data from brands like Canon or Sony. SynthID also spots AI watermarks from OpenAI, Apple, and NVIDIA. Important note: WhatsApp strips EXIF and C2PA metadata when sending images as standard media. Always ask suppliers to send photos as Document attachments to preserve metadata. For automated checks, Google Cloud offers the Verify AI API to scan pixel patterns and digital signatures. Comment C2PA for the step-by-step verification guide.",
+  "hashtags": [
+   "#C2PAMetadata",
+   "#SynthID",
+   "#BusinessSecurity",
+   "#TradeIndia",
+   "#TechForBusiness"
+  ],
+  "keywords": [
+   "C2PA metadata",
+   "SynthID detector",
+   "Verify AI API",
+   "fake image detection",
+   "supplier photo verification"
+  ],
+  "claims": [
+   {
+    "claim": "Google SynthID Detector checks uploaded images for C2PA Content Credentials alongside SynthID watermarks.",
+    "source_id": 30
+   },
+   {
+    "claim": "C2PA content credentials provide details like apps used to edit, tools used, and a timeline of file changes.",
+    "source_id": 11
+   },
+   {
+    "claim": "C2PA credentials have support from Adobe Photoshop and camera makers like Canon, Nikon, and Sony.",
+    "source_id": 11
+   },
+   {
+    "claim": "SynthID watermarking partners include OpenAI, NVIDIA, Kakao, Apple, and HeyGen.",
+    "source_id": 30
+   },
+   {
+    "claim": "Google Cloud Verify AI API checks image pixels for generative AI characteristics and checks C2PA metadata including cryptographic digital signatures and edit history.",
+    "source_id": 11
+   }
+  ],
+  "dm_keyword": "C2PA",
+  "dm_text": "Here is how to verify supplier photos using C2PA metadata:\n\n1. Always ask suppliers to send photos as 'Document' on WhatsApp, as regular media uploads strip C2PA metadata.\n2. Upload the file to C2PA metadata tools or Google SynthID Detector to view edit history and app details (supported by Adobe, Canon, Nikon, Sony).\n3. SynthID Detector also spots AI watermarks from partners like OpenAI, NVIDIA, Apple, Kakao, and HeyGen.\n4. For automated business checks, Google Cloud Verify AI API inspects image pixels and cryptographic digital signatures."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Google SynthID Detector checks uploaded images for C2PA Content Credentials alongside SynthID watermarks.",
+    "supported": true,
+    "note": "Fully supported by Source [30] and [11]."
+   },
+   {
+    "claim": "C2PA content credentials provide details like apps used to edit, tools used, and a timeline of file changes.",
+    "supported": true,
+    "note": "Fully supported by Source [11]."
+   },
+   {
+    "claim": "C2PA credentials have support from Adobe Photoshop and camera makers like Canon, Nikon, and Sony.",
+    "supported": true,
+    "note": "Fully supported by Source [11]."
+   },
+   {
+    "claim": "SynthID watermarking partners include OpenAI, NVIDIA, Kakao, Apple, and HeyGen.",
+    "supported": true,
+    "note": "Fully supported by Source [30]."
+   },
+   {
+    "claim": "Google Cloud Verify AI API checks image pixels for generative AI characteristics and checks C2PA metadata including cryptographic digital signatures and edit history.",
+    "supported": true,
+    "note": "Fully supported by Source [11]."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1 & Scene 6: Graphic cards are plain text inside rectangular frames, lacking visual depth or descriptive iconography.",
+   "Scene 5: The card lists 'Canon & Sony' alongside AI platforms under 'Supported Platforms', which mixes SynthID software partners with C2PA hardware camera manufacturers."
+  ],
+  "issues": [
+   "Scene 5 narration mentions SynthID spotting OpenAI, Apple, and NVIDIA content, but the visual graphic displays 'Canon & Sony' in the same list. Canon & Sony support C2PA hardware metadata rather than SynthID watermarking directly."
+  ],
+  "fix_instructions": "In Scene 5, separate the C2PA hardware camera partners (Canon & Sony) from SynthID software watermark partners (OpenAI, NVIDIA, Apple, HeyGen) in the graphic to avoid confusing C2PA credentials with SynthID watermarking. Add visual icons or mock UI frames to Scene 1 and Scene 6 to make them visually distinct."
+ },
+ "rules": [],
+ "reasons": [
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.5,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R2-2026-12-12/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R2-2026-12-12/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R2-2026-12-12/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R2-2026-12-12/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R2-2026-12-12/try3/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R2-2026-12-12/try3/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.76,
+   6.39,
+   4.72,
+   6.15,
+   5.69,
+   6.75
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R2-2026-12-12/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Supplier ki machinery photo real hai ya AI edited? Aise check karo.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 8, 'practical_value': 5, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['visual_integrity 7/10 (<8)']",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "material": "[11] The Verge AI — Google’s SynthID Detector is checking for C2PA metadata now\nURL: https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video\nGoogle’s SynthID Detector is checking for C2PA metadata now | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nGoogle’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿\nGoogle’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿\nStevie Bonifield Dec 11, 2026, 11:13 PM UTC Link\nStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI. Now Google’s SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nSynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it’s only supported by a few companies currently, including OpenAI , Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or tools they used to create and edit it, assets used in the image, and a timeline of changes to the file.\nGoogle’s AI content detector is rolling out globally.\nGoogle also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID. Additionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday. Verify AI checks image pixels for generative AI characteristics and checks for C2PA metadata, including “cryptographic digital signatures, certified signing entity, model name, and recorded edit history.”\nThe minimalist phones are starting to figure it out\nHouse House confirms it pulled Untitled Goose Game from Xbox\nThe Odyssey 4K Blu-ray is supposed to look that way\nThis is Microsoft’s new Windows 11 wallpaper\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[30] Google AI Blog — New updates to SynthID Detector\nURL: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/\nNew updates to SynthID Detector Dec 10, 2026\nSynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.\nPlayground is expanding to more countries and languages around the world.\nSearch Live adds new visual responses for your voice conversations.\nOur work with the Farm Bureau to support U.S. farmers\nTry your Google AI Ultra plan in eligible coding agents",
+ "id": "R2-2026-12-12",
+ "caption_final": "How to check if supplier photos or material bills are fake using C2PA metadata tools. When suppliers send photos of machinery or stock, AI editing can hide defects or create fake visual proofs. You can verify image authenticity using C2PA Content Credentials and Google SynthID Detector. C2PA tracks editing history, tools used like Photoshop, and camera data from brands like Canon or Sony. SynthID also spots AI watermarks from OpenAI, Apple, and NVIDIA. Important note: WhatsApp strips EXIF and C2PA metadata when sending images as standard media. Always ask suppliers to send photos as Document attachments to preserve metadata. For automated checks, Google Cloud offers the Verify AI API to scan pixel patterns and digital signatures. Comment C2PA for the step-by-step verification guide.\n\n#C2PAMetadata #SynthID #BusinessSecurity #TradeIndia #TechForBusiness"
+}

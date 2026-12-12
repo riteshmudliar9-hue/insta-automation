@@ -1,0 +1,43 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "How to spot 'Search Smuggling' when using AI tools to research raw material suppliers",
+  "angle": "AI research bots can subtly bias vendor suggestions toward sponsors; verify raw data before making bulk purchases.",
+  "audience_problem": "Traders and contractors rely on ChatGPT or Perplexity for supplier suggestions without realizing search prompts can be rigged.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   20
+  ],
+  "evergreen": true,
+  "keywords": [
+   "AI search smuggling",
+   "supplier research",
+   "raw material sourcing",
+   "ChatGPT research"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.6
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 4: rules failed: ['scene 2 narration 22 words (want 4-14)', 'scene 3: compare needs rows', 'scene 5 narration 20 words (want 4-14)']"
+ ],
+ "log": [
+  "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: rules failed: ['scene 2 narration 22 words (want 4-14)', 'scene 3: compare needs rows', 'scene 5 narration 20 words (want 4-14)']"
+ ],
+ "id": "R3-2026-12-12",
+ "caption_final": ""
+}

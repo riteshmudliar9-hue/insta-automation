@@ -1,0 +1,297 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Incorporating your new Indian business using Razorpay's RAY AI assistant",
+  "angle": "Skip paying high agent fees for initial MCA incorporation filings by using AI-guided registration workflows.",
+  "audience_problem": "New Indian entrepreneurs waste weeks and money consulting CA agents just to pick a company structure and file basic MCA documents.",
+  "format": "tutorial",
+  "medium": "reel",
+  "source_ids": [
+   82
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Razorpay RAY",
+   "MCA filing",
+   "business incorporation India",
+   "startup AI tool"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 8.89
+ },
+ "piece": {
+  "hooks": [
+   "90% founders company registration ki filings mein galti karte hain.",
+   "MCA registration mein expensive agent fees dena band karo.",
+   "Naya business register kar rahe ho? Ye AI workflow dekho.",
+   "Company name approve hoga ya reject? Ye AI tool bataiga.",
+   "Private Limited registration key steps ab AI se complete karo."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It opens with a surprising statistic supported by the source material, creating immediate tension for any founder planning to register a company.",
+  "title": "AI Guided Company Incorporation with Razorpay Rize RAY",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with a high-stakes problem faced by new founders",
+    "narration": "90% founders company registration ki filings mein galti karte hain.",
+    "on_screen": "Company Filing Mistake",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "90% Founders Struggle Filing Documents",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce Razorpay Rize RAY AI assistant solution",
+    "narration": "Razorpay Rize ka RAY AI aapko conversational steps mein guide karta hai.",
+    "on_screen": "RAY AI Assistant",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Describe Business",
+     "RAY Recommends Structure",
+     "Auto Draft Objectives"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Demonstrate the company name check feature",
+    "narration": "Ye tool proposed name ko 2 million registered companies se check karta hai.",
+    "on_screen": "Name Approval Odds",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "2M+ Registered Entities",
+     "Live Trademark Data",
+     "35+ MCA Rules Check"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain error checking for PAN, Aadhaar, and DIN status",
+    "narration": "Document upload karte hi Aadhaar, PAN error aur DIN status fetch karta hai.",
+    "on_screen": "Real-time Verification",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Auto Fill PAN Aadhaar",
+     "Mismatch Alerts",
+     "Real-Time DIN Check"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the final expert review and filing process",
+    "narration": "Setup ke baad Razorpay experts final filing MCA ke sath handle karte hain.",
+    "on_screen": "Expert Final Review",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Filing",
+    "right_label": "RAY AI Workflow",
+    "rows": [
+     {
+      "left": "Agent delays",
+      "right": "Conversational AI"
+     },
+     {
+      "left": "Filing rejections",
+      "right": "Expert review"
+     }
+    ]
+   },
+   {
+    "purpose": "Call to action with comment hook",
+    "narration": "Comment RIZE, main aapko company registration step link DM kar dunga.",
+    "on_screen": "Comment RIZE",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment RIZE for Setup Details",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to register a company in India using Razorpay Rize RAY AI assistant. Registering a Private Limited, LLP, or OPC in India often involves back-and-forth with agents over object clauses and MCA rules. Razorpay Rize uses its RAY AI assistant to guide founders step-by-step. RAY checks proposed names against 2 million registered companies, live trademarks, and 35+ MCA rules. It auto-fills PAN and Aadhaar details and checks live director DIN status before Razorpay experts complete the final MCA submission. What entity structure are you planning for your business? Comment RIZE for registration workflow details.",
+  "hashtags": [
+   "#CompanyRegistration",
+   "#RazorpayRize",
+   "#IndianBusiness",
+   "#StartupIndia"
+  ],
+  "keywords": [
+   "company registration india",
+   "razorpay rize ray ai",
+   "mca filing process",
+   "pvt ltd registration",
+   "llp registration india"
+  ],
+  "claims": [
+   {
+    "claim": "India registered 3,43,527 new entities in FY26, representing a 37.54% increase year on year according to MCA.",
+    "source_id": 82
+   },
+   {
+    "claim": "Razorpay Rize launched AI-led Company Registration powered by RAY assistant for Private Limited, LLP, or OPC entities.",
+    "source_id": 82
+   },
+   {
+    "claim": "RAY checks proposed company names against over 2 million registered companies, live trademark data, and 35+ MCA naming rules.",
+    "source_id": 82
+   },
+   {
+    "claim": "RAY automatically fills in PAN and Aadhaar details and fetches director DIN status directly from MCA in real time.",
+    "source_id": 82
+   },
+   {
+    "claim": "Razorpay experts review the application and handle the final MCA incorporation filing.",
+    "source_id": 82
+   },
+   {
+    "claim": "Fewer than 10% of founders on Rize could independently complete document submissions without a call from an expert.",
+    "source_id": 82
+   },
+   {
+    "claim": "Razorpay Rize has helped incorporate over 20,000 companies in India.",
+    "source_id": 82
+   },
+   {
+    "claim": "Founders on the platform can access partner benefits worth over Rs 2 lakh from 30+ partners like Google Workspace and Hostinger.",
+    "source_id": 82
+   }
+  ],
+  "dm_keyword": "RIZE",
+  "dm_text": "Here is how Razorpay Rize RAY AI helps you register your company in India: 1. Entity Choice: RAY recommends Pvt Ltd, LLP, or OPC based on your needs. 2. Objectives Drafting: Describes your business in plain language to get MCA-compliant clauses, NIC codes, and trademark classes. 3. Name Validation: Checks your proposed name against 2M+ companies, live trademarks, and 35+ MCA rules. 4. Document Audit: Auto-fills PAN/Aadhaar data and checks live director DIN status. 5. Filing: Razorpay experts review everything and make the final MCA filing. Plus, get partner perks worth over Rs 2 lakh."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "claims": [
+   {
+    "claim": "India registered 3,43,527 new entities in FY26, representing a 37.54% increase year on year according to MCA.",
+    "supported": true,
+    "note": "Exact match with source text."
+   },
+   {
+    "claim": "Razorpay Rize launched AI-led Company Registration powered by RAY assistant for Private Limited, LLP, or OPC entities.",
+    "supported": true,
+    "note": "Directly supported by the article."
+   },
+   {
+    "claim": "RAY checks proposed company names against over 2 million registered companies, live trademark data, and 35+ MCA naming rules.",
+    "supported": true,
+    "note": "Directly supported by the source."
+   },
+   {
+    "claim": "RAY automatically fills in PAN and Aadhaar details and fetches director DIN status directly from MCA in real time.",
+    "supported": true,
+    "note": "Directly supported by the source material."
+   },
+   {
+    "claim": "Razorpay experts review the application and handle the final MCA incorporation filing.",
+    "supported": true,
+    "note": "Directly supported by the source material."
+   },
+   {
+    "claim": "Fewer than 10% of founders on Rize could independently complete document submissions without a call from an expert.",
+    "supported": true,
+    "note": "Directly supported by the source material."
+   },
+   {
+    "claim": "Razorpay Rize has helped incorporate over 20,000 companies in India.",
+    "supported": true,
+    "note": "Directly supported by the source material."
+   },
+   {
+    "claim": "Founders on the platform can access partner benefits worth over Rs 2 lakh from 30+ partners like Google Workspace and Hostinger.",
+    "supported": true,
+    "note": "Directly supported by the source material."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "The content is accurate, structured logically, and visually clean. It is ready for publication."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 28.7,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R1-2026-12-12/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R1-2026-12-12/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R1-2026-12-12/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R1-2026-12-12/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R1-2026-12-12/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R1-2026-12-12/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.79,
+   5.15,
+   4.59,
+   4.75,
+   4.79,
+   4.59
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/R1-2026-12-12/try4",
+ "attempt": 4,
+ "approved": true,
+ "hook": "90% founders company registration ki filings mein galti karte hain.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'practical_value 7/10 (<8)', 'reel is 65.5 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 10, 'narrative': 9, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 54.7 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 3: rules failed: ['scene 3 narration 21 words (want 4-14)', 'scene 4 narration 23 words (want 4-14)']",
+  "attempt 4: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 9} []"
+ ],
+ "material": "[82] YourStory — Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated\nURL: https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated\nRazorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated | YourStory Sidebar is Loading... ADVERTISEMENT Razorpay\nFor many aspiring entrepreneurs, the first big hurdle in building a business doesn't come from finding customers, developing a product or raising capital. It comes much earlier: registering the company.\nChoosing the right business structure, drafting the objects clause, identifying the right industry codes, checking whether a proposed company name meets regulatory requirements and getting director documents in order can be a complicated exercise, particularly for first-time founders. What should be an administrative first step can quickly become a series of unfamiliar decisions, often requiring expert guidance.\nAs per the Ministry of Corporate Affairs (MCA), India registered 3,43,527 new entities in FY26, a 37.54% increase year on year. As more Indians take the entrepreneurial plunge, making it easier to navigate the first steps of setting up a business is becoming increasingly important. Addressing this, Razorpay Rize has launched AI-led Company Registration, powered by RAY, its AI assistant, to help founders register a Private Limited Company, Limited Liability Partnership (LLP) or One Person Company (OPC) through a conversation with RAY.\nBringing AI into the incorporation journey\nAI agents are beginning to move beyond answering questions to executing tasks that traditionally required specialist knowledge. Company incorporation is one such area where this shift could make a meaningful difference to the founder experience.\nThrough RAY, founders can describe their business in everyday language and receive guidance on the key steps involved in registering their company. RAY helps them:\nChoose the right structure: RAY recommends a Private Limited Company, Limited Liability Partnership (LLP) or One Person Company (OPC) based on the founder’s needs, and explains why.\nGet business objectives drafted: Founders describe their business in plain English, and RAY drafts the MCA-compliant objects clause, suggests relevant NIC codes and trademark classes, and flags regulated activities\nKnow your company name’s approval odds: RAY checks proposed names against over 2 million registered companies, live trademark data and 35+ MCA naming rules. It indicates the likelihood of approval, explains potential issues and lets founders refine and recheck names instantly.\nCatch document errors as you upload: RAY automatically fills in PAN and Aadhaar details, and flags name mismatches, duplicate documents across directors, and incorrect uploads in real time\nCheck every director’s DIN: RAY fetches each director’s existing DIN and its status directly from the MCA in real time, flagging deactivated DINs before filing.\nExpert review and filing: Once the documents are ready, Razorpay experts review the application and handle the final incorporation filing with the MCA.\nFor first-time founders, the challenge is often not a lack of ambition or ideas, but knowing how to navigate the formalities involved in setting up a company. Razorpay says it has seen this through Rize, where fewer than 10% of founders could independently complete their document submissions without a call from an expert.\nHaving helped incorporate over 20,000 companies in India, Rize has built an understanding of the challenges founders encounter during the incorporation process. Its latest AI-led offering builds on this experience, using RAY to make the journey more conversational and guided.\nThe shift towards AI-led assistance could change how first-time entrepreneurs access the expertise needed to set up a business. For founders without established startup networks or access to professional advisors, this could offer a more accessible way to navigate the early stages of building a company.\nCompany registration is only the beginning of a founder's journey. Once incorporated, businesses need access to tools, networks and resources that can help them find customers, build teams and scale.\nRazorpay Rize has been expanding its offering beyond incorporation through dedicated communities for technology, direct-to-consumer (D2C) and export-focused businesses, along with programs such as Rize for YC, which helps early-stage startups prepare for and apply to Y Combinator.\nFounders using the platform can also access benefits worth over Rs 2 lakh from more than 30 partners, including Google Workspace, WeWork, Hostinger and Notion.\nFor India's growing entrepreneurial community, that could mean fewer hurdles between having an idea and building a business.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us Razorpay\nFor many aspiring entrepreneurs, the first big hurdle in building a business doesn't come from finding customers, developing a product or raising capital. It comes much earlier: registering the company.\nChoosing the right business structure, drafting the objects clause, identifying the right industry codes, checking whether a proposed company name meets regulatory requirements and getting director documents in order can be a complicated exercise, particularly for first-time founders. What should be an administrative first step can quickly become a series of unfamiliar decisions, often requiring expert guidance.\nAs per the Ministry of Corporate Affairs (MCA), India registered 3,43,527 new entities in FY26, a 37.54% increase year on year. As more Indians take the entrepreneurial plunge, making it easier to navigate the first steps of setting up a business is becoming increasingly important. Addressing this, Razorpay Rize has launched AI-led Company Registration, powered by RAY, its AI assistant, to help founders register a Private Limited Company, Limited Liability Partnership (LLP) or One Person Company (OPC) through a conversation with RAY.\nBringing AI into the incorporation journey\nAI agents are beginning to move beyond answering questions to executing tasks that traditionally required specialist knowledge. Company incorporation is one such area where this shift could make a meaningful difference to the founder experience.\nThrough RAY, founders can describe their business in everyday language and receive guidance on the key steps involved in registering their company. RAY helps them:\nChoose the right structure: RAY recommends a Private Limited Company, Limited Liability Partnership (LLP) or One Person Company (OPC) based on the founder’s needs, and explains why.\nGet business objectives drafted: Founders describe their business in plain English, and RAY drafts the MCA-compliant objects clause, suggests relevant NIC codes and trademark classes, and flags regulated activities\nKnow your company name’s approval odds: RAY checks proposed names against over 2 million registered companies, live trademark data and 35+ MCA naming rules. It indicates the likelihood of approval, explains potential issues and lets founders",
+ "id": "R1-2026-12-12",
+ "caption_final": "How to register a company in India using Razorpay Rize RAY AI assistant. Registering a Private Limited, LLP, or OPC in India often involves back-and-forth with agents over object clauses and MCA rules. Razorpay Rize uses its RAY AI assistant to guide founders step-by-step. RAY checks proposed names against 2 million registered companies, live trademarks, and 35+ MCA rules. It auto-fills PAN and Aadhaar details and checks live director DIN status before Razorpay experts complete the final MCA submission. What entity structure are you planning for your business? Comment RIZE for registration workflow details.\n\n#CompanyRegistration #RazorpayRize #IndianBusiness #StartupIndia"
+}

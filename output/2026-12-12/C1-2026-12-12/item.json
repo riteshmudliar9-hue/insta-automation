@@ -1,0 +1,252 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "4 security rules before giving an AI agent permission to search your CRM and files",
+  "angle": "Autonomous agents with search access across internal drives can read sensitive profit margins or send incorrect files to customers.",
+  "audience_problem": "Business owners deploying internal AI search agents risk leaking staff payroll or wholesale cost lists.",
+  "format": "checklist",
+  "medium": "carousel",
+  "source_ids": [
+   59
+  ],
+  "evergreen": true,
+  "keywords": [
+   "AI agent security",
+   "CRM permissions",
+   "data leakage prevention",
+   "internal search"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.45
+ },
+ "piece": {
+  "hooks": [
+   "Connecting an AI agent to Drive? Run this checklist",
+   "Before AI searches your internal files, check these 4",
+   "Is your AI agent reading files it should not?"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It addresses business owners setting up internal search tools directly with an immediate, numbered checklist promise.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Before AI searches your internal files, check these 4",
+    "subtitle": "Autonomous agents act using existing permissions. Here is how to keep data safe.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "The hidden agent chain",
+    "subtitle": "",
+    "body": "Say a manager asks an agent for a client briefing. The agent pulls CRM records, emails, and local drives. You cannot verify which files were opened.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "quote",
+    "title": "",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "These agents are now computer-using agents. They can access many of the same things and perform many of the same actions that we can",
+    "attribution": "Oliver Friedrichs, CrowdStrike"
+   },
+   {
+    "kind": "compare",
+    "title": "Chatbot vs Autonomous Agent",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "Simple Chatbot",
+    "right_label": "AI Agent",
+    "rows": [
+     {
+      "left": "Answers user prompt",
+      "right": "Executes tool actions"
+     },
+     {
+      "left": "Isolated chat window",
+      "right": "Uses OS-level permissions"
+     },
+     {
+      "left": "Reads pasted text",
+      "right": "Searches drives and SaaS"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "checklist",
+    "title": "Pre-deployment permission checklist",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Separate admin drives from daily search folders",
+     "Block agent access to supplier purchase ledgers",
+     "Restrict tool execution on local endpoints",
+     "Audit the user identity the agent borrows"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "4 search boundary rules",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Map exact folder permissions before indexing",
+     "Never give agents blanket administrator identities",
+     "Monitor endpoint activity during runtime execution",
+     "Keep wholesale margins and payroll off-limits"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How to audit AI agent file search permissions before connecting internal business drives.\n\nWhen you give an AI search agent permission to index company folders, it does not just answer questions. It borrows an existing account identity, triggers OS-level actions, and crawls connected cloud drives. If that identity has access to purchase orders, payroll files, or margin sheets, the agent can summarize and expose that data in customer briefings.\n\nAI agents cannot tell which files are commercially sensitive on their own. You must isolate folders and set rigid read permissions at the operating system and drive level before turning on indexing.\n\nAre you running agent searches on a shared drive right now, or did you isolate folders first?",
+  "hashtags": [
+   "#DataSecurity",
+   "#AIAgents",
+   "#SmallBusinessIT",
+   "#WorkflowAutomation"
+  ],
+  "keywords": [
+   "AI agent permissions",
+   "CRM search security",
+   "Google Drive AI agent",
+   "business file access control",
+   "internal data leakage"
+  ],
+  "claims": [
+   {
+    "claim": "A sales manager asking an agent to prepare a briefing triggers searches across internal files, CRM systems, and email threads without clear visibility into permissions used.",
+    "source_id": 59
+   },
+   {
+    "claim": "Oliver Friedrichs noted that agents are computer-using agents that perform actions like end users on Windows, Mac, and Linux operating systems.",
+    "source_id": 59
+   },
+   {
+    "claim": "AI agents act through identities that already have access to sensitive systems, turning a single request into a chain of events that impact security.",
+    "source_id": 59
+   },
+   {
+    "claim": "Endpoints are a foundational vantage point for AI detection and response because agents execute local processes there across SaaS and cloud platforms.",
+    "source_id": 59
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 7,
+   "practical_value": 7,
+   "natural_language": 6,
+   "accuracy": 9,
+   "narrative": 6,
+   "visual_integrity": 8,
+   "pacing": 6,
+   "brand_consistency": 9,
+   "publish_readiness": 6
+  },
+  "claims": [
+   {
+    "claim": "A sales manager asking an agent to prepare a briefing triggers searches across internal files, CRM systems, and email threads without clear visibility into permissions used.",
+    "supported": true,
+    "note": "Directly supported by paragraph 1 of Source 59."
+   },
+   {
+    "claim": "Oliver Friedrichs noted that agents are computer-using agents that perform actions like end users on Windows, Mac, and Linux operating systems.",
+    "supported": true,
+    "note": "Directly supported by Oliver Friedrichs quote in paragraph 3 of Source 59."
+   },
+   {
+    "claim": "AI agents act through identities that already have access to sensitive systems, turning a single request into a chain of events that impact security.",
+    "supported": true,
+    "note": "Directly supported by paragraph 4 of Source 59."
+   },
+   {
+    "claim": "Endpoints are a foundational vantage point for AI detection and response because agents execute local processes there across SaaS and cloud platforms.",
+    "supported": true,
+    "note": "Directly supported by paragraph 6 of Source 59."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Slide 5 and Slide 6 use an identical layout of four stacked checkmark boxes, creating visual redundancy at the end of the carousel."
+  ],
+  "issues": [
+   "Slide 5 (Pre-deployment permission checklist) and Slide 6 (4 search boundary rules) overlap significantly in content and list format, making the ending repetitive.",
+   "The caption lacks specific Indian SMB operational context (such as mentions of Tally, GST data, or local vendor ledgers)."
+  ],
+  "fix_instructions": "Combine or redesign Slide 5 and Slide 6 so the carousel doesn't end with back-to-back 4-item checklist cards. Replace Slide 6 with a distinct final takeaway/CTA slide. Incorporate specific Indian SMB touchpoints (like Tally reports or WhatsApp client data) in the text/caption to improve relevance."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 7/10 (<8)",
+  "originality 7/10 (<8)",
+  "practical_value 7/10 (<8)",
+  "natural_language 6/10 (<8)",
+  "narrative 6/10 (<8)",
+  "pacing 6/10 (<7)",
+  "publish_readiness 6/10 (<7)"
+ ],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-12/C1-2026-12-12/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Before AI searches your internal files, check these 4",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 6, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 8, 'pacing': 6, 'brand_consistency': 9, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 6, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 9, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 4, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 4} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 7/10 (<8)']"
+ ],
+ "material": "[59] MIT Tech Review AI — Securing the enterprise with AI detection and response\nURL: https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/\nYou need to enable JavaScript to view this site. Skip to Content Sponsored\nA sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information.\nIn the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain.\nThe shift is already taking place. In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025. “These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.”\nAI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk.\nGovernance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms.\nAI detection and response (AIDR) enables organizations to discover AI, trace agent activity, enforce policy, and detect and respond to threats and risky actions during execution, with the endpoint as a foundational vantage point, as that’s where agents execute local processes. This endpoint telemetry can then be correlated with identity, SaaS, and cloud activity.\nThis content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.\n“We were looking at it wrong”: The explosive claim that’s upended the AI world\nAn exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\nI watched a humanoid robot clean my apartment. It felt like a taste of the future.\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\nAI is straining America’s open records systems\nStartups are mining public data for AI products, while citizens use chatbots to file more requests.\nGet the latest updates from MIT Technology Review\nDiscover special offers, top stories, upcoming events, and more.",
+ "id": "C1-2026-12-12",
+ "caption_final": "How to audit AI agent file search permissions before connecting internal business drives.\n\nWhen you give an AI search agent permission to index company folders, it does not just answer questions. It borrows an existing account identity, triggers OS-level actions, and crawls connected cloud drives. If that identity has access to purchase orders, payroll files, or margin sheets, the agent can summarize and expose that data in customer briefings.\n\nAI agents cannot tell which files are commercially sensitive on their own. You must isolate folders and set rigid read permissions at the operating system and drive level before turning on indexing.\n\nAre you running agent searches on a shared drive right now, or did you isolate folders first?\n\n#DataSecurity #AIAgents #SmallBusinessIT #WorkflowAutomation"
+}
