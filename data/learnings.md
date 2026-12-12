@@ -1,4 +1,4 @@
-# Learnings (auto-generated 2026-12-11)
+# Learnings (auto-generated 2026-12-12)
 
 ## reels (n=31, median reach 17)
 - format checklist: 3.73x account median (n=2)
@@ -15,7 +15,7 @@
 - median avg watch time: 2.8s
 
 ## carousels (n=38, median reach 1)
-- format problem_fix: 1.10x account median (n=7)
+- format problem_fix: 1.24x account median (n=7)
 - format manual_vs_auto: 1.00x account median (n=1)
 - format tutorial: 0.67x account median (n=5)
 - format audience_q: 0.67x account median (n=1)
