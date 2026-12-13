@@ -1448,5 +1448,37 @@
    "llp registration india"
   ],
   "status": "queued"
+ },
+ {
+  "id": "R1-2026-12-13",
+  "date": "2026-12-13",
+  "kind": "reel",
+  "format": "checklist",
+  "topic": "Securing staff phones against SIM-swap fraud for shop WhatsApp and payment accounts",
+  "hook": "Staff phone se shop WhatsApp account log out ho sakta hai. Dekho.",
+  "keywords": [
+   "WhatsApp SIM binding rules",
+   "DoT SIM binding mandate 2027",
+   "Shop WhatsApp account security",
+   "WhatsApp Business account takeover",
+   "WhatsApp Linked Devices shop counter"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-13",
+  "date": "2026-12-13",
+  "kind": "carousel",
+  "format": "demo",
+  "topic": "Extracting bill-of-materials from raw site video clips using GPT-6.3 Astra native video perception",
+  "hook": "Turn raw site walk videos into rough material checklists",
+  "keywords": [
+   "GPT 6.3 Astra site video",
+   "ChatGPT video bill of materials",
+   "site inspection video automation",
+   "contractor material takeoff AI",
+   "GPT 6.3 native video perception"
+  ],
+  "status": "queued"
  }
 ]

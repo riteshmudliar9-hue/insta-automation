@@ -8373,5 +8373,246 @@
    "hook_title": "Company Registration Mistake",
    "cta": "Comment RIZE for link"
   }
+ },
+ {
+  "id": "R1-2026-12-13",
+  "kind": "reel",
+  "date": "2026-12-13",
+  "slot": "2026-12-13T21:00",
+  "dir": "output/2026-12-13/R1-2026-12-13/try3",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "How to comply with DoT SIM binding rules for shop WhatsApp accounts in 2027. Under Telecom Department directives, messaging platforms like WhatsApp and Telegram must carry out SIM binding checks to verify that the registered SIM is physically present in the phone. If the SIM card is missing, apps will apply phased restrictions and eventually log out the account. If you run a retail shop or counter with multiple staff, keep the primary registered SIM inside your main store phone and use WhatsApp Linked Devices or Web on counter computers to avoid disruption. Have you set up WhatsApp Linked Devices on your store counters yet? Comment SIM for the complete setup guide.\n\n#WhatsAppSecurity #SmallBusinessIndia #CyberSecurityIndia #ShopAutomation",
+  "topic": "Securing staff phones against SIM-swap fraud for shop WhatsApp and payment accounts",
+  "format": "checklist",
+  "hook": "Staff phone se shop WhatsApp account log out ho sakta hai. Dekho.",
+  "keywords": [
+   "WhatsApp SIM binding rules",
+   "DoT SIM binding mandate 2027",
+   "Shop WhatsApp account security",
+   "WhatsApp Business account takeover",
+   "WhatsApp Linked Devices shop counter"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797160856,
+  "log": [],
+  "dm_keyword": "SIM",
+  "dm_text": "Shop WhatsApp SIM-Binding Compliance Checklist:\n1. Keep the main registered business SIM inside your primary store smartphone.\n2. Do not run standalone WhatsApp accounts on staff handsets without the registered SIM present inside that device.\n3. For billing counters and staff access, use WhatsApp Linked Devices or WhatsApp Web connected to your main smartphone.\n4. Complete in-app SIM verification prompts whenever required by the app.\nSource: DoT / Inc42 (https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/)",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Naye SIM binding rules ke chalte aapki shop ka WhatsApp phone se achanak log out ho sakta hai.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Holds up his phone and points directly at the camera with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Naye SIM binding rules ke chalte aapki shop ka WhatsApp phone se achanak log out ho sakta hai.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Registered SIM usi phone mein hona zaroori hai, isliye staff counter ke liye linked devices use karein.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Taps his palm twice while explaining the rule firmly. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Registered SIM usi phone mein hona zaroori hai, isliye staff counter ke liye linked devices use karein.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "Close-up of a cashier's hands scanning a QR code on a desktop computer screen using a smartphone at a retail checkout counter.",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: Close-up of a cashier's hands scanning a QR code on a desktop computer screen using a smartphone at a retail checkout counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Business number safe rakhne ke liye, comment SIM, main aapko shop WhatsApp security checklist DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Smiles warmly and nods while gesturing toward the viewer. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Business number safe rakhne ke liye, comment SIM, main aapko shop WhatsApp security checklist DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[73] Inc42 — Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps\nURL: https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/\nEnforce SIM Binding For New Accounts: Govt To Messaging Apps --> tag --> Skip to content Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps --> SHARE Share on Facebook\nSUMMARY While messaging apps will be required to enforce SIM binding rules for new accounts starting January 1, existing users will be verified in a graded manner\nThe communications ministry said that the rules have been envisaged to prevent misuse of mobile numbers and safeguard users from cybercriminals\nIn case automated SIM verification fails, messaging platforms will be able to impose phased restrictions on app use and even log-out a non-compliant account\nAdded to Saved Stories in Login VIEW SAVED STORIES\nAfter reports surfaced that the Centre was looking to drop the SIM binding mandate , the government has now clarified that messaging apps like WhatsApp and Telegram will be required to mandatorily enforce SIM binding for new accounts starting January 1, 2027.\nIn a press release, the communications ministry also said that messaging apps have also been directed to implement SIM binding for existing users in a graded and automated manner.\n“Accordingly, effective 1st January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31st December 2026 in an automated manner by checking through the app for presence of the SIM of the mobile number registered with the user account,” said the ministry in a statement.\nFor context, the proposed SIM binding will tie a messaging app account directly to the active SIM card inside a user’s phone. The directives will potentially lock out anyone who accesses a single account on multiple handsets or whose registered SIM card is not in their phone.\nIn its latest statement, the ministry said that the SIM binding rules have been envisaged to prevent misuse of mobile numbers and safeguard users from cybercriminals.\nTo facilitate smooth transition for existing user accounts, the Centre has directed messaging platforms to ensure automated verification of SIM binding and offer in-app guidance. The ministry also said that app providers, in some cases, may need to prompt users “appropriately” to help them complete SIM binding verification.\nIn case automated SIM binding verification fails, the government said that messaging platforms, after in-app notifications and online assistance, may impose phased restrictions on app use. Platforms could also ultimately log out a non-compliant account after adequate opportunity, added the statement.\nNevertheless, users will be able to access the platforms again once they comply with the mandates.\n“In case SIM binding cannot be done in an automated manner with due support including by way of in-app notifications and online assistance, the app provider may follow up with phased restrictions on app use and, after adequate opportunity, ultimately log out a non-compliant account,” read the ministry’s statement.\nThe communications ministry also noted that web versions of messaging apps will also be available for access once users link their SIM cards with respective smartphones.\nThis comes a day after Reuters reported that the government had withdrawn its SIM binding mandate after industry outcry. However, the Centre later issued a clarification saying that it had rather asked the messaging platforms to implement the measure in a graded manner.\nThis comes nearly a year after the telecom department (DoT) announced the SIM binding mandates in November last year. The orders had directed messaging platforms to implement the measure within 90 days. However, the deadline was later postponed to December 31, 2026.\nAhead of the deadline, Apple rolled out an update to its iOS software to support the SIM-binding requirement, while WhatsApp and Arattai had confirmed that they are working to comply with the rules.\nThis comes amid concerns over rising cyber fraud cases in India. According to data sourced from the home ministry, Indians lost ₹22,495 Cr to cyber fraud in 2025. In June, the National Human Rights Commission (NHRC) said Indians had lost around ₹52,976 Cr to cyber-enabled fraud over the past six years, with nearly 8% of the losses linked to digital arrest scams.\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our sharp, incisive & data-driven analysis on India’s tech and startup economy!\nUnlock personalised stories, ad-lite reading, and exclusive newsletters on Inc42.\n-- Already Have An Account? Login here --\nGet The Week’s Most Consequential Developments.\nInc42 In-Depth is your daily 9 \n\n[87] YourStory — DoT makes SIM binding need-based, drops mandatory implementation clause\nURL: https://yourstory.com/2026/12/dot-makes-sim-binding-need-based-drops-mandatory-implementation-clause\nSidebar is Loading... ADVERTISEMENT DoT makes SIM binding need-based, drops mandatory implementation clause | YourStory The Telecom Department has softened its stance on SIM binding rules, making compliance conditional rather than mandatory, according to a communication sent to messaging apps on Thursday.\nThe SIM binding rules require communication apps to verify every 24 hours whether the SIM they are linked to is installed in the device and log out the user if it is not detected.\nHowever, messaging apps have opposed this, citing technical issues and service disruption for users.\nTo facilitate a smooth transition ",
+   "scenes": [
+    {
+     "purpose": "Hook - Highlight account risk on staff phones",
+     "narration": "Staff phone se shop WhatsApp account log out ho sakta hai. Dekho.",
+     "on_screen": "WhatsApp SIM Binding Rule",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "DoT Mandatory SIM Rules 2027",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain DoT SIM binding rule mandate",
+     "narration": "DoT rules ke mutabiq app mein registered SIM phone mein hona zaroori hai.",
+     "on_screen": "SIM Verification Mandate",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "New rules by Jan 1 2027",
+      "Registered SIM inside phone",
+      "Auto 24-hr verification checks"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain consequences if verification fails",
+     "narration": "SIM na hone par WhatsApp phased restrictions ya account log out kar dega.",
+     "on_screen": "Phased Restrictions Alert",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "SIM Missing",
+      "In-App Alerts",
+      "Feature Restrictions",
+      "Account Logout"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Provide setup fix for shop primary phone",
+     "narration": "Main business SIM shop ke primary phone mein hi rakhein.",
+     "on_screen": "Store Counter Setup",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Main SIM in Primary Phone",
+      "Daily Auto SIM Verification",
+      "Secure Account Access"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain multi-staff counter setup via Linked Devices",
+     "narration": "Staff counter PCs ke liye WhatsApp Web ya Linked Devices use karein.",
+     "on_screen": "Linked Devices Fix",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Direct SIM App",
+     "right_label": "Linked Devices Web",
+     "rows": [
+      {
+       "left": "Needs SIM in phone",
+       "right": "Links to main phone"
+      },
+      {
+       "left": "Logs out without SIM",
+       "right": "Stays active on Web"
+      }
+     ]
+    },
+    {
+     "purpose": "Call to action comment hook",
+     "narration": "Comment SIM, main aapko shop WhatsApp security checklist DM kar dunga.",
+     "on_screen": "Comment SIM For Checklist",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Shop WhatsApp Security Setup",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "WhatsApp Logout Alert",
+   "cta": "Comment SIM For Checklist"
+  }
+ },
+ {
+  "id": "C1-2026-12-13",
+  "kind": "carousel",
+  "date": "2026-12-13",
+  "slot": "2026-12-13T09:00",
+  "dir": "output/2026-12-13/C1-2026-12-13/try2",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "How to draft an initial site material checklist from a video walk-through using GPT-6.3 Astra. Instead of taking fifty still photos or re-watching site clips to note down switchboards and doors, you can now feed continuous video into ChatGPT. Astra processes motion and speech simultaneously, which lets it link spoken notes to items on screen while compressing frames to use fewer tokens. Never use this as a final quotation without a physical measuring tape: video models do not have laser depth perception and will miss items hidden behind pillars. For interior contractors and site engineers, what part of site reporting takes up your evening hours?\n\n#SiteEngineers #CivilContractor #InteriorContractor #ConstructionManagement",
+  "topic": "Extracting bill-of-materials from raw site video clips using GPT-6.3 Astra native video perception",
+  "format": "demo",
+  "hook": "Turn raw site walk videos into rough material checklists",
+  "keywords": [
+   "GPT 6.3 Astra site video",
+   "ChatGPT video bill of materials",
+   "site inspection video automation",
+   "contractor material takeoff AI",
+   "GPT 6.3 native video perception"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797160856,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

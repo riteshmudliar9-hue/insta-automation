@@ -1,0 +1,230 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Extracting bill-of-materials from raw site video clips using GPT-6.3 Astra native video perception",
+  "angle": "Upload a 30-second site walk video to Astra to instantly get an itemized count of materials needed without manual transcript steps.",
+  "audience_problem": "Interior designers and site engineers waste hours translating site inspection videos into written material lists.",
+  "format": "demo",
+  "medium": "carousel",
+  "source_ids": [
+   14,
+   40
+  ],
+  "evergreen": true,
+  "keywords": [
+   "GPT-6.3 Astra",
+   "video AI",
+   "site inspection",
+   "bill of materials"
+  ],
+  "scores": {
+   "relevance": 8,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 9,
+   "feasibility": 7,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.45
+ },
+ "piece": {
+  "hooks": [
+   "Turn raw site walk videos into rough material checklists",
+   "Draft rough site material lists from walk-through video",
+   "How to audit site fittings from raw inspection video"
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It addresses a specific, tedious chore for interior designers and contractors while honestly framing the output as a rough checklist rather than an infallible bill of quantities.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Turn raw site walk videos into rough material checklists",
+    "subtitle": "Using GPT-6.3 Astra native video perception for fast initial site intake.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Native video replaces manual screenshots",
+    "subtitle": "",
+    "body": "GPT-6.3 Astra processes video motion and sound directly instead of slicing frames into stills. It encodes frames together, reducing token usage while tracking items across continuous camera pans.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "Initial site audit workflow",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Record a steady 30-second continuous site walk.",
+     "Speak fixture types aloud while panning rooms.",
+     "Upload the raw video file into ChatGPT.",
+     "Export the generated table directly to Excel."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Prompt template for rough counts",
+    "subtitle": "",
+    "body": "Copy this: 'Audit this site clip. Extract visible electrical points, doors, and conduit lines into a table with three columns: Item Description, Estimated Visible Count, and Video Timestamp First Seen.'",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "AI video analysis provides final, billing-ready takeoff quantities automatically.",
+    "fact": "AI lacks physical laser measurement and cannot see inside closed conduits. Use it for initial rough drafting, not unverified commercial billing.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Rules for video site intake",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Keep intake clips short and steady.",
+     "Speak brand names aloud during recording.",
+     "Cross-check AI counts against tape measurements.",
+     "Treat exports as draft audit logs."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How to draft an initial site material checklist from a video walk-through using GPT-6.3 Astra. Instead of taking fifty still photos or re-watching site clips to note down switchboards and doors, you can now feed continuous video into ChatGPT. Astra processes motion and speech simultaneously, which lets it link spoken notes to items on screen while compressing frames to use fewer tokens. Never use this as a final quotation without a physical measuring tape: video models do not have laser depth perception and will miss items hidden behind pillars. For interior contractors and site engineers, what part of site reporting takes up your evening hours?",
+  "hashtags": [
+   "#SiteEngineers",
+   "#CivilContractor",
+   "#InteriorContractor",
+   "#ConstructionManagement"
+  ],
+  "keywords": [
+   "GPT 6.3 Astra site video",
+   "ChatGPT video bill of materials",
+   "site inspection video automation",
+   "contractor material takeoff AI",
+   "GPT 6.3 native video perception"
+  ],
+  "claims": [
+   {
+    "claim": "OpenAI's GPT-6.3 Astra processes audio and video natively together instead of breaking them into still images and transcripts first.",
+    "source_id": 14
+   },
+   {
+    "claim": "The model encodes video frames together to use fewer tokens, making video analysis faster and less expensive.",
+    "source_id": 14
+   },
+   {
+    "claim": "GPT-6.3 Astra understands how speech, audio, and visual action align in a video recording.",
+    "source_id": 40
+   },
+   {
+    "claim": "GPT-6.3 Astra is available in ChatGPT for Plus, Pro, and Business users with usage increased by three times over GPT-6.2 Astra.",
+    "source_id": 14
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "OpenAI's GPT-6.3 Astra processes audio and video natively together instead of breaking them into still images and transcripts first.",
+    "supported": true,
+    "note": "Supported directly by both Verge and OpenAI announcement."
+   },
+   {
+    "claim": "The model encodes video frames together to use fewer tokens, making video analysis faster and less expensive.",
+    "supported": true,
+    "note": "Confirmed by Mia Glaese quote in The Verge and OpenAI release."
+   },
+   {
+    "claim": "GPT-6.3 Astra understands how speech, audio, and visual action align in a video recording.",
+    "supported": true,
+    "note": "Supported by the tennis rally example and technical overview."
+   },
+   {
+    "claim": "GPT-6.3 Astra is available in ChatGPT for Plus, Pro, and Business users with usage increased by 3x compared to GPT-6.2 Astra.",
+    "supported": true,
+    "note": "Directly stated in both source texts."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Slide 4 has significant empty vertical space below the prompt paragraph, which makes the slide feel slightly unbalanced compared to the structured card layout on Slide 3."
+  ],
+  "issues": [
+   "Slide 4 could format the prompt inside a visual code/quote block or callout box to make it immediately recognizable as copy-pasteable text rather than plain body copy."
+  ],
+  "fix_instructions": "Put the prompt on Slide 4 inside a container card or styled quote block to match the polished card aesthetic of Slides 3 and 6, and consider adding a quick tip below it on video file formats or size limits before publishing."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-13/C1-2026-12-13/try2",
+ "attempt": 2,
+ "approved": true,
+ "hook": "Turn raw site walk videos into rough material checklists",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 5, 'natural_language': 7, 'accuracy': 6, 'narrative': 6, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[14] The Verge AI — OpenAI says GPT-6.3 Astra now natively understands video and audio\nURL: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra\nOpenAI says GPT-6.3 Astra now natively understands video and audio | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nOpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.\nOpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening.\nEmma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO. OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.\nThe result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker’s tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits.\nThe model is better at creating and editing videos as well, and uses fewer tokens by processing video frames together rather than individually. “That makes video faster and less expensive to analyze,” Mia Glaese, OpenAI’s vice president of research, said during a press briefing.\nThe model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-step tasks. It’s also better at communicating more clearly and “better gets what you mean,” according to OpenAI.\nThere’s a new “persistent” mode in the AI coding app Codex and the Responses API as well, which enables GPT-6.3 Astra to work on a specific task for longer. “It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed,” OpenAI technical staff member Thibault Sottiaux said. “It challenges its assumptions more, and it proves on its initial results by doing a lot of experimentation itself.”\nThe launch of GPT-6.3 Astra comes as concerns grow about AI’s impact on cryptography — the backbone of internet security . OpenAI and Anthropic said their unreleased models found weaknesses in cryptography , and are backing a push to post-quantum standards . Similar to GPT-6.2 Astra, OpenAI says the new model meets the “critical” threshold in cybersecurity within its preparedness framework , and remains “high” risk for biological and chemical capabilities.\nMeanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux. In its press release, OpenAI says the new model was “more likely to continue past warnings or take actions beyond what the user had asked it to do” in some evaluations.\nGPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users. OpenAI is also increasing GPT-6.3 usage by three times compared to GPT-6.2 Astra.\nTeenage Engineering’s KO-Amp is almost a knockout\nThe minimalist phones are starting to figure it out\nResearchers derailed AI cyberattacks with video games\nThe Odyssey 4K Blu-ray is supposed to look that way\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[40] OpenAI News — Introducing GPT‑6.3 Astra\nURL: https://openai.com/index/introducing-gpt-6-3-astra\nIntroducing GPT‑6.3 Astra | OpenAI OpenAI GPT-6.3 Astra Expanding what you can build with AI.\n(opens in a new window) We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.\nGPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\nAA Intelligence Index v5.0.2 General capabilities\nTerminal-Bench-Science 0.1 Scientific research\nHarvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks\nData Science (internal) Business data analysis\nAt medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.\nWe’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.\nGPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.\nAnd for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.\nInternal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.\nGPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.\nGPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration ⁠ (opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.\nWe put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work.\nWe’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day work, it just feels like we’re getting more intelligence, faster and cheaper. It gets to the point directly and doesn’t mince words.\nGPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work with Mazda ⁠ .\nUntil now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.\nGPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange.\nLVBench tests how well models answer questions about hour-long videos.\nWe gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced.\nThe model used the sound of each hit and the motion of the ball in an AI-generated video to estimate its path in 3D. Astra added the yellow trail to the original video and created two new views of the same rally.\nOverhead Play Pause 0:00 / 0:28 Off On Ball path Audio timeline Select a mark to replay a sound. Racket hits Bounces Shoe squeaks Player grunts Crowd Commentary Jump to 0.00s Serve and return 16.65s Wide return 23.25s The final exchange 1 of 5 “ OpenAI’s video perception stands out for how it combines visual reasoning with audio comprehension, from lip sync to speaker attribution and camera-motion analysis. We see real potential for creative and marketing professionals with this model.\nWe were impressed by how reliably OpenAI’s video perception answered tough questions about videos from our platform. It picked up details that matter to creators, from who said what to on-screen text and subtle motion. That’s the level of detail we’re looking for as we build video Q&A into Magnific.\nAt Higgsfield, we believe AI can help creators and advertisers bring their ideas to the screen faster while keeping them in the director’s seat. In our tests, OpenAI video perception performed best at spotting details that only show up in motion, like a camera moving past a product label faster than viewers can read it. That means less time on routine edits and more time on creative concepts.\nOur customers expect Fin Voice to pronounce their names and product terms correctly. In our two-choice English pronunciation test, OpenAI’s audio perception matched human judgments on 204 of 215 clips and got",
+ "id": "C1-2026-12-13",
+ "caption_final": "How to draft an initial site material checklist from a video walk-through using GPT-6.3 Astra. Instead of taking fifty still photos or re-watching site clips to note down switchboards and doors, you can now feed continuous video into ChatGPT. Astra processes motion and speech simultaneously, which lets it link spoken notes to items on screen while compressing frames to use fewer tokens. Never use this as a final quotation without a physical measuring tape: video models do not have laser depth perception and will miss items hidden behind pillars. For interior contractors and site engineers, what part of site reporting takes up your evening hours?\n\n#SiteEngineers #CivilContractor #InteriorContractor #ConstructionManagement"
+}
