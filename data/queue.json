@@ -7960,7 +7960,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1796807555,
   "log": [],
   "dm_keyword": "EDIT",
@@ -8209,7 +8209,7 @@
    "brand_consistency": 9,
    "publish_readiness": 9
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797081946,
   "log": [],
   "dm_keyword": "RIZE",
@@ -8421,7 +8421,7 @@
      "line": "Naye SIM binding rules ke chalte aapki shop ka WhatsApp phone se achanak log out ho sakta hai.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Holds up his phone and points directly at the camera with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Naye SIM binding rules ke chalte aapki shop ka WhatsApp phone se achanak log out ho sakta hai.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 940,
      "file": null,
      "got_msg": null
     },
@@ -8432,7 +8432,7 @@
      "line": "Registered SIM usi phone mein hona zaroori hai, isliye staff counter ke liye linked devices use karein.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Taps his palm twice while explaining the rule firmly. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Registered SIM usi phone mein hona zaroori hai, isliye staff counter ke liye linked devices use karein.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 941,
      "file": null,
      "got_msg": null
     },
@@ -8442,7 +8442,7 @@
      "cover": 2,
      "desc": "Close-up of a cashier's hands scanning a QR code on a desktop computer screen using a smartphone at a retail checkout counter.",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: Close-up of a cashier's hands scanning a QR code on a desktop computer screen using a smartphone at a retail checkout counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 942,
      "file": null,
      "got_msg": null
     },
@@ -8453,7 +8453,7 @@
      "line": "Business number safe rakhne ke liye, comment SIM, main aapko shop WhatsApp security checklist DM kar dunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Smiles warmly and nods while gesturing toward the viewer. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Business number safe rakhne ke liye, comment SIM, main aapko shop WhatsApp security checklist DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 943,
      "file": null,
      "got_msg": null
     }
@@ -8569,7 +8569,9 @@
    ],
    "composed_from": null,
    "hook_title": "WhatsApp Logout Alert",
-   "cta": "Comment SIM For Checklist"
+   "cta": "Comment SIM For Checklist",
+   "prompts_sent": true,
+   "prompts_sent_at": 1797174747
   }
  },
  {
@@ -8609,10 +8611,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1797160856,
-  "log": [],
+  "log": [
+   "2026-12-13T20:42:21.109631+05:30 published https://www.instagram.com/p/Dg5LFdqlNxJ/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18175336375464747",
+  "permalink": "https://www.instagram.com/p/Dg5LFdqlNxJ/",
+  "published_at": "2026-12-13T20:42:21.109631+05:30"
  }
 ]
