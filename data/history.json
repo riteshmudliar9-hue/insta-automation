@@ -1482,5 +1482,21 @@
   "status": "published",
   "media_id": "18175336375464747",
   "permalink": "https://www.instagram.com/p/Dg5LFdqlNxJ/"
+ },
+ {
+  "id": "C1-2026-12-14",
+  "date": "2026-12-14",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Setting up an offline local backup protocol for shop billing before cloud outages freeze your counter",
+  "hook": "Cloud server down? How to keep shop billing running offline",
+  "keywords": [
+   "offline billing software",
+   "cloud outage backup",
+   "retail shop POS backup",
+   "GST invoice offline sync",
+   "business continuity plan"
+  ],
+  "status": "queued"
  }
 ]

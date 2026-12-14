@@ -1,0 +1,258 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using Google Analytics Ask Advisor conversational AI to diagnose 2026 store sales drop-offs",
+  "angle": "Stop wrestling with complex Analytics graphs: ask plain Hindi or English questions to see which products lost buyers before planning your 2027 catalog.",
+  "audience_problem": "Small business owners struggle to understand Google Analytics dashboards and cannot figure out why website traffic is not converting to sales.",
+  "format": "tutorial",
+  "medium": "both",
+  "source_ids": [
+   37
+  ],
+  "evergreen": false,
+  "keywords": [
+   "Google Analytics",
+   "Ask Advisor",
+   "Gemini",
+   "Sales Conversion",
+   "E-commerce"
+  ],
+  "scores": {
+   "relevance": 8,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 7,
+   "save_share": 8,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 7
+  },
+  "total": 7.89
+ },
+ "piece": {
+  "hooks": [
+   "Google Analytics ke graphs dekh kar confuse ho rahe ho?",
+   "Diwali sale ke baad sales kyun giri? Google se seedha pucho.",
+   "Website sales drop-off samajhna hai toh ye AI tool dekho.",
+   "Data analysis mein ghanton waste mat karo, AI se pucho.",
+   "Sales report ke liye developer ke paas jana band karo."
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It directly addresses a common pain point (sales drop-off) using a relatable context (Diwali sales) and positions the tool as a simple answer.",
+  "title": "Using Google Analytics Ask Advisor for Store Sales Diagnostics",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with the problem of confusing data.",
+    "narration": "Diwali sale ke baad sales kyun giri? Google se seedha pucho.",
+    "on_screen": "Sales drop-off ka reason?",
+    "visual_type": "text",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "query": "graph showing business sales decline",
+    "headline": "Stop guessing your business data",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the tool location.",
+    "narration": "Google Analytics mein naya Ask Advisor beta feature aaya hai.",
+    "on_screen": "Google Analytics Ask Advisor",
+    "visual_type": "screenshot",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "query": "Google Analytics interface",
+    "headline": "Inside your Analytics dashboard",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the action.",
+    "narration": "Bas English mein pucho, jaise ki 'Diwali sale mein conversion kyun giri?'",
+    "on_screen": "Ask plain English questions",
+    "visual_type": "text",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "query": "AI chatbot interface",
+    "headline": "Ask questions like a human",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the capability.",
+    "narration": "Ye tool sirf data nahi dikhata, drop-off ka reason diagnose karta hai.",
+    "on_screen": "Get insights, not just charts",
+    "visual_type": "checklist",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "query": "data analytics dashboard",
+    "headline": "Understand your store performance",
+    "steps": [],
+    "items": [
+     "Find revenue by month",
+     "Identify best age groups",
+     "Diagnose conversion drop-offs"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Manage expectations regarding limitations.",
+    "narration": "Ye abhi sirf English-language properties ke liye available hai.",
+    "on_screen": "Beta feature limit",
+    "visual_type": "text",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "query": "warning icon",
+    "headline": "Currently in beta",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Final payoff and CTA.",
+    "narration": "Agle saal ka plan banane se pehle ise try karo. Comment ANALYTICS, main aapko link DM kar dunga.",
+    "on_screen": "Comment ANALYTICS for link",
+    "visual_type": "text",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "query": "business growth",
+    "headline": "Ready for 2027 planning?",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Google Analytics mein sales drop-off kaise check karein bina complex graphs ke. Understanding your store sales data doesn't have to be a headache. The new Ask Advisor in Google Analytics acts like a partner to help you diagnose what worked and what didn't in the previous year. Instead of staring at confusing dashboards, you can simply ask questions in English to find out where your shoppers are dropping off. This is currently available in beta for English-language properties. Start analyzing your 2026 data before you finalize your 2027 business strategy. Comment ANALYTICS for the direct link to the tool. #GoogleAnalytics #BusinessGrowth #SmallBusinessIndia #DataDriven #RetailInsights",
+  "hashtags": [
+   "#GoogleAnalytics",
+   "#BusinessGrowth",
+   "#SmallBusinessIndia",
+   "#DataDriven",
+   "#RetailInsights"
+  ],
+  "keywords": [
+   "Google Analytics",
+   "Ask Advisor",
+   "business sales",
+   "data analysis",
+   "store performance"
+  ],
+  "claims": [
+   {
+    "claim": "Ask Advisor in Google Analytics is an agentic, conversational experience using Gemini capabilities.",
+    "source_id": 37
+   },
+   {
+    "claim": "Ask Advisor helps diagnose why conversion rates fall and identifies where shoppers drop off.",
+    "source_id": 37
+   },
+   {
+    "claim": "Ask Advisor is currently available in beta for English-language properties.",
+    "source_id": 37
+   }
+  ],
+  "dm_keyword": "ANALYTICS",
+  "dm_text": "Thanks for reaching out! You can access the Ask Advisor tool inside your Google Analytics dashboard. It is currently in beta for English-language properties. You can ask it questions like 'Show me 2026 revenue by month' or 'Why did our conversion rate fall?'. For more tips on how to prompt the tool, check the official help center here: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 5,
+   "natural_language": 7,
+   "accuracy": 9,
+   "narrative": 6,
+   "visual_integrity": 3,
+   "pacing": 5,
+   "brand_consistency": 6,
+   "publish_readiness": 3
+  },
+  "claims": [
+   {
+    "claim": "Ask Advisor in Google Analytics is an agentic conversational feature built with Gemini capabilities.",
+    "supported": true,
+    "note": "Directly backed by the Google announcement blog post."
+   },
+   {
+    "claim": "Ask Advisor helps diagnose why conversion rates dropped and where shoppers drop off.",
+    "supported": true,
+    "note": "Supported by the source Cyber Week and full-funnel conversion diagnostic examples."
+   },
+   {
+    "claim": "Ask Advisor is currently available in beta for English-language properties.",
+    "supported": true,
+    "note": "Explicitly stated in the source text."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 2: Tagged as visual_type 'screenshot' in the JSON, but renders as a bare text card with massive empty white space and no UI.",
+   "Scenes 1, 2, 3, 5, and 6: White container cards have enormous amounts of dead empty space with only 3 to 5 words centered inside, looking like broken or placeholder slides.",
+   "No actual Google Analytics interface or chat box mockup is shown anywhere, severely reducing visual proof and engagement."
+  ],
+  "issues": [
+   "Scene 5 spends an entire standalone frame and narration beat on 'Currently in beta' without adding value.",
+   "Lacks practical direction on where exactly users find Ask Advisor inside their GA4 dashboard.",
+   "Over-reliance on plain text slides makes a 6-scene video feel static and monotonous."
+  ],
+  "fix_instructions": "Replace the static text cards in Scene 2 and Scene 3 with real product screenshots or realistic UI mockups showing the Ask Advisor prompt bar and conversational answer inside Google Analytics. Merge the beta disclaimer from Scene 5 into Scene 4 or the caption so you do not waste a full scene on a minor caveat. Fill Scene 3 with an exact prompt example overlay (e.g., 'Why did checkout conversions drop last week?') rather than an empty box."
+ },
+ "rules": [
+  "scene 2: screenshot must be a product page from the sources, not an article"
+ ],
+ "reasons": [
+  "scene 2: screenshot must be a product page from the sources, not an article",
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 5/10 (<8)",
+  "natural_language 7/10 (<8)",
+  "narrative 6/10 (<8)",
+  "visual_integrity 3/10 (<8)",
+  "pacing 5/10 (<7)",
+  "brand_consistency 6/10 (<7)",
+  "publish_readiness 3/10 (<7)"
+ ],
+ "meta": {
+  "duration": 34.0,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-14/R3-2026-12-14/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-14/R3-2026-12-14/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-14/R3-2026-12-14/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-14/R3-2026-12-14/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-14/R3-2026-12-14/try2/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-14/R3-2026-12-14/try2/scene_06.jpg"
+  ],
+  "fallback_visuals": 1,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.27,
+   5.27,
+   5.06,
+   5.67,
+   4.68,
+   8.1
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-14/R3-2026-12-14/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Diwali sale ke baad sales kyun giri? Google se seedha pucho.",
+ "log": [
+  "attempt 1: fail {'hook': 6, 'originality': 5, 'practical_value': 5, 'natural_language': 7, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 3, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 3} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 3, 'pacing': 5, 'brand_consistency': 6, 'publish_readiness': 3} ['scene 2: screenshot must be a product page from the sources, not an article', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)']",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "material": "[37] Google AI Blog — See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.\nURL: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/\nBefore you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights.\nFor example you could say, \"Show me 2026 revenue by month and which age groups convert best.\" Then ask why: \"Why did our full-funnel conversion rate fall during Cyber Week, and where did shoppers drop off?\" Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more.\nIf you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\".\nAsk Advisor is available in beta in Google Analytics for English-language properties. Find more prompting tips in the Help Center.\nUCP checkout expands across Google and more platforms\nPlayground is expanding to more countries and languages around the world.\nSearch Live adds new visual responses for your voice conversations.",
+ "id": "R3-2026-12-14",
+ "caption_final": "Google Analytics mein sales drop-off kaise check karein bina complex graphs ke. Understanding your store sales data doesn't have to be a headache. The new Ask Advisor in Google Analytics acts like a partner to help you diagnose what worked and what didn't in the previous year. Instead of staring at confusing dashboards, you can simply ask questions in English to find out where your shoppers are dropping off. This is currently available in beta for English-language properties. Start analyzing your 2026 data before you finalize your 2027 business strategy. Comment ANALYTICS for the direct link to the tool.\n\n#GoogleAnalytics #BusinessGrowth #SmallBusinessIndia #DataDriven #RetailInsights"
+}

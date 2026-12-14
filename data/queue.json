@@ -8621,5 +8621,48 @@
   "media_id": "18175336375464747",
   "permalink": "https://www.instagram.com/p/Dg5LFdqlNxJ/",
   "published_at": "2026-12-13T20:42:21.109631+05:30"
+ },
+ {
+  "id": "C1-2026-12-14",
+  "kind": "carousel",
+  "date": "2026-12-14",
+  "slot": "2026-12-14T09:00",
+  "dir": "output/2026-12-14/C1-2026-12-14/try1",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "When major cloud infrastructure goes down—like the Microsoft Azure disruption that caused around 270 IndiGo flight cancellations—purely web-based systems freeze. Say you run a retail shop or electrical contracting office: if your cloud billing software loses server connection, your counter stops.\n\nBackups on the cloud are not enough if the cloud itself is unreachable. You need software that saves invoices locally on your PC drive first, then syncs to the cloud when internet returns. Define your Recovery Time Objective (RTO) so staff know when to switch to manual GST bill books.\n\nDoes your current shop billing software work when you disconnect the internet?\n\n#SmallBusinessTech #RetailAutomation #BusinessContinuity #BillingSoftware",
+  "topic": "Setting up an offline local backup protocol for shop billing before cloud outages freeze your counter",
+  "format": "problem_fix",
+  "hook": "Cloud server down? How to keep shop billing running offline",
+  "keywords": [
+   "offline billing software",
+   "cloud outage backup",
+   "retail shop POS backup",
+   "GST invoice offline sync",
+   "business continuity plan"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797249881,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]
