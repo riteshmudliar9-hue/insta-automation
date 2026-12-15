@@ -1498,5 +1498,37 @@
    "business continuity plan"
   ],
   "status": "queued"
+ },
+ {
+  "id": "R2-2026-12-15",
+  "date": "2026-12-15",
+  "kind": "reel",
+  "format": "tool_test",
+  "topic": "Using desktop AI agents like OpenAI Skydive to automate repetitive PC chores like bulk invoice renaming and PDF sorting",
+  "hook": "Agar aap desktop par files manually organize kar rahe ho, ye dekho.",
+  "keywords": [
+   "OpenAI Skydive desktop app",
+   "ChatGPT voice computer control",
+   "macOS AI automation agent",
+   "bulk file management AI",
+   "desktop workflow automation"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-15",
+  "date": "2026-12-15",
+  "kind": "carousel",
+  "format": "demo",
+  "topic": "Build custom mini-app widgets directly on your Android or iPhone for shop inventory lookup without paying a developer",
+  "hook": "Create your own inventory lookup widget for free",
+  "keywords": [
+   "inventory lookup app",
+   "custom mobile widget",
+   "shop stock management",
+   "no-code business tools",
+   "Claude AI widget"
+  ],
+  "status": "queued"
  }
 ]

@@ -8664,5 +8664,247 @@
   "log": [],
   "dm_keyword": "",
   "dm_text": ""
+ },
+ {
+  "id": "R2-2026-12-15",
+  "kind": "reel",
+  "date": "2026-12-15",
+  "slot": "2026-12-15T21:00",
+  "dir": "output/2026-12-15/R2-2026-12-15/try4",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "OpenAI Skydive allows voice controlled computer action in the ChatGPT macOS desktop app. Instead of taking periodic screenshots, it streams live screen video and audio to perform tasks up to 17x faster on default tier and 26x faster on fastest tier. On OSWorld 2.1 benchmark, it reduced task completion time from 11 minutes to 2 minutes. However, it requires a paid subscription starting at $100 per month for 5 hours of weekly usage, and is currently limited to macOS. What desktop chore takes up most of your weekly office time? Comment SKYDIVE for the full spec sheet.\n\n#OpenAISkydive #ChatGPTDesktop #BusinessAutomation #OfficeProductivity",
+  "topic": "Using desktop AI agents like OpenAI Skydive to automate repetitive PC chores like bulk invoice renaming and PDF sorting",
+  "format": "tool_test",
+  "hook": "Agar aap desktop par files manually organize kar rahe ho, ye dekho.",
+  "keywords": [
+   "OpenAI Skydive desktop app",
+   "ChatGPT voice computer control",
+   "macOS AI automation agent",
+   "bulk file management AI",
+   "desktop workflow automation"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797357614,
+  "log": [],
+  "dm_keyword": "SKYDIVE",
+  "dm_text": "Here are the key details for OpenAI Skydive desktop voice control: 1. Platform: Currently available on ChatGPT macOS desktop app (Windows planned later). Excluded in EEA, UK, and Switzerland for Pro users. 2. Speed: 17x faster than prior Voice interface, completing benchmark tasks in 2 minutes versus 11 minutes previously. Can execute up to 300 clicks per minute. 3. Screen Interaction: Uses live video feed rather than screenshots, overlaying drawings and annotations directly on your apps. 4. Safety: Requires user confirmation before sending messages or deleting files. Can be paused instantly by hitting Esc twice. 5. Pricing: Pro tier ($100/mo) allows 5 hours of weekly usage; $500/mo plan allows 25 hours. Official page: https://openai.com/index/meet-skydive",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Agar aap abhi bhi desktop par files manually organize kar rahe ho, toh ye zarur dekho.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points to his own head with a friendly grin. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Agar aap abhi bhi desktop par files manually organize kar rahe ho, toh ye zarur dekho.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "OpenAI ka naya Skydive feature live desktop feed dekh kar voice instructions par turant kaam karta hai.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly and lowers his voice for emphasis. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"OpenAI ka naya Skydive feature live desktop feed dekh kar voice instructions par turant kaam karta hai.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a laptop screen showing a cursor moving rapidly between folders without a mouse",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a laptop screen showing a cursor moving rapidly between folders without a mouse. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Ye 300 clicks per minute kar sakta hai, bas macOS par. Comment SKYDIVE, main details DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and shrugs lightly while gesturing to the comment section. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Ye 300 clicks per minute kar sakta hai, bas macOS par. Comment SKYDIVE, main details DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a computer monitor displaying a file management interface with rapid movements",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a computer monitor displaying a file management interface with rapid movements. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[7] TechCrunch AI — OpenAI’s Skydive offers high-speed voice-controlled computer use\nURL: https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/\nSkip to content Image Credits: OpenAI AI OpenAI’s Skydive offers high-speed voice-controlled computer use Tim Fernholz 11:38 AM PST · December 14, 2026 The background hum in your office may take on a new tone if OpenAI’s newest product catches on.\nSkydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI’s models, which in theory can perform digital tasks at a far higher speed than you can. OpenAI says this new feature works 17x faster than its existing Voice offering.\nA trio of OpenAI engineers put Skydive through its paces in a live demo on Monday, throwing instructions at the model as it played a number game, wrote an email, and then sketched a visual diagram of their explanation of the product.\nOpenAI already offers products for AI computer use and voice interactions, so Skydive’s main accomplishment is combining them at a low latency with a safety system that can keep pace. Unlocking and combining the two features requires both a highly capable model like Astra and some investment on the infrastructure side.\n“The model, the network, and the client all have to perform at incredible speeds,” said Ryan Hileman, who works on Skydive’s product and engineering team. “If any one of them is slow, the entire system slows down.”\nHanson Wang, a member of OpenAI’s research team, said when operating in the “fastest” mode, Skydive can click 300 times per minute, which is about 26x faster than the company’s Terra model in ChatGPT.\nSkydive doesn’t come cheap. It’s available to Pro users, but it takes a lot of tokens. Ari Weinstein, who leads OpenAI’s frontier interfaces team, called it a “bit compute-intensive to run,” but that may be an understatement: If you’re on the $100-a-month plan, you can use Skydive for 5 hours a week before spending your whole allowance; at $500 a month, you can use it for 25 hours a week. That suggests that it will be mainly used in limited bursts.\nThe engineers also said a new safety stack had been developed for the offering because of the real-time nature of its interactions, which made the prompt-by-prompt approach used in the company’s other harnesses infeasible.\nOne OpenAI safety engineer (identified only as Tomer) said that the new method relied on a two-stage approach, which includes a probe that examines the model’s internal activations and flags potential misbehavior that needs a follow-up review from a second reasoning system.\n“We found that we were able to make the probe larger than probes usually are, and get the accuracy up to a point where this works really well, and still kept the probe all running in real time,” Tomer said. “At the same time, we also needed to go and make sure that we sped up the second stage as much as we possibly could because we don’t want you to have to wait too long any time you’re trying to say send a payment.”\nOne critical use case was personal for Hileman, who has a condition that causes excruciating pain in his hands that led him to focus on accessible computing. OpenAI shared a video of Danny Kurtzman and Steve Way, a pair of actors and writers who collaborated on the 2024 film “Good Bad Things,” which was inspired by their own experiences with muscular dystrophy. In the video, Kurtzman is able to use video-editing software with his voice using Skydive, an ability he called “a gift.”\n“I think we’re entering a completely new era where we are now faster than the keyboard and mouse,” Hileman said.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nOracle said it immediately sold Microsoft’s abandoned GPUs\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nAI agent Instinct rolls out its own app ahead of WhatsApp removal\nGovernment immigration systems around the world exposed millions of people’s passports and travel data\nNvidia has reduced CEO Jensen Huang’s salary to $1\nFounder who sold Fig to Amazon raises $41M to bring vibe coding to businesses\nGoogle launches Gemini minis, cute assistants like Dots and Muse meant to help you with work\n\n[15] The Verge AI — OpenAI claims ChatGPT will use your computer faster than you can with Skydive\nURL: https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use\nOpenAI claims ChatGPT will use your computer faster than you can with Skydive | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing.\nChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing.\nEmma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO. OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive , and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.\nAnthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possible. Instead of a system that relies on interpreting a series of screenshots of your desktop, GPT-6.1 Terra is now capable of receiving a live video feed of your screen while it processes your voice directly to improve responsiveness and understand context better.\nIn evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup.\nUnlike ChatGPT’s previous computer-controlling feature , Skydive can point out details using text, drawings and annotations that appear as overlays on your screen. If you need help creating layer masks in a photo-editing tool, for example, OpenAI says Skydive might circle where you need to click. You can watch Skydive while it uses apps and browsers on your computer, provide feedback or instructions, adjust the speed of its cursor, as well as turn it off at any time using the on-screen “stop” button or hitting the escape key twice. Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well.\nThe images, videos, and audio captured by Skydive “are never stored or retained,” according to OpenAI. However, OpenAI may save a transcript of interactions with Skydive, a text-based summary of what’s on screen, or a record of Skydive’s actions, if built-in safeguards flag a potentially unsafe action, which it can block. OpenAI plans to bring Skydive to Windows, too, Bloomberg reports .\nOpenAI says GPT-6.3 Astra now natively understands video and audio\nThough Skydive may be much faster than ChatGPT’s previous computer-controlling capabilities, OpenAI notes that it will still have to wait for apps and websites to respond, which may slow it down. OpenAI is rolling out Skydiv",
+   "scenes": [
+    {
+     "purpose": "Hook the viewer with a daily pain point and present the solution.",
+     "narration": "Agar aap desktop par files manually organize kar rahe ho, ye dekho.",
+     "on_screen": "Voice Controlled AI Agent",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "Voice Instruction",
+      "Screen Video Analysis",
+      "Automated Mouse Click"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain core performance benchmark compared to older AI computer use.",
+     "narration": "OpenAI ka Skydive live desktop feed dekh kar voice instructions par work karta hai.",
+     "on_screen": "17x Faster Performance",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Old AI Setup",
+     "right_label": "Skydive Agent",
+     "rows": [
+      {
+       "left": "11 minutes task time",
+       "right": "2 minutes task time"
+      },
+      {
+       "left": "Screenshot loop",
+       "right": "Live video stream"
+      },
+      {
+       "left": "Slow cursor speed",
+       "right": "300 clicks per min"
+      }
+     ]
+    },
+    {
+     "purpose": "Detail key user control and screen annotation features.",
+     "narration": "Ye screen overlay par visuals draw karta hai aur 300 clicks per minute tak kar sakta hai.",
+     "on_screen": "300 Clicks Per Minute",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Live screen video feed",
+      "Direct voice audio processing",
+      "Screen drawing and overlays",
+      "Escape key twice to stop"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Provide realistic limits, pricing, and system requirements.",
+     "narration": "Lekin ye sirf macOS app par hai aur Pro plan mein 5 ghante weekly usage milta hai.",
+     "on_screen": "macOS & Paid Pro Only",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Requires macOS desktop app",
+      "100 dollar Pro: 5 hrs/week",
+      "500 dollar Plan: 25 hrs/week",
+      "Slow websites delay tasks"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain safety prompt behavior and deliver comment hook.",
+     "narration": "File delete karne se pehle ye permission maangta hai. Comment SKYDIVE, main details DM kar dunga.",
+     "on_screen": "Comment SKYDIVE For Info",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Comment SKYDIVE for full details",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "AI controls your PC",
+   "cta": "Comment SKYDIVE for details"
+  }
+ },
+ {
+  "id": "C1-2026-12-15",
+  "kind": "carousel",
+  "date": "2026-12-15",
+  "slot": "2026-12-15T09:00",
+  "dir": "output/2026-12-15/C1-2026-12-15/try2",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "Stop wasting time searching through messy stock spreadsheets on your phone. You can now build a simple search widget for your shop inventory without hiring a developer or learning to code. By using Claude's new widget feature, you can turn your existing product CSV into a quick-access tool right on your home screen. This works best for quick price checks or SKU lookups. Just upload your product list to the chat and ask Claude to generate the widget. Remember, this requires a Claude Pro, Max, or Ultra subscription and a modern phone. Try building one for your top 50 selling items today. What is the one thing your staff looks up most often during the day?\n\n#inventorymanagement #smallbusinessindia #shopautomation #retailtech",
+  "topic": "Build custom mini-app widgets directly on your Android or iPhone for shop inventory lookup without paying a developer",
+  "format": "demo",
+  "hook": "Create your own inventory lookup widget for free",
+  "keywords": [
+   "inventory lookup app",
+   "custom mobile widget",
+   "shop stock management",
+   "no-code business tools",
+   "Claude AI widget"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797357614,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

@@ -1,0 +1,267 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Detecting AI-generated or tampered payment receipts and supplier certificates using image verification tools",
+  "angle": "Protect your store against fake payment screenshots and modified vendor bills using AI content verification APIs.",
+  "audience_problem": "Merchants frequently fall victim to fabricated digital payment screenshots and fake supplier bill copies.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   23
+  ],
+  "evergreen": true,
+  "keywords": [
+   "SynthID Detector",
+   "Verify AI API",
+   "fake payment fraud",
+   "receipt verification"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 10
+  },
+  "total": 9.14
+ },
+ "piece": {
+  "hooks": [
+   "Vendor images AI generated hain ya real? Is API se check karo.",
+   "Custom app mein AI photos identify karne ka official Google API tool.",
+   "Fake AI media verification ke liye Google Cloud ka Verify AI API dekho.",
+   "Product media AI created hai ya nahi, ye API catch karta hai.",
+   "Google Cloud Verify AI API se AI media automatically detect karo."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly presents a practical business query regarding media authenticity, then introduces an API-based solution.",
+  "title": "Google Cloud Verify AI API for Image Authenticity",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with an image verification API concept.",
+    "narration": "Vendor images AI generated hain ya real? Is API se check karo.",
+    "on_screen": "AI Image Verification API",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "AI media detection API",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce Google Cloud's Verify AI API for images.",
+    "narration": "Google Cloud ne Verify AI API for images launch kiya hai.",
+    "on_screen": "Google Cloud Verify AI API",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Upload Image",
+     "Verify AI API",
+     "Detect Metadata"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain core technical capabilities of the single API.",
+    "narration": "Ye API C2PA Content Credentials aur AI image detection combine karta hai.",
+    "on_screen": "C2PA + AI Detection",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "C2PA Content Credentials",
+     "Broader AI Detection",
+     "Single API Access"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Mention SynthID partner ecosystem for watermarks.",
+    "narration": "Isse SynthID watermarks bhi check hote hain, jaise OpenAI, Apple aur HeyGen.",
+    "on_screen": "SynthID Watermarks Checked",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Partners",
+    "right_label": "Detection",
+    "rows": [
+     {
+      "left": "OpenAI & Apple",
+      "right": "SynthID Tracked"
+     },
+     {
+      "left": "NVIDIA & HeyGen",
+      "right": "Metadata Checked"
+     }
+    ]
+   },
+   {
+    "purpose": "Clarify technical limitation and developer context.",
+    "narration": "Dhyan rahe, ye developers ke liye cloud API hai, consumer app nahi.",
+    "on_screen": "Developer API Only",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Requires developer setup",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Deliver comment call to action for documentation.",
+    "narration": "Comment VERIFY, main aapko official documentation guide DM kar dunga.",
+    "on_screen": "Comment VERIFY",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Comment VERIFY",
+     "Get API details in DM"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to verify AI generated images using Google Cloud Verify AI API for custom business apps.\nIf your business platform processes user-uploaded media or vendor certificates, verifying authenticity requires specialized API tools. Google Cloud's Verify AI API for images combines C2PA Content Credentials and AI image detection in one API. It also checks SynthID watermarks from partners like OpenAI, NVIDIA, Apple, and HeyGen. Keep in mind this is a developer API for custom integrations, not an off-the-shelf mobile receipt scanner.\nComment VERIFY for the official details.",
+  "hashtags": [
+   "#GoogleCloud",
+   "#VerifyAI",
+   "#ImageVerification",
+   "#SynthID",
+   "#AppDevelopment"
+  ],
+  "keywords": [
+   "Verify AI API",
+   "SynthID Detector",
+   "C2PA Content Credentials",
+   "AI image detection",
+   "Google Cloud API"
+  ],
+  "claims": [
+   {
+    "claim": "Google Cloud made the Verify AI API generally available for images.",
+    "source_id": 23
+   },
+   {
+    "claim": "Verify AI API brings together C2PA Content Credentials and broader AI image detection in a single API.",
+    "source_id": 23
+   },
+   {
+    "claim": "SynthID Detector checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks.",
+    "source_id": 23
+   },
+   {
+    "claim": "SynthID watermarks partner list includes OpenAI, NVIDIA, Kakao, Apple, and HeyGen.",
+    "source_id": 23
+   }
+  ],
+  "dm_keyword": "VERIFY",
+  "dm_text": "Here is the summary for Google Cloud's Verify AI API:\n\n1. Google Cloud has made the Verify AI API generally available for images.\n2. It combines C2PA Content Credentials and broader AI image detection into a single API.\n3. It checks imperceptible SynthID watermarks from Google and partners including OpenAI, NVIDIA, Kakao, Apple, and HeyGen.\n4. Note: This is a cloud developer API intended for integration into custom apps, not a ready-made mobile consumer app.\n\nRead the full update here: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 6,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Google Cloud made the Verify AI API generally available for images.",
+    "supported": true
+   },
+   {
+    "claim": "Verify AI API brings together C2PA Content Credentials and broader AI image detection in a single API.",
+    "supported": true
+   },
+   {
+    "claim": "SynthID Detector checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks.",
+    "supported": true
+   },
+   {
+    "claim": "SynthID watermarks partner list includes OpenAI, NVIDIA, Kakao, Apple, and HeyGen.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4: The table layout is slightly cluttered; the 'Partners' vs 'Detection' headers are redundant given the content below them.",
+   "Scene 2: The flow diagram is very basic and could be more visually engaging to match the brand aesthetic."
+  ],
+  "issues": [
+   "The practical value is limited because this is a developer-only tool, which might frustrate small business owners who are not technical.",
+   "The distinction between SynthID Detector (the tool) and Verify AI API (the service) could be clearer to avoid confusion."
+  ],
+  "fix_instructions": "1. In Scene 4, simplify the table by removing the 'Partners' and 'Detection' headers and just list the partners on the left and the capability on the right. 2. Add a quick disclaimer in the caption or a final slide that this requires a developer to implement, so SMB owners know to ask their IT person or developer. 3. Ensure the tone remains helpful rather than technical-heavy to keep the SMB audience engaged."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "practical_value 6/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 41.3,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R1-2026-12-15/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R1-2026-12-15/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R1-2026-12-15/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R1-2026-12-15/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R1-2026-12-15/try2/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R1-2026-12-15/try2/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   2.86,
+   13.28,
+   3.22,
+   4.19,
+   14.48,
+   3.27
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R1-2026-12-15/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Vendor images AI generated hain ya real? Is API se check karo.",
+ "log": [
+  "attempt 1: fail {'hook': 4, 'originality': 5, 'practical_value': 4, 'natural_language': 6, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 6, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 4} ['hook 4/10 (<8)', 'originality 5/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 3: fail {'hook': 6, 'originality': 6, 'practical_value': 3, 'natural_language': 7, 'accuracy': 4, 'narrative': 6, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 4} ['scene 5 narration 19 words (want 4-14)', 'hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 3/10 (<8)']",
+  "attempt 4: fail {'hook': 6, 'originality': 6, 'practical_value': 6, 'natural_language': 5, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 5/10 (<8)']"
+ ],
+ "material": "[23] Google AI Blog — New updates to SynthID Detector\nURL: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/\nNew updates to SynthID Detector Dec 10, 2026\nSynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.\nHow Gemini 4 is helping scientists accelerate their research\nHow scientists really use AI, according to new data\n3 things we learned from 60 million AI interactions\nPlayground is expanding to more countries and languages around the world.",
+ "id": "R1-2026-12-15",
+ "caption_final": "How to verify AI generated images using Google Cloud Verify AI API for custom business apps.\nIf your business platform processes user-uploaded media or vendor certificates, verifying authenticity requires specialized API tools. Google Cloud's Verify AI API for images combines C2PA Content Credentials and AI image detection in one API. It also checks SynthID watermarks from partners like OpenAI, NVIDIA, Apple, and HeyGen. Keep in mind this is a developer API for custom integrations, not an off-the-shelf mobile receipt scanner.\nComment VERIFY for the official details.\n\n#GoogleCloud #VerifyAI #ImageVerification #SynthID #AppDevelopment"
+}

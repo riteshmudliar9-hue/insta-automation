@@ -1,0 +1,246 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Build custom mini-app widgets directly on your Android or iPhone for shop inventory lookup without paying a developer",
+  "angle": "Use AI model canvas and widget builders to run offline-like mini apps on mobile without app store submissions.",
+  "audience_problem": "Shop owners need quick mobile access to custom stock calculators or price lookups on the counter without navigating complex spreadsheets.",
+  "format": "demo",
+  "medium": "both",
+  "source_ids": [
+   3,
+   52
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Claude widgets",
+   "Gemini Canvas",
+   "no-code tools",
+   "shop inventory app"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.5
+ },
+ "piece": {
+  "hooks": [
+   "Build custom shop widgets without hiring any developer",
+   "Create your own inventory lookup widget for free",
+   "Stop paying developers for custom mobile shop calculators"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It directly addresses the core pain point (cost/dependency) and provides a clear, actionable goal that appeals to SMB owners.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Build custom shop widgets without hiring any developer",
+    "subtitle": "Turn your inventory or price list into a mobile widget using AI.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "The Problem",
+    "subtitle": "",
+    "body": "Your shop staff often waste time digging through long spreadsheets just to check one product price or stock count. Custom apps usually cost thousands in development fees.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "How to set it up",
+    "subtitle": "Use Claude to build your widget in minutes.",
+    "body": "",
+    "items": [
+     "Open Claude on your Pro/Max/Ultra plan account.",
+     "Prompt: Create a widget to search my product list by SKU or item name.",
+     "Upload your current stock list CSV or PDF as a knowledge base.",
+     "Add the widget directly from the chat or your phone home menu."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "Manual vs Widget Lookup",
+    "subtitle": "Compare current methods with this AI approach.",
+    "body": "",
+    "items": [],
+    "left_label": "Old Way",
+    "right_label": "AI Widget",
+    "rows": [
+     {
+      "left": "Open spreadsheet",
+      "right": "Tap home widget"
+     },
+     {
+      "left": "Scroll and search",
+      "right": "Type SKU name"
+     },
+     {
+      "left": "Slow manual sync",
+      "right": "Linked to knowledge base"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "The Reality",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "I need to publish this on the App Store.",
+    "fact": "These are mini-apps that run on your device; you do not need to submit them to an app store.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Important Limitations",
+    "subtitle": "Know what this can and cannot do.",
+    "body": "",
+    "items": [
+     "Requires Claude Pro, Max, or Ultra subscription.",
+     "Works on Android 12+ and iOS/iPadOS 26.4+.",
+     "Not for complex backend database transactions.",
+     "Widget data is limited to the uploaded context."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "Stop wasting time searching through messy stock spreadsheets on your phone. You can now build a simple search widget for your shop inventory without hiring a developer or learning to code. By using Claude's new widget feature, you can turn your existing product CSV into a quick-access tool right on your home screen. This works best for quick price checks or SKU lookups. Just upload your product list to the chat and ask Claude to generate the widget. Remember, this requires a Claude Pro, Max, or Ultra subscription and a modern phone. Try building one for your top 50 selling items today. What is the one thing your staff looks up most often during the day?",
+  "hashtags": [
+   "#inventorymanagement",
+   "#smallbusinessindia",
+   "#shopautomation",
+   "#retailtech"
+  ],
+  "keywords": [
+   "inventory lookup app",
+   "custom mobile widget",
+   "shop stock management",
+   "no-code business tools",
+   "Claude AI widget"
+  ],
+  "claims": [
+   {
+    "claim": "Claude now allows users to create custom widgets for iOS and Android.",
+    "source_id": 3
+   },
+   {
+    "claim": "These mini-apps run on your device without requiring app store submissions.",
+    "source_id": 3
+   },
+   {
+    "claim": "Widgets work with an app or website connected as a knowledge base.",
+    "source_id": 3
+   },
+   {
+    "claim": "Feature requires Claude Pro, Max, or Ultra plans.",
+    "source_id": 3
+   },
+   {
+    "claim": "Supported on Android 12+ and iOS/iPadOS 26.4+.",
+    "source_id": 3
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Claude now allows users to create custom widgets for iOS and Android.",
+    "supported": true
+   },
+   {
+    "claim": "These mini-apps run on your device without requiring app store submissions.",
+    "supported": true
+   },
+   {
+    "claim": "Widgets work with an app or website connected as a knowledge base.",
+    "supported": true
+   },
+   {
+    "claim": "Feature requires Claude Pro, Max, or Ultra plans.",
+    "supported": true
+   },
+   {
+    "claim": "Supported on Android 12+ and iOS/iPadOS 26.4+.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The carousel is technically sound and follows the brand guidelines well.",
+   "The content is highly relevant to the target audience of Indian SMB owners looking for cost-effective solutions."
+  ],
+  "fix_instructions": "The carousel is ready for publication. No changes are required."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/C1-2026-12-15/try2",
+ "attempt": 2,
+ "approved": true,
+ "hook": "Create your own inventory lookup widget for free",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 6, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 2: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[3] TechCrunch AI — Claude now lets you create widgets on iOS and Android\nURL: https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/\nAnthropic on Tuesday rolled out a new feature for Claude that lets users create custom widgets for their iOS and Android devices — essentially mini-apps that run on your device that you don’t have to submit to an app store.\nThe company says users can simply describe the widget to Claude, and it’ll put one together for you.\nOnce you make the widget, it will show up as an option when you try to add a new widget to your phone’s homescreen. You can also add a widget to the home screen directly from the chat.\nAnthropic said a widget can use an app or website connected with Claude as a knowledge base along with the assistant itself.\nMultiple startups have set out to build dynamic interfaces that let users build apps on the fly, but Apple and Google’s app stores haven’t adopted that approach. Until that happens, widget creation might be the way to go: Nothing launched a widget creation feature last year ; Google launched vibe-coded widget creation on Android with Gemini earlier this year; and Samsung is also reportedly prepping a similar update to its software .\nClaude’s widget creation feature will be available to subscribers of its Pro, Max, and Ultra plans. It works with devices running Android 12 and above, and on an iPhone or iPad with iOS 26.4 or iPadOS 26.4.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nSubscribe for the industry’s biggest tech news\nApps Apple expands the App Store’s business model by letting devs offer group subscriptions\nApps Google’s new Gemini agent takes on Muse and Instinct\nSocial The best apps to make new friends right now\nAI Nvidia reportedly pauses AI chip shipments to China\nStartups Freebuff raises $15M as it bets ads can pay for free AI tools\nApps UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct\n\n[52] Zapier Blog — Gemini Canvas: What it is and how to use it\nURL: https://zapier.com/blog/gemini-canvas\nI recently got into vibe coding and found out Gemini Canvas could send an app straight to Google Sites. It sounded like a quick way to get something online without building a whole website around it, so I gave it a try.\nGemini Canvas's app-sharing feature drew me in, but what kept me experimenting was how much I could do with one piece of content. What started as a recycling guide became an apartment flyer, a searchable infographic, a quiz, and even a short podcast.\nHere's everything you need to know about Gemini Canvas.\nGemini Canvas is an interactive workspace within Gemini where you can write documents and build small apps, quizzes, infographics, and audio overviews. These workspaces automatically appear in a panel next to your main conversation or sometimes right inside the chat (there's no hard-and-fast rule on which version appears when), ready for you to edit.\nHere's how to use Gemini Canvas. Note: I'm using Gemini on the web, but the same steps apply if you're using the desktop app.\nGo to gemini.google.com , and log in with your Google account (it's free).\nClick the Plus ( + ) icon in the message bar, and select Canvas . If you don't see that option, you may need to first click More tools .\nChat with Gemini as you normally would to modify your canvas. Note: Your editing options vary based on what you're creating: a document or an app .\nAfter you've finished editing your content, click Export , and select how you want to export it: as a markdown file (.md), to Google Sites or Google Drive , or downloaded as code. Again, your export options vary based on what you're creating ( jump ahead to learn more ).\nIf you're working on a text document in a canvas, there are three ways to edit it.\nEdit the document directly . Click the document to manually make changes to the text. You can also apply basic formatting, like bold, italics, and different heading styles, but you need to first expand your canvas. To do this, click the fullscreen icon (top-right corner of your canvas).\nNote: There are some limitations to editing directly in a canvas. For example, you can't change the font. You'll need to export to Google Docs or another word processor to do that.\nAsk for a targeted revision . Highlight a passage and describe the change you want in the prompt box that appears.\nRequest broader changes through chat . Ask Gemini to revise the document's structure, tone, or format in the main prompt bar at the bottom of your screen. If you're in fullscreen mode, click Ask Gemini to bring up a picture-in-picture view of your chat.\nOnce Gemini generates an app in a canvas, you have a few options:\nTest the app in preview mode . By default, Gemini will output a preview of your app in a canvas. I recommend clicking all the buttons to make sure everything works the way you want it to.\nRequest changes through chat . Tell Gemini what you want to add, remove, or rearrange. I find this to be the easiest way to adjust the layout or functionality without having to touch any code.\nView the code . Click Code at the top of the canvas to inspect what Gemini created. You can also make edits directly to the code here.\nCheck the console for errors . Open your app in fullscreen, and then click Show console (top right of the canvas) to see what's happening behind the scenes. If something breaks or a button stops working, you'll see the exact error message here. You can also copy and paste any error messages directly into your chat so Gemini can fix them for you.\nThe methods for sharing and exporting your canvas creations are uncharacteristically (and unnecessarily) overcomplicated. So if you're not sure how to share the super cool app you just made with your coworker, that's why.\nHere's how to share your Gemini-generated content.\nClick Share Canvas (top-right corner), and select how you want to share:\nShare via Google Drive . This lets you share the contents of your canvas the same way you would share a Google Doc or Google spreadsheet. The recipient won't be able to preview your canvas directly in Google Drive—they have to download it first.\nCopy contents . This copies the contents to your clipboard. Paste it as you normally would wherever you want to share it.\nClick how you want to export your file (the options vary depending on what type of content you want to export):\nMarkdown (.md) . This exports your document in Markdown locally to your computer.\nDrive . This also exports your file in Markdown, but to Google Drive.\nGoogle Sites . If you created an app or other interactive element—like an infographic or quiz—you can export it to Google Sites where you can edit it further. Keep in mind, no one can see the website until you publish it.\nDownload code . If Google Sites isn't cutting it for you, you can also download the code and use another website builder .\nDownload .txt . This isn't the canvas per se, but if you create an audio overview with a transcript, you can download the transcript as a .txt file.\nGemini Canvas isn't limited to only creating documents and apps (but it's what I usually create with it). It can also create quizzes, infographics, and audio overviews—either from scratch or by repurposing your existing documents and apps. Here's what that looks like, using my recycling guide.\nI asked Gemini to make a quiz that would help readers understand which bin they should put different items in: garbage, recycling, or compost.\nWith a simple prompt (\"Turn this guide into a quiz that sorts sample items into the right bins\"), Gemini generated a simple but effective quiz, complete with hints, explanations for answers, and a running score.\nIf you've got a little competitive flair in you, you can also add a leaderboard to your quiz.\nGemini can also turn your content into two types of infographics: static or interactive.\nStatic infographics are your classic option, usually with key information about a topic captured in a visually engaging way. Interactive infographics go a step further by effectively turning your image into a searchable web page. For example, if you search \"black bin\" in my recycling infographic, the text for the other bin cards fades away, leaving the focus on the Black Bin card. Note: Gemini tends to create static infographics by default, so if you want an interactive version, just tell it so.\nSure, you could listen to a regular degular audio overview of your canvas's content, but where's the fun in that? Instead, Gemini can turn the content into a podcast-style discussion on its own listening page (exactly what the world needs—more podcasts).\nThe listening page comes with playback controls, chapter navigation, and a transcript. If you want to change the script or the host's voices, you can do that directly through chat.\nGemini Canvas turns one piece of content into a lot of different things, but whatever it makes stays inside Gemini until you share or export it yourself. The Zapier connector for Gemini Enterprise allows you to connect Gemini with 10,000+ apps, so you can create canvas",
+ "id": "C1-2026-12-15",
+ "caption_final": "Stop wasting time searching through messy stock spreadsheets on your phone. You can now build a simple search widget for your shop inventory without hiring a developer or learning to code. By using Claude's new widget feature, you can turn your existing product CSV into a quick-access tool right on your home screen. This works best for quick price checks or SKU lookups. Just upload your product list to the chat and ask Claude to generate the widget. Remember, this requires a Claude Pro, Max, or Ultra subscription and a modern phone. Try building one for your top 50 selling items today. What is the one thing your staff looks up most often during the day?\n\n#inventorymanagement #smallbusinessindia #shopautomation #retailtech"
+}

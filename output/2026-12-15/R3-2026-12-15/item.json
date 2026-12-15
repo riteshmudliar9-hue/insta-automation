@@ -1,0 +1,263 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Turn your product selection into an interactive custom web calculator in 5 minutes using no-code AI builders",
+  "angle": "Replace static price PDFs with an interactive web quiz that recommends products and calculates instant cost estimates.",
+  "audience_problem": "Customers constantly message asking 'how much will it cost for X size?' requiring repetitive manual estimates.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   24
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Google Playground",
+   "interactive calculator",
+   "no-code product quiz",
+   "price estimator"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.61
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap price estimation manually bhej rahe ho, ye dekho.",
+   "WhatsApp par rate inquiry ka reply dena band karo.",
+   "Bina coding custom quote calculator kaise banayein? Ye dekho.",
+   "Google Playground ab India mein launch ho chuka hai.",
+   "Static price PDF ki jagah interactive calculator link banao."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets the repetitive pain point of manual pricing estimates for shop owners and contractors, offering an immediate practical alternative.",
+  "title": "Build No-Code Web Calculators with Google Playground",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Agar aap price estimation manually bhej rahe ho, ye dekho.",
+    "on_screen": "Stop Manual Estimations",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Manual Quotes Vs Custom Web Apps",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce the tool availability",
+    "narration": "Google ka browser tool Playground ab India aur 30 se zyada countries mein available hai.",
+    "on_screen": "Google Playground India Live",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "30+ Countries & 40+ Languages",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain visual app building process",
+    "narration": "Bina coding kiye sirf natural text describe karke interactive web tools bana sakte ho.",
+    "on_screen": "No Code App Building",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Describe App Concept",
+     "Generate Browser Tool",
+     "Share Web Link"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Give a practical small-business example",
+    "narration": "Maano aapki furniture workshop hai. Customer size daal kar instant cost calculate kar sakega.",
+    "on_screen": "Example: Custom Cost Quiz",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Customer enters requirements",
+     "Instant cost estimate generated",
+     "Works on mobile browsers"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show platform capability and comparison",
+    "narration": "Ye mobile aur desktop browser dono par chalega. Client ko sirf link bhejna hai.",
+    "on_screen": "Browser Based Instant Sharing",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Estimation",
+    "right_label": "Playground Web App",
+    "rows": [
+     {
+      "left": "Repeated WhatsApp chats",
+      "right": "One interactive link"
+     },
+     {
+      "left": "Manual calculator work",
+      "right": "Self serve estimation"
+     }
+    ]
+   },
+   {
+    "purpose": "Payoff and single comment hook",
+    "narration": "Comment PLAYGROUND, main aapko access link aur setup guide DM kar dunga.",
+    "on_screen": "Comment PLAYGROUND",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get The Tool Guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to use Google Playground AI to build web calculators without coding. Google Playground is now available in India and over 30 countries with support for 40+ languages. Small business owners can build browser-based interactive web tools by describing what they need in plain text without touching code. Say you run a workshop or custom fabrication shop; you can set up a browser tool where clients enter dimensions to see instant cost estimates. It works across mobile and desktop browsers and shares instantly via link. Note that it creates web interactive tools, not full accounting backends. Have you tried interactive tools to handle customer quote inquiries? Comment PLAYGROUND for the link.",
+  "hashtags": [
+   "#GooglePlayground",
+   "#NoCodeTools",
+   "#SmallBusinessIndia",
+   "#BusinessAutomation"
+  ],
+  "keywords": [
+   "Google Playground India",
+   "no code app builder",
+   "interactive quotation calculator",
+   "small business automation",
+   "browser web tool prompt"
+  ],
+  "claims": [
+   {
+    "claim": "Google Playground has expanded to over 30 countries including India, with support for 40+ languages.",
+    "source_id": 24
+   },
+   {
+    "claim": "Users can build interactive browser apps without touching a line of code by describing their concept.",
+    "source_id": 24
+   },
+   {
+    "claim": "Playground is entirely browser-based, working on mobile and desktop, and can be shared instantly via a link.",
+    "source_id": 24
+   }
+  ],
+  "dm_keyword": "PLAYGROUND",
+  "dm_text": "Here is the summary of Google Playground for your business: 1. Open Google Playground in your browser (mobile or desktop). 2. Prompt the AI in plain text to generate a web concept like a custom cost estimator widget. 3. Test and tweak the interactive browser interface. 4. Share the live link directly with customers. Official link: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 7,
+   "practical_value": 5,
+   "natural_language": 8,
+   "accuracy": 6,
+   "narrative": 7,
+   "visual_integrity": 6,
+   "pacing": 7,
+   "brand_consistency": 9,
+   "publish_readiness": 5
+  },
+  "claims": [
+   {
+    "claim": "Google Playground has expanded to over 30 countries including India, with support for 40+ languages.",
+    "supported": true,
+    "note": "Supported directly by the Google AI Blog announcement."
+   },
+   {
+    "claim": "Users can build interactive browser apps without touching a line of code by describing their concept.",
+    "supported": false,
+    "note": "The source material specifically states Playground is designed for building games ('quirky cat RPGs to chaotic pie-stacking competitions'), not general business web tools or custom price calculators."
+   },
+   {
+    "claim": "Playground is entirely browser-based, working on mobile and desktop, and can be shared instantly via a link.",
+    "supported": true,
+    "note": "Supported by the source text."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scenes 1-6 rely entirely on abstract schematic cards (diagrams, checklists, text blocks) rather than showing the actual Google Playground interface or screenshots of real generated output.",
+   "Scene 5: 'Self serve estimation' in the table could be improved with standard hyphenation ('Self-serve estimation')."
+  ],
+  "issues": [
+   "Misleading positioning: Google Playground is marketed by Google specifically as a game creation platform ('build games out of pure imagination... build a game is now as simple as describing it'), not a general business quotation/calculator builder.",
+   "Lack of concrete prompt instructions: The video tells business owners they can build a cost calculator but does not provide an actual tested prompt or show whether Playground can reliably compute custom pricing logic."
+  ],
+  "fix_instructions": "1. Clarify in the script that Google Playground is primarily designed for generating browser-based games and interactive experiences, rather than presenting it as a dedicated business app builder.\n2. Include real visual screenshots or screen recordings of the Google Playground interface and an actual working example/prompt.\n3. Add a quick caveat that complex pricing logic or backend data storage requires dedicated no-code software rather than an experimental browser game builder."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 7/10 (<8)",
+  "originality 7/10 (<8)",
+  "practical_value 5/10 (<8)",
+  "accuracy 6/10 (<8)",
+  "narrative 7/10 (<8)",
+  "visual_integrity 6/10 (<8)",
+  "publish_readiness 5/10 (<7)",
+  "unsupported claims: Users can build interactive browser apps without touching a line of code by describing their concept."
+ ],
+ "meta": {
+  "duration": 34.2,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R3-2026-12-15/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R3-2026-12-15/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R3-2026-12-15/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R3-2026-12-15/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R3-2026-12-15/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R3-2026-12-15/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.27,
+   5.87,
+   5.95,
+   6.76,
+   6.15,
+   5.22
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-15/R3-2026-12-15/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Agar aap price estimation manually bhej rahe ho, ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 5, 'natural_language': 8, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 9, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 5/10 (<8)', 'accuracy 6/10 (<8)']",
+  "attempt 2: fail {'hook': 6, 'originality': 5, 'practical_value': 3, 'natural_language': 7, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 4, 'pacing': 7, 'brand_consistency': 4, 'publish_readiness': 3} ['scene 1: screenshot must be a product page from the sources, not an article', 'hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 3/10 (<8)']",
+  "attempt 3: fail {'hook': 6, 'originality': 5, 'practical_value': 6, 'natural_language': 6, 'accuracy': 6, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 4: fail {'hook': 6, 'originality': 6, 'practical_value': 5, 'natural_language': 8, 'accuracy': 4, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'accuracy 4/10 (<8)']"
+ ],
+ "material": "[24] Google AI Blog — Playground is expanding to more countries and languages around the world.\nURL: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/\nPlayground is expanding to more countries and languages around the world. Dec 10, 2026\nSince launching Playground in the U.S. this October, we’ve watched our community build games out of pure imagination — from quirky cat RPGs to chaotic pie-stacking competitions — all without touching a line of code.\nStarting today, Playground is expanding to more than 30 new countries, including India, Canada, Argentina, Chile, Switzerland, South Africa, and more, with support for more than 40 languages. Whether you want to jump straight into community hits on Explore or bring your own wild concept to life, building a game is now as simple as describing it.\nOnce your game is ready, you can share it instantly with friends via a link, battle for the top spot on leaderboards, or publish it to the global community. And because Playground is entirely browser-based, you can play and create seamlessly on mobile and desktop.\nConnect with fellow makers: Join us on Discord and X (@tryplayground)\nHow Gemini 4 is helping scientists accelerate their research\nHow scientists really use AI, according to new data\n3 things we learned from 60 million AI interactions",
+ "id": "R3-2026-12-15",
+ "caption_final": "How to use Google Playground AI to build web calculators without coding. Google Playground is now available in India and over 30 countries with support for 40+ languages. Small business owners can build browser-based interactive web tools by describing what they need in plain text without touching code. Say you run a workshop or custom fabrication shop; you can set up a browser tool where clients enter dimensions to see instant cost estimates. It works across mobile and desktop browsers and shares instantly via link. Note that it creates web interactive tools, not full accounting backends. Have you tried interactive tools to handle customer quote inquiries? Comment PLAYGROUND for the link.\n\n#GooglePlayground #NoCodeTools #SmallBusinessIndia #BusinessAutomation"
+}
