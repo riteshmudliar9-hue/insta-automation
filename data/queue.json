@@ -8406,7 +8406,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797160856,
   "log": [],
   "dm_keyword": "SIM",
@@ -8659,7 +8659,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797249881,
   "log": [],
   "dm_keyword": "",
@@ -8697,7 +8697,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797357614,
   "log": [],
   "dm_keyword": "SKYDIVE",
@@ -8901,7 +8901,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797357614,
   "log": [],
   "dm_keyword": "",
@@ -9155,10 +9155,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1797418324,
-  "log": [],
+  "log": [
+   "2026-12-16T18:28:19.744113+05:30 published https://www.instagram.com/p/DhAqILdFkMr/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "17998876134026909",
+  "permalink": "https://www.instagram.com/p/DhAqILdFkMr/",
+  "published_at": "2026-12-16T18:28:19.744113+05:30"
  }
 ]
