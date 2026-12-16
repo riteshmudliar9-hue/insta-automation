@@ -8906,5 +8906,259 @@
   "log": [],
   "dm_keyword": "",
   "dm_text": ""
+ },
+ {
+  "id": "R1-2026-12-16",
+  "kind": "reel",
+  "date": "2026-12-16",
+  "slot": "2026-12-16T21:00",
+  "dir": "output/2026-12-16/R1-2026-12-16/try4",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "Meta Muse AI is rolling out on WhatsApp in India for internal productivity, but merchants must know its limitations. Unlike customer-facing WhatsApp Business API bots, Muse acts as a dedicated personal assistant to handle shop schedules, emails, and supply ordering via Zomato or Blinkit. Third-party AI agents like Instinct and Twin were recently blocked from the WhatsApp Business API, making native tools essential for internal workflows. Use Muse for internal store management rather than customer support. Comment MUSE for our full WhatsApp AI setup guide.\n\n#WhatsAppAutomation #MetaMuse #SmallBusinessIndia #BusinessTools",
+  "topic": "Deploying Meta Muse AI for business task automation inside WhatsApp in India",
+  "format": "tutorial",
+  "hook": "WhatsApp par Meta Muse aagaya hai, par ye aapka customer bot nahi hai.",
+  "keywords": [
+   "Meta Muse WhatsApp India",
+   "WhatsApp AI agent setup",
+   "WhatsApp Business API AI rules",
+   "Instinct AI WhatsApp blocked",
+   "Internal shop automation WhatsApp"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797418324,
+  "log": [],
+  "dm_keyword": "MUSE",
+  "dm_text": "Here is your quick guide to Meta Muse on WhatsApp in India: 1. What it is: Muse is Meta's native personal AI agent running on dedicated virtual machines. It replaces the Meta AI icon in WhatsApp (Source: https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/). 2. Key Integrations: Connects to Gmail, Drive, Calendly, Zomato, Swiggy, Blinkit, and supports UPI payments. 3. Important Limit: Muse is for personal/internal store productivity. It does NOT use or replace the WhatsApp Business API, so it cannot handle automated customer support chats. 4. Third-Party Update: Meta blocked rival general-purpose bots like Instinct and Twin from WhatsApp Business API.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "WhatsApp par naya Meta Muse aagaya hai, par ye aapka customer chat bot nahi hai dost.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points a finger directly at the camera lens for emphasis. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"WhatsApp par naya Meta Muse aagaya hai, par ye aapka customer chat bot nahi hai dost.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Ye sirf aapka personal assistant hai, jo Gmail, Calendly aur Blinkit se connect ho sakta hai.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly and lowers his voice for a confidential tone. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Ye sirf aapka personal assistant hai, jo Gmail, Calendly aur Blinkit se connect ho sakta hai.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Comment MUSE, main aapko internal WhatsApp AI setup guide aur details DM kar dunga abhi.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his right (about 20 degrees), camera steady. Smiles and shrugs lightly while gesturing with both hands. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Comment MUSE, main aapko internal WhatsApp AI setup guide aur details DM kar dunga abhi.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[0] TechCrunch AI — Meta brings Muse to India after forcing Instinct off WhatsApp\nURL: https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/\nSkip to content Image Credits: Meta AI Meta brings Muse to India after forcing Instinct off WhatsApp Jagmeet Singh Ivan Mehta 7:42 PM PST · December 15, 2026 Meta has launched its AI agent Muse in India, WhatsApp’s largest market with more than 500 million users, more than three months after its U.S. debut and just after cutting off rival AI agents, including Instinct and Twin, from the messaging platform. The agent will be available on iOS at first, and will later expand to Android, which has over 90% of the smartphone market share.\nThe agent can help users with shopping, create daily and weekly briefings, manage schedules and emails, and save money. In addition to Meta’s own apps, it can also connect with various tools like Gmail, Drive, GitHub, Canva, Asana, Todoist, Calendly, and Spotify.\nFor Indian users, the company is also integrating with food and grocery delivery platforms like Zomato, Swiggy, Blinkit, JioMart, and BigBasket; travel and entertainment platforms like MakeMyTrip, Ixigo, Paytm Travel, BookMyShow, and District; shopping platforms like Tira, and Aditya Birla, and as well as retailers using technology from and Woohoo by Pine Labs tech; service companies like Urban Company and Uber Parcel; and health apps like cult.fit, Ultrahuman, Practo, and Orange Health Labs. The company is supporting UPI as a payment method for purchases.\nIn India, Muse is priced at ₹1,599 per month for its Power tier and ₹8,999 for its Maximum tier, with these plans unlocking higher usage. The pricing is broadly in line with that in the U.S., where the two subscriptions cost $20 and $100 per month, respectively. By comparison, OpenAI’s rival AI agent Dots is included in its ChatGPT Plus subscription, which costs ₹1,999 per month in India and $20 in the U.S.\nThe India launch comes days after Meta expanded Muse’s availability to various markets globally, including a recent rollout across the European Union , Brazil, and multiple countries across the Gulf, as the Facebook parent accelerates the international expansion of its AI agent. Despite being one of Meta’s biggest markets, India is only now gaining access to the agent. This delay could be because Meta needed time to figure out the cost of compute and model security.\nIn recent months, rival agents like OpenAI’s dots and Anthropic’s Claude duet also launched in India for paid users. Meta will look to leverage its user base of hundreds of millions of users in India to drive adoption of its agent, as the basic tier is free. A few Indian startups are also trying to build personal agents with local context.\nMuse’s launch in India comes after Instinct had to wind down its services on WhatsApp , due to the messaging platform’s policies governing third-party AI chatbots. The move has cut off a distribution channel that allowed AI startups, including Instinct and Twin, to reach consumers without requiring them to download a separate app.\nIn response, Instinct turned to Signal and Telegram and launched its own standalone app. The startup has also launched RCS support for Android users, but that support is limited to the U.S. The sudden departure of the AI agent from WhatsApp has, however, raised concerns among users , particularly in India, where WhatsApp is a central part of users’ daily lives.\nMeta’s agent will be available on WhatsApp, but the company said that it doesn’t rely on the WhatsApp Business API. Vishal Shah, VP of AI products at Meta, said in a briefing that the company is experimenting with different channels like Messenger and Instagram for Muse in different countries, and will roll it out based on feedback. He added that the company is figuring out scale and cost balance for Muse’s rollout as agents could get compute-intensive.\n“A lot of the architecture for Muse is quite different than other Meta products. You get your own dedicated virtual machine. We have to continue to scale that out while we roll the product out. At the same time, we want to make sure we’re building out a business model that is kind of consistent with that availability to free users, but also can create value for people and create value for businesses,” he said.\nWhen users get Muse on WhatsApp, it replaces the Meta AI icon, but Shah assured that the latter is not going away. He said that the company has observed that both serve different use cases and people continue to use them in parallel.\nThe India launch also comes as Muse’s growth has slowed following a strong debut in North America. The app has recorded about 35 million downloads and generated $3.1 million in net in-app revenue globally since its September launch, per estimates recently published by market intelligence firm Sensor Tower. North America accounted for 24 million of those downloads and $2.6 million in revenue. In its first 40 days on the market in October, Muse hit 10 million U.S. downloads , per Sensor Tower.\nMeta has also apparently been spending heavily to promote Muse. About 64% of the app’s downloads globally have come from paid advertising, per Sensor Tower. The firm estimates that Meta has devoted 41% of its advertising spending so far this quarter to promoting the AI agent, up from 27% in September.\nThe story has been updated with pricing details and executive inputs .\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nJagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch. He previously worked as a principal correspondent at NDTV.\nYou can contact or verify outreach from Jagmeet by emailing [email protected] . View Bio Ivan Mehta Ivan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web.\nYou can contact or verify outreach from Ivan by emailing [email protected] or via encrypted message at ivan.42 on Signal.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nOracle said it immediately sold Microsoft’s abandoned GPUs\nOpenAI’s Skydive offers high-speed voice-controlled computer use\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library\nAI agent Instinct rolls out its own app ahead of WhatsApp removal\nGovernment immigration systems around the world exposed millions of people’s passports and travel data\nNvidia has reduced CEO Jensen Huang’s salary to $1\n\n[9] TechCrunch AI — UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct\nURL: https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/\nSkip to content Image Credits: Matthias Balk/picture alliance / Getty Images Apps UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct Ivan Mehta 4:41 AM PST · December 15, 2026 The U.K.’s competition regulator has told Meta to allow third-party AI agents on WhatsApp after Instinct said last week that its agent had to stop serving users on the messaging app after December 14.\nMeta last year unveiled a policy that bans companies from using WhatsApp’s Business API to serve general-purpose chatbots to their customers on the messaging app, and though the policy faced pushback and competition concerns from governments around the globe, several companies that provide agents, like Luzia and Zapia, were still impacted. More recently, French startup Twin was also affected.\nLast week, personal AI assistant Instinct’s founder Noah Shinn said that Meta had restricted it from communicating with it",
+   "scenes": [
+    {
+     "purpose": "Hook merchant with clear distinction on Meta Muse",
+     "narration": "WhatsApp par Meta Muse aagaya hai, par ye aapka customer bot nahi hai.",
+     "on_screen": "Meta Muse WhatsApp Launch",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Meta Muse on WhatsApp",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain third-party AI API blocks on WhatsApp",
+     "narration": "Meta ne Instinct aur Twin jaise third-party AI agents ko WhatsApp API se block kar diya hai.",
+     "on_screen": "Third-party AI Bots Blocked",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Instinct blocked on WhatsApp",
+      "Twin restricted on API",
+      "General AI chatbots banned"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Demonstrate Muse internal workflow integrations",
+     "narration": "Muse aapka personal internal assistant hai, jo Gmail, Calendly aur Blinkit se connect hota hai.",
+     "on_screen": "Personal AI Assistant Only",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "WhatsApp Muse Agent",
+      "Connect Gmail Drive",
+      "Manage Store Tasks"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Contrast internal productivity vs public customer bot capabilities",
+     "narration": "Muse internal shop work sambhalti hai, par customer support ya public sales reply nahi kar sakti.",
+     "on_screen": "Muse Personal Not Customer Bot",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "What Muse CAN do",
+     "right_label": "What Muse CANNOT do",
+     "rows": [
+      {
+       "left": "Manage internal schedules",
+       "right": "Handle customer support"
+      },
+      {
+       "left": "Order supplies Blinkit",
+       "right": "Not for public chats"
+      },
+      {
+       "left": "Daily briefing emails",
+       "right": "Not business API bot"
+      }
+     ]
+    },
+    {
+     "purpose": "Outline setup steps for internal shop productivity",
+     "narration": "Apne internal office flow ke liye Muse setup karne ke 3 simple steps dekho.",
+     "on_screen": "3 Steps Internal Setup",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "Open Meta AI Icon",
+      "Link Gmail Drive",
+      "Set Daily Briefing"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Deliver comment hook for DM guide",
+     "narration": "Comment MUSE, main aapko internal WhatsApp AI setup guide aur details DM kar dunga.",
+     "on_screen": "Comment MUSE For Guide",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Comment MUSE For Setup Guide",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "WhatsApp Par Muse Aagaya",
+   "cta": "Comment MUSE for guide"
+  }
+ },
+ {
+  "id": "C1-2026-12-16",
+  "kind": "carousel",
+  "date": "2026-12-16",
+  "slot": "2026-12-16T09:00",
+  "dir": "output/2026-12-16/C1-2026-12-16/try2",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "Fake supplier catalogs are getting harder to spot. If you are sourcing new parts or machinery, don't rely on images alone. Google’s SynthID Detector now allows you to scan images for C2PA Content Credentials and invisible watermarks from companies like OpenAI, NVIDIA, and Apple. It is a new layer of defense, not a magic bullet—many legitimate suppliers won't have these credentials yet. Always combine this check with video calls and verifiable business records before transferring any advance payment. Have you ever encountered a suspicious product image while vetting a new vendor? Let me know how you handled the verification.\n\n#businesssafety #procurementtips #supplierverification #smallbusinesstips",
+  "topic": "Using SynthID Detector and C2PA standards to verify supplier image authenticity",
+  "format": "tool_test",
+  "hook": "Stop getting scammed by fake AI supplier catalogs.",
+  "keywords": [
+   "SynthID Detector",
+   "C2PA standards",
+   "supplier fraud prevention",
+   "AI image detection",
+   "small business safety"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797418324,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

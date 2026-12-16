@@ -1,0 +1,305 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using Google Gemini Mac computer use and OpenAI Skydive to automate repetitive background desktop tasks for free",
+  "angle": "How small office owners can run background desktop agents on Mac/PC to automatically sort daily customer PDFs and spreadsheets while keeping full visual control.",
+  "audience_problem": "Business owners waste 1-2 hours daily manually opening, renaming, and filing desktop invoices and client receipts.",
+  "format": "demo",
+  "medium": "both",
+  "source_ids": [
+   10,
+   46
+  ],
+  "evergreen": true,
+  "keywords": [
+   "gemini computer use",
+   "skydive",
+   "desktop automation",
+   "office productivity"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.65
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap Mac par daily customer PDFs and invoices manually sort karte ho, ye dekho.",
+   "Stop manually typing desktop PDF data into spreadsheets.",
+   "Ye free Mac AI tool aapke desktop file sorting ka kaam auto karta hai.",
+   "Desktop pe daily receipt filing and form filling manually kar rahe ho?",
+   "ChatGPT ka naya Skydive feature aapke screen pe kaam kaise karta hai dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets small office owners wasting time sorting files on Mac, offering an immediate practical fix backed by the source.",
+  "title": "Mac Par Desktop File Sorting Auto Kaise Karein",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with a daily tedious desktop task pain point.",
+    "narration": "Agar aap Mac par daily customer PDFs and invoices manually sort karte ho, ye dekho.",
+    "on_screen": "Manual PDF Sorting Stop Karo",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Desktop Tasks Automated",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce Gemini's free computer use feature on macOS.",
+    "narration": "Google ne macOS Gemini app me computer use feature bilkul free kar diya hai.",
+    "on_screen": "Gemini Mac App Free",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Open Gemini App",
+     "Give File Task",
+     "Background Execution"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show Gemini capabilities and continuous live preview window.",
+    "narration": "Ye background window me chalega. Continuous live preview se aap real-time tasks dekh sakte ho.",
+    "on_screen": "Live Preview Window",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "PDF se data extraction",
+     "Web forms filling",
+     "Side-by-side previews"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce OpenAI Skydive alternative for faster visual execution.",
+    "narration": "OpenAI ka Skydive feature desktop me screenshots ki jagah live video feed use karta hai.",
+    "on_screen": "ChatGPT Skydive Mode",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Old Computer Use",
+    "right_label": "New Skydive",
+    "rows": [
+     {
+      "left": "Still screenshots",
+      "right": "Live video feed"
+     },
+     {
+      "left": "11 min per task",
+      "right": "2 min per task"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain safety limits and taking full visual control back instantly.",
+    "narration": "Mouse hilate hi agent ruk jata hai, aur delete feature ke pehle review pause milta hai.",
+    "on_screen": "Full User Control",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Mouse priority to user",
+     "Pause before file delete",
+     "Escape key double press"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Deliver payoff and single comment hook for DM automation.",
+    "narration": "Mac setup steps aur tool limits ke liye, Comment SKYDIVE main aapko link DM kar dunga.",
+    "on_screen": "Comment SKYDIVE Below",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment SKYDIVE For Guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to use Gemini free computer use and OpenAI Skydive on Mac for desktop file sorting.\n\nIf you spend time manually opening desktop PDFs, updating sheets, or filling forms, AI desktop agents can now run these tasks on your Mac. Google Gemini's macOS app offers free background computer use with a live preview. For ChatGPT Pro users, OpenAI's Skydive streams your screen live to complete tasks faster. You retain full control—moving your mouse or hitting escape twice immediately stops the agent.\n\nWhich desktop task takes most of your office time daily?\n\nComment SKYDIVE for setup steps and full breakdown.",
+  "hashtags": [
+   "#MacAutomation",
+   "#GeminiAI",
+   "#OpenAI",
+   "#DesktopAutomation",
+   "#OfficeProductivity"
+  ],
+  "keywords": [
+   "Mac Gemini computer use",
+   "OpenAI Skydive desktop",
+   "automate PDF sorting",
+   "ChatGPT Mac app",
+   "desktop task automation"
+  ],
+  "claims": [
+   {
+    "claim": "Gemini computer use is now free on macOS Gemini app for personal Google accounts for users over 18 in India and US.",
+    "source_id": 10
+   },
+   {
+    "claim": "Gemini computer use runs in a background window with a live preview you can watch from chat for pulling specs from PDFs and web forms.",
+    "source_id": 10
+   },
+   {
+    "claim": "Gemini macOS app supports live Google Docs and Sheets editing and direct connections to Apple Mail, Notes, Reminders, Calendar, and Messages.",
+    "source_id": 10
+   },
+   {
+    "claim": "OpenAI announced Skydive for ChatGPT desktop app on macOS powered by GPT-6.1 model family.",
+    "source_id": 46
+   },
+   {
+    "claim": "Skydive streams a live video feed of the desktop continuously instead of taking screenshot loops.",
+    "source_id": 46
+   },
+   {
+    "claim": "Skydive completes OSWorld 2.1 benchmark desktop tasks in around 2 minutes per task compared to 11 minutes before.",
+    "source_id": 46
+   },
+   {
+    "claim": "Moving your mouse prioritizes user input to take control anytime, and double hitting escape key exits Skydive.",
+    "source_id": 46
+   },
+   {
+    "claim": "Skydive pauses for a few seconds for user review before sending messages or permanently deleting files.",
+    "source_id": 46
+   }
+  ],
+  "dm_keyword": "SKYDIVE",
+  "dm_text": "Here is how Mac desktop AI agents work for daily file sorting and form filling:\n\n1. Gemini App (Free on Mac): Runs in background window with live preview. Extracts specs from PDFs, fills web forms, edits Google Sheets live, and connects to Apple Mail and Notes.\n2. ChatGPT Skydive (Mac Pro/Business): Uses live video stream of screen instead of screenshots. Operates 5x faster on benchmark desktop tasks (2 min vs 11 min).\n3. Control & Safety: Move your mouse anytime to take back control immediately. Press Escape twice to exit. Both tools pause before deleting files.\n\nSource links:\nhttps://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free\nhttps://openai.com/index/meet-skydive"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Gemini computer use is now free on macOS Gemini app for personal Google accounts for users over 18 in India and US.",
+    "supported": true,
+    "note": "Fully supported by [10]."
+   },
+   {
+    "claim": "Gemini computer use runs in a background window with a live preview you can watch from chat for pulling specs from PDFs and web forms.",
+    "supported": true,
+    "note": "Fully supported by [10]."
+   },
+   {
+    "claim": "Gemini macOS app supports live Google Docs and Sheets editing and direct connections to Apple Mail, Notes, Reminders, Calendar, and Messages.",
+    "supported": true,
+    "note": "Fully supported by [10]."
+   },
+   {
+    "claim": "OpenAI announced Skydive for ChatGPT desktop app on macOS powered by GPT-6.1 model family.",
+    "supported": true,
+    "note": "Fully supported by [46]."
+   },
+   {
+    "claim": "Skydive streams a live video feed of the desktop continuously instead of taking screenshot loops.",
+    "supported": true,
+    "note": "Fully supported by [46]."
+   },
+   {
+    "claim": "Skydive completes OSWorld 2.1 benchmark desktop tasks in around 2 minutes per task compared to 11 minutes before.",
+    "supported": true,
+    "note": "Fully supported by [46]."
+   },
+   {
+    "claim": "Moving your mouse prioritizes user input to take control anytime, and double hitting escape key exits Skydive.",
+    "supported": true,
+    "note": "Fully supported by [46]."
+   },
+   {
+    "claim": "Skydive pauses for a few seconds for user review before sending messages or permanently deleting files.",
+    "supported": true,
+    "note": "Fully supported by [46]."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "Scene 6 narration uses 'main' instead of 'mein' ('Comment SKYDIVE main aapko link DM kar dunga'). Minor Hinglish spelling consistency issue."
+  ],
+  "fix_instructions": "Change 'main' to 'mein' in Scene 6 narration for correct Hinglish spelling, then standard publish."
+ },
+ "rules": [
+  "opening line too long for a 2-second hook (max 12 words)"
+ ],
+ "reasons": [
+  "opening line too long for a 2-second hook (max 12 words)"
+ ],
+ "meta": {
+  "duration": 34.4,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R2-2026-12-16/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R2-2026-12-16/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R2-2026-12-16/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R2-2026-12-16/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R2-2026-12-16/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R2-2026-12-16/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.79,
+   4.98,
+   6.35,
+   5.75,
+   5.73,
+   5.75
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R2-2026-12-16/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Agar aap Mac par daily customer PDFs and invoices manually sort karte ho, ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['opening line too long for a 2-second hook (max 12 words)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 5 narration 19 words (want 4-14)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)']",
+  "attempt 3: rules failed: [\"banned phrase used: 'dive in'\", 'scene 5: screenshot must be a product page from the sources, not an article']",
+  "attempt 4: fail {'hook': 6, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['total narration 97 words (want 40-85, i.e. 15-35 s)', 'hook 6/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)']"
+ ],
+ "material": "[10] The Verge AI — Gemini’s computer use is now free on Mac\nURL: https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free\nGemini’s computer use is now free on Mac | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nGoogle will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿\nGoogle will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿\nStevie Bonifield Dec 15, 2026, 9:45 PM UTC Link\nStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI. Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like “pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.”\nThe feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea. Yesterday OpenAI announced Skydive , a GPT-6.1-powered update for computer use on ChatGPT’s macOS app that it claims can do desktop tasks even faster than a person by interpreting video of what’s happening instead of using still images of captures like other models.\nOther features rolling out now in the macOS Gemini app include “chat file creation, live Google Docs and Sheets editing, and side-by-side previews of generated files.” Tuesday’s Gemini app update also introduces support for directly connecting it to Apple’s Mail, Notes, Reminders, Calendar, and Messages apps. The Windows Gemini app is getting a few new features today, too: support for connecting local folders, screen sharing with Gemini, and a floating mini chat window you can summon with the “Alt + G” shortcut.\nI tried Apple’s new indoor security camera\nNintendo’s Switch 2 Pro Controller is receiving a rare discount right now\nGrand Theft Auto VI on PS5 is discounted for the first time\nOpenAI claims ChatGPT will use your computer faster than you can with Skydive\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[46] OpenAI News — Meet Skydive\nURL: https://openai.com/index/meet-skydive\nMeet Skydive | OpenAI OpenAI December 14, 2026\nUse your computer at the speed of thought.\nControl computer Share Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities . You can access Skydive through the ChatGPT desktop app for macOS.\nWith Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.\nSkydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together.\nThis is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family . These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human.\nWe’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon.\nLearn more about Skydive in our livestream\nTo use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile.\nAfter that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut.\nTo start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working.\nSkydive can also communicate with you using text, drawings, and annotations that show on an overlay on top of your screen. This enables brand new ways of working with software—for example, you could ask Skydive to teach you how to use layer masks in a photo-editing tool, and it can circle where on the screen you should click. It can also respond to you via on-screen text, for faster iteration than turn-by-turn voice. You can even customize how the words show up: just ask Skydive to change the color of the background or text.\nYou can stop and exit Skydive immediately at any time by clicking the on-screen stop button, hitting the escape key twice, or using the same keyboard shortcut for starting a session.\nAt launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed. ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost. Skydive will pull from your existing ChatGPT and Codex usage limits when taking an action or while it’s listening—here is how long you could use it on each plan if you spent your entire allowance on Skydive:\nFor more details, visit the Help Center ⁠ (opens in a new window) .\nYou will also be able to customize Skydive’s mouse speed—slow it down to more easily track activity like cursor movement and clicks, or speed it up to let Skydive move your mouse as quickly as possible.\nSkydive is the fastest way for AI to operate a computer, and it maintains the high accuracy and intelligence expected from our frontier models. To measure action speed, we tested how quickly the model can see new information and click based on what it sees. We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier).\nTo understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1 ⁠ (opens in a new window) , a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully.\nWhile accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster . For context, the reported median human time is 1.6 hours per task.\nTo make Skydive as fast as possible, we rebuilt every part of our computer use implementation from the ground up. We optimized our inference stack to stream real-time audio and images to the model as fast as possible, and we rebuilt the software that connects the model to your computer with an emphasis on speed and real-time control.\nIn past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions. Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.\nThese updates significantly improve speed, grant the model understanding of the passage of time, and create new opportunities for real-time audio-visual collaboration.\nBecause Skydive can operate so quickly, we redesigned our safety systems to keep up. Our safeguards are able to check what Skydive is about to say or do in real time. If something looks unsafe, a safeguard can block the response or stop the action before it happens.\nTo protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason. We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive’s actions if our safety checks flag a concern.\nSkydive is made to work alongside you. You can adjust the speed of its cursor or interrupt it—Skydive will always prioritize user inputs over agent inputs, so you can take control at any time by moving your mouse. It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.\nYou can find more details in the Skydive appendix of the GPT‑6.1 Terra system card ⁠ (opens in a new window) .\nSkydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or",
+ "id": "R2-2026-12-16",
+ "caption_final": "How to use Gemini free computer use and OpenAI Skydive on Mac for desktop file sorting.\n\nIf you spend time manually opening desktop PDFs, updating sheets, or filling forms, AI desktop agents can now run these tasks on your Mac. Google Gemini's macOS app offers free background computer use with a live preview. For ChatGPT Pro users, OpenAI's Skydive streams your screen live to complete tasks faster. You retain full control—moving your mouse or hitting escape twice immediately stops the agent.\n\nWhich desktop task takes most of your office time daily?\n\nComment SKYDIVE for setup steps and full breakdown.\n\n#MacAutomation #GeminiAI #OpenAI #DesktopAutomation #OfficeProductivity"
+}

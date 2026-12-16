@@ -1,0 +1,263 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Auditing AI agent configuration files (.cursorrules / env files) to prevent business data leaks and malware",
+  "angle": "If your store relies on vibe-coded software, check these 3 hidden agent configuration settings before hacker bots scan your tech debt.",
+  "audience_problem": "Non-technical founders using AI coding tools leave sensitive API keys and session config files exposed to automated malware attacks.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   4,
+   22
+  ],
+  "evergreen": true,
+  "keywords": [
+   "ai coding safety",
+   "cybersecurity",
+   "vibe coding risks",
+   "tech debt"
+  ],
+  "scores": {
+   "relevance": 8,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.51
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap AI coding tools se custom app bana rahe ho, ye dekho.",
+   "AI coding tools use karte waqt ye hidden security risk check karo.",
+   "Aapke AI agent ke configuration files leak kar rahe hain credentials.",
+   "AI agent se custom software banwaya? Ye secret attack check karo.",
+   "Stop putting sensitive API keys in AI agent configuration files."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets non-technical business owners using AI coding tools, creating immediate urgency around a critical security vulnerability.",
+  "title": "Audit AI Agent Config Files to Prevent Data Leaks",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Agar aap AI coding tools se custom app bana rahe ho, ye dekho.",
+    "on_screen": "AI Coding Security Alert",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "AI Coding Security Risk",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Identify threat",
+    "narration": "AI-Hulud jaisa naya virus Agents.md aur Claude.md jaise agent configuration files ko target kar raha hai.",
+    "on_screen": "Auto-loaded Agent Config Malware",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Agent.md loaded",
+     "Poisoned command",
+     "Credentials stolen"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain infection mechanism",
+    "narration": "Ye malware setup files ke sath load hota hai aur GitHub API keys stealthily steal kar leta hai.",
+    "on_screen": "Exposed Credentials Risk",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "API Keys exposed",
+     "No version control",
+     "Auto-executed tasks"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show automated attack tools",
+    "narration": "ARTEX jaise AI attack tools unpatched tech debt aur exposed credentials ko minute-o mein scan kar lete hain.",
+    "on_screen": "Automated AI Attack Scanning",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Hack",
+    "right_label": "AI Agent Attack",
+    "rows": [
+     {
+      "left": "Days of scanning",
+      "right": "Minutes auto scan"
+     },
+     {
+      "left": "Targeted targets",
+      "right": "Mass repos scan"
+     }
+    ]
+   },
+   {
+    "purpose": "Actionable solution",
+    "narration": "Apne project repo se sensitive API keys hatao aur agent configuration files inspect karo.",
+    "on_screen": "Clean Your AI Config Files",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Remove API keys",
+     "Check Agents.md",
+     "Audit repo access"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and call to action",
+    "narration": "Business data safe rakhne ke 3 rules follow karo. Comment AGENT, main details DM kar dunga.",
+    "on_screen": "Comment AGENT for Audit Rules",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment AGENT for Steps",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to secure AI agent configuration files and stop credential leaks in custom software development. If you build custom apps or backends using AI coding tools, check your configuration files today. Malware like AI-Hulud targets files like Agents.md and Claude.md because they execute automatically during coding sessions. Meanwhile, automated tools like ARTEX scan public commits for exposed API keys and tech debt vulnerabilities. Never hardcode keys inside configuration files, store credentials in environment variables, and audit repository permissions regularly. Comment AGENT for our step-by-step agent file audit guide.",
+  "hashtags": [
+   "#CyberSecurity",
+   "#AICoding",
+   "#TechDebt",
+   "#SoftwareDevelopment",
+   "#DataSecurity"
+  ],
+  "keywords": [
+   "AI coding agent security",
+   "Agents.md malware vulnerability",
+   "API key leak prevention",
+   "ARTEX AI attack scanner",
+   "Cursor rules audit"
+  ],
+  "claims": [
+   {
+    "claim": "AI-Hulud virus targets coding agent configuration files like Agents.md or Claude.md to steal credentials.",
+    "source_id": 4
+   },
+   {
+    "claim": "AI configuration files load automatically without standard malware scanning or version control infrastructure.",
+    "source_id": 4
+   },
+   {
+    "claim": "ARTEX and Cairn automated attack tools rapidly scan repositories for exposed API keys and security misconfigurations.",
+    "source_id": 22
+   }
+  ],
+  "dm_keyword": "AGENT",
+  "dm_text": "Here is your 3-step AI agent config security audit: 1. Search your repository for files like Agents.md, Claude.md, or .cursorrules. 2. Remove all hardcoded API keys, passwords, and private tokens. Store them in environment variables instead. 3. Verify that your agent files do not contain commands to fetch external unknown scripts automatically."
+ },
+ "review": {
+  "scores": {
+   "hook": 6,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "AI-Hulud virus targets coding agent configuration files like Agents.md or Claude.md to steal credentials.",
+    "supported": true,
+    "note": "Supported by Source [4], which details AI-Hulud altering Markdown configuration files like Agents.md/Claude.md to steal credentials."
+   },
+   {
+    "claim": "AI configuration files load automatically without standard malware scanning or version control infrastructure.",
+    "supported": true,
+    "note": "Supported by Source [4], which notes configuration files load automatically and lack scanning infrastructure or version control."
+   },
+   {
+    "claim": "ARTEX and Cairn automated attack tools rapidly scan repositories for exposed API keys and security misconfigurations.",
+    "supported": true,
+    "note": "Supported by Source [22], which explains ARTEX and Cairn rapidly chain misconfigurations and scan public commits for leaked API keys."
+   }
+  ],
+  "spelling_errors": [
+   "Scene 4 table: 'Targeted targets' is redundant phrasing."
+  ],
+  "visual_issues": [
+   "Scene 4: Compare table left column row 2 shows 'Targeted targets', which looks repetitive."
+  ],
+  "issues": [
+   "Chosen hook opening line 'ye dekho' is somewhat generic compared to hook option 2 or 4."
+  ],
+  "fix_instructions": "1. In Scene 4 on-screen compare table, update the left cell from 'Targeted targets' to 'Single target' or 'Manual focus'. 2. Strengthen the spoken hook narration line to lead directly with the threat (e.g. 'Agar aap AI coding tools use karte ho, ye secret security risk check karo.') for immediate scroll-stopping urgency."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 6/10 (<8)",
+  "spelling: Scene 4 table: 'Targeted targets' is redundant phrasing."
+ ],
+ "meta": {
+  "duration": 34.5,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R3-2026-12-16/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R3-2026-12-16/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R3-2026-12-16/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R3-2026-12-16/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R3-2026-12-16/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R3-2026-12-16/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.05,
+   6.81,
+   5.83,
+   6.08,
+   5.59,
+   6.13
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-16/R3-2026-12-16/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Agar aap AI coding tools se custom app bana rahe ho, ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 6, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 6/10 (<8)', \"spelling: Scene 4 table: 'Targeted targets' is redundant phrasing.\"]",
+  "attempt 2: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 8, 'practical_value': 7, 'natural_language': 7, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 4: rules failed: ['total narration 98 words (want 40-85, i.e. 15-35 s)', 'scene 2 narration 19 words (want 4-14)']"
+ ],
+ "material": "[4] TechCrunch AI — A new kind of cyberattack is targeting coding agents\nURL: https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/\nSkip to content Image Credits: Robert van der Steeg (opens in a new window) / Flickr (opens in a new window) under a CC BY-SA 2.0 (opens in a new window) license. AI A new kind of cyberattack is targeting coding agents Russell Brandom 12:49 PM PST · December 15, 2026 In a report last week, Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading. So far, the virus’ reach is limited to 385 repositories across 50 accounts (a small footprint, by cybersecurity standards), but its tactics are novel enough that it could be a sign of things to come.\nThe virus works by altering a target’s configuration files — usually Markdown files like “Agents.md” or “Claude.md,” which are read every time an AI agent begins a session. The files usually summarize the project and establish stylistic rules (e.g., “use 2-space indentation”), but will also frequently include instructions to perform tasks like launching a dev server or loading specific tools.\nOnce a configuration file has been infected by AI-Hulud, however, it will include a poisoned command to load the virus. Because configuration files are often loaded from shared repositories, the virus can spread quickly once a repo has been compromised.\n“The moment an agent for some reason is using that repository, it will be infected, and then we see the same chain of stealing credentials, uploading more poisoned files to repositories, and creating a worm,” Air CTO Niv Hoffman told TechCrunch.\nIt’s a variation on a classic software supply-chain worm, which relies on developers running infected code. In 2025 , an attack dubbed “Shai-Hulud” compromised more than 500 software packages, spreading through compromised GitHub access tokens and API keys.\nCrucially, that attack still relied on developers installing the malicious software packages. AI configuration files, however, are typically loaded automatically, and little infrastructure exists to scan them for malware. AI skills and configuration files typically operate without version control, so it can be very difficult to revert to a previous state after an infection happens.\nAs Hoffman sees it, it’s the result of the rapid adoption of AI software development practices, particularly agentic coding tools and “software factory” approaches. Those systems make software development much faster, but the rapid speed also makes conventional oversight impossible, opening the door for this new kind of supply-chain attack.\n“Over the last 20 years, we built a lot of guardrails and controls over how we manage classic software infrastructure, and it has been rebuilt from zero in the last 12 months,” Hoffman says. “The same choke points need to be built now also for the agent files.”\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nOracle said it immediately sold Microsoft’s abandoned GPUs\nOpenAI’s Skydive offers high-speed voice-controlled computer use\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library\nAI agent Instinct rolls out its own app ahead of WhatsApp removal\nGovernment immigration systems around the world exposed millions of people’s passports and travel data\nNvidia has reduced CEO Jensen Huang’s salary to $1\n\n[22] Hacker News — AI attack tools are making margin calls on tech debt\nURL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\nAI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security --> Advertisement Advertisement The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.\nThe FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn .\nExperts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target. Using these platforms requires little to no technical sophistication, apart from connecting them to accounts at large language model (LLM) providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails restricting what users can do on their platforms.\nUsing natural language instructions, attackers can simply tell ARTEX what to attack or what they’re after, and the platform will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets. This rather “noisy” activity can include exploiting unpatched systems, brute-force “password spraying” attacks to break into online accounts, and poring over all public code commits made by employees at the targeted app, website or network in the hunt for leaked API keys.\nAccording to the FBI, ARTEX excels at “identifying and exploiting peripheral systems receiving less security attention than flagship applications, including partner and supplier portals, mobile backends, employee applications, sales-support systems, legacy services, third party integrations, and applications created across different business units.”\nThere is a phrase in the lexicon of information security called “tech debt” that aptly describes why these autonomous attack platforms are having so much success right now. Put simply, tech debt is the accumulation and continued use of outdated IT infrastructure that is unpalatably expensive and/or inconvenient to replace. It describes a pattern of “security by obscurity” that involves hiding and limiting access to all of the IT stuff that’s woefully insecure, often while repeatedly kicking the can down the road on a variety of important security initiatives.\nTech debt often flows from a failure to revisit critical security assumptions made eons ago in Internet time, such as the amount of resources an attacker would likely need to exploit security gaps, or the likelihood of certain types of cyberattacks. But as the FBI explained in its warning, tools like ARTEX provide robust automation for the time-consuming phases of attacks — vulnerability enumeration and exploitation — meaning that even small shoestring-budget threat groups can now run concurrent intrusion campaigns at a scale previously unavailable to them.\nPatrick Gray , co-host of the Risky Business podcast, put it succinctly in a recent show that examined a spate of ARTEX-fueled breaches, noting that tons of organizations are still laboring under the delusion that it would take an entire army of attackers, nation-state level resources, and incredible persistence to break their security.\n“I think there’s a lot of chickens coming home to roost,” Gray said. “I think for too long people really have relied on the fact that there aren’t enough man hours in the underground to go and exploit everything, and AI changes that.”\nMany of these attack frameworks lack basic authentication features and are wide open to anyone who wishes to abuse them. Security firms report that they are increasingly finding wildly different types of threat actors conducting attack campaigns at the same time from the same hosts, which can muddy the waters and make correctly attributing cyberattacks more challenging.\n“There are overlaps right now between the tools, the models, and the actors,” said Chris Krebs , former director of the Cybersecurity and Infrastructure Security Agency (CISA), in an interview with KrebsOnSecurty [no relation].\n“A Chinese criminal group might be using the exact same operational setup as an MSS actor [China’s Ministry of State Security], so that their workflow and everything about it are going to be substantially the same as a state actor,” Krebs said. “There are a lot of people doing these attacks that don’t have the operational security you’d typically associate with a successful cybercrime group. So they’re leaving things wide open, making notes sitting on an unsecured server, and you can see everything.”\nIn late October, KrebsOnSecurity spoke with Snorre Fagerland , founding researcher with the security firm NorForge , as he pointed out several web-based panels for the Cairn exploitation framework that were openly accessible (Fagerland’s research was first covered by Reuters). The homepage of each attack tool featured multiple projects or prior tasks set by users of the platform, and each of these could be viewed to see the various steps and logic that the platform’s AI agents followed to accomplish the requested task or “goal.”\nThe landing page of a Cairn attack framework in late October, showing multiple different cybercrime tasks. Click to enlarge.\n“These tasks trigger multiple workers to solve problems like, ‘How can I compromise this webpage?,’ and they would all then try to solve that in different ways and post their findings to an internal blackboard of sorts that they’d use to keep each other up to date,” Fagerland said, describing an attack panel powered by Cairn.\nWe can see this information sharing process in action in the screenshot below, with the blue rectangles representing “facts” about the target that the platform’s agents were able to uncover in their quest to reach their goal — which in this case was to steal payment card data from a financial services company based in Singapore.\nA Cairn attack harness being used to steal payment card data. Click to enlarge.\n“Now, if you create a new project in this dashboard, you are essentially the king of the agents,” Fagerland explained. “You define what you want and the agents do their damnedest to make that happen.”\nThese “agentic” attack platforms also increasingly are being used to exploit newly patched securit",
+ "id": "R3-2026-12-16",
+ "caption_final": "How to secure AI agent configuration files and stop credential leaks in custom software development. If you build custom apps or backends using AI coding tools, check your configuration files today. Malware like AI-Hulud targets files like Agents.md and Claude.md because they execute automatically during coding sessions. Meanwhile, automated tools like ARTEX scan public commits for exposed API keys and tech debt vulnerabilities. Never hardcode keys inside configuration files, store credentials in environment variables, and audit repository permissions regularly. Comment AGENT for our step-by-step agent file audit guide.\n\n#CyberSecurity #AICoding #TechDebt #SoftwareDevelopment #DataSecurity"
+}

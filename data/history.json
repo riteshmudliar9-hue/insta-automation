@@ -1530,5 +1530,37 @@
    "Claude AI widget"
   ],
   "status": "queued"
+ },
+ {
+  "id": "R1-2026-12-16",
+  "date": "2026-12-16",
+  "kind": "reel",
+  "format": "tutorial",
+  "topic": "Deploying Meta Muse AI for business task automation inside WhatsApp in India",
+  "hook": "WhatsApp par Meta Muse aagaya hai, par ye aapka customer bot nahi hai.",
+  "keywords": [
+   "Meta Muse WhatsApp India",
+   "WhatsApp AI agent setup",
+   "WhatsApp Business API AI rules",
+   "Instinct AI WhatsApp blocked",
+   "Internal shop automation WhatsApp"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-16",
+  "date": "2026-12-16",
+  "kind": "carousel",
+  "format": "tool_test",
+  "topic": "Using SynthID Detector and C2PA standards to verify supplier image authenticity",
+  "hook": "Stop getting scammed by fake AI supplier catalogs.",
+  "keywords": [
+   "SynthID Detector",
+   "C2PA standards",
+   "supplier fraud prevention",
+   "AI image detection",
+   "small business safety"
+  ],
+  "status": "queued"
  }
 ]
