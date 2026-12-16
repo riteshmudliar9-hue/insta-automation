@@ -14,7 +14,7 @@
 - weakest hooks: Client proposals manually banane mein hours waste mat karo. Ye dekho. | Banner par static QR code print kar rahe ho? Ye mat karo.
 - median avg watch time: 2.8s
 
-## carousels (n=39, median reach 1)
+## carousels (n=40, median reach 1)
 - format problem_fix: 1.24x account median (n=7)
 - format manual_vs_auto: 1.00x account median (n=1)
 - format tutorial: 0.67x account median (n=5)
@@ -22,6 +22,7 @@
 - format myth_fact: 0.67x account median (n=5)
 - format checklist: 0.64x account median (n=17)
 - format case_study: 0.50x account median (n=1)
+- format tool_test: 0.50x account median (n=1)
 - format demo: 0.12x account median (n=2)
 - best hooks: Your invoices are visible to Google's ad algorithms | Why your AI subscriptions aren't increasing your shop's profit. | Are your AI chat links exposing your business data?
 - weakest hooks: Stop wasting hours searching your own business files | CERT-In WhatsApp warning: 4 security checks for merchant accounts
