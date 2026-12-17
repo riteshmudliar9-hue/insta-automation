@@ -8939,7 +8939,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797418324,
   "log": [],
   "dm_keyword": "MUSE",
