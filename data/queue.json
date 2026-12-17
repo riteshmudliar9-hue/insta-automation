@@ -9213,7 +9213,7 @@
      "line": "Stop sending robotic AI quotations to your clients because nobody wants to read those long walls.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Points directly at the camera with a serious but friendly expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Stop sending robotic AI quotations to your clients because nobody wants to read those long walls.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 993,
      "file": null,
      "got_msg": null
     },
@@ -9224,7 +9224,7 @@
      "line": "Claude ya ChatGPT ka lamba text clients ko bore karta hai so just write three simple lines.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Leans in slightly and lowers his voice for emphasis. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Claude ya ChatGPT ka lamba text clients ko bore karta hai so just write three simple lines.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 994,
      "file": null,
      "got_msg": null
     },
@@ -9234,7 +9234,7 @@
      "cover": 2,
      "desc": "close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 995,
      "file": null,
      "got_msg": null
     },
@@ -9245,7 +9245,7 @@
      "line": "Bas kaam ki baat bolo aur fluff hatao, comment PROPOSAL, main aapko better templates DM kar dunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and shrugs lightly while gesturing with his palms open. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Bas kaam ki baat bolo aur fluff hatao, comment PROPOSAL, main aapko better templates DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 996,
      "file": null,
      "got_msg": null
     },
@@ -9255,7 +9255,7 @@
      "cover": 3,
      "desc": "over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 997,
      "file": null,
      "got_msg": null
     }
@@ -9352,7 +9352,9 @@
    ],
    "composed_from": null,
    "hook_title": "Stop Sending Robotic Quotes",
-   "cta": "Comment PROPOSAL for templates"
+   "cta": "Comment PROPOSAL for templates",
+   "prompts_sent": true,
+   "prompts_sent_at": 1797518699
   }
  }
 ]
