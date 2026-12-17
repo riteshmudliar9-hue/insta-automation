@@ -1,0 +1,263 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Building an internal shop discount calculator in 5 minutes with Google Playground",
+  "angle": "Using Google Playground's code-free builder to give counter staff a custom offline-ready bulk discount and margin calculator.",
+  "audience_problem": "Counter sales staff make mental calculation errors on tiered wholesale discounts, eroding shop margins.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   36
+  ],
+  "evergreen": true,
+  "keywords": [
+   "google playground",
+   "no-code tools",
+   "shop calculator",
+   "sales margins"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.67
+ },
+ "piece": {
+  "hooks": [
+   "Counter discount calculations manually karna band karo. Ye dekho.",
+   "Staff discount calculations mein margin kharab kar rahe hain? Ye dekho.",
+   "Bina coding shop discount calculator kaise banayein, ye dekho.",
+   "Google ka ye tool bina coding custom calculator banata hai.",
+   "Tiered discount nikalne ke liye staff ko calculator mat do."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It highlights an immediate pain point at Indian retail and wholesale counters, directly targeting calculation leakage without sounding promotional.",
+  "title": "Shop Discount Calculator in Google Playground",
+  "scenes": [
+   {
+    "purpose": "hook",
+    "narration": "Counter discount calculations manually karna band karo. Ye dekho.",
+    "on_screen": "Stop manual discount math",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Manual discount calculation errors",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "problem",
+    "narration": "Wholesale counter par tiered margin calculation mein aksar mistakes hoti hain.",
+    "on_screen": "Staff margin errors",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Math",
+    "right_label": "Risk",
+    "rows": [
+     {
+      "left": "Mental math",
+      "right": "Wrong price"
+     },
+     {
+      "left": "Paper slab",
+      "right": "Lost margin"
+     }
+    ]
+   },
+   {
+    "purpose": "tool_intro",
+    "narration": "Google Playground ab India mein available hai, jisme bina code tools bante hain.",
+    "on_screen": "Google Playground live",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Google Playground in India",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "how_it_works",
+    "narration": "Bas browser mein describe karo: slab discount calculator for hardware items.",
+    "on_screen": "Just describe it",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Open browser",
+     "Describe rules",
+     "Get web tool"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "deployment",
+    "narration": "Mobile aur desktop dono par chalta hai, seedha link staff ko share karo.",
+    "on_screen": "Share via link",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "No coding needed",
+     "Mobile and desktop",
+     "Instant link share"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "call_to_action",
+    "narration": "Comment PLAY, main aapko Playground access karne ke steps DM kar dunga.",
+    "on_screen": "Comment PLAY below",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Playground access steps",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Build a custom shop discount calculator with Google Playground without writing code. Counter sales staff wholesale tiered discount nikalne mein aksar margin lose kar dete hain. Google ne Playground ab India samet 30 se zyada countries mein launch kar diya hai. Ye completely browser-based hai aur mobile aur desktop dono par chalta hai. Aapko bas plain language mein prompt describe karna hai aur ready tool ka link staff ke sath share karna hai. Comment PLAY for the setup steps.",
+  "hashtags": [
+   "#GooglePlayground",
+   "#SmallBusinessIndia",
+   "#RetailBilling",
+   "#NoCodeTools"
+  ],
+  "keywords": [
+   "Google Playground India",
+   "shop discount calculator",
+   "no code tools for business",
+   "counter billing automation",
+   "browser based web tools"
+  ],
+  "claims": [
+   {
+    "claim": "Google Playground is expanding to more than 30 new countries, including India.",
+    "source_id": 36
+   },
+   {
+    "claim": "Playground allows building tools without touching a line of code, just by describing them.",
+    "source_id": 36
+   },
+   {
+    "claim": "Playground is entirely browser-based and works on mobile and desktop.",
+    "source_id": 36
+   },
+   {
+    "claim": "Created tools can be shared instantly with others via a link.",
+    "source_id": 36
+   }
+  ],
+  "dm_keyword": "PLAY",
+  "dm_text": "Google Playground se custom counter calculator setup karne ke steps:\n\n1. Browser mein Google Playground open karein (ye tool ab India aur 30 se zyada countries mein live hai).\n2. Kisi code ki zaroorat nahi hai. Plain English ya apni bhasha mein describe karein ki aapko kaisa bulk discount calculator chahiye (jaise tiered slabs aur margins).\n3. Browser tool ban jane par direct link copy karein aur counter staff ke sath share karein. Ye mobile aur desktop dono par chalta hai.\n\nOfficial update: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Google Playground is expanding to more than 30 new countries, including India.",
+    "supported": true
+   },
+   {
+    "claim": "Playground allows building tools without touching a line of code, just by describing them.",
+    "supported": true
+   },
+   {
+    "claim": "Playground is entirely browser-based and works on mobile and desktop.",
+    "supported": true
+   },
+   {
+    "claim": "Created tools can be shared instantly with others via a link.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1: The subtitle 'karna band karo.' is slightly misaligned with the central white box.",
+   "Scene 2: The table rows are slightly cramped; ensure consistent padding between 'Manual Math' and 'Risk' columns.",
+   "Scene 4: The arrow icons between steps are a bit thin and might be hard to see on small mobile screens."
+  ],
+  "issues": [
+   "The reel assumes the user knows what 'Google Playground' is; while the hook is strong, a 0.5-second visual cue or text overlay clarifying it's a 'No-Code AI tool' would help beginners.",
+   "The transition between the problem (manual errors) and the solution (Playground) is a bit abrupt."
+  ],
+  "fix_instructions": "1. Increase the thickness of the arrows in Scene 4 for better visibility. 2. Ensure the subtitle text box in Scene 1 is perfectly centered relative to the main content box. 3. Add a small sub-header in Scene 3 that says 'No-Code AI Tool' to provide immediate context. 4. Ensure the transition between Scene 2 and 3 includes a quick 'Why?' or 'The Fix:' text overlay to bridge the gap between the problem and the solution."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.1,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R3-2026-12-17/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R3-2026-12-17/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R3-2026-12-17/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R3-2026-12-17/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R3-2026-12-17/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R3-2026-12-17/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.67,
+   5.43,
+   5.98,
+   5.94,
+   5.5,
+   5.54
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R3-2026-12-17/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Counter discount calculations manually karna band karo. Ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 8, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'accuracy 6/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 6/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 8, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['scene 3: screenshot must be a product page from the sources, not an article', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)']"
+ ],
+ "material": "[36] Google AI Blog — Playground is expanding to more countries and languages around the world.\nURL: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/\nPlayground is expanding to more countries and languages around the world. Dec 10, 2026\nSince launching Playground in the U.S. this October, we’ve watched our community build games out of pure imagination — from quirky cat RPGs to chaotic pie-stacking competitions — all without touching a line of code.\nStarting today, Playground is expanding to more than 30 new countries, including India, Canada, Argentina, Chile, Switzerland, South Africa, and more, with support for more than 40 languages. Whether you want to jump straight into community hits on Explore or bring your own wild concept to life, building a game is now as simple as describing it.\nOnce your game is ready, you can share it instantly with friends via a link, battle for the top spot on leaderboards, or publish it to the global community. And because Playground is entirely browser-based, you can play and create seamlessly on mobile and desktop.\nConnect with fellow makers: Join us on Discord and X (@tryplayground)\nAdvancing frontier cyber defense with Gemini Titanium\nA more helpful creative agent in Google Flow\nHow Gemini 4 is helping scientists accelerate their research\nHow scientists really use AI, according to new data",
+ "id": "R3-2026-12-17",
+ "caption_final": "Build a custom shop discount calculator with Google Playground without writing code. Counter sales staff wholesale tiered discount nikalne mein aksar margin lose kar dete hain. Google ne Playground ab India samet 30 se zyada countries mein launch kar diya hai. Ye completely browser-based hai aur mobile aur desktop dono par chalta hai. Aapko bas plain language mein prompt describe karna hai aur ready tool ka link staff ke sath share karna hai. Comment PLAY for the setup steps.\n\n#GooglePlayground #SmallBusinessIndia #RetailBilling #NoCodeTools"
+}

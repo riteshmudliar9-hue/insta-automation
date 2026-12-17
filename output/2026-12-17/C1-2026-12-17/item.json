@@ -1,0 +1,254 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Automating low-risk staff expense approvals using Meesho's triage framework",
+  "angle": "How Meesho uses AI rules to auto-clear minor approvals, and how small contractors can auto-approve petty cash under ₹500 without owner delays.",
+  "audience_problem": "Business owners spend an hour every evening manually signing off minor petrol and hardware reimbursements.",
+  "format": "manual_vs_auto",
+  "medium": "carousel",
+  "source_ids": [
+   45
+  ],
+  "evergreen": true,
+  "keywords": [
+   "approval automation",
+   "meesho triage",
+   "petty cash",
+   "contractor expenses"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.34
+ },
+ "piece": {
+  "hooks": [
+   "Stop manually approving every small staff expense",
+   "How Meesho uses AI to auto-clear routine work",
+   "Automate your staff petty cash approvals like Meesho"
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "It uses a relatable business framework (Meesho's triage) to solve a common small business pain point (manual approvals), making it more credible and less 'hyped'.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "How Meesho uses AI to auto-clear routine work",
+    "subtitle": "Use their triage logic to automate petty cash approvals without losing control.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "Approval triage: Manual vs AI",
+    "subtitle": "How to save hours on low-risk petty cash.",
+    "body": "Meesho uses AI agents to read code and flag risk. You can apply the same triage logic to expense claims.",
+    "items": [],
+    "left_label": "Manual Process",
+    "right_label": "AI Triage System",
+    "rows": [
+     {
+      "left": "Owner reviews every bill",
+      "right": "AI flags risky claims only"
+     },
+     {
+      "left": "Slow bottleneck",
+      "right": "Instant auto-approval for low risk"
+     },
+     {
+      "left": "Human does all work",
+      "right": "Human reviews only flagged items"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "The Triage Logic",
+    "subtitle": "Why it works.",
+    "body": "Meesho’s system uses multiple agents: one checks for errors, another for security, and a final one combines findings. It only flags 'blockers' to humans. You can set rules where claims under ₹500 auto-approve, while larger amounts or missing bills go to your queue.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "How to build this",
+    "subtitle": "Connecting your workflow.",
+    "body": "You don't need a custom app. Use automation tools like Zapier or Make to connect a Google Form to an LLM API.",
+    "items": [
+     "Create a Google Form for staff expense reporting.",
+     "Use Zapier to send data to an AI model.",
+     "Set 'Decision Rules' (e.g., if < ₹500, approve).",
+     "Route only high-risk or large claims to your WhatsApp."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "The reality of AI",
+    "subtitle": "Honest limits.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "AI agents are perfect judges.",
+    "fact": "Even advanced systems like Meesho's flag possible issues when unsure. Missing a bug costs more than a false alarm. Always keep a human in the loop for high-risk decisions.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Takeaways",
+    "subtitle": "For small business owners.",
+    "body": "",
+    "items": [
+     "Audit claims by risk, not by volume.",
+     "Automate low-value, repetitive approvals.",
+     "Reserve your time for high-value decisions.",
+     "AI agents are for triaging, not final authority."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "Stop wasting your evenings manually approving small petrol or hardware reimbursements. By mimicking the triage framework Meesho uses for code reviews, you can automate petty cash approvals. The goal isn't to replace your judgment, but to filter out the noise. Set up a simple logic: claims under a certain limit auto-process, while anomalies go to your mobile. This keeps your cash flow moving without you needing to sign off on every minor detail. Have you ever tried setting up automated rules for your staff expenses, or do you prefer the manual check? #SmallBusinessIndia #BusinessAutomation #ExpenseManagement #ContractorTips #OperationalEfficiency",
+  "hashtags": [
+   "#SmallBusinessIndia",
+   "#BusinessAutomation",
+   "#ExpenseManagement",
+   "#ContractorTips",
+   "#OperationalEfficiency"
+  ],
+  "keywords": [
+   "staff expense automation",
+   "petty cash approval",
+   "business process optimization",
+   "Meesho triage framework",
+   "small business operations"
+  ],
+  "claims": [
+   {
+    "claim": "Meesho built mReview with GPT-6.1 Sol to catch bugs in code changes.",
+    "source_id": 45
+   },
+   {
+    "claim": "mReview agents read code around a change to catch issues that aren't immediately obvious.",
+    "source_id": 45
+   },
+   {
+    "claim": "mReview agents flag possible issues even when unsure, prioritizing catching bugs over false alarms.",
+    "source_id": 45
+   },
+   {
+    "claim": "A separate agent at Meesho combines findings and selects only important issues for human review.",
+    "source_id": 45
+   },
+   {
+    "claim": "Meesho's mReview automatically approves pull requests only when rated low risk with all comments resolved.",
+    "source_id": 45
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 8,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Meesho built mReview with GPT-6.1 Sol and the Codex SDK to catch bugs.",
+    "supported": true
+   },
+   {
+    "claim": "mReview agents read code around a change to catch issues.",
+    "supported": true
+   },
+   {
+    "claim": "mReview flags possible issues even when unsure, prioritizing bug detection over false alarms.",
+    "supported": true
+   },
+   {
+    "claim": "A separate agent combines findings and selects important issues for human review.",
+    "supported": true
+   },
+   {
+    "claim": "Meesho's mReview automatically approves pull requests only when rated low risk with all comments resolved.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Slide 1: The screenshot of the OpenAI article is slightly blurry and the text at the bottom is cut off, which looks unprofessional.",
+   "Slide 2: The table layout is clean, but the contrast between the 'Manual Process' and 'AI Triage System' headers could be slightly more distinct to improve readability."
+  ],
+  "issues": [
+   "The date in the screenshot on Slide 1 (December 15, 2026) is in the future, which undermines the credibility of the source material.",
+   "The transition from the technical Meesho example to the practical expense management advice is smooth, but could benefit from a brief disclaimer that this is an analogy, not a direct application of the same software."
+  ],
+  "fix_instructions": "1. Replace the screenshot on Slide 1 with a cropped version that doesn't show the future date or cut-off text. 2. Ensure the 'Manual vs AI' table on Slide 2 has slightly higher contrast for the header backgrounds. 3. Add a small, subtle note on Slide 3 or 4 clarifying that this is a 'framework analogy' to ensure readers don't think they can literally install mReview for their petty cash."
+ },
+ "rules": [
+  "slide 3 body too long for a phone"
+ ],
+ "reasons": [
+  "slide 3 body too long for a phone"
+ ],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/C1-2026-12-17/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Automate your staff petty cash approvals like Meesho",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 7} ['need 3-5 hashtags, got 1', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 8, 'accuracy': 7, 'narrative': 8, 'visual_integrity': 6, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'accuracy 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 9, 'accuracy': 9, 'narrative': 9, 'visual_integrity': 8, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} ['slide 3 body too long for a phone']"
+ ],
+ "material": "[45] OpenAI News — How Meesho lets AI clear low-risk pull requests\nURL: https://openai.com/business/customer-stories/meesho-code-review-codex\nHow Meesho lets AI clear low-risk pull requests | OpenAI OpenAI December 15, 2026\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.\nShare Meesho ⁠ (opens in a new window) is an Indian e-commerce marketplace. Many of its customers live outside major cities and are buying online for the first time. “They are new to this entire experience of buying or selling online,” says Vibin Reddy, principal engineer at Meesho.\nAs AI writes more code across the industry, a change can look safe in one service and still affect the services that depend on it. Meesho built mReview with GPT‑6.1 Sol ⁠ and the Codex SDK ⁠ (opens in a new window) to catch those problems while developers are still working on a change. Meesho tracks the share of bugs mReview catches on its own and the share of its comments developers resolve.\nFor Vibin, that second measure is the clearest sign of whether engineers trust mReview.\nChecking the evidence before flagging a bug\nThe bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.\nThen, a separate agent checks each finding. It traces the change through the code that calls it and the services it interacts with. If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request. Another agent combines duplicate findings and selects the most important issues to post; only blockers and warnings reach the pull request.\nFor Vibin, the appeal of GPT‑6.1 Sol is that Meesho can afford to have the model reason through problems that span large amounts of code. “You can throw very hard problems and also lots of data at it, which previously used to be very costly and just wouldn’t scale,” he says.\nCatching a blind spot in an automated test\nIn one example from Vibin, a pull request added product prices to an analytics report, along with a test meant to check that each price stayed lined up with the right item on the page. But the test gave every item the same price.\nAs mReview pointed out in a comment it marked as a blocker, swapping two items wouldn’t change the result. The test would pass even if the order was wrong, and it never checked which item each price belonged to. The engineer gave each item its own price, added the missing check and pushed the fix within a few seconds, before the change merged.\nA test that can’t fail is easy to miss in review because nothing breaks, and catching one matters more as coding agents write more of the tests.\nReserving human review for higher-risk changes\nmReview also assesses the risk of each pull request. When it’s uncertain, it assigns a higher risk level so an engineer can take a closer look. mReview approves a pull request automatically only when it's rated low risk and every comment on it has been resolved.\nLow-risk changes move faster, while reviewers focus their time on changes that could affect other services.\nProduct updates, practical guides, upcoming events, and more.",
+ "id": "C1-2026-12-17",
+ "caption_final": "Stop wasting your evenings manually approving small petrol or hardware reimbursements. By mimicking the triage framework Meesho uses for code reviews, you can automate petty cash approvals. The goal isn't to replace your judgment, but to filter out the noise. Set up a simple logic: claims under a certain limit auto-process, while anomalies go to your mobile. This keeps your cash flow moving without you needing to sign off on every minor detail. Have you ever tried setting up automated rules for your staff expenses, or do you prefer the manual check?\n\n#SmallBusinessIndia #BusinessAutomation #ExpenseManagement #ContractorTips #OperationalEfficiency"
+}

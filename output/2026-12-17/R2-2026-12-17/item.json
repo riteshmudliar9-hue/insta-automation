@@ -1,0 +1,215 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Fixing robotic AI client proposals that cost you B2B deals",
+  "angle": "Why verbose Claude and ChatGPT output annoys Indian clients and how to force 3-line actionable WhatsApp quotations instead.",
+  "audience_problem": "Contractors and traders send AI-written paragraphs that look generic and cause clients to ignore their quotes.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   22
+  ],
+  "evergreen": true,
+  "keywords": [
+   "prompting",
+   "b2b sales",
+   "whatsapp quotation",
+   "claude output"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.67
+ },
+ "piece": {
+  "hooks": [
+   "AI generated proposals clients ko ignore karne par majboor kar rahe hain.",
+   "Clients aapke lambe AI proposals kyun nahi padhte? Ye dekho.",
+   "Stop sending robotic AI quotations. Iski jagah ye karo.",
+   "90% contractors AI-generated proposal mein ye badi galti karte hain.",
+   "AI se proposal likhwana band karo, clients ko ye pasand nahi."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "It addresses the specific pain point (ignored proposals) with a direct command that contradicts the common advice of using AI for everything, which is unexpected and relevant to small business owners.",
+  "title": "Fixing robotic AI client proposals",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with the problem",
+    "narration": "Stop sending robotic AI quotations. Iski jagah ye karo.",
+    "on_screen": "AI quotes are failing",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Stop AI copy-paste",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain why AI text fails",
+    "narration": "Claude ya ChatGPT ka lamba text clients ko bore karta hai.",
+    "on_screen": "Clients hate long text",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Too much fluff",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the comparison",
+    "narration": "Manual vs auto approach dekho.",
+    "on_screen": "Manual vs AI workflow",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "Check the difference",
+    "steps": [],
+    "items": [],
+    "left_label": "Old AI Way",
+    "right_label": "Smart Business Way",
+    "rows": [
+     {
+      "left": "Walls of text",
+      "right": "3-line action plan"
+     },
+     {
+      "left": "Generic bot tone",
+      "right": "Direct and human"
+     },
+     {
+      "left": "Slow client reply",
+      "right": "Faster deal close"
+     }
+    ]
+   },
+   {
+    "purpose": "Provide the actionable takeaway",
+    "narration": "Bas 3 line mein kaam bolo, baaki fluff hatao.",
+    "on_screen": "Keep it short",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Proposal Rules",
+    "steps": [],
+    "items": [
+     "What you offer",
+     "Clear price point",
+     "Next step now"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Closing and call to action",
+    "narration": "Comment PROPOSAL, main aapko better templates DM kar dunga.",
+    "on_screen": "Comment PROPOSAL for tips",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "DM me PROPOSAL",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Stop sending generic AI-generated proposals that make your business look unprofessional. Many contractors believe using AI to write long, flowery emails makes them sound smart, but clients often ignore these wall-of-text messages. Your client wants to know three simple things: what you are doing, how much it costs, and when you can start. Anything else is just noise. Start keeping your WhatsApp proposals to three lines max. This builds trust because it shows you respect their time rather than showing off how well your AI can string sentences together. Comment PROPOSAL for a simple template to write better client quotes today. #BusinessTips #ClientCommunication #ContractorLife #SmallBusinessIndia #SalesTips",
+  "hashtags": [
+   "#BusinessTips",
+   "#ClientCommunication",
+   "#ContractorLife",
+   "#SmallBusinessIndia",
+   "#SalesTips"
+  ],
+  "keywords": [
+   "client proposals",
+   "business quotes",
+   "WhatsApp business",
+   "AI automation",
+   "contractor marketing"
+  ],
+  "claims": [
+   {
+    "claim": "People dislike generic, long AI-generated text in professional communication.",
+    "source_id": 22
+   }
+  ],
+  "dm_keyword": "PROPOSAL",
+  "dm_text": "Here is how to fix your AI proposals: 1. Stop using AI to write walls of text. 2. Keep it to 3 lines: What, How Much, When. 3. Be direct. Clients want an expert, not a chatbot. If you force an AI to write like a human, it usually fails; keep it short and human-led."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "People dislike generic, long AI-generated text in professional communication.",
+    "supported": true,
+    "note": "Supported by the provided source material which highlights the frustration with 'walls of text' generated by AI."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The transition between the hook and the explanation is slightly abrupt.",
+   "The term 'AI quotes' in scene 1 is a bit vague; 'AI proposals' is more accurate to the context."
+  ],
+  "fix_instructions": "Change the on-screen text in scene 1 from 'AI quotes are failing' to 'AI proposals are failing' for better clarity. Ensure the pacing of the text reveal in scene 3 allows enough time for the viewer to read the comparison table before moving to the next scene. Otherwise, the content is solid and ready for publication."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 24.4,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R2-2026-12-17/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R2-2026-12-17/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R2-2026-12-17/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R2-2026-12-17/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R2-2026-12-17/try1/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.92,
+   5.37,
+   3.57,
+   4.38,
+   5.2
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-17/R2-2026-12-17/try1",
+ "attempt": 1,
+ "approved": true,
+ "hook": "Stop sending robotic AI quotations. Iski jagah ye karo.",
+ "log": [
+  "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[22] Hacker News — I don't want your goddamn Claude output\nURL: https://news.ycombinator.com/item?id=50927814\nJesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make",
+ "id": "R2-2026-12-17",
+ "caption_final": "Stop sending generic AI-generated proposals that make your business look unprofessional. Many contractors believe using AI to write long, flowery emails makes them sound smart, but clients often ignore these wall-of-text messages. Your client wants to know three simple things: what you are doing, how much it costs, and when you can start. Anything else is just noise. Start keeping your WhatsApp proposals to three lines max. This builds trust because it shows you respect their time rather than showing off how well your AI can string sentences together. Comment PROPOSAL for a simple template to write better client quotes today.\n\n#BusinessTips #ClientCommunication #ContractorLife #SmallBusinessIndia #SalesTips"
+}

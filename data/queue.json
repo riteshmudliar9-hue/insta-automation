@@ -9165,5 +9165,194 @@
   "media_id": "17998876134026909",
   "permalink": "https://www.instagram.com/p/DhAqILdFkMr/",
   "published_at": "2026-12-16T18:28:19.744113+05:30"
+ },
+ {
+  "id": "R2-2026-12-17",
+  "kind": "reel",
+  "date": "2026-12-17",
+  "slot": "2026-12-17T21:00",
+  "dir": "output/2026-12-17/R2-2026-12-17/try1",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "Stop sending generic AI-generated proposals that make your business look unprofessional. Many contractors believe using AI to write long, flowery emails makes them sound smart, but clients often ignore these wall-of-text messages. Your client wants to know three simple things: what you are doing, how much it costs, and when you can start. Anything else is just noise. Start keeping your WhatsApp proposals to three lines max. This builds trust because it shows you respect their time rather than showing off how well your AI can string sentences together. Comment PROPOSAL for a simple template to write better client quotes today.\n\n#BusinessTips #ClientCommunication #ContractorLife #SmallBusinessIndia #SalesTips",
+  "topic": "Fixing robotic AI client proposals that cost you B2B deals",
+  "format": "problem_fix",
+  "hook": "Stop sending robotic AI quotations. Iski jagah ye karo.",
+  "keywords": [
+   "client proposals",
+   "business quotes",
+   "WhatsApp business",
+   "AI automation",
+   "contractor marketing"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797481400,
+  "log": [],
+  "dm_keyword": "PROPOSAL",
+  "dm_text": "Here is how to fix your AI proposals: 1. Stop using AI to write walls of text. 2. Keep it to 3 lines: What, How Much, When. 3. Be direct. Clients want an expert, not a chatbot. If you force an AI to write like a human, it usually fails; keep it short and human-led.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Stop sending robotic AI quotations to your clients because nobody wants to read those long walls.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Points directly at the camera with a serious but friendly expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Stop sending robotic AI quotations to your clients because nobody wants to read those long walls.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Claude ya ChatGPT ka lamba text clients ko bore karta hai so just write three simple lines.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Leans in slightly and lowers his voice for emphasis. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Claude ya ChatGPT ka lamba text clients ko bore karta hai so just write three simple lines.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Bas kaam ki baat bolo aur fluff hatao, comment PROPOSAL, main aapko better templates DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and shrugs lightly while gesturing with his palms open. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Bas kaam ki baat bolo aur fluff hatao, comment PROPOSAL, main aapko better templates DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[22] Hacker News — I don't want your goddamn Claude output\nURL: https://news.ycombinator.com/item?id=50927814\nJesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make",
+   "scenes": [
+    {
+     "purpose": "Hook the viewer with the problem",
+     "narration": "Stop sending robotic AI quotations. Iski jagah ye karo.",
+     "on_screen": "AI quotes are failing",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Stop AI copy-paste",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain why AI text fails",
+     "narration": "Claude ya ChatGPT ka lamba text clients ko bore karta hai.",
+     "on_screen": "Clients hate long text",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Too much fluff",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Show the comparison",
+     "narration": "Manual vs auto approach dekho.",
+     "on_screen": "Manual vs AI workflow",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "Check the difference",
+     "steps": [],
+     "items": [],
+     "left_label": "Old AI Way",
+     "right_label": "Smart Business Way",
+     "rows": [
+      {
+       "left": "Walls of text",
+       "right": "3-line action plan"
+      },
+      {
+       "left": "Generic bot tone",
+       "right": "Direct and human"
+      },
+      {
+       "left": "Slow client reply",
+       "right": "Faster deal close"
+      }
+     ]
+    },
+    {
+     "purpose": "Provide the actionable takeaway",
+     "narration": "Bas 3 line mein kaam bolo, baaki fluff hatao.",
+     "on_screen": "Keep it short",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "Proposal Rules",
+     "steps": [],
+     "items": [
+      "What you offer",
+      "Clear price point",
+      "Next step now"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Closing and call to action",
+     "narration": "Comment PROPOSAL, main aapko better templates DM kar dunga.",
+     "on_screen": "Comment PROPOSAL for tips",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "DM me PROPOSAL",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "Stop Sending Robotic Quotes",
+   "cta": "Comment PROPOSAL for templates"
+  }
  }
 ]
