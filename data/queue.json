@@ -9404,7 +9404,7 @@
      "line": "Agar aap computer par billing notes manually type kar rahe ho, toh ye simple trick dekho.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans forward slightly with raised eyebrows to create immediate curiosity. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Agar aap computer par billing notes manually type kar rahe ho, toh ye simple trick dekho.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1011,
      "file": null,
      "got_msg": null
     },
@@ -9415,7 +9415,7 @@
      "line": "Claude desktop settings se Quick Write on karke shortcut dabao, text seedha kisi bhi app mein type hoga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Presses thumb down firmly as if pressing a keyboard shortcut. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Claude desktop settings se Quick Write on karke shortcut dabao, text seedha kisi bhi app mein type hoga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1012,
      "file": null,
      "got_msg": null
     },
@@ -9425,7 +9425,7 @@
      "cover": 2,
      "desc": "Over-the-shoulder shot of hands resting on a desktop keyboard beside paper bills on a wooden counter.",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: Over-the-shoulder shot of hands resting on a desktop keyboard beside paper bills on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1013,
      "file": null,
      "got_msg": null
     },
@@ -9436,7 +9436,7 @@
      "line": "Roz ka ek ghanta bachega. Comment WRITE, main aapko iska full setup guide DM kar dunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Smiles warmly and points directly towards the camera on the call to action. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Roz ka ek ghanta bachega. Comment WRITE, main aapko iska full setup guide DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1014,
      "file": null,
      "got_msg": null
     }
@@ -9556,7 +9556,9 @@
    ],
    "composed_from": null,
    "hook_title": "Typing Band Karo",
-   "cta": "Comment WRITE for guide"
+   "cta": "Comment WRITE for guide",
+   "prompts_sent": true,
+   "prompts_sent_at": 1797603268
   }
  }
 ]
