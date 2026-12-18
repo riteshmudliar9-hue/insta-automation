@@ -1,0 +1,234 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Why discount-driven automated marketing destroys SMB margins: lessons from Cityflo's turnaround",
+  "angle": "Shifting from profit-bleeding promotional automations to high-margin customer retention strategies.",
+  "audience_problem": "Small business owners overuse automated discount coupons to drive sales, crippling cash reserves.",
+  "format": "case_study",
+  "medium": "carousel",
+  "source_ids": [
+   87
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Cityflo case study",
+   "discount automation trap",
+   "unit economics SMB",
+   "customer retention strategy"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 8,
+   "feasibility": 9,
+   "evidence": 10,
+   "viral": 7
+  },
+  "total": 8.25
+ },
+ "piece": {
+  "hooks": [
+   "Why discount automations silently kill your margins",
+   "Selling at a discount to grow almost killed Cityflo",
+   "How discounting to grow broke Cityflo's business"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It opens with a real business turnaround story, establishing a clear link between pricing cuts and business survival.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Selling at a discount to grow almost killed Cityflo",
+    "subtitle": "The pricing trap that nearly shut down a commute startup, and how to protect margins.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "The Rs 100 seat trap",
+    "subtitle": "",
+    "body": "In 2016, Cityflo sold Rs 100 seats for Rs 70. Losing cash on every ride left them with Rs 40-50 lakh and a spreadsheet titled 'Closing plan'.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "quote",
+    "title": "",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "We promised ourselves, we wouldn't chase growth by undercutting prices unsustainably ever again.",
+    "attribution": "Rushabh Shah, Co-founder, Cityflo"
+   },
+   {
+    "kind": "point",
+    "title": "The modern automation parallel",
+    "subtitle": "",
+    "body": "Cityflo cut prices manually. Today, traders do this automatically via unmonitored WhatsApp bot coupons and CRM discount rules that trigger whenever order volume dips.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "Discount triggers vs margin guards",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "Discount automation",
+    "right_label": "Margin-guarded workflow",
+    "rows": [
+     {
+      "left": "Auto-send 15% off coupon",
+      "right": "Flag low repeat frequency"
+     },
+     {
+      "left": "Undercuts gross product margin",
+      "right": "Protects minimum gross margin"
+     },
+     {
+      "left": "Attracts one-time bargain buyers",
+      "right": "Surfaces high-retention clients"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "3 rules for sustainable pricing workflows",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Audit automated discounts on WhatsApp and CRM",
+     "Set strict gross margin floors before sending offers",
+     "Target high-value retention rather than cheap acquisition"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How automated discount coupons silently destroy gross profit margins in retail and trading businesses. In late 2016, Cityflo had Rs 40–50 lakh left in the bank and was drafting a 'Closing plan' because they sold Rs 100 bus seats for Rs 70. Undercutting prices to manufacture volume rarely builds a lasting business. While Cityflo discounted manually, modern small businesses replicate this mistake automatically using CRM auto-coupons and WhatsApp cart recovery discounts. Before turning on automated promo codes, hardcode a minimum gross margin floor into your billing workflows. Have you ever turned off a promo discount and actually seen your net margins improve?",
+  "hashtags": [
+   "#PricingStrategy",
+   "#SmallBusinessIndia",
+   "#UnitEconomics",
+   "#BusinessMargins"
+  ],
+  "keywords": [
+   "discount automation",
+   "gross margin protection",
+   "Cityflo case study",
+   "unit economics small business",
+   "pricing strategy"
+  ],
+  "claims": [
+   {
+    "claim": "In December 2016, Cityflo founders were working on a spreadsheet titled 'Closing plan' with Rs 40-50 lakh left in the bank.",
+    "source_id": 87
+   },
+   {
+    "claim": "Cityflo was losing money on every ride and selling Rs 100 seats for Rs 70 to attract riders before dropping steep discounts.",
+    "source_id": 87
+   },
+   {
+    "claim": "Rushabh Shah stated: 'We promised ourselves, we wouldn't chase growth by undercutting prices unsustainably ever again.'",
+    "source_id": 87
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 7,
+   "practical_value": 6,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 6,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 6
+  },
+  "claims": [
+   {
+    "claim": "In December 2016, Cityflo founders were working on a spreadsheet titled 'Closing plan' with Rs 40-50 lakh left in the bank.",
+    "supported": true,
+    "note": "Exact match with source material."
+   },
+   {
+    "claim": "Cityflo was losing money on every ride and selling Rs 100 seats for Rs 70 to attract riders before dropping steep discounts.",
+    "supported": true,
+    "note": "Directly supported by the article."
+   },
+   {
+    "claim": "Rushabh Shah stated: 'We promised ourselves, we wouldn't chase growth by undercutting prices unsustainably ever again.'",
+    "supported": true,
+    "note": "Direct quote from the founder in the source."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Slide 5: The dark blue header badge 'MARGIN-GUARDED WORKFLOW' text overflows horizontally beyond the background pill container margins."
+  ],
+  "issues": [
+   "The practical takeaway transitions into discount automation, but doesn't give SMB owners a specific tool setup or rule (e.g., how to implement a margin filter step in Zapier/Make or WhatsApp API)."
+  ],
+  "fix_instructions": "Adjust padding or font size on Slide 5 so 'MARGIN-GUARDED WORKFLOW' fits comfortably inside the dark blue pill container. In Slide 6, mention a specific implementation step (e.g., adding a conditional filter in Make/Zapier to check order gross margin before calling the WhatsApp API)."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 7/10 (<8)",
+  "originality 7/10 (<8)",
+  "practical_value 6/10 (<8)",
+  "visual_integrity 6/10 (<8)",
+  "publish_readiness 6/10 (<7)"
+ ],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/C1-2026-12-18/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Selling at a discount to grow almost killed Cityflo",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 6, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 7, 'narrative': 6, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'visual_integrity 6/10 (<8)']"
+ ],
+ "material": "[87] YourStory — Cityflo had a ‘Closing plan’ in 2016. Here's how it survived\nURL: https://yourstory.com/2026/12/cityflo-closing-plan-in-2016-it-now-eyes-rs-320-cr-revenue\nCityflo had a ‘Closing plan’ in 2016. Here's how it survived | YourStory Sidebar is Loading... ADVERTISEMENT In December 2016, barely a year into running Cityflo, its founders were working on a spreadsheet titled ‘Closing plan’. The startup was losing money on every ride, had Rs 40–50 lakh left in the bank and little hope of raising fresh capital.\nThe founders decided against shutting down, cutting operations to two buses and agreeing to go without salaries if needed, Cityflo Co-founder Rushabh Shah recalled in a LinkedIn post on Thursday. At the time, Cityflo was selling Rs 100 seats for Rs 70 to attract riders. The founders decided to drop the steep discounts and focus on unit economics.\n“We promised ourselves, we wouldn't chase growth by undercutting prices unsustainably ever again,” Shah wrote.\nIn an earlier LinkedIn post , Shah said that a funding term sheet fell through in 2016, forcing the startup to announce job cuts just a week before Diwali. Cityflo had a team of 30 at the time.\nFounded in 2015 by IIT Bombay alumni, Cityflo offers app-based bus services for office commuters. In 2020, the startup raised Rs 57 crore in a funding round led by Lightbox.\nIn September this year, Cityflo Co-founder and CEO Jerin Venad told a news media publication that 120 of the company's 150 routes were cash positive and that new routes typically took about two quarters to break even.\nCityflo expects to clock revenue of Rs 300–320 crore in FY27, up from around Rs 130 crore in FY26. The company also plans to add around 1,000 buses, including up to 250 electric buses.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us In December 2016, barely a year into running Cityflo, its founders were working on a spreadsheet titled ‘Closing plan’. The startup was losing money on every ride, had Rs 40–50 lakh left in the bank and little hope of raising fresh capital.\nThe founders decided against shutting down, cutting operations to two buses and agreeing to go without salaries if needed, Cityflo Co-founder Rushabh Shah recalled in a LinkedIn post on Thursday. At the time, Cityflo was selling Rs 100 seats for Rs 70 to attract riders. The founders decided to drop the steep discounts and focus on unit economics.\n“We promised ourselves, we wouldn't chase growth by undercutting prices unsustainably ever again,” Shah wrote.\nIn an earlier LinkedIn post , Shah said that a funding term sheet fell through in 2016, forcing the startup to announce job cuts just a week before Diwali. Cityflo had a team of 30 at the time.\nFounded in 2015 by IIT Bombay alumni, Cityflo offers app-based bus services for office commuters. In 2020, the startup raised Rs 57 crore in a funding round led by Lightbox.\nIn September this year, Cityflo Co-founder and CEO Jerin Venad told a news media publication that 120 of the company's 150 routes were cash positive and that new routes typically took about two quarters to break even.\nCityflo expects to clock revenue of Rs 300–320 crore in FY27, up from around Rs 130 crore in FY26. The company also plans to add around 1,000 buses, including up to 250 electric buses.",
+ "id": "C1-2026-12-18",
+ "caption_final": "How automated discount coupons silently destroy gross profit margins in retail and trading businesses. In late 2016, Cityflo had Rs 40–50 lakh left in the bank and was drafting a 'Closing plan' because they sold Rs 100 bus seats for Rs 70. Undercutting prices to manufacture volume rarely builds a lasting business. While Cityflo discounted manually, modern small businesses replicate this mistake automatically using CRM auto-coupons and WhatsApp cart recovery discounts. Before turning on automated promo codes, hardcode a minimum gross margin floor into your billing workflows. Have you ever turned off a promo discount and actually seen your net margins improve?\n\n#PricingStrategy #SmallBusinessIndia #UnitEconomics #BusinessMargins"
+}

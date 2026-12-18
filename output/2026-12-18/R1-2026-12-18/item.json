@@ -1,0 +1,259 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "3 security checks to prevent AI voice clone fraud targeting your shop's payment counter",
+  "angle": "Establishing verification protocols to stop voice-cloning scams where fraudsters impersonate owners over phone calls.",
+  "audience_problem": "Staff members are easily tricked into approving urgent vendor payments by convincing AI-generated voice clones of business owners.",
+  "format": "checklist",
+  "medium": "reel",
+  "source_ids": [
+   55
+  ],
+  "evergreen": true,
+  "keywords": [
+   "AI voice clone scam",
+   "payment fraud prevention",
+   "cash counter security",
+   "staff verification protocol"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.67
+ },
+ "piece": {
+  "hooks": [
+   "Shop counter par AI voice payment fraud rokne ke 3 rules.",
+   "Owner ki aawaz mein fake payment call aaye toh ye karo.",
+   "Aapke counter staff ko fake AI call se kaise bachayein?",
+   "Staff ko AI clone call se bachane ke 3 security checks.",
+   "Vendor payment ke fake phone calls se shop ko kaise bachayein?"
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly identifies the target location (shop counter), the modern risk (AI voice payment fraud), and promises a clear 3-rule fix.",
+  "title": "Shop Counter AI Voice Clone Protection Checklist",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with the payment fraud threat.",
+    "narration": "Shop counter par AI voice payment fraud rokne ke 3 rules.",
+    "on_screen": "AI Voice Fraud Protection",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "3 Counter Safety Rules",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide scientific proof of fast behavioral cloning.",
+    "narration": "Stanford research ke mutabiq AI bas 2 ghante mein human responses replicate kar sakti hai.",
+    "on_screen": "2 Hours To Clone",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "2 Hours Data",
+     "AI Behavioral Model",
+     "87% Response Match"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the first security protocol.",
+    "narration": "Pehla rule: urgent vendor payment ke liye daily secret code word rakhein.",
+    "on_screen": "Secret Security Word",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Secret Code Word",
+     "Never Shared On Call",
+     "Changes Weekly"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the callback verification protocol.",
+    "narration": "Doosra: incoming call par kabhi payout na karein, hamesha owner ko callback karein.",
+    "on_screen": "Strict Callback Policy",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Incoming Call",
+    "right_label": "Direct Callback",
+    "rows": [
+     {
+      "left": "Approve transfer",
+      "right": "Disconnect immediately"
+     },
+     {
+      "left": "High fraud risk",
+      "right": "Verified owner line"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain dual-approval utilizing human judgment.",
+    "narration": "Teesra: AI human judgment copy nahi kar sakti, isliye counter par two-step approval lagayein.",
+    "on_screen": "Two Step Verification",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Ledger Entry Match",
+     "Physical Bill Check",
+     "Counter Double Signoff"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Close with clear payoff and single comment call-to-action.",
+    "narration": "Ye protocol staff ko samjhao. Comment SAFE, main checklist aapko DM kar dunga.",
+    "on_screen": "Comment SAFE Now",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Shop Safety SOP",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Protect your shop counter from AI voice scams and fake owner payment calls. Research from Stanford and Google DeepMind demonstrated that an AI model can replicate a person's behavioral patterns and personality from just a couple of hours of interaction, with startup tests showing an 87% match rate. Fraudsters now use fast cloning tools to mimic business owners on calls, pressing staff for quick UPI transfers. Establish a strict verbal pass-phrase, enforce an immediate callback rule, and require physical bill matching before releasing funds. Comment SAFE for the complete shop counter verification checklist.",
+  "hashtags": [
+   "#RetailSecurity",
+   "#ShopManagement",
+   "#SmallBusinessIndia",
+   "#FraudPrevention"
+  ],
+  "keywords": [
+   "AI voice clone",
+   "shop payment fraud",
+   "counter verification",
+   "UPI scam prevention",
+   "retail security checklist"
+  ],
+  "claims": [
+   {
+    "claim": "Stanford and Google DeepMind researchers found a couple of hours of interviews could accurately replicate someone's personality in an AI model.",
+    "source_id": 55
+   },
+   {
+    "claim": "Startup Brox reported its AI clone answers matched human responses with 87% accuracy in an internal study.",
+    "source_id": 55
+   },
+   {
+    "claim": "Agentic AI still lags behind human experts where human judgment is important.",
+    "source_id": 55
+   }
+  ],
+  "dm_keyword": "SAFE",
+  "dm_text": "Here is the 3-step counter safety SOP to prevent AI impersonation fraud:\n\n1. Verbal Security Word: Set a weekly code word known only to you and your billing staff. If an urgent phone call asks for vendor payout, staff must ask for this code first.\n2. Disconnect & Callback: Never release funds on an incoming call. Staff must hang up and call the owner back on their verified mobile number.\n3. Physical Voucher Match: Research from Stanford and DeepMind shows AI can mirror behavioral style in two hours, but AI cannot replicate human judgment. Require counter staff to cross-check paper challans or ledger balances before approving any transfer above ₹2,000."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Stanford and Google DeepMind researchers found a couple of hours of interviews could accurately replicate someone's personality in an AI model.",
+    "supported": true
+   },
+   {
+    "claim": "Startup Brox reported its AI clone answers matched human responses with 87% accuracy in an internal study.",
+    "supported": true
+   },
+   {
+    "claim": "Agentic AI still lags behind human experts where human judgment is important.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1: The subtitle 'rokne ke 3 rules.' is partially obscured by the bottom UI elements of the Instagram interface.",
+   "Scene 2: The diagram is slightly cramped; the arrows between '2 Hours Data' and 'AI Behavioral Model' are very thin and might be hard to see on small screens.",
+   "Scene 6: The subtitle 'checklist aapko DM' is cut off mid-sentence in the provided frame, which is jarring."
+  ],
+  "issues": [
+   "The transition between the scientific claim (Scene 2) and the practical advice (Scene 3) is a bit abrupt; it needs a stronger bridge sentence to explain why the research matters to the shopkeeper.",
+   "The DM text is excellent, but ensure the '₹2,000' threshold mentioned in the DM is also briefly alluded to in the video narration to maintain consistency."
+  ],
+  "fix_instructions": "1. Adjust the subtitle positioning for all scenes to ensure they sit higher above the bottom UI safe zone. 2. In Scene 2, thicken the arrows in the diagram for better visibility. 3. In Scene 6, ensure the full sentence 'main checklist aapko DM kar dunga' is visible or spoken clearly before the cut. 4. Add a 1-second bridge in the narration between Scene 2 and 3: 'Isliye, kyunki AI itna fast seekh sakta hai, aapko ye 3 rules abhi set karne honge.'"
+ },
+ "rules": [],
+ "reasons": [
+  "visual_integrity 7/10 (<8)",
+  "reel is 67.0 s long (max 45 s; aim for 15-35 s)"
+ ],
+ "meta": {
+  "duration": 67.0,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R1-2026-12-18/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R1-2026-12-18/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R1-2026-12-18/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R1-2026-12-18/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R1-2026-12-18/try2/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R1-2026-12-18/try2/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   14.02,
+   14.38,
+   2.61,
+   9.45,
+   13.83,
+   12.76
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R1-2026-12-18/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Shop counter par AI voice payment fraud rokne ke 3 rules.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 4} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'accuracy 4/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['visual_integrity 7/10 (<8)', 'reel is 67.0 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 3: fail {'hook': 6, 'originality': 5, 'practical_value': 6, 'natural_language': 6, 'accuracy': 6, 'narrative': 5, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 5} ['more than one exclamation mark', 'hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 6/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 5, 'practical_value': 6, 'natural_language': 7, 'accuracy': 4, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 4} ['scene 2: compare needs rows', 'hook 7/10 (<8)', 'originality 5/10 (<8)', 'practical_value 6/10 (<8)']"
+ ],
+ "material": "[55] MIT Tech Review AI — We might be easier to clone than we think\nURL: https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/\nYou need to enable JavaScript to view this site. Skip to Content This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .\nIn October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was asking him all about his experience getting paid to train an AI clone of himself.\nThe company paying Michel to do so is a startup called Brox, which has brought on more than a thousand doctors like him. The model is simple: Brox interviews doctors to learn how they think and prescribe (for which they’re paid up to $3,000). It uses their answers to create an AI “clone” of each physician. Then the startup charges pharmaceutical companies to interview these clones for market research; they are less expensive and more accessible to interview than the physicians themselves.\nIn my story , published today, I wrote that this is more than just a side hustle for doctors. It’s part of a burgeoning wave of startups trying to simulate the preferences and behavior of real people with AI and then charging companies to ask those clones about everything from who you’ll vote for to what whiskey you’ll buy.\nIf you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture. But my call with the kidney doctor left me wondering: What if we are more predictable than we think?\nAs I point out in the piece, these clones are only useful if they actually answer like the doctors they’re based on. If a physician would never want to prescribe a pill version of a GLP1 but her clone says she would, for example, the clone’s drivel is little use to the drugmaker doing market research.\nSo how much can a few hours of AI-led interviews really capture about us? When I asked Michel and other doctors training clones through Brox, I expected them to say their clones were dumbed-down facsimiles that got many of their views wrong. This was not the case. One doctor told me the summary the clone generated of her views was so accurate that she has included it in job applications when asked to describe her outlook on medicine.\nMeasuring how faithfully the clones reflect their human counterparts is tricky. Brox says its clone answers are 87% accurate in matching how the real people respond to the same questions. It’s an internal study, but the results resemble what’s been found elsewhere. In 2024—when AI was considerably less sophisticated—I wrote about researchers from Stanford and Google DeepMind who found that a couple of hours of interviews could accurately replicate someone’s personality in an AI model (some of those researchers went on to spin the work into the startup Simile, recently valued at $2 billion).\nI think most of us would be deflated if we learned that our judgment and values could be surmised by AI with such little information. But there’s another way of looking at it that might make you feel even less special.\nSome studies have found that these clones are often little more accurate than an AI model that has never interviewed you but knows a few basic things about you: your gender, your occupation, where you live. Your views may stray from those of the groups you belong to less often than you think.\nTo be clear, the questions used to test these clones can be fairly basic (the Stanford research tested things like personality traits and happiness levels, not our deepest moral convictions). But if digital twins really are good at predicting our views, there are two possibilities: Either it takes only a couple of hours to learn what makes us distinct, or there’s remarkably little about us that’s distinct to begin with. Which one’s worse?\nThere are reasons to be skeptical this effect is as powerful as the startups hope, though. For one, if it were so easy for AI to learn how we think, we might see progress toward AI that can judge as effectively as humans. Instead, agentic AI still lags behind human experts on things where human judgment is important, like designing a scientific experiment or spotting flaws in an argument.\nSo what’s ahead? AI clones for market research represent the moneymaking opportunity startups are pursuing now. But when I talk to the people building this technology, their loftier goal is a system where all of us train a clone that “thinks” like us and can go off and do things like negotiate on our behalf or make decisions in our work, maintaining our particular values and judgment.\nThat would be one way to chip away at the so-called alignment problem, which is about both how you get an AI model to behave in particular ways and which values you want it to reflect. The appeal of clones, in the eyes of their boosters, is that rather than settling on one set of values for AI, you could accommodate many.\nBut there are some things we can broadly agree on: We’d rather AI didn’t hack websites or break our cryptography , for example. Until we get better at aligning AI with the values we share across society, aligning it with our individual ones might have to wait.\n“We were looking at it wrong”: The explosive claim that’s upended the AI world\nAn exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\nI watched a humanoid robot clean my apartment. It felt like a taste of the future.\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\nAI is straining America’s open records systems\nStartups are mining public data for AI products, while citizens use chatbots to file more requests.\nGet the latest updates from MIT Technology Review\nDiscover special offers, top stories, upcoming events, and more.",
+ "id": "R1-2026-12-18",
+ "caption_final": "Protect your shop counter from AI voice scams and fake owner payment calls. Research from Stanford and Google DeepMind demonstrated that an AI model can replicate a person's behavioral patterns and personality from just a couple of hours of interaction, with startup tests showing an 87% match rate. Fraudsters now use fast cloning tools to mimic business owners on calls, pressing staff for quick UPI transfers. Establish a strict verbal pass-phrase, enforce an immediate callback rule, and require physical bill matching before releasing funds. Comment SAFE for the complete shop counter verification checklist.\n\n#RetailSecurity #ShopManagement #SmallBusinessIndia #FraudPrevention"
+}

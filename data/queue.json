@@ -9356,5 +9356,207 @@
    "prompts_sent": true,
    "prompts_sent_at": 1797518699
   }
+ },
+ {
+  "id": "R2-2026-12-18",
+  "kind": "reel",
+  "date": "2026-12-18",
+  "slot": "2026-12-18T21:00",
+  "dir": "output/2026-12-18/R2-2026-12-18/try2",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "Claude Quick Write speech to text for Windows and Mac desktop apps. Agar aap billing software, WhatsApp Web ya quotations mein manually lambe notes type karte hain, toh Claude ka naya Quick Write desktop feature use karein. Bas shortcut key press karke bolna hai aur text directly field mein type ho jayega bina Claude window khole. Free plan par bhi available hai, aur 60 languages support karta hai. Password fields par ye security ke liye block rehta hai. Comment WRITE for complete setup steps and shortcut details.\n\n#ClaudeAI #SmallBusinessIndia #ProductivityHacks #OfficeAutomation",
+  "topic": "Dictating invoice notes and WhatsApp replies directly into any Windows or Mac desktop app using Claude Quick Write",
+  "format": "tutorial",
+  "hook": "Agar aap desktop billing notes manually type kar rahe ho, ye dekho.",
+  "keywords": [
+   "Claude Quick Write",
+   "desktop dictation",
+   "speech to text PC",
+   "billing automation",
+   "voice typing Windows"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797565324,
+  "log": [],
+  "dm_keyword": "WRITE",
+  "dm_text": "Claude Quick Write setup steps for desktop:\n1. Claude desktop app download karein on Windows, Mac, ya Linux (Free, Pro, Max aur Ultra par available hai).\n2. Claude Settings open karein aur 'Quick Write' beta feature ko turn on karein.\n3. Kisi bhi application (WhatsApp Web, Excel, Tally notes, ya browser) ke text field par cursor click karein.\n4. Quick write shortcut key hold karein aur boleinge toh speech directly type ho jayegi. Total 60 languages supported hain.\n5. Security limit: Terminals aur password fields mein ye kaam nahi karta, aur aapka audio store nahi hota.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Agar aap computer par billing notes manually type kar rahe ho, toh ye simple trick dekho.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans forward slightly with raised eyebrows to create immediate curiosity. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Agar aap computer par billing notes manually type kar rahe ho, toh ye simple trick dekho.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Claude desktop settings se Quick Write on karke shortcut dabao, text seedha kisi bhi app mein type hoga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Presses thumb down firmly as if pressing a keyboard shortcut. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Claude desktop settings se Quick Write on karke shortcut dabao, text seedha kisi bhi app mein type hoga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "Over-the-shoulder shot of hands resting on a desktop keyboard beside paper bills on a wooden counter.",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: Over-the-shoulder shot of hands resting on a desktop keyboard beside paper bills on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Roz ka ek ghanta bachega. Comment WRITE, main aapko iska full setup guide DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Smiles warmly and points directly towards the camera on the call to action. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Roz ka ek ghanta bachega. Comment WRITE, main aapko iska full setup guide DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[13] The Verge AI — You can use Claude to dictate text in other apps and websites now\nURL: https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation\nYou can use Claude to dictate text in other apps and websites now | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nClaude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿\nClaude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿\nStevie Bonifield Dec 17, 2026, 6:12 PM UTC Link\nStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI. A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude’s settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in “almost any” other app or website, except for terminals or password fields. It’s available now for Free, Pro, Max, and Ultra users.\nAnthropic says it won’t store audio from quick write or use what you dictate to train its AI models:\n“Quick write only listens while you hold the shortcut and it doesn’t take screenshots. If Claude needs to read text in your window that you haven’t selected, it asks first, unless you’ve chosen to always allow it for that app or site. Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text. What you dictate or ask isn’t used to train our models unless it’s flagged for safety review.”\nAnthropic is also launching live translation in beta on the Claude iOS and Android apps for Pro, Max, and Ultra users. It translates out loud, with support for the same languages as Claude’s voice mode . Anthropic expanded its language support to include 50 languages in voice mode, up from 15, and 60 languages for dictation with Claude, up from 23. Pro, Max, Ultra, and Team users can also now use voice mode to give Claude tasks, rather than typing them, and continue talking to Claude in voice mode while tasks are in progress.\nTesla spent 2026 quietly quitting the car business\nChatGPT’s Skydive is a wild vision of the AI computer future\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine\nAvengers: Doomsday is the quintessential Marvel disappointment\nGoogle is limiting Search results for users who aren’t signed in\nSignal’s Meredith Whittaker warns AI could end private messaging within two years Who’s responsible for what an AI agent does with your money? No one’s sure You can talk to Muse on Meta’s AI smart glasses now Google scraps plan to force schools to allow AI summaries to use search Congress found a guy they’re madder at than Jensen Huang Lauren Feiner Dec 17 People are going viral turning GPT-6.3 Astra into a surveillance machine Robert Hart Dec 17 Play Signal’s Meredith Whittaker warns AI could end private messaging within two years Nilay Patel Dec 17 Who’s responsible for what an AI agent does with your money? No one’s sure Mia Sato Dec 17 You can talk to Muse on Meta’s AI smart glasses now Stevie Bonifield Dec 16 Google scraps plan to force schools to allow AI summaries to use search Lauren Feiner Dec 16 Advertiser Content From This is the title for the native ad\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.",
+   "scenes": [
+    {
+     "purpose": "Stop scroll with manual typing pain point",
+     "narration": "Agar aap desktop billing notes manually type kar rahe ho, ye dekho.",
+     "on_screen": "Manual Typing Band Karo",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Type Less, Speak More",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Introduce the new tool and availability",
+     "narration": "Claude desktop app mein naya Quick Write feature aaya hai.",
+     "on_screen": "Claude Quick Write Beta",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Free desktop app",
+      "Windows, Mac, Linux",
+      "60 dictation languages"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain the setup and trigger",
+     "narration": "Settings se on karo aur kisi bhi software ke text box par click karo.",
+     "on_screen": "Click Any Text Box",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "Claude Settings",
+      "Click Text Field",
+      "Hold Shortcut"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Show the action and time saved",
+     "narration": "Shortcut hold karke bolo, text seedha screen par type ho jayega.",
+     "on_screen": "Speak To PC",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Pehle",
+     "right_label": "Ab",
+     "rows": [
+      {
+       "left": "Manual typing",
+       "right": "Voice shortcut"
+      },
+      {
+       "left": "Copy paste",
+       "right": "Direct entry"
+      }
+     ]
+    },
+    {
+     "purpose": "State honest boundaries and security limits",
+     "narration": "Ye terminals aur password fields chhodkar almost har app mein kaam karta hai.",
+     "on_screen": "Where It Works",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Supported",
+     "right_label": "Blocked",
+     "rows": [
+      {
+       "left": "Billing & WhatsApp",
+       "right": "Password fields"
+      },
+      {
+       "left": "Email drafts",
+       "right": "Terminal boxes"
+      }
+     ]
+    },
+    {
+     "purpose": "Final payoff and comment hook",
+     "narration": "Daily 1 ghanta bachega. Comment WRITE, main aapko setup shortcut steps DM kar dunga.",
+     "on_screen": "Comment WRITE Below",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Save Typing Hours Daily",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "Typing Band Karo",
+   "cta": "Comment WRITE for guide"
+  }
  }
 ]

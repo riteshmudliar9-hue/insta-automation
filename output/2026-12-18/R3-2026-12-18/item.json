@@ -1,0 +1,254 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Building a custom native Android APK for shop inventory lookup using vibe-coding platform Lovable",
+  "angle": "How non-technical shop owners can vibe-code and deploy true native mobile apps directly to staff phones without hiring agencies.",
+  "audience_problem": "Hiring mobile app developers to build simple inventory or stock lookup apps costs lakhs of rupees.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   8
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Lovable app builder",
+   "vibe coding mobile app",
+   "no code Android app",
+   "inventory tool"
+  ],
+  "scores": {
+   "relevance": 8,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.51
+ },
+ "piece": {
+  "hooks": [
+   "Staff ke liye custom mobile app banani hai? Ye tool dekho.",
+   "Shop inventory ke liye native Android app ab prompt se banegi.",
+   "Agency ko lakh rupaye diye bina shop ki native app banao.",
+   "Apni shop ke staff ke liye native Android app prompt se banao.",
+   "Mobile app developer par lakh rupaye kharch karna band karo."
+  ],
+  "chosen_hook": 3,
+  "hook_reason": "Directly targets the business owner's immediate practical need (building an app for shop staff) without hype, promising a native build through prompts.",
+  "title": "Build a Native Android App for Shop Inventory Using Lovable",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with a specific small business use case.",
+    "narration": "Apni shop ke staff ke liye native Android app prompt se banao.",
+    "on_screen": "Native App Bina Coder",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Custom Shop Mobile App",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce the tool and the new native capability.",
+    "narration": "Lovable ab web apps ke saath native iOS aur Android apps banata hai.",
+    "on_screen": "Lovable Native Mobile Update",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Prompt se backend setup",
+     "React Native interface",
+     "Phone par live testing"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the technical workflow in simple words.",
+    "narration": "Expo aur React Native use karke prompt se backend aur interface ready hota hai.",
+    "on_screen": "Expo Aur React Native",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Text Prompt",
+     "Backend Setup",
+     "Phone Testing"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "State the honest bottleneck and limitation from the source.",
+    "narration": "Lekin app store submission slow ho sakta hai naye builders ke aane se.",
+    "on_screen": "Store Review Delay",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Fayda",
+    "right_label": "Risk",
+    "rows": [
+     {
+      "left": "Free first app",
+      "right": "Slower review time"
+     },
+     {
+      "left": "Zero coding needed",
+      "right": "Store policy checks"
+     }
+    ]
+   },
+   {
+    "purpose": "Deliver payoff, pricing detail, and CTA comment hook.",
+    "narration": "Pehli mobile app 20 credits tak free hai. Comment LOVABLE, main steps DM kar dunga.",
+    "on_screen": "Comment LOVABLE",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "First App Free Promo",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to build a native Android mobile app for your shop inventory using Lovable AI. Instead of paying agency retainers for basic stock lookup tools, you can vibe-code native apps using prompt-based builders. Lovable now uses Expo and React Native to output real native mobile apps with backend support and direct on-phone testing. Keep in mind that official store submissions can face review delays as store queues fill up. Comment LOVABLE for the step-by-step setup guide.",
+  "hashtags": [
+   "#LovableAI",
+   "#NoCodeApps",
+   "#ShopAutomation",
+   "#AndroidDevelopment"
+  ],
+  "keywords": [
+   "Lovable AI mobile app",
+   "vibe coding native android",
+   "shop inventory app no code",
+   "React Native AI app builder",
+   "prompt based mobile app"
+  ],
+  "claims": [
+   {
+    "claim": "Lovable announced it now lets users build and launch native iOS and Android apps, not just web applications.",
+    "source_id": 8
+   },
+   {
+    "claim": "The apps are built using Expo and React Native, utilizing the phone's native interface components.",
+    "source_id": 8
+   },
+   {
+    "claim": "The tool handles prompt-based app and backend creation, account setup, app testing on user phones, and store submission steps.",
+    "source_id": 8
+   },
+   {
+    "claim": "App store review times could be slower due to a flood of new entrants.",
+    "source_id": 8
+   },
+   {
+    "claim": "Adding a first mobile app is free up to 20 credits, once per account.",
+    "source_id": 8
+   }
+  ],
+  "dm_keyword": "LOVABLE",
+  "dm_text": "Lovable native mobile app setup steps: 1. Open Lovable and describe your app and backend requirements (such as shop inventory lookup). 2. The builder generates native components using Expo and React Native. 3. Test the build directly on your own mobile phone. 4. Use Lovable's store submission assistant to address store guidelines and review comments. 5. First mobile app is free up to 20 credits per account."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Lovable announced it now lets users build and launch native iOS and Android apps, not just web applications.",
+    "supported": true
+   },
+   {
+    "claim": "The apps are built using Expo and React Native, utilizing the phone's native interface components.",
+    "supported": true
+   },
+   {
+    "claim": "The tool handles prompt-based app and backend creation, account setup, app testing on user phones, and store submission steps.",
+    "supported": true
+   },
+   {
+    "claim": "App store review times could be slower due to a flood of new entrants.",
+    "supported": true
+   },
+   {
+    "claim": "Adding a first mobile app is free up to 20 credits, once per account.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4: The table layout is slightly cramped. The 'Fayda' and 'Risk' headers are clear, but the text inside the boxes could be better aligned to ensure readability on smaller mobile screens.",
+   "Scene 3: The diagram is a bit generic. It would be more impactful to show a visual representation of the 'vibe-coding' interface rather than just a flow chart."
+  ],
+  "issues": [
+   "The transition between the 'Fayda/Risk' comparison and the final CTA is a bit abrupt.",
+   "The DM text is informative but could be more punchy to encourage immediate action."
+  ],
+  "fix_instructions": "1. In Scene 4, increase the font size of the table content slightly and ensure the padding is consistent so it doesn't look cluttered. 2. In Scene 3, replace the simple flow chart with a screenshot of the Lovable interface if possible, or add a subtle animation to the boxes to make it feel more dynamic. 3. Ensure the transition to the final slide feels like a natural conclusion by adding a brief 'So, ready to build?' bridge in the narration. 4. The DM text is good, but add a clear 'Step 0: Sign up for Lovable' to make it truly actionable for a complete beginner."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 31.8,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R3-2026-12-18/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R3-2026-12-18/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R3-2026-12-18/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R3-2026-12-18/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R3-2026-12-18/try1/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.22,
+   6.3,
+   6.83,
+   5.7,
+   7.74
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R3-2026-12-18/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Apni shop ke staff ke liye native Android app prompt se banao.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: rules failed: ['scene 5 narration 19 words (want 4-14)', 'scene 5: compare needs rows']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']"
+ ],
+ "material": "[8] TechCrunch AI — Lovable now lets you vibe-code native iOS and Android apps\nURL: https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/\nSkip to content Image Credits: Lovable Apps Lovable now lets you vibe-code native iOS and Android apps Sarah Perez 10:09 AM PST · December 17, 2026 Lovable, the no-code AI builder, announced on Thursday that it now lets users to build and launch native iOS and Android apps, not just web applications. The new offering, which is being made available across all of Lovable’s subscription plans, will allow users to build software for app store distribution using the same prompt-based experience.\nThe move into native app building follows the company’s April launch of its own mobile app for iOS and Android, which allowed users to vibe-code web apps using voice or text prompts. While making native app building simpler is a win for those with ideas but without programming or design skills, it could also lead to slower review times at the app stores due to a flood of new entrants.\nThe expansion also brings Lovable into closer competition with other vibe-coding platforms like Replit, which added native mobile app building in January, as well as startups like Rork that focused on AI-powered mobile app development. Another rival, Anything, shut down its AI app builder earlier this month, after clashes with Apple’s App Store over its own native app.\nWith Lovable’s new functionality, users will be able to turn their existing web apps into native applications, or create new native apps from scratch, the company says. To do so, it brings several functions into one app-building experience, including the prompt-based creation of an app and its backend, account setup, app testing, and app store submission steps.\nThe latter can be a complicated process for newcomers, as it involves signing certificates, creating a store listing with screenshots and promotional text, entering information about the app’s privacy practices, creating a test account for reviewers, and wading through the app submission process, Lovable explains.\nThe company says that builders will be able to test their apps on their own phones, and Lovable will flag store requirements as they work, allowing them to address issues as they go. If an app reviewer sends feedback, users can paste those notes into Lovable so it can fix whatever the reviewer flagged.\nThe apps themselves are built with Expo and React Native, which use the phone’s native interface components, Lovable notes. Its team has already used the service to create several apps as side projects and published them to the app stores, including apps like Reforest: Plant Real Trees , Nota: Split Bills , Afterglow Flight , and Dots and Boxes: Pyramid .\nLovable says that building a native mobile app uses regular credits, the same as when building on the web. However, from now through the end of the year, adding a first mobile app is free (up to 20 credits, once per account).\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nA new kind of cyberattack is targeting coding agents\nOracle said it immediately sold Microsoft’s abandoned GPUs\nPerplexity raises at $35B valuation with participation from Nvidia\nOpenAI’s Skydive offers high-speed voice-controlled computer use\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+ "id": "R3-2026-12-18",
+ "caption_final": "How to build a native Android mobile app for your shop inventory using Lovable AI. Instead of paying agency retainers for basic stock lookup tools, you can vibe-code native apps using prompt-based builders. Lovable now uses Expo and React Native to output real native mobile apps with backend support and direct on-phone testing. Keep in mind that official store submissions can face review delays as store queues fill up. Comment LOVABLE for the step-by-step setup guide.\n\n#LovableAI #NoCodeApps #ShopAutomation #AndroidDevelopment"
+}

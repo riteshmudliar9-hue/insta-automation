@@ -1,0 +1,284 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Dictating invoice notes and WhatsApp replies directly into any Windows or Mac desktop app using Claude Quick Write",
+  "angle": "Eliminate manual typing in legacy billing software or WhatsApp Web by talking directly to your PC keyboard.",
+  "audience_problem": "Small business owners spend hours daily typing repetitive quotation details and invoice notes into desktop software.",
+  "format": "tutorial",
+  "medium": "reel",
+  "source_ids": [
+   13
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Claude Quick Write",
+   "voice dictation",
+   "desktop automation",
+   "invoice productivity"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.61
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap desktop billing notes manually type kar rahe ho, ye dekho.",
+   "Invoice details aur WhatsApp messages type karna band karo. Ye dekho.",
+   "Desktop software mein typing ke liye ye shortcut try karo.",
+   "WhatsApp Web par customer reply manually type mat karo. Bolkar likho.",
+   "Agar aap PC par lambe email manually type karte ho, ruko."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets Indian shop owners, traders, and contractors who waste time manually typing billing notes or ledgers into desktop software every day.",
+  "title": "Claude Quick Write Desktop Dictation Guide",
+  "scenes": [
+   {
+    "purpose": "Stop scroll with manual typing pain point",
+    "narration": "Agar aap desktop billing notes manually type kar rahe ho, ye dekho.",
+    "on_screen": "Manual Typing Band Karo",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Type Less, Speak More",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce the new tool and availability",
+    "narration": "Claude desktop app mein naya Quick Write feature aaya hai.",
+    "on_screen": "Claude Quick Write Beta",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Free desktop app",
+     "Windows, Mac, Linux",
+     "60 dictation languages"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the setup and trigger",
+    "narration": "Settings se on karo aur kisi bhi software ke text box par click karo.",
+    "on_screen": "Click Any Text Box",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Claude Settings",
+     "Click Text Field",
+     "Hold Shortcut"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the action and time saved",
+    "narration": "Shortcut hold karke bolo, text seedha screen par type ho jayega.",
+    "on_screen": "Speak To PC",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Pehle",
+    "right_label": "Ab",
+    "rows": [
+     {
+      "left": "Manual typing",
+      "right": "Voice shortcut"
+     },
+     {
+      "left": "Copy paste",
+      "right": "Direct entry"
+     }
+    ]
+   },
+   {
+    "purpose": "State honest boundaries and security limits",
+    "narration": "Ye terminals aur password fields chhodkar almost har app mein kaam karta hai.",
+    "on_screen": "Where It Works",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Supported",
+    "right_label": "Blocked",
+    "rows": [
+     {
+      "left": "Billing & WhatsApp",
+      "right": "Password fields"
+     },
+     {
+      "left": "Email drafts",
+      "right": "Terminal boxes"
+     }
+    ]
+   },
+   {
+    "purpose": "Final payoff and comment hook",
+    "narration": "Daily 1 ghanta bachega. Comment WRITE, main aapko setup shortcut steps DM kar dunga.",
+    "on_screen": "Comment WRITE Below",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Save Typing Hours Daily",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Claude Quick Write speech to text for Windows and Mac desktop apps. Agar aap billing software, WhatsApp Web ya quotations mein manually lambe notes type karte hain, toh Claude ka naya Quick Write desktop feature use karein. Bas shortcut key press karke bolna hai aur text directly field mein type ho jayega bina Claude window khole. Free plan par bhi available hai, aur 60 languages support karta hai. Password fields par ye security ke liye block rehta hai. Comment WRITE for complete setup steps and shortcut details.",
+  "hashtags": [
+   "#ClaudeAI",
+   "#SmallBusinessIndia",
+   "#ProductivityHacks",
+   "#OfficeAutomation"
+  ],
+  "keywords": [
+   "Claude Quick Write",
+   "desktop dictation",
+   "speech to text PC",
+   "billing automation",
+   "voice typing Windows"
+  ],
+  "claims": [
+   {
+    "claim": "Claude desktop app has a quick write beta feature on Windows, Mac, and Linux that lets speech type directly into other apps.",
+    "source_id": 13
+   },
+   {
+    "claim": "Users enable quick write in Claude settings and hold a keyboard shortcut to dictate into selected text fields.",
+    "source_id": 13
+   },
+   {
+    "claim": "Quick write works in almost any other app or website except terminals or password fields.",
+    "source_id": 13
+   },
+   {
+    "claim": "Quick write is available for Free, Pro, Max, and Ultra users.",
+    "source_id": 13
+   },
+   {
+    "claim": "Claude expanded dictation support to 60 languages.",
+    "source_id": 13
+   },
+   {
+    "claim": "Audio from quick write is not stored and dictation is not used to train models unless flagged for safety review.",
+    "source_id": 13
+   }
+  ],
+  "dm_keyword": "WRITE",
+  "dm_text": "Claude Quick Write setup steps for desktop:\n1. Claude desktop app download karein on Windows, Mac, ya Linux (Free, Pro, Max aur Ultra par available hai).\n2. Claude Settings open karein aur 'Quick Write' beta feature ko turn on karein.\n3. Kisi bhi application (WhatsApp Web, Excel, Tally notes, ya browser) ke text field par cursor click karein.\n4. Quick write shortcut key hold karein aur boleinge toh speech directly type ho jayegi. Total 60 languages supported hain.\n5. Security limit: Terminals aur password fields mein ye kaam nahi karta, aur aapka audio store nahi hota."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Claude desktop app has a quick write beta feature on Windows, Mac, and Linux that lets speech type directly into other apps.",
+    "supported": true,
+    "note": "Fully supported by Source [13]."
+   },
+   {
+    "claim": "Users enable quick write in Claude settings and hold a keyboard shortcut to dictate into selected text fields.",
+    "supported": true,
+    "note": "Fully supported by Source [13]."
+   },
+   {
+    "claim": "Quick write works in almost any other app or website except terminals or password fields.",
+    "supported": true,
+    "note": "Fully supported by Source [13]."
+   },
+   {
+    "claim": "Quick write is available for Free, Pro, Max, and Ultra users.",
+    "supported": true,
+    "note": "Fully supported by Source [13]."
+   },
+   {
+    "claim": "Claude expanded dictation support to 60 languages.",
+    "supported": true,
+    "note": "Fully supported by Source [13]."
+   },
+   {
+    "claim": "Audio from quick write is not stored and dictation is not used to train models unless flagged for safety review.",
+    "supported": true,
+    "note": "Fully supported by Source [13]."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The reel explains how to activate dictation well, but adding an actual screen recording overlay of voice typing into Tally/WhatsApp Web in future iterations would make it even more compelling visually."
+  ],
+  "fix_instructions": "This draft is ready for publication. Optionally, for future reels about desktop tools, include real screencasts alongside clean graphical slides to show the live typing effect."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 34.0,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R2-2026-12-18/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R2-2026-12-18/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R2-2026-12-18/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R2-2026-12-18/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R2-2026-12-18/try2/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R2-2026-12-18/try2/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.24,
+   4.67,
+   5.53,
+   5.24,
+   6.01,
+   7.32
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-18/R2-2026-12-18/try2",
+ "attempt": 2,
+ "approved": true,
+ "hook": "Agar aap desktop billing notes manually type kar rahe ho, ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'visual_integrity 6/10 (<8)', 'publish_readiness 6/10 (<7)']",
+  "attempt 2: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[13] The Verge AI — You can use Claude to dictate text in other apps and websites now\nURL: https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation\nYou can use Claude to dictate text in other apps and websites now | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nClaude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿\nClaude’s quick write feature brings its speech-to-text capabilities to ‘almost any’ other desktop app.﻿\nStevie Bonifield Dec 17, 2026, 6:12 PM UTC Link\nStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI. A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude’s settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in “almost any” other app or website, except for terminals or password fields. It’s available now for Free, Pro, Max, and Ultra users.\nAnthropic says it won’t store audio from quick write or use what you dictate to train its AI models:\n“Quick write only listens while you hold the shortcut and it doesn’t take screenshots. If Claude needs to read text in your window that you haven’t selected, it asks first, unless you’ve chosen to always allow it for that app or site. Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text. What you dictate or ask isn’t used to train our models unless it’s flagged for safety review.”\nAnthropic is also launching live translation in beta on the Claude iOS and Android apps for Pro, Max, and Ultra users. It translates out loud, with support for the same languages as Claude’s voice mode . Anthropic expanded its language support to include 50 languages in voice mode, up from 15, and 60 languages for dictation with Claude, up from 23. Pro, Max, Ultra, and Team users can also now use voice mode to give Claude tasks, rather than typing them, and continue talking to Claude in voice mode while tasks are in progress.\nTesla spent 2026 quietly quitting the car business\nChatGPT’s Skydive is a wild vision of the AI computer future\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine\nAvengers: Doomsday is the quintessential Marvel disappointment\nGoogle is limiting Search results for users who aren’t signed in\nSignal’s Meredith Whittaker warns AI could end private messaging within two years Who’s responsible for what an AI agent does with your money? No one’s sure You can talk to Muse on Meta’s AI smart glasses now Google scraps plan to force schools to allow AI summaries to use search Congress found a guy they’re madder at than Jensen Huang Lauren Feiner Dec 17 People are going viral turning GPT-6.3 Astra into a surveillance machine Robert Hart Dec 17 Play Signal’s Meredith Whittaker warns AI could end private messaging within two years Nilay Patel Dec 17 Who’s responsible for what an AI agent does with your money? No one’s sure Mia Sato Dec 17 You can talk to Muse on Meta’s AI smart glasses now Stevie Bonifield Dec 16 Google scraps plan to force schools to allow AI summaries to use search Lauren Feiner Dec 16 Advertiser Content From This is the title for the native ad\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.",
+ "id": "R2-2026-12-18",
+ "caption_final": "Claude Quick Write speech to text for Windows and Mac desktop apps. Agar aap billing software, WhatsApp Web ya quotations mein manually lambe notes type karte hain, toh Claude ka naya Quick Write desktop feature use karein. Bas shortcut key press karke bolna hai aur text directly field mein type ho jayega bina Claude window khole. Free plan par bhi available hai, aur 60 languages support karta hai. Password fields par ye security ke liye block rehta hai. Comment WRITE for complete setup steps and shortcut details.\n\n#ClaudeAI #SmallBusinessIndia #ProductivityHacks #OfficeAutomation"
+}

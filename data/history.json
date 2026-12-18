@@ -1580,5 +1580,21 @@
    "contractor marketing"
   ],
   "status": "queued"
+ },
+ {
+  "id": "R2-2026-12-18",
+  "date": "2026-12-18",
+  "kind": "reel",
+  "format": "tutorial",
+  "topic": "Dictating invoice notes and WhatsApp replies directly into any Windows or Mac desktop app using Claude Quick Write",
+  "hook": "Agar aap desktop billing notes manually type kar rahe ho, ye dekho.",
+  "keywords": [
+   "Claude Quick Write",
+   "desktop dictation",
+   "speech to text PC",
+   "billing automation",
+   "voice typing Windows"
+  ],
+  "status": "queued"
  }
 ]
