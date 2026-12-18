@@ -9198,7 +9198,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797481400,
   "log": [],
   "dm_keyword": "PROPOSAL",
