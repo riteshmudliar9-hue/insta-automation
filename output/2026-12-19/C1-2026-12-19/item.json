@@ -1,0 +1,252 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Auto-Generating Professional PDF Invoices from a Free Google Docs Form",
+  "angle": "Skip paid billing software subscriptions by routing a simple job completion form into automated custom Google Docs invoice PDFs.",
+  "audience_problem": "Contractors and solo service providers struggle with billing software subscriptions when they only need to issue 20-30 clean invoices a month.",
+  "format": "tutorial",
+  "medium": "carousel",
+  "source_ids": [
+   64
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Google Docs invoice",
+   "free billing automation",
+   "invoice templates",
+   "contractor invoicing"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 7,
+   "hook_potential": 8,
+   "retention": 7,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.12
+ },
+ "piece": {
+  "hooks": [
+   "Stop paying monthly software fees for 20 invoices",
+   "Ditch paid billing apps for simple monthly invoices",
+   "How to build clean contractor invoices in Google Docs"
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It speaks directly to small contractors and solo service providers who resent paying recurring software subscriptions for low monthly invoice volumes.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Stop paying monthly software fees for 20 invoices",
+    "subtitle": "Build professional Google Docs invoice templates without an accounting app subscription.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "Step 1: Set a clean layout",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Set 1-inch margins all around the page",
+     "Pick legible fonts like Arial or Helvetica",
+     "Use a simple table to structure line items",
+     "Keep your brand color accents minimal"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "Step 2: Add essential business details",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Put your trading name and contact details up top",
+     "Add clear phone number and email address",
+     "Include client billing and delivery addresses",
+     "Place your tax ID or GSTIN clearly below"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "Step 3: Number and calculate line items",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Assign a unique sequential invoice number",
+     "Set explicit billing and payment due dates",
+     "Itemize tasks or quantities into separate lines",
+     "Double-check subtotal math before exporting to PDF"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "checklist",
+    "title": "Pick the template matching your job",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Standard invoice for delivered goods or services",
+     "Proforma template for required advance payments",
+     "Contractor layout for multiple one-off tasks",
+     "Debit note when project scope increases",
+     "Credit note for client refunds or adjustments"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Key rules for Google Docs billing",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Maintain consistent 1-inch page margins",
+     "Always assign a unique invoice number",
+     "Define clear payment terms on every bill",
+     "Export as clean PDF before emailing"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How to create professional PDF invoices using free Google Docs templates for small businesses and contractors. If you are issuing 15 to 30 bills a month for contracting or trade work, recurring billing software fees eat into your margins. A structured Google Docs template with clean 1-inch margins, standard fonts, and simple tables gives you a solid invoice layout at zero software cost. Make sure your template holds your unique invoice number, payment due dates, and tax ID or GSTIN before generating the PDF. For upfront deposits, issue a proforma template with estimated delivery dates instead of a standard invoice. How do you currently handle your monthly client billing?",
+  "hashtags": [
+   "#ContractorBillingSmallBusinessIndiaGoogleDocsTemplatesInvoiceTemplates"
+  ],
+  "keywords": [
+   "Google Docs invoice template",
+   "free invoice PDF",
+   "small business billing",
+   "contractor invoice layout",
+   "proforma invoice"
+  ],
+  "claims": [
+   {
+    "claim": "Invoices serve to outline what a customer needs to pay, what they are paying for, and when payment is due.",
+    "source_id": 64
+   },
+   {
+    "claim": "Standard invoice layouts should maintain 1-inch margins and use readable fonts like Arial, Helvetica, or Times New Roman.",
+    "source_id": 64
+   },
+   {
+    "claim": "Invoices must include business or contractor name, contact information, addresses, and regional tax identification numbers.",
+    "source_id": 64
+   },
+   {
+    "claim": "Reusing invoice templates requires dating, assigning unique invoice numbers, itemizing lines, and setting terms before sending.",
+    "source_id": 64
+   },
+   {
+    "claim": "Proforma invoices are used for upfront payment before delivery, while debit and credit notes handle scope changes and refunds.",
+    "source_id": 64
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 6,
+   "practical_value": 8,
+   "natural_language": 7,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Invoices serve to outline what a customer needs to pay, what they are paying for, and when payment is due.",
+    "supported": true
+   },
+   {
+    "claim": "Standard invoice layouts should maintain 1-inch margins and use readable fonts like Arial, Helvetica, or Times New Roman.",
+    "supported": true
+   },
+   {
+    "claim": "Invoices must include business or contractor name, contact information, addresses, and regional tax identification numbers.",
+    "supported": true
+   },
+   {
+    "claim": "Reusing invoice templates requires dating, assigning unique invoice numbers, itemizing lines, and setting terms before sending.",
+    "supported": true
+   },
+   {
+    "claim": "Proforma invoices are used for upfront payment before delivery, while debit and credit notes handle scope changes and refunds.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The content is highly functional but lacks a specific 'Indian' touch in the examples provided (e.g., mentioning GSTIN is good, but could be more explicit in the steps).",
+   "The carousel is a bit dry; it lacks a 'pro-tip' or a specific 'gotcha' that would make it feel like an expert's advice rather than a summary of a blog post."
+  ],
+  "fix_instructions": "The carousel is solid and ready for publication. To elevate it further, consider adding a final slide with a 'Pro-Tip' about using Google Drive folders to organize these PDFs by client name to keep things tidy. Ensure the caption remains conversational and encourages comments about how they currently handle billing to boost engagement."
+ },
+ "rules": [
+  "need 3-5 hashtags, got 1"
+ ],
+ "reasons": [
+  "need 3-5 hashtags, got 1",
+  "originality 6/10 (<8)",
+  "natural_language 7/10 (<8)"
+ ],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/C1-2026-12-19/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Stop paying monthly software fees for 20 invoices",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 6, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 6/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 5, 'practical_value': 6, 'natural_language': 6, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 5/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 6, 'practical_value': 8, 'natural_language': 7, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} ['need 3-5 hashtags, got 1', 'originality 6/10 (<8)', 'natural_language 7/10 (<8)']"
+ ],
+ "material": "[64] Zapier Blog — 14 free invoice templates to customize in Google Docs\nURL: https://zapier.com/blog/invoice-template\nWhen I hear the word \"invoice,\" my gut reaction is anxiety. The bold, usually all-caps document title means I'm about to have to pay someone for something that already happened. It feels kind of like getting hustled by a time traveler.\nBut for those who are on the fruitful end of the billing table, an invoice is how you get paid for your products or work. To the uninitiated, it can sound like a complicated, legally binding contract, but in reality, it's an easily customizable, simple document that clearly outlines what your client or customer needs to pay you, what they're paying for, and when you need to be paid.\nBelow are 14 simple invoice templates for Google Docs that you can download for free and edit to fit your billing needs. I'll also share a step-by-step guide and tips on creating invoices and when to send them.\nThis is a standard invoice for small businesses and freelancers, meaning you use it when you want to get paid for your goods and services. It works well for general invoicing, but not so much for a specialized invoice like a credit or debit invoice.\nUse the template 2. Proforma invoice template\nA proforma invoice is for goods or services that the client needs to pay for before you deliver them. It's very similar to the standard invoice, but proforma invoices need to be marked as such and include the estimated delivery date. It's also a good idea to include timeline estimates.\nUse the template 3. Hourly rate invoice template\nThis variation on the standard invoice is structured to charge hourly rates rather than for product quantities. Hourly rate invoices can be used the same way as standard invoices, except you'll enter hours and price per hour instead of quantity and price per unit.\nUse the template 4. Credit invoice template\nA credit invoice (or credit note) is a way to communicate that you're returning money to a client due to an overpayment, rebate, accidental charge, or refund. Usually, you use an invoice to request funds from a client. But if you owe your client money for any reason, you may find yourself using a credit invoice to pay your customer.\nUse the template 5. Debit invoice template\nYou'll need to use a debit invoice (or debit note) if you have to bump up the amount your client owes you for an existing (but otherwise unchanged) order. This gives you a paper trail of charges if the scope of the project grows, your rates increase, there was an error in your original invoice, or your estimate turns out to be too low.\nUse the template 6. Mixed invoice template\nWhen you have to amend your original invoice with both positive and negative adjustments, you need a mixed invoice. Think of it like a combination of credit and debit invoices.\nUse the template 7. Shipping invoice template\nThe \"ship to\" section in this type of invoice helps you deliver goods to customers with separate billing and shipping addresses. Other invoices typically only request a billing address.\nUse the template 8. Past-due invoice template\nThis past-due invoice is a variation on the standard invoice but includes a bold \"past due\" notice. To mark a specific invoice type as past due, you can combine this with any of our other templates by copying the notice text and pasting it into another template doc.\nUse the template 9. Timesheet invoice template\nTimesheet invoices request payment based on time using clock-in and clock-out fields. This invoice type lets the client see exactly how the work they're paying for breaks down.\nUse the template 10. Freelancer/contractor invoice template\nThis invoice template is ideal for freelancers and contractors who often need to request payment on multiple one-off projects within a single invoice. Rather than breaking line items into specific hourly rates or quantities, this simple invoice allows you to list individual tasks or projects as separate billable items.\nUse the template 11. Project-based invoice template\nA project-based invoice template itemizes specific tasks that fall under a single project umbrella. This can be useful for adding a layer of transparency to billing for complex projects that have multiple tasks and deadlines.\nUse the template 12. Commercial invoice template\nCommercial invoices are used for international shipping, so they call for a lot more information than other invoices in this article because they deal with the intricacies of customs, import taxes, and foreign currency exchange. Our template was adapted from the International Trade Administration .\nUse the template 13. Consulting invoice template\nConsultants with mixed payment arrangements can use this professional invoice template to bill them all in one document. The line items within it cover retainer, hourly, and fixed-fee charges.\nUse the template 14. Retainer invoice template\nRetainer invoices bill the client for an upcoming period in an ongoing client relationship. This template charges a set monthly retainer amount, plus additional hours from the prior period and any pass-through expenses.\nUse the template How to create an invoice\nChoose a template or format: Open a blank Google Doc (or Word doc, if you prefer), and use simple tables, lines, and sections to create your own invoice layout. You can also pick from our blank invoice templates for free.\nFill in your business and client details: Add contact information for your business and your client.\nNumber and date it: If you like to reuse an invoice template (like yours truly), date your invoice and give it a unique number so you can look it up again later.\nAdd your line items: Fill out the line items and give their totals and subtotals an extra look before you finalize.\nSet your terms and send: Finish your invoice with any terms relevant to the project or client and send it over email or through your favorite invoicing software .\nWhether you start from scratch, lean on a pre-made design, or let an app do the work, the nuts and bolts of invoicing remain the same.\nAn invoice can include these elements, with some more universal than others:\nThe first step in making any invoice is to set up how it will look:\nSet margins and orientation. Generally, it's best to keep at least a 1-inch margin all around.\nChoose a simple, easy-to-read font, like Helvetica, Arial, or Times New Roman. If you have a distinctive brand font that's legible, you can use that.\nUse a simple color palette that matches your business's look. You can also include a logo if you want, but it's not necessary.\nSet up your invoice so that by the time you're filling out the details, you're not left fussing with spacing and alignment. The easier your layout, the quicker you'll be able to send future invoices.\nMake sure your invoice includes your full business name, or just your name if you're a contractor. Add your contact information, including your address, email address, and phone number for your and your client's accounting and legal documentation.\nIf you're in a region that requires special identifying info, like a tax ID number in the U.S., a ",
+ "id": "C1-2026-12-19",
+ "caption_final": "How to create professional PDF invoices using free Google Docs templates for small businesses and contractors. If you are issuing 15 to 30 bills a month for contracting or trade work, recurring billing software fees eat into your margins. A structured Google Docs template with clean 1-inch margins, standard fonts, and simple tables gives you a solid invoice layout at zero software cost. Make sure your template holds your unique invoice number, payment due dates, and tax ID or GSTIN before generating the PDF. For upfront deposits, issue a proforma template with estimated delivery dates instead of a standard invoice. How do you currently handle your monthly client billing?\n\n#ContractorBillingSmallBusinessIndiaGoogleDocsTemplatesInvoiceTemplates"
+}

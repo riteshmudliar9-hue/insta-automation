@@ -1,0 +1,252 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Screening Spam Calls and Logging Client Work Inquiries with AI Call Assistants",
+  "angle": "Use AI phone reception tools to screen pesky sales pitches while capturing caller requirements and location details while you are on-site.",
+  "audience_problem": "Contractors and solo business owners miss lucrative customer inquiries because their phones ring incessantly with spam while working on job sites.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   79
+  ],
+  "evergreen": true,
+  "keywords": [
+   "AI call assistant",
+   "TaskGenie",
+   "phone screening",
+   "contractor inquiries"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.61
+ },
+ "piece": {
+  "hooks": [
+   "Site work ke waqt continuous calls se disturb hote ho? Ye dekho.",
+   "Har spam call par phone uthana band karo. Ye dekho.",
+   "Truecaller ab sirf spam flag nahi karega, aapke calls bhi uthayega.",
+   "Vendor negotiation aur call answering AI se auto-handle karo.",
+   "Agar site par hote waqt customer calls miss hote hain, ye dekho."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "Directly highlights Truecaller's shift to voice AI call handling, catching immediate interest of busy small-business owners.",
+  "title": "Truecaller AI Call Assistant",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Truecaller ab sirf spam flag nahi karega, aapke calls bhi uthayega.",
+    "on_screen": "AI Uthayega Aapka Phone",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Calls Auto Handle Honge",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem vs solution framing",
+    "narration": "Site par ho ya billing desk pe, regular spam calls business inquiry disturb karte hain.",
+    "on_screen": "Work Site Interruptions",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Call",
+    "right_label": "AI Call Assistant",
+    "rows": [
+     {
+      "left": "Work stop kar call pick",
+      "right": "AI auto call answer"
+     },
+     {
+      "left": "Spam call distraction",
+      "right": "Important log report"
+     }
+    ]
+   },
+   {
+    "purpose": "Introduce the technology",
+    "narration": "Truecaller ne hiRobin startup acquire kiya hai jo multiple languages support karta hai.",
+    "on_screen": "hiRobin AI Assistant",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "TaskGenie ka hiRobin",
+     "Multiple languages support",
+     "Auto call answering"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain features and capabilities",
+    "narration": "Ye AI agent appointment booking, vendor negotiation aur delivery coordination aapki jagah kar sakta hai.",
+    "on_screen": "AI Agent Capabilities",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Call receive karna",
+     "Vendor negotiation",
+     "Delivery coordinate"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action",
+    "narration": "Comment ROBIN, main aapko call assistant update ki full details DM kar dunga.",
+    "on_screen": "Comment ROBIN",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment ROBIN Abhi",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to handle incoming calls automatically while working on site using AI tools. If you run a hardware shop or work as a civil contractor, picking up spam calls constantly breaks your focus. Truecaller is acquiring Bengaluru startup TaskGenie to roll out hiRobin, an AI voice assistant that makes and answers calls autonomously. It supports multiple languages and coordinates vendor calls, delivery logistics, and appointments. Truecaller expects to complete the acquisition by early 2027. How do you currently handle calls when you are busy on job sites? Comment ROBIN for full breakdown.",
+  "hashtags": [
+   "#Truecaller",
+   "#VoiceAI",
+   "#SmallBusinessIndia",
+   "#BusinessAutomation"
+  ],
+  "keywords": [
+   "Truecaller AI call assistant",
+   "TaskGenie hiRobin",
+   "screen spam calls",
+   "AI voice agents",
+   "small business automation"
+  ],
+  "claims": [
+   {
+    "claim": "Truecaller is acquiring Bengaluru-based startup TaskGenie, developer of hiRobin AI call assistant.",
+    "source_id": 79
+   },
+   {
+    "claim": "hiRobin can make and answer calls autonomously without users joining the conversation.",
+    "source_id": 79
+   },
+   {
+    "claim": "hiRobin supports multiple languages and assists with booking appointments, vendor negotiations, and delivery coordination.",
+    "source_id": 79
+   },
+   {
+    "claim": "Truecaller plans to complete the acquisition by early 2027 funded from cash reserves.",
+    "source_id": 79
+   }
+  ],
+  "dm_keyword": "ROBIN",
+  "dm_text": "Here are the details on Truecaller acquiring TaskGenie (hiRobin):\n1. What it does: hiRobin is an AI call assistant that makes and answers calls on your behalf without you joining the line.\n2. Features: Supports multiple languages, books appointments, coordinates deliveries, negotiates with vendors, and navigates customer support queues.\n3. Timeline: Truecaller plans to complete the deal by early 2027 using existing cash reserves.\nSource article: https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/"
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 5,
+   "natural_language": 8,
+   "accuracy": 8,
+   "narrative": 7,
+   "visual_integrity": 7,
+   "pacing": 7,
+   "brand_consistency": 8,
+   "publish_readiness": 6
+  },
+  "claims": [
+   {
+    "claim": "Truecaller is acquiring Bengaluru-based startup TaskGenie, developer of hiRobin AI call assistant.",
+    "supported": true,
+    "note": "Supported by the source."
+   },
+   {
+    "claim": "hiRobin can make and answer calls autonomously without users joining the conversation.",
+    "supported": true,
+    "note": "Supported by the source."
+   },
+   {
+    "claim": "hiRobin supports multiple languages and assists with booking appointments, vendor negotiations, and delivery coordination.",
+    "supported": true,
+    "note": "Supported by the source."
+   },
+   {
+    "claim": "Truecaller plans to complete the acquisition by early 2027 funded from cash reserves.",
+    "supported": true,
+    "note": "Supported by the source."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4: The 'diagram' visual format connects 'Call receive karna', 'Vendor negotiation', and 'Delivery coordinate' with downward arrows as if it is a sequential 3-step process. These are independent capability examples, not a step-by-step pipeline."
+  ],
+  "issues": [
+   "Practical value is limited because the deal won't close until early 2027, so SMB owners cannot use this capability today. The video script should clearly frame this as an upcoming update rather than an immediately downloadable feature."
+  ],
+  "fix_instructions": "Change visual_type in Scene 4 from 'diagram' (with directional arrows) to a 'checklist' or list format so independent features aren't represented as a sequential workflow. Explicitly mention in the narration or on-screen text that this feature is expected by 2027 so viewers aren't confused looking for the setting in Truecaller today."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 5/10 (<8)",
+  "narrative 7/10 (<8)",
+  "visual_integrity 7/10 (<8)",
+  "publish_readiness 6/10 (<7)"
+ ],
+ "meta": {
+  "duration": 26.9,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R2-2026-12-19/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R2-2026-12-19/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R2-2026-12-19/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R2-2026-12-19/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R2-2026-12-19/try1/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.67,
+   5.71,
+   5.63,
+   5.83,
+   5.07
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R2-2026-12-19/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Truecaller ab sirf spam flag nahi karega, aapke calls bhi uthayega.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 8, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 2: fail {'hook': 6, 'originality': 7, 'practical_value': 4, 'natural_language': 7, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 5} ['scene 3: compare needs rows', 'hook 6/10 (<8)', 'originality 7/10 (<8)', 'practical_value 4/10 (<8)']",
+  "attempt 3: fail {'hook': 6, 'originality': 6, 'practical_value': 4, 'natural_language': 7, 'accuracy': 7, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 7, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'narrative 7/10 (<8)']"
+ ],
+ "material": "[79] Inc42 — Truecaller To Acquire AI Calling Startup TaskGenie\nURL: https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/\nTruecaller To Acquire AI Calling Startup TaskGenie --> tag --> Skip to content Truecaller To Acquire AI Calling Startup TaskGenie --> SHARE Share on Facebook\nSUMMARY Truecaller plans to close the acquisition of Bengaluru-based TaskGenie, developer of the AI call assistant hiRobin, by early 2027\nThe acquisition fits into the broader pattern of enterprises buying AI startups to expand their software capabilities\nTaskGenie’s hiRobin assistant can make and answer calls autonomously, enabling Truecaller to expand beyond call screening into handling calls on users’ behalf\nAdded to Saved Stories in Login VIEW SAVED STORIES\nTruecaller is set to completely acquire Bengaluru-based TaskGenie, developer of the AI call assistant hiRobin. The Stockholm-based caller identification company plans to close the deal in early 2027 and fund it from existing cash reserves. However, it did not disclose the size of the acquisition.\nTaskGenie’s hiRobin assistant can make and answer calls without users having to join the conversation. The app supports multiple languages and can assist users in booking appointments, coordinate deliveries, negotiate with vendors, and navigate customer support queues.\nThe acquisition would enable Truecaller to expand beyond call screening into handling calls on users’ behalf. Meanwhile, TaskGenie can tap into Truecaller’s global distribution, infrastructure and product expertise to expand its user base by reaching more consumers and small businesses.\n“The coming together of Trucaller’s trusted caller identity combined with the reliability of hiRobin as a calling assistant will unlock unparalleled new experiences for customers in India and worldwide,” added TaskGenie’s cofounder and CEO Manu Thiyyas in a social media post.\nFounded by Thiyyas and Preey Shah in 2024, TaskGenie first launched Robin, a general purpose AI concierge, before narrowing down the offering to hiRobin after finding that making and receiving calls accounted for much of their users’ frustration.\nThey built hiRobin to make and answer calls on consumers’ behalf, noting that the ongoing large-scale enterprise deployment of voice AI would leave consumers frustrated by constant calls from AI agents representing businesses.\nThis is the second acquisition by Truecaller this year. It earlier acquired US-based communications software company TextPlus.\nZooming out, the hiRobin deal is another example in the broader pattern of enterprises buying AI startups to expand their software capabilities.\nFor example, Adobe acquired Peak XV Partners-backed martech startup Rilo to integrate its agentic capabilities into its enterprise suite, while Mukesh Bansal-led enterprise AI startup Nurix AI sought to augment its voice AI offerings with the purchase of Verloop.io .\nEarlier in the year, US-based AI finance platform Numero acquired Chennai-headquartered finance automation startup Royu in a cash-and-stock deal, while enterprise tech platform Nitro Commerce snapped up Gurugram-based AI copilot company Zodiac Labs AI .\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our sharp, incisive & data-driven analysis on India’s tech and startup economy!\nUnlock personalised stories, ad-lite reading, and exclusive newsletters on Inc42.\n-- Already Have An Account? Login here --\nGet The Week’s Most Consequential Developments.\nInc42 In-Depth is your daily 9 PM newsletter with sharp insights from India’s startup economy.\nInc42 Moneyball is your Thursday newsletter on India’s venture capital trends. 4 PM sharp.\nThe Indian Startup Economy Is Going Public. Decode It First.\nInc42 Markets is your weekly newsletter on tech IPOs & startup stocks. Every Sunday\nget access to a list of 200+ family offices betting big on startups\nGet access to a list of Alma Mater Of India's Unicorn & Soonicorn Founders\nExplore 75,000+ startups, 3,500+ investors, 25,000+ funding rounds and more. Build shortlists and export them instantly.\n14-day free trial Exports available No credit card Explore Datalabs TAKE ME BACK TO THE ARTICLE You're In Private Mode! want to read the full story?\nLogin or create a free account to continue reading in private mode.",
+ "id": "R2-2026-12-19",
+ "caption_final": "How to handle incoming calls automatically while working on site using AI tools. If you run a hardware shop or work as a civil contractor, picking up spam calls constantly breaks your focus. Truecaller is acquiring Bengaluru startup TaskGenie to roll out hiRobin, an AI voice assistant that makes and answers calls autonomously. It supports multiple languages and coordinates vendor calls, delivery logistics, and appointments. Truecaller expects to complete the acquisition by early 2027. How do you currently handle calls when you are busy on job sites? Comment ROBIN for full breakdown.\n\n#Truecaller #VoiceAI #SmallBusinessIndia #BusinessAutomation"
+}

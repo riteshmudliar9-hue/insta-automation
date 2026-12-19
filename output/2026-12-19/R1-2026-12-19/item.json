@@ -1,0 +1,257 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Claude Regional Voice Input for Indian Language Invoicing and Quotes",
+  "angle": "Non-English speaking shopkeepers can speak in Marathi, Tamil, Telugu, Kannada or Urdu to generate clean English client quotations instantly.",
+  "audience_problem": "Regional Indian traders struggle to type formal English quotation emails and WhatsApp price estimates on their phones.",
+  "format": "tutorial",
+  "medium": "reel",
+  "source_ids": [
+   89
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Claude regional voice",
+   "vernacular AI",
+   "regional language quotation",
+   "speech to text"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 8.78
+ },
+ "piece": {
+  "hooks": [
+   "Regional language mein quotation type karna band karo, ab sirf bolo.",
+   "Apni local bhasha mein quotation likhna ab 5 minute ka kaam hai.",
+   "Tamil, Telugu, Marathi, Kannada, Urdu mein quotation ab seedha boliye.",
+   "Computer par Hindi ya regional language typing se pareshan ho?",
+   "Shop ke quotations ab type mat karo, seedha bol kar banao."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "It directly addresses the pain point (language barrier/typing speed) for non-English speaking business owners in India while highlighting the new regional language capability of the tool.",
+  "title": "Voice to Text Quotations in Regional Languages",
+  "scenes": [
+   {
+    "purpose": "Hook the audience",
+    "narration": "Tamil, Telugu, Marathi, Kannada, Urdu mein quotation ab seedha boliye.",
+    "on_screen": "Regional language mein quotations",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Typing chodo, bolna shuru karo",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the struggle",
+    "narration": "English mein quotation type karne mein ghanto waste ho jate hain.",
+    "on_screen": "Time waste band karo",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "Manual vs AI speed",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual typing",
+    "right_label": "Claude voice",
+    "rows": [
+     {
+      "left": "15 min",
+      "right": "1 min"
+     },
+     {
+      "left": "Typing error",
+      "right": "Clean text"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain the feature",
+    "narration": "Claude ab aapki apni bhasha samajhta hai. Bas microphone button dabao.",
+    "on_screen": "Claude ab local bhasha mein",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "Direct voice input",
+    "steps": [
+     "Select language",
+     "Press mic button",
+     "Speak clearly"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "How to use",
+    "narration": "Quick write feature se computer par seedha bol kar text likho.",
+    "on_screen": "Quick write tool",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Desktop par kaise use kare",
+    "steps": [],
+    "items": [
+     "Open Claude app",
+     "Click text area",
+     "Hold shortcut key",
+     "Start speaking"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Honest limits",
+    "narration": "Important documents ko hamesha cross-check zaroor karna, AI kabhi-kabhi galti karta hai.",
+    "on_screen": "Cross-check zaroori hai",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "AI galti kar sakta hai",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action",
+    "narration": "In 5 languages mein quick quotation banana hai? Comment VOICE, main aapko steps DM kar dunga.",
+    "on_screen": "Comment VOICE for steps",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Apna kaam aasan banao",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Ab Marathi, Tamil, Telugu, Kannada aur Urdu mein banaiye professional quotations sirf bol kar. Typing ki tension ab khatam. Anthropic ke Claude tool mein ab regional language voice support aa gaya hai. Aap ise desktop par quick write feature ke saath use kar sakte hain. Bas yaad rakhein, AI se kaam lene ke baad hamesha ek baar check zaroor karein kyunki assistant galti kar sakta hai. Ye feature abhi beta phase mein hai par sabhi plans par available hai. Kya aapne kabhi AI tool ko apni local bhasha mein use kiya hai? Comment VOICE for steps.",
+  "hashtags": [
+   "#SmallBusinessIndia",
+   "#AItools",
+   "#BusinessAutomation",
+   "#RegionalBusiness",
+   "#ClaudeAI"
+  ],
+  "keywords": [
+   "Claude AI voice",
+   "Regional language invoicing",
+   "Business automation India",
+   "Marathi voice typing",
+   "Tamil quotation tool"
+  ],
+  "claims": [
+   {
+    "claim": "Claude voice support now includes Tamil, Telugu, Marathi, Kannada and Urdu.",
+    "source_id": 89
+   },
+   {
+    "claim": "Quick write is available on Mac, Windows and Linux desktop apps.",
+    "source_id": 89
+   },
+   {
+    "claim": "Claude assistant can make mistakes, so users should double-check important info.",
+    "source_id": 89
+   }
+  ],
+  "dm_keyword": "VOICE",
+  "dm_text": "Claude voice-to-text use karne ke liye ye steps follow karein: 1. Desktop par Claude app open karein. 2. Quick write feature activate karein. 3. Text box mein click karein. 4. Keyboard shortcut hold karke apni bhasha (Tamil, Telugu, Marathi, Kannada ya Urdu) mein bolna shuru karein. Claude aapke words ko text mein badal dega. Yaad rakhein, important documents ko manually check zaroor karein kyunki AI galti kar sakta hai. Detail ke liye source check karein: https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Claude voice support now includes Tamil, Telugu, Marathi, Kannada and Urdu.",
+    "supported": true
+   },
+   {
+    "claim": "Quick write is available on Mac, Windows and Linux desktop apps.",
+    "supported": true
+   },
+   {
+    "claim": "Claude assistant can make mistakes, so users should double-check important info.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 5: The text 'Al galti kar sakti hai' uses a capital 'I' instead of a lowercase 'l' (looks like 'AI' but the font makes it look like 'Al').",
+   "Scene 1: The subtitle box is slightly crowded; ensure the text doesn't feel cramped against the edges."
+  ],
+  "issues": [
+   "The distinction between 'Voice mode' (conversational) and 'Quick write' (desktop dictation) is slightly blurred in the narration, which could confuse users about which feature to use for which task.",
+   "The visual in Scene 2 (Comparison table) is a bit generic; adding a small icon or visual indicator for 'Manual' vs 'AI' would improve clarity."
+  ],
+  "fix_instructions": "1. Fix the typo in Scene 5: Ensure 'AI' is clearly written as 'AI' (capital A, capital I) to avoid looking like 'Al'. 2. Clarify the distinction: In the narration for Scene 3, briefly mention that this is for 'conversations', and in Scene 4, emphasize that 'Quick write' is specifically for 'typing documents on your computer'. 3. Ensure the brand colors (navy/cream/saffron) are strictly applied to all UI elements in the comparison table in Scene 2 to maintain brand consistency."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)",
+  "reel is 52.2 s long (max 45 s; aim for 15-35 s)"
+ ],
+ "meta": {
+  "duration": 52.2,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R1-2026-12-19/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R1-2026-12-19/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R1-2026-12-19/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R1-2026-12-19/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R1-2026-12-19/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R1-2026-12-19/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   13.81,
+   13.46,
+   14.5,
+   2.17,
+   3.88,
+   4.34
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-19/R1-2026-12-19/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Tamil, Telugu, Marathi, Kannada, Urdu mein quotation ab seedha boliye.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'reel is 52.2 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 7} ['visual_integrity 7/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 6/10 (<8)', 'publish_readiness 6/10 (<7)']"
+ ],
+ "material": "[89] YourStory — Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu\nURL: https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu\nAnthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu | YourStory Sidebar is Loading... ADVERTISEMENT Artificial intelligence company Anthropic on Friday expanded the voice features of its AI assistant Claude to more Indian languages, allowing users to hold spoken conversations in Tamil, Telugu, Marathi, Kannada and Urdu.\nUsers can also dictate text in those five languages, as well as in Bengali, Gujarati, Punjabi, Malayalam and Assamese, the company said in a statement. ​ The new languages are in beta, or test phase, and are available on all plans.\nThe additions are part of a wider language expansion. Claude's dictation feature now covers 60 languages, up from 23, while voice mode supports 50, up from 15.\n\"India speaks in many languages, and people should be able to use Claude in the one they think in,\" Irina Ghose, Managing Director, Anthropic India, said.\nFor AI to reach the last mile, it has to work the way people actually communicate, whether it's a teacher preparing for lessons, a shopkeeper keeping accounts, or a student working through a problem, she said.\nGhose described the addition of more Indian languages to voice mode and dictation as \"a step towards that”.\nThe company also introduced two features in beta: live translation and quick write.\nLive translation allows two people who speak different languages to share one phone while Claude translates aloud for both. It works in all 50 voice mode languages, including the five new Indian ones, and is available on iPhone and Android to subscribers of the Pro, Max and Ultra plans.\nAnthropic advised users to tell the other person that Claude is translating, and to double-check anything important, as the assistant can make mistakes.\n\"With quick write turned on in the Claude desktop app on Mac, Windows or Linux, people click where they want to write, hold a keyboard shortcut and start talking. Their words appear right there, and Claude can tidy them up or help with the wording,\" the release said.\nThe feature is offered on the Free, Pro, Max and Ultra plans, but is not yet available to Team or Enterprise customers.\nOn privacy, the company said quick write listens only while the shortcut is held and does not take screenshots. Claude asks for permission before reading text in a window that the user has not selected, unless the user has chosen to always allow it for that app or site.\nAudio is not stored, though requests and cleaned-up dictations are saved as text, it said. What users dictate or ask is not used to train Anthropic's models unless it is flagged for safety review.\nAnthropic has also extended voice mode beyond conversation. Users on the Pro, Max, Ultra and Team plans can now ask Claude to carry out tasks, such as making a presentation or updating a spreadsheet, and continue talking while it works.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us Artificial intelligence company Anthropic on Friday expanded the voice features of its AI assistant Claude to more Indian languages, allowing users to hold spoken conversations in Tamil, Telugu, Marathi, Kannada and Urdu.\nUsers can also dictate text in those five languages, as well as in Bengali, Gujarati, Punjabi, Malayalam and Assamese, the company said in a statement. ​ The new languages are in beta, or test phase, and are available on all plans.\nThe additions are part of a wider language expansion. Claude's dictation feature now covers 60 languages, up from 23, while voice mode supports 50, up from 15.\n\"India speaks in many languages, and people should be able to use Claude in the one they think in,\" Irina Ghose, Managing Director, Anthropic India, said.\nFor AI to reach the last mile, it has to work the way people actually communicate, whether it's a teacher preparing for lessons, a shopkeeper keeping accounts, or a student working through a problem, she said.\nGhose described the addition of more Indian languages to voice mode and dictation as \"a step towards that”.\nThe company also introduced two features in beta: live translation and quick write.\nLive translation allows two people who speak different languages to share one phone while Claude translates aloud for both. It works in all 50 voice mode languages, including the five new Indian ones, and is available on iPhone and Android to subscribers of the Pro, Max and Ultra plans.\nAnthropic advised users to tell the other person that Claude is translating, and to double-check anything important, as the assistant can make mistakes.\n\"With quick write turned on in the Claude desktop app on Mac, Windows or Linux, people click where they want to write, hold a keyboard shortcut and start talking. Their words appear right there, and Claude can tidy them up or help with the wording,\" the release said.\nThe feature is offered on the Free, Pro, Max and Ultra plans, but is not yet available to Team or Enterprise customers.\nOn privacy, the company said quick write listens only while the shortcut is held and does not take screenshots. Claude asks for permission before reading text in a window that the user has not selected, unless the user has chosen to always allow it for that app or site.\nAudio is not stored, though requests and cleaned-up dictations are saved as text, it said. What users dictate or ask is not used to train Anthropic's models unless it is flagged for safety review.\nAnthropic has also extended voice mode beyond conversation. Users on the Pro, Max, Ultra and Team plans can now ask Claude to carry out tasks, such as making a presentation or updating a spreadsheet, and continue talking while it works.",
+ "id": "R1-2026-12-19",
+ "caption_final": "Ab Marathi, Tamil, Telugu, Kannada aur Urdu mein banaiye professional quotations sirf bol kar. Typing ki tension ab khatam. Anthropic ke Claude tool mein ab regional language voice support aa gaya hai. Aap ise desktop par quick write feature ke saath use kar sakte hain. Bas yaad rakhein, AI se kaam lene ke baad hamesha ek baar check zaroor karein kyunki assistant galti kar sakta hai. Ye feature abhi beta phase mein hai par sabhi plans par available hai. Kya aapne kabhi AI tool ko apni local bhasha mein use kiya hai? Comment VOICE for steps.\n\n#SmallBusinessIndia #AItools #BusinessAutomation #RegionalBusiness #ClaudeAI"
+}
