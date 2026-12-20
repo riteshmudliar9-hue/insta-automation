@@ -9608,7 +9608,7 @@
      "line": "Agar aap secondary phone par business WhatsApp chalate ho, toh ye nayi warning zaroor check karna.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points directly to the camera lens with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Agar aap secondary phone par business WhatsApp chalate ho, toh ye nayi warning zaroor check karna.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1040,
      "file": null,
      "got_msg": null
     },
@@ -9619,7 +9619,7 @@
      "line": "DoT ke naye rule ke hisab se, registered SIM phone se nikala toh account log out hoga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Shakes head slowly to emphasize the consequence of the rule. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"DoT ke naye rule ke hisab se, registered SIM phone se nikala toh account log out hoga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1041,
      "file": null,
      "got_msg": null
     },
@@ -9629,7 +9629,7 @@
      "cover": 2,
      "desc": "close-up of a shopkeeper's hands removing a small SIM card tray from a smartphone on a wooden counter",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands removing a small SIM card tray from a smartphone on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1042,
      "file": null,
      "got_msg": null
     },
@@ -9640,7 +9640,7 @@
      "line": "Settings mein SIM permission check karo aur comment SIM, main aapko pura process DM kar dunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and gestures towards the bottom of the screen with an open palm. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Settings mein SIM permission check karo aur comment SIM, main aapko pura process DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1043,
      "file": null,
      "got_msg": null
     },
@@ -9650,7 +9650,7 @@
      "cover": 3,
      "desc": "over-the-shoulder shot of a phone screen showing a settings menu being scrolled with a finger",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone screen showing a settings menu being scrolled with a finger. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1044,
      "file": null,
      "got_msg": null
     }
@@ -9748,7 +9748,9 @@
    ],
    "composed_from": null,
    "hook_title": "WhatsApp SIM Binding Warning",
-   "cta": "Comment SIM for details"
+   "cta": "Comment SIM for details",
+   "prompts_sent": true,
+   "prompts_sent_at": 1797773816
   }
  },
  {
