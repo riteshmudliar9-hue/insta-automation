@@ -9593,9 +9593,11 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1797736901,
-  "log": [],
+  "log": [
+   "2026-12-20T23:34:02.576197+05:30 published https://www.instagram.com/reel/DhLgP-AuSRu/"
+  ],
   "dm_keyword": "SIM",
   "dm_text": "WhatsApp SIM Binding Rule Checklist for Businesses:\n1. Keep active physical SIM inside the device running your WhatsApp Business account.\n2. DoT deadline for mandatory SIM binding: January 1, 2027.\n3. Check Android settings: Settings > Account > SIM Permission to view SIM check status.\n4. Dual-SIM or non-SIM setups will receive in-app alerts if automated verification fails.\n5. Ignored alerts lead to phased app restrictions and final account logout.",
   "presenter": {
@@ -9751,7 +9753,10 @@
    "cta": "Comment SIM for details",
    "prompts_sent": true,
    "prompts_sent_at": 1797773816
-  }
+  },
+  "media_id": "18126879086063366",
+  "permalink": "https://www.instagram.com/reel/DhLgP-AuSRu/",
+  "published_at": "2026-12-20T23:34:02.576197+05:30"
  },
  {
   "id": "C1-2026-12-20",
