@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-20",
+ "tag": "2026-12-20",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "WhatsApp India SIM binding rule: How to prevent your business WhatsApp and sales bots from sudden deactivation",
+   "format": "problem_fix",
+   "total": 9.63,
+   "scores": {
+    "relevance": 10,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 10,
+    "evidence": 10,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Real-time AI phone call translation: Breaking language barriers with regional and export clients",
+   "format": "demo",
+   "total": 8.83,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Using ChatGPT live video mode to inspect machinery and warehouse stock in real time without typing",
+   "format": "tool_test",
+   "total": 8.78,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Why office webcams and desk cameras can leak sensitive handwritten ledger data to multimodal AI",
+   "format": "myth_fact",
+   "total": 8.77,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Connecting ChatGPT directly to Google Sheets and CRM apps instead of copy-pasting answers manually",
+   "format": "manual_vs_auto",
+   "total": 8.35,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "How a small 4-person professional services firm automated client paperwork and compliance checks with AI",
+   "format": "case_study",
+   "total": 8.35,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Building a zero-cost automated invoice and quotation generator using free Google Docs templates",
+   "format": "tutorial",
+   "total": 8.3,
+   "scores": {
+    "relevance": 9,
+    "novelty": 6,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 10,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "How to cut high Claude API bills in custom business automations without sacrificing response quality",
+   "format": "checklist",
+   "total": 8.03,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Using browser extensions to turn off Google AI summaries when sourcing wholesale suppliers",
+   "format": "tutorial",
+   "total": 8.0,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Hiring remote freelance developers or automation assistants without exposing your business systems to malware",
+   "format": "checklist",
+   "total": 8.0,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "How to turn customer survey replies and WhatsApp feedback into instant marketing campaigns using ChatGPT",
+   "format": "tutorial",
+   "total": 7.96,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Why hasty AI tool rollouts cause staff rebellion and how to structure a 3-step transition",
+   "format": "problem_fix",
+   "total": 7.45,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 7,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "Sunsetting automation platforms: What to do when your workflow builder suddenly shuts down",
+   "format": "problem_fix",
+   "total": 7.42,
+   "scores": {
+    "relevance": 7,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "How AI agent code optimization cuts token waste by 50% in recurring business bots",
+   "format": "manual_vs_auto",
+   "total": 7.24,
+   "scores": {
+    "relevance": 7,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 6
+   }
+  }
+ ],
+ "rejected_ideas": [
+  [
+   "Building a zero-cost automated invoice and quotation generator using free Google Docs templates",
+   "low relevance or novelty"
+  ]
+ ],
+ "items": [
+  {
+   "id": "R1-2026-12-20",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "WhatsApp India SIM binding rule: How to prevent your business WhatsApp and sales bots from sudden deactivation",
+   "hook": "Secondary phone par business WhatsApp chalate ho? Ye warning zaroor dekho.",
+   "approved": true,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 8,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 6, 'originality': 5, 'practical_value': 6, 'natural_language': 6, 'accuracy': 7, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 6/10 (<8)']",
+    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 58.7 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 3: rules failed: ['scene 2 narration 24 words (want 4-14)', 'scene 3 narration 21 words (want 4-14)']",
+    "attempt 4: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-20/R1-2026-12-20/try4",
+   "duration": 24.9,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-12-20",
+   "kind": "reel",
+   "format": "demo",
+   "topic": "Real-time AI phone call translation: Breaking language barriers with regional and export clients",
+   "hook": "Language barrier ki wajah se doosre state ke orders khona band karo.",
+   "approved": false,
+   "attempts": 1,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 6,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 8,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 7
+   },
+   "reasons": [
+    "practical_value 6/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['practical_value 6/10 (<8)']",
+    "attempt 2: fail {'hook': 6, 'originality': 5, 'practical_value': 3, 'natural_language': 7, 'accuracy': 6, 'narrative': 5, 'visual_integrity': 4, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 4} ['opening line too long for a 2-second hook (max 12 words)', 'hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 3/10 (<8)']",
+    "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 6/10 (<8)']",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 5 narration 19 words (want 4-14)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'visual_integrity 7/10 (<8)']"
+   ],
+   "dir": "output/2026-12-20/R2-2026-12-20/try1",
+   "duration": 30.1,
+   "voice": "gemini"
+  },
+  {
+   "id": "R3-2026-12-20",
+   "kind": "reel",
+   "format": "tool_test",
+   "topic": "Using ChatGPT live video mode to inspect machinery and warehouse stock in real time without typing",
+   "hook": "Machine kharab hai? Ab type karna band, bas camera dikhao.",
+   "approved": false,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 9,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 7,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "originality 7/10 (<8)",
+    "visual_integrity 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['visual_integrity 7/10 (<8)']",
+    "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 6, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 4, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 5} ['scene 3: screenshot must be a product page from the sources, not an article', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+    "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']"
+   ],
+   "dir": "output/2026-12-20/R3-2026-12-20/try4",
+   "duration": 34.1,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2026-12-20",
+   "kind": "carousel",
+   "format": "manual_vs_auto",
+   "topic": "Connecting ChatGPT directly to Google Sheets and CRM apps instead of copy-pasting answers manually",
+   "hook": "Connect ChatGPT directly to your Google Sheets",
+   "approved": true,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 8,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 7/10 (<8)']",
+    "attempt 2: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-20/C1-2026-12-20/try2",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 28,
+  "tts": 25,
+  "failed": 0
+ }
+}

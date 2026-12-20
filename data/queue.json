@@ -9560,5 +9560,238 @@
    "prompts_sent": true,
    "prompts_sent_at": 1797603268
   }
+ },
+ {
+  "id": "R1-2026-12-20",
+  "kind": "reel",
+  "date": "2026-12-20",
+  "slot": "2026-12-20T21:00",
+  "dir": "output/2026-12-20/R1-2026-12-20/try4",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "WhatsApp SIM binding rule India setup and account logout warning for business owners. If you run your business WhatsApp on a secondary mobile without keeping the actual SIM card inside, take note. The Department of Telecom has mandated SIM binding for messaging apps by January 1, 2027. WhatsApp will check for the physical SIM in your phone regularly. If the SIM is removed or replaced, your account will face phased restrictions and eventual logout. On Android, check under Settings > Account > SIM Permission. Have you verified your business SIM setting yet? Comment SIM for full details.\n\n#WhatsAppBusiness #BusinessAutomation #IndiaTraders #TechTipsIndia #SMEIndia",
+  "topic": "WhatsApp India SIM binding rule: How to prevent your business WhatsApp and sales bots from sudden deactivation",
+  "format": "problem_fix",
+  "hook": "Secondary phone par business WhatsApp chalate ho? Ye warning zaroor dekho.",
+  "keywords": [
+   "WhatsApp SIM binding",
+   "Department of Telecom rule",
+   "WhatsApp Business logout",
+   "SIM Permission setting",
+   "WhatsApp India update 2027"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797736901,
+  "log": [],
+  "dm_keyword": "SIM",
+  "dm_text": "WhatsApp SIM Binding Rule Checklist for Businesses:\n1. Keep active physical SIM inside the device running your WhatsApp Business account.\n2. DoT deadline for mandatory SIM binding: January 1, 2027.\n3. Check Android settings: Settings > Account > SIM Permission to view SIM check status.\n4. Dual-SIM or non-SIM setups will receive in-app alerts if automated verification fails.\n5. Ignored alerts lead to phased app restrictions and final account logout.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Agar aap secondary phone par business WhatsApp chalate ho, toh ye nayi warning zaroor check karna.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points directly to the camera lens with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Agar aap secondary phone par business WhatsApp chalate ho, toh ye nayi warning zaroor check karna.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "DoT ke naye rule ke hisab se, registered SIM phone se nikala toh account log out hoga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Shakes head slowly to emphasize the consequence of the rule. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"DoT ke naye rule ke hisab se, registered SIM phone se nikala toh account log out hoga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a shopkeeper's hands removing a small SIM card tray from a smartphone on a wooden counter",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands removing a small SIM card tray from a smartphone on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Settings mein SIM permission check karo aur comment SIM, main aapko pura process DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and gestures towards the bottom of the screen with an open palm. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Settings mein SIM permission check karo aur comment SIM, main aapko pura process DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a phone screen showing a settings menu being scrolled with a finger",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone screen showing a settings menu being scrolled with a finger. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[86] YourStory — WhatsApp rolls out SIM binding in India, warns users about service deactivation\nURL: https://yourstory.com/2026/12/whatsapp-rolls-out-sim-binding-in-india-warns-users-about-service-deactivation\nWhatsApp rolls out SIM binding in India, warns users about service deactivation | YourStory Sidebar is Loading... ADVERTISEMENT Instant messaging platform WhatsApp has rolled out the SIM binding feature in India under which it may deactivate the service if the SIM card of the registered mobile number is replaced or removed from the device.\nThe SIM binding rules will come into effect from January 1, 2027.\nThe latest update of WhatsApp on Android features \"SIM Permission\" under the \"Account\" section of the app's \"Settings” menu.\nOn clicking the \"SIM permission”, it displays a message that \"SIM check permission allowed\".\n\"Keep the SIM card for (existing number in the device) in this phone. WhatsApp will check your SIM card regularly. If you remove or replace it, you may not be able to use WhatsApp,\" the message displayed by the app says.\nUnder SIM binding rules, messaging apps are required to check if the SIM number with which the app is linked is available in the device of the user.\nThe rules aim to prevent misuse of mobile numbers and protect users of messaging apps from cybercriminals who create app accounts using a SIM but then use the same number without the SIM to commit crimes, making them harder to identify and act against.\nMessaging apps, including WhatsApp and Telegram, have been directed by the Department of Telecom (DoT) to enforce SIM binding for new accounts from January 1, 2027, while shifting existing users to the verification system in a graded and automated manner.\nThe DoT has relaxed the SIM-binding rules for verifying existing accounts from January 1, where it has asked messaging companies to give an option to voluntarily verify the existence of the SIM in the device.\nIt has asked apps to send notifications to users to authenticate the existence of the SIM in their device.\nIn case a user is accessing the app either using a dual-SIM device or without a SIM present in the device or with a SIM other than that of the registered mobile number, the user may receive appropriate in-app notifications regarding action to be taken.\nIf automated SIM binding verification fails, the app provider will need to provide due support, including in-app notifications and online assistance.\nIf the verification still fails, the apps are required to follow up with phased restrictions on app use and ultimately log out a non-compliant account after adequate opportunity, as per the SIM binding rules.\nA query sent to WhatsApp on the status of SIM binding roll out did not elicit any reply.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us Instant messaging platform WhatsApp has rolled out the SIM binding feature in India under which it may deactivate the service if the SIM card of the registered mobile number is replaced or removed from the device.\nThe SIM binding rules will come into effect from January 1, 2027.\nThe latest update of WhatsApp on Android features \"SIM Permission\" under the \"Account\" section of the app's \"Settings” menu.\nOn clicking the \"SIM permission”, it displays a message that \"SIM check permission allowed\".\n\"Keep the SIM card for (existing number in the device) in this phone. WhatsApp will check your SIM card regularly. If you remove or replace it, you may not be able to use WhatsApp,\" the message displayed by the app says.\nUnder SIM binding rules, messaging apps are required to check if the SIM number with which the app is linked is available in the device of the user.\nThe rules aim to prevent misuse of mobile numbers and protect users of messaging apps from cybercriminals who create app accounts using a SIM but then use the same number without the SIM to commit crimes, making them harder to identify and act against.\nMessaging apps, including WhatsApp and Telegram, have been directed by the Department of Telecom (DoT) to enforce SIM binding for new accounts from January 1, 2027, while shifting existing users to the verification system in a graded and automated manner.\nThe DoT has relaxed the SIM-binding rules for verifying existing accounts from January 1, where it has asked messaging companies to give an option to voluntarily verify the existence of the SIM in the device.\nIt has asked apps to send notifications to users to authenticate the existence of the SIM in their device.\nIn case a user is accessing the app either using a dual-SIM device or without a SIM present in the device or with a SIM other than that of the registered mobile number, the user may receive appropriate in-app notifications regarding action to be taken.\nIf automated SIM binding verification fails, the app provider will need to provide due support, including in-app notifications and online assistance.\nIf the verification still fails, the apps are required to follow up with phased restrictions on app use and ultimately log out a non-compliant account after adequate opportunity, as per the SIM binding rules.\nA query sent to WhatsApp on the status of SIM binding roll out did not elicit any reply.",
+   "scenes": [
+    {
+     "purpose": "Hook secondary phone users about SIM binding risks",
+     "narration": "Secondary phone par business WhatsApp chalate ho? Ye warning zaroor dekho.",
+     "on_screen": "WhatsApp SIM Warning",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "WhatsApp SIM Rule Alert",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Explain the Department of Telecom SIM binding mandate",
+     "narration": "DoT ke naye rule ke hisab se, WhatsApp SIM binding feature la raha hai.",
+     "on_screen": "DoT SIM Binding Rule",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Jan 1 2027 deadline",
+      "DoT mandate for apps",
+      "Stops fraudulent accounts"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Highlight what happens when registered SIM is removed",
+     "narration": "Agar registered SIM phone se nikala, toh WhatsApp account log out ho jayega.",
+     "on_screen": "SIM Out = App Logout",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "SIM in phone",
+     "right_label": "SIM removed",
+     "rows": [
+      {
+       "left": "App works fine",
+       "right": "Verification fails"
+      },
+      {
+       "left": "Account active",
+       "right": "Phased logout"
+      }
+     ]
+    },
+    {
+     "purpose": "Show Android users where to check the setting",
+     "narration": "Android WhatsApp Settings mein jaakar Account section ke andar SIM Permission check karo.",
+     "on_screen": "Check App Settings",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "Open Settings",
+      "Click Account",
+      "SIM Permission",
+      "Check Status"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Call to action for step by step details via DM",
+     "narration": "Comment SIM, main aapko pura WhatsApp SIM binding setup rule DM kar dunga.",
+     "on_screen": "Comment SIM For Info",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Comment SIM Below",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "WhatsApp SIM Binding Warning",
+   "cta": "Comment SIM for details"
+  }
+ },
+ {
+  "id": "C1-2026-12-20",
+  "kind": "carousel",
+  "date": "2026-12-20",
+  "slot": "2026-12-20T09:00",
+  "dir": "output/2026-12-20/C1-2026-12-20/try2",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "Connect ChatGPT directly to Google Sheets to stop manually copying client notes and quotations between browser tabs.\n\nKeeping ChatGPT open in a browser tab just to copy-paste generated summaries into your stock or quotation sheets wastes half an hour every day. Installing a native connector or the Zapier plugin lets the model write rows directly into Google Sheets while you work.\n\nYour app credentials remain stored securely inside Zapier rather than exposed in chat prompts. Connectors can be disconnected at any moment from your plugin settings.\n\nWhich manual data entry step takes the most time at your desk right now?\n\n#GoogleSheets #ChatGPTautomation #WorkflowAutomation #SmallBusinessTech",
+  "topic": "Connecting ChatGPT directly to Google Sheets and CRM apps instead of copy-pasting answers manually",
+  "format": "manual_vs_auto",
+  "hook": "Connect ChatGPT directly to your Google Sheets",
+  "keywords": [
+   "connect ChatGPT to Google Sheets",
+   "ChatGPT Zapier integration",
+   "automate Google Sheets with ChatGPT",
+   "ChatGPT connectors guide",
+   "small business workflow automation"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 8,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1797736901,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

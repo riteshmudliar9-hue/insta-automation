@@ -1,0 +1,263 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using ChatGPT live video mode to inspect machinery and warehouse stock in real time without typing",
+  "angle": "Field staff or contractors don't need to type messy descriptions; pointing your smartphone camera at broken parts or unlabelled inventory gives instant identification and troubleshooting steps.",
+  "audience_problem": "Site supervisors and shop workers waste hours explaining machinery faults or identifying mismatched spare parts over phone calls and text.",
+  "format": "tool_test",
+  "medium": "reel",
+  "source_ids": [
+   5,
+   42
+  ],
+  "evergreen": true,
+  "keywords": [
+   "chatgpt live video",
+   "field inspection",
+   "inventory stock",
+   "contractor tools",
+   "mobile ai"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 8.78
+ },
+ "piece": {
+  "hooks": [
+   "Machine kharab hai? Ab type karna band, bas camera dikhao.",
+   "Agar aap abhi bhi spare parts description manually type kar rahe ho, ye dekho.",
+   "Ye free AI tool aapke site inspection ka kaam 5 minute mein karta hai.",
+   "Site supervisor ko technical problem samjhane ke liye phone call band karo.",
+   "Main ne ChatGPT video mode try kiya. Result unexpected tha."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It directly addresses a common pain point (machinery downtime) and offers a specific, actionable solution using the new visual capability, making it highly relatable for contractors and shop owners.",
+  "title": "Using ChatGPT Video for Machinery Troubleshooting",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with a relatable industrial pain point.",
+    "narration": "Machine kharab hai? Ab type karna band, bas camera dikhao.",
+    "on_screen": "Machine trouble? Camera on karo.",
+    "visual_type": "text",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "query": "",
+    "headline": "Stop manual typing",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the inefficiency of the manual way.",
+    "narration": "Pehle site supervisor ko lamba text message ya call karna padta tha.",
+    "on_screen": "Purana tareeka: Lambe calls",
+    "visual_type": "compare",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "query": "",
+    "headline": "Manual vs AI",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual",
+    "right_label": "AI Vision",
+    "rows": [
+     {
+      "left": "Type lambe description",
+      "right": "Bas camera dikhao"
+     },
+     {
+      "left": "Call par wait",
+      "right": "Instant diagnosis"
+     },
+     {
+      "left": "Galat spare part",
+      "right": "Sahi guidance"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain the new feature clearly.",
+    "narration": "Naya GPT-Live-1.2 ab live video dekh kar troubleshoot karta hai.",
+    "on_screen": "GPT-Live-1.2: Sab dekh sakta hai",
+    "visual_type": "text",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "query": "",
+    "headline": "AI can see now",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the steps to enable the feature.",
+    "narration": "Voice conversation start karo aur top right ka video icon dabao.",
+    "on_screen": "Video icon click karo",
+    "visual_type": "checklist",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "query": "",
+    "headline": "How to start",
+    "steps": [
+     "Open ChatGPT app",
+     "Start voice chat",
+     "Tap video icon",
+     "Point at machine"
+    ],
+    "items": [
+     "Open ChatGPT app",
+     "Start voice chat",
+     "Tap video icon",
+     "Point at machine"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide a crucial caveat for accuracy.",
+    "narration": "Ek tip: Serial number plate par camera focus zaroor karna.",
+    "on_screen": "Serial number focus karo",
+    "visual_type": "text",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "query": "",
+    "headline": "Pro tip for accuracy",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Final payoff and call to action.",
+    "narration": "Ab machine inspection aur fast hoga. Comment VIDEO, main aapko full guide DM kar dunga.",
+    "on_screen": "Comment VIDEO for guide",
+    "visual_type": "text",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "query": "",
+    "headline": "Try it today",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to use AI vision to troubleshoot machinery problems at your site or shop. Stop wasting time typing out complex machine faults to your staff or suppliers. Using the new GPT-Live-1.2 video mode, you can point your smartphone at any equipment, and the AI will analyze the live feed to help you troubleshoot issues on the spot. Always ensure you focus the camera clearly on labels or serial plates to get the most accurate result from the model. This works for appliances, mechanical parts, and assembly guides. Comment VIDEO for the step-by-step setup guide. #SmallBusinessIndia #AItools #SiteManagement #GPTLive #ContractorLife",
+  "hashtags": [
+   "#SmallBusinessIndia",
+   "#AItools",
+   "#SiteManagement",
+   "#GPTLive",
+   "#ContractorLife"
+  ],
+  "keywords": [
+   "ChatGPT video",
+   "AI troubleshooting",
+   "Machine repair",
+   "Site supervisor tool",
+   "GPT-Live-1.2"
+  ],
+  "claims": [
+   {
+    "claim": "GPT-Live-1.2 uses full-duplex video to see, hear, and speak simultaneously.",
+    "source_id": 42
+   },
+   {
+    "claim": "ChatGPT can troubleshoot hardware issues by showing the camera live feed.",
+    "source_id": 42
+   },
+   {
+    "claim": "The video icon is located in the top right corner during voice conversation.",
+    "source_id": 42
+   }
+  ],
+  "dm_keyword": "VIDEO",
+  "dm_text": "Thanks for reaching out! Here is how to start troubleshooting with ChatGPT Live Video: 1. Ensure you have the latest ChatGPT app update. 2. Open a voice conversation. 3. Tap the video icon in the top right corner. 4. Point your camera at the machinery. For best results, keep the image steady and focus on part numbers or labels. You can find more details on the official OpenAI announcement here: https://openai.com/index/introducing-gpt-live-1-2"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "GPT-Live-1.2 uses full-duplex video to see, hear, and speak simultaneously.",
+    "supported": true
+   },
+   {
+    "claim": "ChatGPT can troubleshoot hardware issues by showing the camera live feed.",
+    "supported": true
+   },
+   {
+    "claim": "The video icon is located in the top right corner during voice conversation.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4: The checklist items are redundant with the on-screen text header. The visual is a bit cramped.",
+   "Scene 6: The text 'Comment VIDEO, main aapko full guide DM kar dunga' is slightly cut off in the provided frame, ensure the text box has enough padding."
+  ],
+  "issues": [
+   "The transition between the 'Manual' vs 'AI' comparison in scene 2 is a bit static; ensure the animation highlights the shift in efficiency.",
+   "The tone is good, but ensure the Hinglish remains conversational and doesn't lean too heavily into formal Hindi."
+  ],
+  "fix_instructions": "1. In Scene 4, simplify the checklist to just the steps to avoid visual clutter. 2. In Scene 6, ensure the call-to-action text is fully visible and centered within the safe zone. 3. Add a brief visual cue or arrow in Scene 4 pointing to the video icon location to make it more intuitive for the viewer. 4. Ensure the pacing of the voiceover matches the text appearing on screen to avoid the viewer reading ahead of the audio."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.1,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R3-2026-12-20/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R3-2026-12-20/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R3-2026-12-20/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R3-2026-12-20/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R3-2026-12-20/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R3-2026-12-20/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.31,
+   5.35,
+   6.07,
+   5.18,
+   4.74,
+   7.43
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R3-2026-12-20/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Machine kharab hai? Ab type karna band, bas camera dikhao.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 6, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 4, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 5} ['scene 3: screenshot must be a product page from the sources, not an article', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']"
+ ],
+ "material": "[5] TechCrunch AI — OpenAI adds live video chat to ChatGPT\nURL: https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/\nOpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing.\nThe company noted that this is particularly useful for translating a menu, understanding a spare part’s function in an appliance, or getting a step-by-step guide to assembling furniture. Users can also share their phone screen with ChatGPT to get answers.\nThe company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better.\nGPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users.\nThe company is also launching 15 new voices in English (U.K., India, Australia, Ireland), Egyptian Arabic, Mandarin, Spanish (Spain), and Turkish. The new model is available to developers through an API and is being tested by organizations like Be My Eyes, a visual-assistant app.\nThis puts ChatGPT in competition with Google’s Gemini Live, which rolled out the ability to take action like updating a list earlier this month . Models like these can be beneficial for OpenAI’s upcoming hardware if it ends up having a camera to feed visual context to the device.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nSubscribe for the industry’s biggest tech news\nAI Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?\nAI a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse\nAI Anthropic wants to pace AI development. Wall Street is betting on acceleration.\nIn Brief FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’\nAI Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?\nAI a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse\n\n[42] OpenAI News — Introducing GPT-Live-1.2 with full-duplex video\nURL: https://openai.com/index/introducing-gpt-live-1-2\nIntroducing GPT-Live-1.2 with full-duplex video | OpenAI OpenAI December 18, 2026\nA new voice model that can listen, speak, and see—all at the same time\nShare We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.\nWith GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.\nYou’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.\nGPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.\nDevelopers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.\nGPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once.\nDuring voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time.\nGPT‑Live‑1.2 is much better at reasoning through what you’ve said and following your instructions, including things like how detailed responses should be and when and how it should chime in. Conversations also feel more natural and expressive, with more authentic and consistent accents across a wide range of languages. Even in noisy environments, it can distinguish between speakers, keep track of who said what, and recognize when it’s being addressed.\nGPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks.\nGPT‑Live‑1.2 also scored higher than every other model on 4 out of 5 voice benchmarks.\nAll scores in both tables are percentages. A dash means we don’t report a comparable score.\nLive video in ChatGPT enables use cases that weren’t possible with voice alone. ChatGPT can now see the world around you and proactively respond to what it sees in real-time, making it particularly useful for answering questions, solving problems with step-by-step guidance, learning with proactive feedback, and translating written text.\nAnswer questions about the world around you\nChatGPT can help you follow your curiosity and answer questions about your surroundings. You can point it at a plant you want to identify, a city landmark you want to learn more about, or a parking sign you’re trying to decipher.\nTo use live video in ChatGPT, start a voice conversation and click the video icon in the top right corner. Once a live video session has started, you can have a conversation with ChatGPT about what your camera sees.\nTroubleshoot problems with step-by-step guidance\nChatGPT can also guide you through solving everyday problems, such as troubleshooting a broken dishwasher, replacing a flat tire, or learning a new recipe. Show it what you see, and it can walk you through what to do step-by-step.\nFull-duplex video lets ChatGPT listen, speak, and see simultaneously, so it can proactively chime in when it makes sense. During an intensive yoga session, it could react at the very moment when your form in a specific pose starts to waver.\nWhen traveling somewhere you don’t speak the language, ChatGPT with live video can be particularly helpful with translating restaurant menus, navigating street signage, or explaining museum signs.\nScreen sharing lets you talk to ChatGPT about an app, document, or anything else on your phone screen. For example, if you’re exploring a new app or trying to change an unfamiliar phone setting, you can share your screen and have ChatGPT guide you through it as you go.\nTo share your screen, open the + menu during a voice conversation and select “Share screen.”\nBuild audio-visual agents with the OpenAI API\nGPT‑Live‑1.2 with live video is available in the OpenAI API, enabling developers to build voice agents that can hear, speak, and see at the same time. For example, an agent can guide a customer through connecting the right cables on a new router, while a software agent can follow a user’s shared screen and walk them through creating their first dashboard.\nFor more control over the pace of conversation, developers can also adjust how quickly the model responds with the new speech_eagerness parameter. Turn it up for faster back-and-forth exchanges, or down to give users more time to pause and think.\nBuilding on our commitment to empower everyone\nOne of the most meaningful applications of realtime AI models is empowering people with disabilities. Skydive ⁠ is a recent example of how AI can help those with limited mobility navigate their computers and get things done using only their voice. Similarly, GPT‑Live‑1.2 with live video can help people who are blind or have low vision navigate the world more independently.\nBe My Eyes is an app that connects people who are blind or have low vision with sighted volunteers and AI-powered visual assistance. They have been testing GPT‑Live‑1.2 to help users get real-time guidance about their surroundings and complete everyday tasks with confidence.\nGPT‑Live‑1.2 builds on the safety training and safeguards of our previous voice models and introduces additional protections designed specifically for live video. We trained the model to recognize cues from video inputs and take potential risks into account when responding.\nWe expanded our audio safety evaluations to better reflect everyday conversations, including how the model handles se",
+ "id": "R3-2026-12-20",
+ "caption_final": "How to use AI vision to troubleshoot machinery problems at your site or shop. Stop wasting time typing out complex machine faults to your staff or suppliers. Using the new GPT-Live-1.2 video mode, you can point your smartphone at any equipment, and the AI will analyze the live feed to help you troubleshoot issues on the spot. Always ensure you focus the camera clearly on labels or serial plates to get the most accurate result from the model. This works for appliances, mechanical parts, and assembly guides. Comment VIDEO for the step-by-step setup guide.\n\n#SmallBusinessIndia #AItools #SiteManagement #GPTLive #ContractorLife"
+}

@@ -1,0 +1,253 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "WhatsApp India SIM binding rule: How to prevent your business WhatsApp and sales bots from sudden deactivation",
+  "angle": "The government mandate requires the physical SIM to stay inside the active phone, meaning shop owners running business WhatsApp on office desktops or secondary phones risk instant logout.",
+  "audience_problem": "Traders and merchants risk losing active customer sales chats and automated order bots overnight if their registered SIM is in an old secondary phone.",
+  "format": "problem_fix",
+  "medium": "both",
+  "source_ids": [
+   86
+  ],
+  "evergreen": false,
+  "keywords": [
+   "whatsapp sim binding",
+   "whatsapp business",
+   "merchant account",
+   "telecom rules",
+   "business continuity"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 10,
+   "viral": 10
+  },
+  "total": 9.63
+ },
+ "piece": {
+  "hooks": [
+   "WhatsApp Business account log out ho sakta hai? New SIM rule dekho.",
+   "DoT ka naya SIM binding rule: Aapka business WhatsApp band hoga?",
+   "WhatsApp SIM permission notification aaya? Is setting ko ignore mat karo.",
+   "Business WhatsApp phone se SIM nikalne par account log out ho jayega.",
+   "Secondary phone par business WhatsApp chalate ho? Ye warning zaroor dekho."
+  ],
+  "chosen_hook": 4,
+  "hook_reason": "Directly targets traders and shop owners using secondary phones without an active physical SIM inserted, stopping the scroll with high relevance.",
+  "title": "WhatsApp SIM Binding Rule Explained",
+  "scenes": [
+   {
+    "purpose": "Hook secondary phone users about SIM binding risks",
+    "narration": "Secondary phone par business WhatsApp chalate ho? Ye warning zaroor dekho.",
+    "on_screen": "WhatsApp SIM Warning",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "WhatsApp SIM Rule Alert",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the Department of Telecom SIM binding mandate",
+    "narration": "DoT ke naye rule ke hisab se, WhatsApp SIM binding feature la raha hai.",
+    "on_screen": "DoT SIM Binding Rule",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Jan 1 2027 deadline",
+     "DoT mandate for apps",
+     "Stops fraudulent accounts"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Highlight what happens when registered SIM is removed",
+    "narration": "Agar registered SIM phone se nikala, toh WhatsApp account log out ho jayega.",
+    "on_screen": "SIM Out = App Logout",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "SIM in phone",
+    "right_label": "SIM removed",
+    "rows": [
+     {
+      "left": "App works fine",
+      "right": "Verification fails"
+     },
+     {
+      "left": "Account active",
+      "right": "Phased logout"
+     }
+    ]
+   },
+   {
+    "purpose": "Show Android users where to check the setting",
+    "narration": "Android WhatsApp Settings mein jaakar Account section ke andar SIM Permission check karo.",
+    "on_screen": "Check App Settings",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Open Settings",
+     "Click Account",
+     "SIM Permission",
+     "Check Status"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action for step by step details via DM",
+    "narration": "Comment SIM, main aapko pura WhatsApp SIM binding setup rule DM kar dunga.",
+    "on_screen": "Comment SIM For Info",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment SIM Below",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "WhatsApp SIM binding rule India setup and account logout warning for business owners. If you run your business WhatsApp on a secondary mobile without keeping the actual SIM card inside, take note. The Department of Telecom has mandated SIM binding for messaging apps by January 1, 2027. WhatsApp will check for the physical SIM in your phone regularly. If the SIM is removed or replaced, your account will face phased restrictions and eventual logout. On Android, check under Settings > Account > SIM Permission. Have you verified your business SIM setting yet? Comment SIM for full details.",
+  "hashtags": [
+   "#WhatsAppBusiness",
+   "#BusinessAutomation",
+   "#IndiaTraders",
+   "#TechTipsIndia",
+   "#SMEIndia"
+  ],
+  "keywords": [
+   "WhatsApp SIM binding",
+   "Department of Telecom rule",
+   "WhatsApp Business logout",
+   "SIM Permission setting",
+   "WhatsApp India update 2027"
+  ],
+  "claims": [
+   {
+    "claim": "WhatsApp is rolling out SIM binding features in India as directed by the Department of Telecom.",
+    "source_id": 86
+   },
+   {
+    "claim": "WhatsApp accounts may be deactivated or logged out if the registered SIM card is replaced or removed from the device.",
+    "source_id": 86
+   },
+   {
+    "claim": "The SIM binding mandate comes into effect from January 1, 2027.",
+    "source_id": 86
+   },
+   {
+    "claim": "WhatsApp on Android features a SIM Permission option under the Settings Account menu.",
+    "source_id": 86
+   },
+   {
+    "claim": "If automated SIM verification fails, WhatsApp will enforce phased restrictions and ultimately log out non-compliant accounts.",
+    "source_id": 86
+   }
+  ],
+  "dm_keyword": "SIM",
+  "dm_text": "WhatsApp SIM Binding Rule Checklist for Businesses:\n1. Keep active physical SIM inside the device running your WhatsApp Business account.\n2. DoT deadline for mandatory SIM binding: January 1, 2027.\n3. Check Android settings: Settings > Account > SIM Permission to view SIM check status.\n4. Dual-SIM or non-SIM setups will receive in-app alerts if automated verification fails.\n5. Ignored alerts lead to phased app restrictions and final account logout."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "WhatsApp is rolling out SIM binding features in India as directed by the Department of Telecom.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "WhatsApp accounts may be deactivated or logged out if the registered SIM card is replaced or removed from the device.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "The SIM binding mandate comes into effect from January 1, 2027.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "WhatsApp on Android features a SIM Permission option under the Settings Account menu.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "If automated SIM verification fails, WhatsApp will enforce phased restrictions and ultimately log out non-compliant accounts.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "The content is highly accurate, tailored well for Indian SMB owners using secondary devices, and visually polished. Ready to publish without edits."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 24.9,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R1-2026-12-20/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R1-2026-12-20/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R1-2026-12-20/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R1-2026-12-20/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R1-2026-12-20/try4/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.61,
+   4.67,
+   4.72,
+   5.43,
+   5.47
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R1-2026-12-20/try4",
+ "attempt": 4,
+ "approved": true,
+ "hook": "Secondary phone par business WhatsApp chalate ho? Ye warning zaroor dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 6, 'originality': 5, 'practical_value': 6, 'natural_language': 6, 'accuracy': 7, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 58.7 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 3: rules failed: ['scene 2 narration 24 words (want 4-14)', 'scene 3 narration 21 words (want 4-14)']",
+  "attempt 4: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[86] YourStory — WhatsApp rolls out SIM binding in India, warns users about service deactivation\nURL: https://yourstory.com/2026/12/whatsapp-rolls-out-sim-binding-in-india-warns-users-about-service-deactivation\nWhatsApp rolls out SIM binding in India, warns users about service deactivation | YourStory Sidebar is Loading... ADVERTISEMENT Instant messaging platform WhatsApp has rolled out the SIM binding feature in India under which it may deactivate the service if the SIM card of the registered mobile number is replaced or removed from the device.\nThe SIM binding rules will come into effect from January 1, 2027.\nThe latest update of WhatsApp on Android features \"SIM Permission\" under the \"Account\" section of the app's \"Settings” menu.\nOn clicking the \"SIM permission”, it displays a message that \"SIM check permission allowed\".\n\"Keep the SIM card for (existing number in the device) in this phone. WhatsApp will check your SIM card regularly. If you remove or replace it, you may not be able to use WhatsApp,\" the message displayed by the app says.\nUnder SIM binding rules, messaging apps are required to check if the SIM number with which the app is linked is available in the device of the user.\nThe rules aim to prevent misuse of mobile numbers and protect users of messaging apps from cybercriminals who create app accounts using a SIM but then use the same number without the SIM to commit crimes, making them harder to identify and act against.\nMessaging apps, including WhatsApp and Telegram, have been directed by the Department of Telecom (DoT) to enforce SIM binding for new accounts from January 1, 2027, while shifting existing users to the verification system in a graded and automated manner.\nThe DoT has relaxed the SIM-binding rules for verifying existing accounts from January 1, where it has asked messaging companies to give an option to voluntarily verify the existence of the SIM in the device.\nIt has asked apps to send notifications to users to authenticate the existence of the SIM in their device.\nIn case a user is accessing the app either using a dual-SIM device or without a SIM present in the device or with a SIM other than that of the registered mobile number, the user may receive appropriate in-app notifications regarding action to be taken.\nIf automated SIM binding verification fails, the app provider will need to provide due support, including in-app notifications and online assistance.\nIf the verification still fails, the apps are required to follow up with phased restrictions on app use and ultimately log out a non-compliant account after adequate opportunity, as per the SIM binding rules.\nA query sent to WhatsApp on the status of SIM binding roll out did not elicit any reply.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us Instant messaging platform WhatsApp has rolled out the SIM binding feature in India under which it may deactivate the service if the SIM card of the registered mobile number is replaced or removed from the device.\nThe SIM binding rules will come into effect from January 1, 2027.\nThe latest update of WhatsApp on Android features \"SIM Permission\" under the \"Account\" section of the app's \"Settings” menu.\nOn clicking the \"SIM permission”, it displays a message that \"SIM check permission allowed\".\n\"Keep the SIM card for (existing number in the device) in this phone. WhatsApp will check your SIM card regularly. If you remove or replace it, you may not be able to use WhatsApp,\" the message displayed by the app says.\nUnder SIM binding rules, messaging apps are required to check if the SIM number with which the app is linked is available in the device of the user.\nThe rules aim to prevent misuse of mobile numbers and protect users of messaging apps from cybercriminals who create app accounts using a SIM but then use the same number without the SIM to commit crimes, making them harder to identify and act against.\nMessaging apps, including WhatsApp and Telegram, have been directed by the Department of Telecom (DoT) to enforce SIM binding for new accounts from January 1, 2027, while shifting existing users to the verification system in a graded and automated manner.\nThe DoT has relaxed the SIM-binding rules for verifying existing accounts from January 1, where it has asked messaging companies to give an option to voluntarily verify the existence of the SIM in the device.\nIt has asked apps to send notifications to users to authenticate the existence of the SIM in their device.\nIn case a user is accessing the app either using a dual-SIM device or without a SIM present in the device or with a SIM other than that of the registered mobile number, the user may receive appropriate in-app notifications regarding action to be taken.\nIf automated SIM binding verification fails, the app provider will need to provide due support, including in-app notifications and online assistance.\nIf the verification still fails, the apps are required to follow up with phased restrictions on app use and ultimately log out a non-compliant account after adequate opportunity, as per the SIM binding rules.\nA query sent to WhatsApp on the status of SIM binding roll out did not elicit any reply.",
+ "id": "R1-2026-12-20",
+ "caption_final": "WhatsApp SIM binding rule India setup and account logout warning for business owners. If you run your business WhatsApp on a secondary mobile without keeping the actual SIM card inside, take note. The Department of Telecom has mandated SIM binding for messaging apps by January 1, 2027. WhatsApp will check for the physical SIM in your phone regularly. If the SIM is removed or replaced, your account will face phased restrictions and eventual logout. On Android, check under Settings > Account > SIM Permission. Have you verified your business SIM setting yet? Comment SIM for full details.\n\n#WhatsAppBusiness #BusinessAutomation #IndiaTraders #TechTipsIndia #SMEIndia"
+}

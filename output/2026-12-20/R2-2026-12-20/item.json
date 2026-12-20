@@ -1,0 +1,268 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Real-time AI phone call translation: Breaking language barriers with regional and export clients",
+  "angle": "Telecom giants are integrating real-time voice translation into phone calls; Indian traders can now negotiate with South Indian, North-East, or international buyers without hiring bilingual sales agents.",
+  "audience_problem": "Traders and regional suppliers lose lucrative deals across state lines because of spoken language friction during phone inquiries.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   49
+  ],
+  "evergreen": true,
+  "keywords": [
+   "real time translation",
+   "ai phone calls",
+   "regional business",
+   "trader negotiation",
+   "telecom ai"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.83
+ },
+ "piece": {
+  "hooks": [
+   "Regional buyers se phone deal ke liye ab translator hire mat karo.",
+   "Language barrier ki wajah se doosre state ke orders khona band karo.",
+   "Phone call par real-time translation ab bina kisi extra app ke aagayi.",
+   "Agar language problem se interstate client deals atak rahi hain, ye dekho.",
+   "Doosre state ke buyers se deal ke liye extra app mat dhoondo."
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "Directly targets the commercial pain point of Indian traders losing lucrative regional deals across state lines due to spoken language hesitation.",
+  "title": "Real-time AI Phone Call Translation for Interstate Deals",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with the cost of language barriers in interstate trade",
+    "narration": "Language barrier ki wajah se doosre state ke orders khona band karo.",
+    "on_screen": "Language Barrier Solved",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "No More Language Friction",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Introduce the network-level live translation technology",
+    "narration": "Deutsche Telekom ne phone calls ke andar direct live translation integrate kiya hai.",
+    "on_screen": "Network Level AI",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Caller Speaks",
+     "Network AI Translates",
+     "Receiver Hears Translation"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the simplicity and zero hardware requirements",
+    "narration": "Isme na koi extra app chahiye, na hi koi special phone.",
+    "on_screen": "Zero Apps Needed",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "No Extra App Needed",
+     "Works On Normal Phones",
+     "Direct Network Audio"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Highlight full duplex real-time speech processing",
+    "narration": "OpenAI models par chalne wala ye system full-duplex real-time translation deta hai.",
+    "on_screen": "Full Duplex Audio",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Third Party Apps",
+    "right_label": "Network AI",
+    "rows": [
+     {
+      "left": "Requires separate app",
+      "right": "Direct telecom call"
+     },
+     {
+      "left": "Awkward conversational delay",
+      "right": "Full duplex audio"
+     }
+    ]
+   },
+   {
+    "purpose": "State the honest technical trade-off between speed and accuracy",
+    "narration": "Lekin balance zaroori hai: zyada jaldi translate karne par accuracy gir sakti hai.",
+    "on_screen": "Speed Vs Accuracy",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Too Fast Means Context Loss",
+     "Too Slow Creates Dead Air",
+     "Guardrails Keep AI On Translation"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action for the case study breakdown",
+    "narration": "Comment TELECOM, main aapko network AI translation ke details DM kar dunga.",
+    "on_screen": "Comment TELECOM",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get The Technical Breakdown",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How real-time AI phone call translation works without installing apps.\n\nDealing with out-of-state buyers or regional suppliers often stalls when neither side speaks a common language comfortably. Deutsche Telekom integrated live voice translation directly into standard phone calls using OpenAI models. Because the AI is embedded inside the telecom network, neither party needs a separate application or special hardware. The main technical hurdle is balancing speed and accuracy: translating too early drops context and causes errors, while waiting too long creates uncomfortable silence on the line. How do you handle regional language barriers with clients right now?\n\nComment TELECOM for the technical case study breakdown.",
+  "hashtags": [
+   "#PhoneTranslation",
+   "#BusinessAutomation",
+   "#TelecomAI",
+   "#CustomerCommunication"
+  ],
+  "keywords": [
+   "AI phone translation",
+   "Deutsche Telekom OpenAI",
+   "real time voice translation",
+   "regional business calls",
+   "network AI assistant"
+  ],
+  "claims": [
+   {
+    "claim": "Deutsche Telekom integrated live speech translation directly into mobile phone calls at the network level powered by OpenAI models.",
+    "source_id": 49
+   },
+   {
+    "claim": "Network-level voice translation requires no additional app or special phone.",
+    "source_id": 49
+   },
+   {
+    "claim": "The system supports full-duplex conversations where callers can talk and listen at the same time.",
+    "source_id": 49
+   },
+   {
+    "claim": "In voice call translation, balancing speed and accuracy is critical: translating too fast provides less context and hurts accuracy, while longer delays interrupt call rhythm.",
+    "source_id": 49
+   }
+  ],
+  "dm_keyword": "TELECOM",
+  "dm_text": "Here is how network-level phone translation works from the Deutsche Telekom and OpenAI case study:\n\n1. In-Network AI: The translation model is integrated directly into the carrier network, so neither caller needs to install an app or buy a specific smartphone.\n2. Full-Duplex Audio: Callers can speak and listen simultaneously without walkie-talkie style waiting.\n3. Latency vs Accuracy: Starting translation instantly cuts silence but reduces context, increasing mistranslations. Finding the right timing window is the primary engineering hurdle.\n4. Strict Role Guardrails: The model must be constrained specifically to translation so it does not attempt to answer questions or complete tasks on its own.\n\nRead the full report here: https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 6,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Deutsche Telekom integrated live speech translation directly into mobile phone calls at the network level powered by OpenAI models.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "Network-level voice translation requires no additional app or special phone.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "The system supports full-duplex conversations where callers can talk and listen at the same time.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   },
+   {
+    "claim": "In voice call translation, balancing speed and accuracy is critical: translating too fast provides less context and hurts accuracy, while longer delays interrupt call rhythm.",
+    "supported": true,
+    "note": "Supported directly by the source material."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 5: Green checkmarks are used for warning/problem items ('Too Fast Means Context Loss', 'Too Slow Creates Dead Air'), which creates a minor semantic mismatch between icon and text."
+  ],
+  "issues": [
+   "The reel explains an enterprise carrier integration (Deutsche Telekom in Europe) which Indian SMBs cannot directly adopt on Indian networks today. Adding context on how Indian SMBs can prepare or use interim tools would improve practical value."
+  ],
+  "fix_instructions": "1. In Scene 5 visual design, replace green checkmark icons with neutral bullet points or alert icons for the latency trade-off items.\n2. In the caption, clarify that network-level translation is currently rolling out via telecom carriers abroad, but Indian SMBs should watch for local carrier adoption while using existing real-time voice translation tools as interim solutions."
+ },
+ "rules": [],
+ "reasons": [
+  "practical_value 6/10 (<8)"
+ ],
+ "meta": {
+  "duration": 30.1,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R2-2026-12-20/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R2-2026-12-20/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R2-2026-12-20/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R2-2026-12-20/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R2-2026-12-20/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R2-2026-12-20/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.47,
+   5.35,
+   4.55,
+   5.39,
+   5.47,
+   4.91
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-20/R2-2026-12-20/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Language barrier ki wajah se doosre state ke orders khona band karo.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['practical_value 6/10 (<8)']",
+  "attempt 2: fail {'hook': 6, 'originality': 5, 'practical_value': 3, 'natural_language': 7, 'accuracy': 6, 'narrative': 5, 'visual_integrity': 4, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 4} ['opening line too long for a 2-second hook (max 12 words)', 'hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 3/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 6/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 5 narration 19 words (want 4-14)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'visual_integrity 7/10 (<8)']"
+ ],
+ "material": "[49] OpenAI News — How Deutsche Telekom turns conversation into connection\nURL: https://openai.com/business/customer-stories/deutsche-telekom-iaw\nHow Deutsche Telekom turns conversation into connection | OpenAI OpenAI December 16, 2026\nDeutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.\nFor decades, Deutsche Telekom ⁠ (opens in a new window) has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents. But connection alone does not always mean people can understand one another.\nThe problem becomes most apparent when the conversation matters. People often reach for the phone when something is complex, personal or urgent. Yet those are precisely the moments when a language barrier can be hardest to navigate.\n“Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”\nThe answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network. So no additional app or special phone is needed. Powered by OpenAI models through the API and developed in part with Codex, it is designed for example, to translate speech in real time. The service went live in December 2026 .\nKartik Sheth, Chief AI Officer for Deutsche Telekom in Europe, was already familiar with specialist translation apps and devices. But a new idea began to take shape after he heard an OpenAI voice demo.\nFor Deutsche Telekom, OpenAI brought more than the underlying model. The pace at which the technology was advancing — and the opportunity for the two teams to develop the experience together — meant the product could evolve alongside the models rather than wait for the technology to mature.\nDeveloping a telecommunications product has traditionally involved long planning and implementation cycles. Teams would select mature technology, establish requirements, secure funding and build against a relatively fixed specification. “It easily took a year or more to build a product,” says Mitic.\nThis time, things were different. While Deutsche Telekom worked on bringing the experience into its network, OpenAI continued improving the underlying model in parallel. The teams worked closely together, sharing engineering expertise, testing jointly and refining parameters to move the work forward quickly.\n“The evolution has been phenomenal: falling latency, improving translation quality, full-duplex conversations, the ability to talk and listen at the same time,” says Sheth. “That journey has been magical.”\nThe human potential became tangible for Sheth during a stay in Prague. He encountered a traveller from Saudi Arabia who spoke neither English nor Czech. The traveller hadn’t received the key to his Airbnb because he couldn’t understand the instructions for uploading his documents. Using the translation prototype, Sheth helped him connect with the Czech-speaking host and complete the conversation.\n“That’s the kind of thing it unlocks,” says Sheth. It was a small interaction, but it showed how embedded translation could remove a very real barrier from everyday life.\nMaking AI feel like a natural conversation\nA successful prototype isn’t the same as a dependable telecommunications product. Speech is messy: people have different accents, hesitate, interrupt one another, abandon sentences and use expressions that don’t translate literally.\nAll this needs to be solved. “The AI has to understand what’s going on underneath, and do it very fast,” says Jakub Hermanek, Product Manager for the Magenta AI Assistant. “Keeping it natural and seamless is the hardest part.”\nFor example, he says, time behaves differently in a phone call. A delay of several seconds is acceptable when you message someone. In a conversation, it feels like silence. Repeated across a call, those pauses interrupt its rhythm and leave people wondering whether something has gone wrong. Julia Blankenheim puts her finger on the challenge to solve for:\nStarting the translation sooner can reduce that delay, but it also gives the model less context. Deutsche Telekom’s product team therefore has to balance two competing goals: speed and accuracy. “You want high-quality translation, but you also want speed,” explains Product Manager Khaoula Ben Chabaane. “You don’t want something fast enough that it outputs nonsense and loses customers’ trust.”\nTesting the complete experience inside a telecommunications network takes time. To learn faster, Ben Chabaane uses Codex to build smaller working prototypes that reproduce the essential elements of a call.\nUsing Codex, some prototypes that previously took a day or longer to create can now be built and tested in hours. This allows the team to explore ideas, identify problems and involve customers earlier — before committing changes to the wider product.\nShe begins by describing the desired output to Codex in detail: a call running from one laptop to another, the OpenAI model and version she wants to use, how the connection should work and the experience she wants the tester to have.\nCodex generates a working version. Ben Chabaane treats it as the beginning of a product-development loop. She might ask for a simple interface that displays the transcription in real time, or expose the system prompt so colleagues can see how the model has been instructed and experiment with it themselves.\n“We stress-test the model,” she says. “When does it fail, why does it break, and what edge cases might ruin the journey? We need to be aware of those so we can put the right guardrails in place.”\nIn one test, she asked the model to book a restaurant. Rather than translating the request for the other caller, it attempted to complete the task itself. That behaviour might be useful for an AI agent, but it was wrong for a product whose defined role was translation.\nDeutsche Telekom shared the finding with OpenAI and worked with the team on ways to keep the model within the intended experience. It is an example of how the partnership extends beyond access to models: product feedback helps the teams identify unexpected behaviours, improve safeguards and refine how the technology operates in real-world situations.\nFaster prototyping has another benefit — it means they can get something into customers’ hands earlier. “We’ll always have blind spots,” Ben Chabaane admits. “That’s why it’s fundamental to include customers and testers early, let them use it in daily life as they would normally make calls, and see what feedback they bring back. That helps us understand failure modes and edge cases we might have missed.”\nBuilding with Codex, says Ben Chabaane has “broken a barrier in my brain.”\nThe ultimate test isn’t whether people ",
+ "id": "R2-2026-12-20",
+ "caption_final": "How real-time AI phone call translation works without installing apps.\n\nDealing with out-of-state buyers or regional suppliers often stalls when neither side speaks a common language comfortably. Deutsche Telekom integrated live voice translation directly into standard phone calls using OpenAI models. Because the AI is embedded inside the telecom network, neither party needs a separate application or special hardware. The main technical hurdle is balancing speed and accuracy: translating too early drops context and causes errors, while waiting too long creates uncomfortable silence on the line. How do you handle regional language barriers with clients right now?\n\nComment TELECOM for the technical case study breakdown.\n\n#PhoneTranslation #BusinessAutomation #TelecomAI #CustomerCommunication"
+}

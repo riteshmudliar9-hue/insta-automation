@@ -1596,5 +1596,37 @@
    "voice typing Windows"
   ],
   "status": "queued"
+ },
+ {
+  "id": "R1-2026-12-20",
+  "date": "2026-12-20",
+  "kind": "reel",
+  "format": "problem_fix",
+  "topic": "WhatsApp India SIM binding rule: How to prevent your business WhatsApp and sales bots from sudden deactivation",
+  "hook": "Secondary phone par business WhatsApp chalate ho? Ye warning zaroor dekho.",
+  "keywords": [
+   "WhatsApp SIM binding",
+   "Department of Telecom rule",
+   "WhatsApp Business logout",
+   "SIM Permission setting",
+   "WhatsApp India update 2027"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-20",
+  "date": "2026-12-20",
+  "kind": "carousel",
+  "format": "manual_vs_auto",
+  "topic": "Connecting ChatGPT directly to Google Sheets and CRM apps instead of copy-pasting answers manually",
+  "hook": "Connect ChatGPT directly to your Google Sheets",
+  "keywords": [
+   "connect ChatGPT to Google Sheets",
+   "ChatGPT Zapier integration",
+   "automate Google Sheets with ChatGPT",
+   "ChatGPT connectors guide",
+   "small business workflow automation"
+  ],
+  "status": "queued"
  }
 ]
