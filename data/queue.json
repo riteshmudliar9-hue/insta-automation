@@ -9389,7 +9389,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797565324,
   "log": [],
   "dm_keyword": "WRITE",
@@ -9788,10 +9788,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1797736901,
-  "log": [],
+  "log": [
+   "2026-12-20T12:50:20.331156+05:30 published https://www.instagram.com/p/DhKWoKdEWq2/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18070488350649202",
+  "permalink": "https://www.instagram.com/p/DhKWoKdEWq2/",
+  "published_at": "2026-12-20T12:50:20.331156+05:30"
  }
 ]
