@@ -1,0 +1,268 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "4 Security Steps to Lock Down Payment Gateway Webhooks after Bank Cyber Breaches",
+  "angle": "Audit payment API keys and webhook authorization rules immediately following recent Indian bank cybersecurity breaches.",
+  "audience_problem": "Cyberattacks on major banking networks put merchant payment links and automated webhook payouts at risk of interception.",
+  "format": "checklist",
+  "medium": "reel",
+  "source_ids": [
+   79,
+   89
+  ],
+  "evergreen": false,
+  "keywords": [
+   "payment gateway security",
+   "webhook audit",
+   "Bank of Maharashtra breach",
+   "fraud protection"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 10,
+   "viral": 9
+  },
+  "total": 9.28
+ },
+ "piece": {
+  "hooks": [
+   "Bank of Maharashtra se ₹92 crore theft ke baad ye security checks zaroori hain.",
+   "Kya aapka corporate bank account safe hai? Dekho kaise ₹92 crore siphon hue.",
+   "Maker-checker system hack hone se ₹92 crore gaye. Aap ye 4 checks karo.",
+   "Agar aap corporate net banking use karte ho, ye 4 security checks turant karo.",
+   "Bank attacks ke beech apne business account ko safe rakhne ke 4 steps."
+  ],
+  "chosen_hook": 3,
+  "hook_reason": "Directly targets business owners using corporate net banking, creates immediate relevance, and perfectly sets up the 4-check audit structure.",
+  "title": "4 Security Checks After Bank Cyber Breaches",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with an urgent audit requirement for corporate banking.",
+    "narration": "Agar aap corporate net banking use karte ho, ye 4 security checks turant karo.",
+    "on_screen": "Corporate Account Audit",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Bank Security Alert",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "State the magnitude of the recent cyber incident to establish urgency.",
+    "narration": "Bank of Maharashtra se cyber fraudsters ne ₹92.54 crore siphon kar liye.",
+    "on_screen": "₹92.54 Cr Bank Fraud",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Target Accounts",
+    "right_label": "Amount Siphoned",
+    "rows": [
+     {
+      "left": "State Road Scheme",
+      "right": "₹88 Crore"
+     },
+     {
+      "left": "BCCI Account",
+      "right": "₹3.5 Crore"
+     }
+    ]
+   },
+   {
+    "purpose": "Deliver Check 1 and Check 2 of the security checklist.",
+    "narration": "Check 1: Maker-checker role dual control strict rakho. Check 2: OTP access audit karo.",
+    "on_screen": "Checks 1 & 2",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Check 1: Maker-Checker Roles",
+     "Check 2: Audit OTP Access"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Deliver Check 3 and Check 4 of the security checklist.",
+    "narration": "Check 3: Admin user permissions clean karo. Check 4: Beneficiary bulk transfer limit set karo.",
+    "on_screen": "Checks 3 & 4",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Check 3: Clean Admin Roles",
+     "Check 4: Limit Bulk Payouts"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the attack flow from the source to emphasize why controls fail.",
+    "narration": "Fraudsters ne 1,113 transactions se 57 banks mein paise bheje the.",
+    "on_screen": "How Fraud Happened",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "System Tampered",
+     "OTP Bypassed",
+     "1113 Transfers",
+     "57 Banks"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Deliver closing payoff and single DM comment hook.",
+    "narration": "Security audit checklist ke liye Comment SECURITY, main aapko steps DM kar dunga.",
+    "on_screen": "Get Security Checklist",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment SECURITY Below",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to audit corporate bank accounts after Indian banking cyber breaches. Recent reports showed fraudsters siphoning ₹92.54 crore from Bank of Maharashtra by manipulating maker-checker roles and OTP authorization systems across 1,113 transactions. If your business uses corporate net banking for vendor payouts, run a quick internal audit today. Ensure maker and checker roles use separate hardware logins and set explicit daily payout caps. How often does your accounts team review net banking admin permissions? Comment SECURITY for the complete security audit checklist.",
+  "hashtags": [
+   "#CyberSecurity",
+   "#BankingIndia",
+   "#SmallBusinessIndia",
+   "#BusinessFinances",
+   "#FintechSecurity"
+  ],
+  "keywords": [
+   "Bank of Maharashtra breach",
+   "maker checker system fraud",
+   "corporate net banking audit",
+   "payment security checklist",
+   "cyber fraud prevention"
+  ],
+  "claims": [
+   {
+    "claim": "Cyber criminals siphoned off ₹92.54 crore from Bank of Maharashtra between December 14 and 17.",
+    "source_id": 89
+   },
+   {
+    "claim": "Fraudsters executed 1,113 transactions to beneficiary accounts across 57 different banks by tampering with the maker-checker mechanism and OTP facility.",
+    "source_id": 89
+   },
+   {
+    "claim": "The fraud targeted accounts of Mukhyamantri Gram Sadak Yojana (₹88 crore) and BCCI (₹3.5 crore, which was subsequently reversed by the bank).",
+    "source_id": 89
+   },
+   {
+    "claim": "Kotak Mahindra Bank and Standard Chartered also recently faced digital banking disruptions amid suspicious activity or enhanced security measures.",
+    "source_id": 79
+   }
+  ],
+  "dm_keyword": "SECURITY",
+  "dm_text": "Bank Account Security Checklist (Based on recent bank breach findings): 1. Maker-Checker Controls: Ensure initiator and approver profiles are distinct user accounts with separate credentials. 2. OTP Security: Restrict official banking SIM cards to designated devices only. 3. Admin Permissions: Audit and revoke unneeded admin privileges on corporate portal dashboards. 4. Daily Transfer Limits: Put capped upper limits on bulk payouts moving to external accounts."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 6,
+   "visual_integrity": 8,
+   "pacing": 7,
+   "brand_consistency": 9,
+   "publish_readiness": 6
+  },
+  "claims": [
+   {
+    "claim": "Cyber criminals siphoned off ₹92.54 crore from Bank of Maharashtra between December 14 and 17.",
+    "supported": true,
+    "note": "Supported by Source 89."
+   },
+   {
+    "claim": "Fraudsters executed 1,113 transactions to beneficiary accounts across 57 different banks by tampering with the maker-checker mechanism and OTP facility.",
+    "supported": true,
+    "note": "Supported by Source 89."
+   },
+   {
+    "claim": "The fraud targeted accounts of Mukhyamantri Gram Sadak Yojana (₹88 crore) and BCCI (₹3.5 crore, which was subsequently reversed).",
+    "supported": true,
+    "note": "Supported by Source 89."
+   },
+   {
+    "claim": "Kotak Mahindra Bank and Standard Chartered also recently faced digital banking disruptions.",
+    "supported": true,
+    "note": "Supported by Source 79."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "Scene 5 ('How Fraud Happened' diagram) is placed after the solution slides (Scenes 3 & 4), which disrupts narrative momentum and logical flow after actionable advice has already been delivered."
+  ],
+  "fix_instructions": "Move Scene 5 so it immediately follows Scene 2. The narrative sequence should be: Hook (Scene 1) -> News Incident (Scene 2) -> How Fraud Happened (Scene 5) -> 4 Security Checks (Scenes 3 & 4) -> CTA (Scene 6)."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "narrative 6/10 (<8)",
+  "publish_readiness 6/10 (<7)"
+ ],
+ "meta": {
+  "duration": 44.7,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-21/R1-2026-12-21/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-21/R1-2026-12-21/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-21/R1-2026-12-21/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-21/R1-2026-12-21/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-21/R1-2026-12-21/try2/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-21/R1-2026-12-21/try2/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   12.75,
+   4.64,
+   14.5,
+   4.57,
+   4.44,
+   3.76
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-21/R1-2026-12-21/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Agar aap corporate net banking use karte ho, ye 4 security checks turant karo.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 7, 'accuracy': 9, 'narrative': 5, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 9, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 9, 'publish_readiness': 6} ['originality 7/10 (<8)', 'narrative 6/10 (<8)', 'publish_readiness 6/10 (<7)']",
+  "attempt 3: fail {'hook': 6, 'originality': 5, 'practical_value': 5, 'natural_language': 6, 'accuracy': 8, 'narrative': 5, 'visual_integrity': 6, 'pacing': 5, 'brand_consistency': 6, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 6, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'visual_integrity 5/10 (<8)', 'brand_consistency 6/10 (<7)']"
+ ],
+ "material": "[79] Inc42 — Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment\nURL: https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/\nNow, Bank Of Maharashtra Hit By A Cybersecurity Breach --> tag --> Skip to content Now, Bank Of Maharashtra Hit By A Cybersecurity Breach, Begins Assessment --> SHARE Share on Facebook\nSUMMARY Bank of Maharashtra disclosed a cybersecurity incident to the stock exchanges on December 19\nPreliminary findings suggest no material impact on business operations or continuity\nThe bank is conducting a detailed assessment and implementing remedial measures\nAdded to Saved Stories in Login VIEW SAVED STORIES\nState-owned Bank of Maharashtra has reported a cybersecurity incident and has initiated a detailed assessment to assess its extent.\nIn a disclosure to the stock exchanges today, the bank said it had taken necessary steps based on the preliminary findings.\n“A detailed assessment is underway and appropriate remedial measures are being implemented as required,” the bank said.\nIt is yet to disclose the nature of the cybersecurity incident, the systems affected or whether any customer or employee data had been compromised.\nThe ongoing assessment is expected to establish the extent of the incident and help the bank identify any vulnerabilities that may require further corrective action.\nThe disclosure comes amid recent technology disruptions across the banking sector. Kotak Mahindra Bank recently suspended some digital banking and payment services after detecting suspicious activity in its cloud infrastructure. Separately, Standard Chartered faced digital banking disruptions across several markets, including India, amid additional cybersecurity measures.\nThese incidents highlight the growing cybersecurity and technology risks facing banks as they expand digital services. However, there is no indication that the incidents are connected to Bank of Maharashtra’s disclosure.\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our sharp, incisive & data-driven analysis on India’s tech and startup economy!\nUnlock personalised stories, ad-lite reading, and exclusive newsletters on Inc42.\n-- Already Have An Account? Login here --\nGet The Week’s Most Consequential Developments.\nInc42 In-Depth is your daily 9 PM newsletter with sharp insights from India’s startup economy.\nInc42 Moneyball is your Thursday newsletter on India’s venture capital trends. 4 PM sharp.\nThe Indian Startup Economy Is Going Public. Decode It First.\nInc42 Markets is your weekly newsletter on tech IPOs & startup stocks. Every Sunday\nget access to a list of 200+ family offices betting big on startups\nGet access to a list of Alma Mater Of India's Unicorn & Soonicorn Founders\nExplore 75,000+ startups, 3,500+ investors, 25,000+ funding rounds and more. Build shortlists and export them instantly.\n14-day free trial Exports available No credit card Explore Datalabs TAKE ME BACK TO THE ARTICLE You're In Private Mode! want to read the full story?\nLogin or create a free account to continue reading in private mode.\n\n[89] YourStory — Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra\nURL: https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals\nCybercriminals siphon off Rs 92 Cr from Bank of Maharashtra | YourStory Sidebar is Loading... ADVERTISEMENT Cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access to corporate customers' accounts, from which they made 1,113 transactions to 57 banks, police said on Sunday.\nThe fraud, which allegedly took place between December 14 and 17, targeted accounts of the Maharashtra government's Mukhyamantri Gram Sadak Yojana (a state-led rural road scheme), the Board of Control for Cricket in India (BCCI), and some private account holders, they said.\n\"The Maharashtra Rural Road Development account was the biggest target, while the BCCI account was also compromised. Money was also siphoned off from accounts belonging to some private account holders,\" Additional Commissioner of Police (Crime) Tejaswi Satpute told reporters.\nWhile Rs 88 crore was allegedly siphoned off from the account linked to the Chief Minister Gram Sadak Yojana, Rs 3.5 crore was transferred from the BCCI account, according to police.\nThe BCCI, in a statement, said it is aware of the recent cyber-attack on Bank of Maharashtra and clarified that the Board’s funds are fully secure.\n“Bank of Maharashtra has reversed the entire amount of Rs 3.92 crore debited from the BCCI’s account during the incident. Accordingly, the BCCI has suffered no financial loss,” said. Devajit Saikia, Honorary Secretary of BCCI.\n“The cyber-attack was directed at the bank’s systems and did not arise from any lapse in the BCCI’s internal controls or payment authorisation processes. The bank has informed the BCCI that it is conducting an investigation into the incident,” he added.\nFollowing a complaint lodged by the bank's Chief General Manager (IT), an FIR was registered at the Cyber Police Station in Pune on Saturday under relevant provisions of the Bharatiya Nyaya Sanhita and the Information Technology Act, they said.\nThe maker-checker mechanism, also known as dual control or four-eyes approval, is a banking security arrangement under which one person initiates a transaction while another independently reviews and approves it before execution.\nAccording to the police, the accused allegedly launched an unauthorised cyber attack on the Pune-headquartered public sector bank's servers and systems, manipulated administrative roles in its online banking platform and exploited vulnerabilities to execute fraudulent transactions.\n\"The unknown cyber fraudsters allegedly tampered with the maker and checker roles in the bank's system and manipulated the OTP facility to gain unauthorised access to corporate customers' accounts. A total of 1,113 transactions were subsequently carried out to beneficiary accounts across 57 different banks,\" a senior police official said, citing the investigation.\n\"Through these transactions, the accused allegedly defrauded the bank and its customers of a total amount of Rs 92,54,71,502,\" he said.\nSatpute said multiple teams have been formed to investigate the cyber attack, with two primary objectives: to freeze the accounts through which the siphoned-off money was being transferred and prevent further movement of funds, and to identify the attackers and others associated with the fraud.\n\"The extent of the fraud involving individual accounts appears to be relatively small. However, we are analysing the exact number of accounts affected and the amount transferred from them,\" she said.\nThe Indian Cybercrime Coordination Centre (I4C) had also taken cognisance of the incident, and efforts were underway at multiple levels to freeze the funds wherever they had been transferred, the official said.\nAccording to Satpute, the bank detected the cyber attack on December 17 and immediately coordinated with the I4C. Its representatives subsequently approached the police, following which the case was registered.\n\"Preliminary analysis suggests that the fraudulent activity began on December 14. However, the exact period and the flow of funds are being examined,\" she said.\nExplaining the alleged modus operandi, Satpute said the attackers appeared to have exploited the bank's administrative role-based system, in which transactions are expected to be initiated by one authorised person and verified by another.\n\"The intruders (fraudsters) allegedly manipulated these roles to execute bulk transactions independently,\" she said.\nAsked whether bank employees or foreign hackers were involved, Satpute said it would be premature to draw any conclusions at this stage.\n\"We are analysing the source and nature of the cyber attack, including the possible involvement of insiders, external entities or individuals. It would not be appropriate to comment on these aspects at this stage,\" she said.\nThe police have also roped in personnel with specialised cyber expertise from different police stations, besides Crime Branch officials, to assist in the investigation. While technical teams were analysing digital data and transaction trails, other teams were conducting field investigations.\nPolice were also examining the possibility of funds being transferred to overseas accounts, though officials declined to share further details, saying the financial trail was still being analysed.\nThe Bank of Maharashtra, in a statement issued on Saturday, said it had taken necessary steps following the cyber security incident and that it was expected \"not to have any material impact on the bank's operations or business continuity\".\nA detailed assessment was underway, and appropriate remedial measures were being implemented as required, the bank said.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us Cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access to corporate customers' accounts, from which they made 1,113 transactions to 57 banks, police said on Sunday.\nThe fraud, which allegedly took place between December 14 and 17, targeted accounts of the Maharashtra government's Mukhyamantri Gram Sadak Yojana (a state-led rural road scheme), the Board of Control for Cricket in India (BCCI), and some private account holders, they said.\n\"The Maharashtra Rural Road Development account was the biggest target, while the BCCI account was also compromised. Money was also siphoned off from accounts belonging to some private account holders,\" Additional Commissioner of Police (Crime) Tejaswi Satpute told reporters.\nWhile Rs 88 crore was allegedly siphoned off from the account linked to the Chief Minister Gram Sadak Yojana, Rs 3.5 crore was transferred from the BCCI account, according to police.\nThe BCCI, in a statement, said it is aware of the recent cyber-attack on Bank of Maharashtra and clarified that the Board’s funds are fully secure.\n“Bank of Maharashtra has reverse",
+ "id": "R1-2026-12-21",
+ "caption_final": "How to audit corporate bank accounts after Indian banking cyber breaches. Recent reports showed fraudsters siphoning ₹92.54 crore from Bank of Maharashtra by manipulating maker-checker roles and OTP authorization systems across 1,113 transactions. If your business uses corporate net banking for vendor payouts, run a quick internal audit today. Ensure maker and checker roles use separate hardware logins and set explicit daily payout caps. How often does your accounts team review net banking admin permissions? Comment SECURITY for the complete security audit checklist.\n\n#CyberSecurity #BankingIndia #SmallBusinessIndia #BusinessFinances #FintechSecurity"
+}

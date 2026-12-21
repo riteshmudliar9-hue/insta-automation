@@ -9805,5 +9805,47 @@
   "media_id": "18070488350649202",
   "permalink": "https://www.instagram.com/p/DhKWoKdEWq2/",
   "published_at": "2026-12-20T12:50:20.331156+05:30"
+ },
+ {
+  "id": "C1-2026-12-21",
+  "kind": "carousel",
+  "date": "2026-12-21",
+  "slot": "2026-12-21T09:00",
+  "dir": "output/2026-12-21/C1-2026-12-21/try3",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg"
+  ],
+  "caption": "Fake product images are the easiest way for scammers to win your trust before an advance payment. If you are sourcing stock from online catalogs, start running those photos through the SynthID Detector. If the tool flags a SynthID watermark, that image is computer-generated—it is not a real photo of the stock currently sitting in their warehouse. Remember: AI detection is not 100% foolproof for every file type, so always ask for a quick video walkthrough if you have any doubts. Do you ask suppliers for live video evidence before placing your first order with them?\n\n#businesssafety #supplierverification #aihelp #smallbusinessindia #scamprevention",
+  "topic": "Verify AI Authenticity Credentials on Wholesale Supplier Product Catalogs",
+  "format": "problem_fix",
+  "hook": "Supplier catalog photos real hain ya AI generated?",
+  "keywords": [
+   "supplier verification",
+   "fake supplier",
+   "SynthID Detector",
+   "AI generated images",
+   "C2PA credentials"
+  ],
+  "scores": {
+   "hook": 9,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "status": "queued",
+  "produced_at": 1797824591,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

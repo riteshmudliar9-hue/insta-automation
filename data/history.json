@@ -1632,5 +1632,21 @@
   "status": "published",
   "media_id": "18070488350649202",
   "permalink": "https://www.instagram.com/p/DhKWoKdEWq2/"
+ },
+ {
+  "id": "C1-2026-12-21",
+  "date": "2026-12-21",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Verify AI Authenticity Credentials on Wholesale Supplier Product Catalogs",
+  "hook": "Supplier catalog photos real hain ya AI generated?",
+  "keywords": [
+   "supplier verification",
+   "fake supplier",
+   "SynthID Detector",
+   "AI generated images",
+   "C2PA credentials"
+  ],
+  "status": "queued"
  }
 ]

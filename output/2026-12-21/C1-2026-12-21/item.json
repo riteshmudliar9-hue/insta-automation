@@ -1,0 +1,209 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Verify AI Authenticity Credentials on Wholesale Supplier Product Catalogs",
+  "angle": "Use SynthID Detector and C2PA credentials verification to spot fake AI-generated supplier certificates before placing advance payments.",
+  "audience_problem": "Fraudulent online suppliers use AI-generated product images and fake authenticity certificates to scam business buyers.",
+  "format": "problem_fix",
+  "medium": "carousel",
+  "source_ids": [
+   39
+  ],
+  "evergreen": true,
+  "keywords": [
+   "SynthID Detector",
+   "C2PA verification",
+   "wholesale scam protection",
+   "AI image audit"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 10,
+   "viral": 9
+  },
+  "total": 9.14
+ },
+ "piece": {
+  "hooks": [
+   "Supplier catalog photos real hain ya AI generated?",
+   "Advance payment se pehle supplier ki photo verify kaise karein?",
+   "Fake AI product images se bachne ka naya tool"
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It addresses the immediate suspicion every small business owner feels when browsing online catalogs, positioning the AI tool as a practical verification layer rather than a complex tech solution.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Supplier catalog photos real hain ya AI generated?",
+    "subtitle": "Use SynthID Detector to check if product images are AI-made before you pay.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "AI Image Reality Check",
+    "subtitle": "Understand what digital watermarks actually tell you about supplier photos.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "AI-generated images have no way to be identified.",
+    "fact": "Tools like SynthID Detector can identify imperceptible watermarks from models like Google, OpenAI, and NVIDIA, confirming the image is AI-generated and not a real photo.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "How to verify a supplier catalog image",
+    "subtitle": "Use these steps to check for AI or C2PA credentials.",
+    "body": "Before sending advance payments for bulk stock based on online photos, perform these checks.",
+    "items": [
+     "Download the supplier's product image file.",
+     "Upload the file to the SynthID Detector tool.",
+     "Check for C2PA content credentials or AI watermarks.",
+     "If AI-generated, ask the supplier for a real-time site photo."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "What the detector reveals",
+    "subtitle": "Know what your scan results actually mean for your business.",
+    "body": "",
+    "items": [],
+    "left_label": "Scan result",
+    "right_label": "Meaning",
+    "rows": [
+     {
+      "left": "SynthID Detected",
+      "right": "Image is AI-generated"
+     },
+     {
+      "left": "C2PA Credentials",
+      "right": "Origin/edit history available"
+     },
+     {
+      "left": "No match found",
+      "right": "Tool cannot verify origin"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Key Takeaways",
+    "subtitle": "Protect your business capital from fraudulent supplier listings.",
+    "body": "",
+    "items": [
+     "SynthID now detects C2PA credentials and AI watermarks.",
+     "AI watermarks prove the image is synthetic, not real.",
+     "Always request live video proof for high-value orders.",
+     "Use verify AI API for high-volume catalog checks."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "Fake product images are the easiest way for scammers to win your trust before an advance payment. If you are sourcing stock from online catalogs, start running those photos through the SynthID Detector. If the tool flags a SynthID watermark, that image is computer-generated—it is not a real photo of the stock currently sitting in their warehouse. Remember: AI detection is not 100% foolproof for every file type, so always ask for a quick video walkthrough if you have any doubts. Do you ask suppliers for live video evidence before placing your first order with them? #businesssafety #supplierverification #aihelp #smallbusinessindia #scamprevention",
+  "hashtags": [
+   "#businesssafety",
+   "#supplierverification",
+   "#aihelp",
+   "#smallbusinessindia",
+   "#scamprevention"
+  ],
+  "keywords": [
+   "supplier verification",
+   "fake supplier",
+   "SynthID Detector",
+   "AI generated images",
+   "C2PA credentials"
+  ],
+  "claims": [
+   {
+    "claim": "SynthID Detector checks for C2PA Content Credentials and AI watermarks from partners like Google, OpenAI, NVIDIA, Kakao, Apple, and HeyGen.",
+    "source_id": 39
+   },
+   {
+    "claim": "Google Cloud's Verify AI API is available for images, combining C2PA credentials and AI detection.",
+    "source_id": 39
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 9,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "claims": [
+   {
+    "claim": "SynthID Detector now checks for C2PA Content Credentials and AI watermarks from partners including Google, OpenAI, NVIDIA, Kakao, Apple, and HeyGen.",
+    "supported": true
+   },
+   {
+    "claim": "Google Cloud's Verify AI API is generally available for images, combining C2PA credentials and AI detection.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The term 'AI-generated' is used interchangeably with 'not real', which is technically true for the watermark but could be misleading if a user assumes all non-watermarked images are authentic (the tool is not a universal detector).",
+   "The distinction between 'SynthID Detected' and 'No match found' needs to be clearer: 'No match found' does not mean 'Real', it just means 'Not detected'."
+  ],
+  "fix_instructions": "On slide 4, change the 'Meaning' for 'No match found' from 'Tool cannot verify origin' to 'Tool cannot confirm AI origin (not necessarily real)'. This is a critical safety distinction for business owners. Otherwise, the content is excellent and ready for publication."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 5
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-21/C1-2026-12-21/try3",
+ "attempt": 3,
+ "approved": true,
+ "hook": "Supplier catalog photos real hain ya AI generated?",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} ['practical_value 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 4, 'natural_language': 6, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 7, 'publish_readiness': 4} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 3: PASS {'hook': 9, 'originality': 8, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 9, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 9} []"
+ ],
+ "material": "[39] Google AI Blog — New updates to SynthID Detector\nURL: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/\nNew updates to SynthID Detector Dec 10, 2026\nSynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.\nGoogle’s 2026 year in review: Research breakthroughs for the agentic era\nIntroducing EmbeddingGemma for Biomedicine\nTry the new Google Finance app on iOS for real-time market data and instant insights.\nWhat artists taught us about creative tools in 2026",
+ "id": "C1-2026-12-21",
+ "caption_final": "Fake product images are the easiest way for scammers to win your trust before an advance payment. If you are sourcing stock from online catalogs, start running those photos through the SynthID Detector. If the tool flags a SynthID watermark, that image is computer-generated—it is not a real photo of the stock currently sitting in their warehouse. Remember: AI detection is not 100% foolproof for every file type, so always ask for a quick video walkthrough if you have any doubts. Do you ask suppliers for live video evidence before placing your first order with them?\n\n#businesssafety #supplierverification #aihelp #smallbusinessindia #scamprevention"
+}
