@@ -9842,10 +9842,15 @@
    "brand_consistency": 9,
    "publish_readiness": 9
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1797824591,
-  "log": [],
+  "log": [
+   "2026-12-21T13:32:13.297884+05:30 published https://www.instagram.com/p/DhNAMtwlhJo/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18159102301556143",
+  "permalink": "https://www.instagram.com/p/DhNAMtwlhJo/",
+  "published_at": "2026-12-21T13:32:13.297884+05:30"
  }
 ]
