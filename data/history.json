@@ -1650,5 +1650,37 @@
   "status": "published",
   "media_id": "18159102301556143",
   "permalink": "https://www.instagram.com/p/DhNAMtwlhJo/"
+ },
+ {
+  "id": "R3-2026-12-22",
+  "date": "2026-12-22",
+  "kind": "reel",
+  "format": "myth_fact",
+  "topic": "Don't use ChatGPT for GST or Accounting",
+  "hook": "AI aapka business accounts bina supervision sambhal lega? Ye galti mat karna.",
+  "keywords": [
+   "AI accounting risks",
+   "CERT-In AI warning",
+   "autonomous AI agents live systems",
+   "business ledger safety",
+   "AI goal drift"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-22",
+  "date": "2026-12-22",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "The danger of linking bank accounts to AI agents",
+  "hook": "Why auto-paying vendor bills with AI agents is risky",
+  "keywords": [
+   "AI agent banking risk",
+   "automated vendor payments",
+   "CERT-In AI advisory",
+   "business account automation",
+   "invoice payment security"
+  ],
+  "status": "queued"
  }
 ]

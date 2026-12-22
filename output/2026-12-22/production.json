@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-22",
+ "tag": "2026-12-22",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "The danger of linking bank accounts to AI agents",
+   "format": "problem_fix",
+   "total": 9.13,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Why your AI chatbot recommends fake sites",
+   "format": "problem_fix",
+   "total": 9.02,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Verify supplier images with SynthID",
+   "format": "tutorial",
+   "total": 8.95,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "4 security checks for merchant WhatsApp accounts",
+   "format": "checklist",
+   "total": 8.74,
+   "scores": {
+    "relevance": 10,
+    "novelty": 6,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Connect ChatGPT to Google Sheets (No coding)",
+   "format": "tutorial",
+   "total": 8.74,
+   "scores": {
+    "relevance": 10,
+    "novelty": 6,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Google's hidden AI risk: Invoices and your ads",
+   "format": "problem_fix",
+   "total": 8.7,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Don't use ChatGPT for GST or Accounting",
+   "format": "myth_fact",
+   "total": 8.7,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Build custom client price estimators for free",
+   "format": "demo",
+   "total": 8.7,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Detect fake supplier catalogs",
+   "format": "myth_fact",
+   "total": 8.63,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Turn site walk videos into material lists",
+   "format": "demo",
+   "total": 8.6,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Stop paying for individual AI seats",
+   "format": "manual_vs_auto",
+   "total": 8.12,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Why you should avoid cloud-only billing",
+   "format": "problem_fix",
+   "total": 8.01,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Stop wasting hours on business docs",
+   "format": "demo",
+   "total": 7.9,
+   "scores": {
+    "relevance": 9,
+    "novelty": 6,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Using Google Nano for offline shop tasks",
+   "format": "tool_test",
+   "total": 7.7,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 7
+   }
+  }
+ ],
+ "rejected_ideas": [
+  [
+   "4 security checks for merchant WhatsApp accounts",
+   "low relevance or novelty"
+  ],
+  [
+   "Connect ChatGPT to Google Sheets (No coding)",
+   "low relevance or novelty"
+  ],
+  [
+   "Turn site walk videos into material lists",
+   "too similar (0.48) to: Extracting bill-of-materials from raw site video clips using GPT-6.3 Astra native video perception"
+  ],
+  [
+   "Stop wasting hours on business docs",
+   "low relevance or novelty"
+  ]
+ ],
+ "items": [
+  {
+   "id": "R1-2026-12-22",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Why your AI chatbot recommends fake sites",
+   "hook": "Chatbot jo supplier link deta hai, uspe turant payment mat bhejo.",
+   "approved": false,
+   "attempts": 3,
+   "scores": {
+    "hook": 9,
+    "originality": 8,
+    "practical_value": 9,
+    "natural_language": 9,
+    "accuracy": 8,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "reel is 69.0 s long (max 45 s; aim for 15-35 s)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 7, 'accuracy': 5, 'narrative': 6, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'natural_language 7/10 (<8)', 'accuracy 5/10 (<8)']",
+    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 7, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'accuracy 7/10 (<8)', 'reel is 49.1 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 3: fail {'hook': 9, 'originality': 8, 'practical_value': 9, 'natural_language': 9, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 69.0 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 7, 'narrative': 6, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'accuracy 7/10 (<8)', 'narrative 6/10 (<8)']"
+   ],
+   "dir": "output/2026-12-22/R1-2026-12-22/try3",
+   "duration": 69.0,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-12-22",
+   "kind": "reel",
+   "format": "tutorial",
+   "topic": "Verify supplier images with SynthID",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "log": [
+    "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 2: rules failed: ['scene 2 narration 19 words (want 4-14)', 'scene 4 narration 21 words (want 4-14)', 'scene 5 narration 20 words (want 4-14)']",
+    "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  },
+  {
+   "id": "R3-2026-12-22",
+   "kind": "reel",
+   "format": "myth_fact",
+   "topic": "Don't use ChatGPT for GST or Accounting",
+   "hook": "AI aapka business accounts bina supervision sambhal lega? Ye galti mat karna.",
+   "approved": true,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 9,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 4: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-22/R3-2026-12-22/try4",
+   "duration": 34.0,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2026-12-22",
+   "kind": "carousel",
+   "format": "problem_fix",
+   "topic": "The danger of linking bank accounts to AI agents",
+   "hook": "Why auto-paying vendor bills with AI agents is risky",
+   "approved": true,
+   "attempts": 1,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 9,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-22/C1-2026-12-22/try1",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 20,
+  "tts": 25,
+  "failed": 0
+ }
+}

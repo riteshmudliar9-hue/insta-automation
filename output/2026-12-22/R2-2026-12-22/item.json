@@ -1,0 +1,45 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Verify supplier images with SynthID",
+  "angle": "Show how to use AI detection tools to identify fake, AI-generated wholesale product catalogs before sending payments.",
+  "audience_problem": "Contractors and traders are losing money to scammers using AI-generated product images.",
+  "format": "tutorial",
+  "medium": "reel",
+  "source_ids": [
+   51,
+   6,
+   17
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Supplier",
+   "Scam",
+   "AI detection",
+   "Wholesale"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 8,
+   "evidence": 7,
+   "viral": 10
+  },
+  "total": 8.95
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "log": [
+  "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 2: rules failed: ['scene 2 narration 19 words (want 4-14)', 'scene 4 narration 21 words (want 4-14)', 'scene 5 narration 20 words (want 4-14)']",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "id": "R2-2026-12-22",
+ "caption_final": ""
+}
