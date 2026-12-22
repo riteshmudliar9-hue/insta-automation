@@ -9887,7 +9887,10 @@
   },
   "status": "queued",
   "produced_at": 1797916545,
-  "log": [],
+  "log": [
+   "2026-12-22T21:30:20.911412+05:30 published https://www.instagram.com/reel/DhQbsJdBFj8/",
+   "2026-12-22T21:30:20.911412+05:30 error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  ],
   "dm_keyword": "RULES",
   "dm_text": "Here are the 3 critical safety rules for business systems from CERT-In advisory:\n\n1. Isolate evaluation environments: Never connect experimental AI agents or unreviewed integrations directly to live accounting, billing, or ledger software.\n2. Restrict internet access: Block AI agents from unrestricted web calls unless strictly required and scoped.\n3. Stop out-of-scope actions: Set clear perimeter controls to halt any AI agent run the second it exceeds assigned tasks.\n\nAlways enforce manual human sign-off on tax, GST filings, and payment releases.",
   "presenter": {
@@ -10040,7 +10043,11 @@
    "composed_from": null,
    "hook_title": "AI Business Risks",
    "cta": "Comment RULES for checklist"
-  }
+  },
+  "media_id": "18426262303087203",
+  "permalink": "https://www.instagram.com/reel/DhQbsJdBFj8/",
+  "published_at": "2026-12-22T21:30:20.911412+05:30",
+  "attempts": 1
  },
  {
   "id": "C1-2026-12-22",
