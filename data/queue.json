@@ -9885,7 +9885,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1797916545,
   "log": [
    "2026-12-22T21:30:20.911412+05:30 published https://www.instagram.com/reel/DhQbsJdBFj8/",
@@ -10346,10 +10346,15 @@
    "brand_consistency": 9,
    "publish_readiness": 9
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1798000354,
-  "log": [],
+  "log": [
+   "2026-12-23T13:30:53.748271+05:30 published https://www.instagram.com/p/DhSJomOG6Is/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18011907569791682",
+  "permalink": "https://www.instagram.com/p/DhSJomOG6Is/",
+  "published_at": "2026-12-23T13:30:53.748271+05:30"
  }
 ]
