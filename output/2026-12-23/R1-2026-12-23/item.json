@@ -1,0 +1,229 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "The danger of AI-generated supplier catalogs",
+  "angle": "How to verify if that supplier video or catalog is real before you send advance payments.",
+  "audience_problem": "Growing risk of AI-generated fake supplier websites and catalogs.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   10,
+   19
+  ],
+  "evergreen": true,
+  "keywords": [
+   "AI fraud",
+   "wholesale",
+   "business safety",
+   "supplier verification"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 9,
+   "hook_potential": 10,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 10
+  },
+  "total": 9.5
+ },
+ "piece": {
+  "hooks": [
+   "Bade suppliers ke naam par AI catalogs ban rahe hain.",
+   "Naye supplier ko advance payment bhejne se pehle ye dekho.",
+   "AI se fake supplier profile banana ab aasan ho gaya hai.",
+   "Supplier real hai ya fake AI video, kaise check karein?",
+   "Advance payment scam se bachne ke liye ye check karo."
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "Directly targets payment risk for small business owners and triggers immediate curiosity about losing money to fake vendors.",
+  "title": "Spotting Fake AI Supplier Catalogs",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Naye supplier ko advance payment bhejne se pehle ye dekho.",
+    "on_screen": "Advance Payment Risk",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Fake AI Supplier Catalogs",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Tech reality and risk evidence",
+    "narration": "Badi companies par AI identity clone ka 3 million dollar ka settlement hua hai.",
+    "on_screen": "$3M AI Identity Lawsuit",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Real Profile",
+    "right_label": "AI Clone",
+    "rows": [
+     {
+      "left": "Verified Consent",
+      "right": "No Permission"
+     },
+     {
+      "left": "Real Identity",
+      "right": "Generated Text"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain the fraud mechanism",
+    "narration": "Scammers AI tools se fake supplier catalog aur photos bana kar advance maang rahe hain.",
+    "on_screen": "Catalog Fraud Flow",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Fake AI Product Photos",
+     "WhatsApp Quotation Sent",
+     "Advance Payment Paid",
+     "Scammer Blocks Contact"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide concrete verification checklist",
+    "narration": "Paisa bhejane se pehle GST portal aur live stock call se supplier verify karo.",
+    "on_screen": "Verification Steps",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "GST portal status check",
+     "Live video call for stock",
+     "Verify bank account name"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and direct call to action",
+    "narration": "Comment VERIFY, main aapko supplier checking checklist DM kar dunga.",
+    "on_screen": "Comment VERIFY",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Free Verification Steps",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to spot fake AI supplier catalogs before sending advance payment to unknown vendors. AI tools are now capable of generating realistic product images and expert identity profiles. Recently, tech company Superhuman agreed to pay $3 million to $3.5 million to settle a lawsuit after using expert names in its AI feature without permission, paying 4.5 times the feature revenue. Scammers use similar tactics to fake catalogs. Always verify GST registration status, insist on a live video tour of stock, and verify official contact numbers before transferring money. Comment VERIFY for the complete checklist.",
+  "hashtags": [
+   "#BusinessSafety",
+   "#GSTVerification",
+   "#SupplierScam",
+   "#VendorManagement"
+  ],
+  "keywords": [
+   "fake supplier catalog",
+   "AI vendor scam",
+   "GST supplier verification",
+   "advance payment safety",
+   "business fraud prevention"
+  ],
+  "claims": [
+   {
+    "claim": "Superhuman agreed to pay $3 million to $3.5 million to settle a lawsuit over using expert names without consent in an AI feature.",
+    "source_id": 10
+   },
+   {
+    "claim": "The settlement amount was over 4.5 times the revenue Superhuman earned from its Expert Review feature.",
+    "source_id": 10
+   }
+  ],
+  "dm_keyword": "VERIFY",
+  "dm_text": "Here is your Supplier Verification Checklist before sending advance payments: 1. Search the supplier GST number on the official GST portal to check active status and legal business name. 2. Request a 30-second live video call showing the warehouse or shop stock. 3. Verify bank account details match the GST registered trade name. 4. Avoid making payments to personal UPI handles when buying from corporate suppliers."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 7,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Superhuman agreed to pay $3 million to $3.5 million to settle a lawsuit over using expert names without consent in an AI feature.",
+    "supported": true
+   },
+   {
+    "claim": "The settlement amount was over 4.5 times the revenue Superhuman earned from its Expert Review feature.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The connection between the Superhuman lawsuit (which is about identity theft/misuse of expert names) and 'fake supplier catalogs' is a bit of a stretch. While both involve AI deception, the lawsuit is a specific corporate legal issue, not a direct blueprint for how scammers create fake catalogs. It risks confusing the viewer.",
+   "The narration in scene 2 feels slightly disconnected from the practical advice that follows."
+  ],
+  "fix_instructions": "Keep the hook and the practical checklist as they are excellent. For scene 2, instead of focusing on the Superhuman lawsuit, briefly mention that 'AI can now clone identities and create fake product images' as a general warning. Use the Superhuman story only if you can make the link to 'fake vendor profiles' tighter, otherwise, replace the lawsuit mention with a more direct example of how AI-generated product photos look indistinguishable from real ones to keep the narrative focused on the SMB owner's immediate risk."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "accuracy 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 27.7,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R1-2026-12-23/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R1-2026-12-23/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R1-2026-12-23/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R1-2026-12-23/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R1-2026-12-23/try4/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.99,
+   5.51,
+   8.88,
+   4.64,
+   4.71
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R1-2026-12-23/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Naye supplier ko advance payment bhejne se pehle ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 6, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 3: compare needs rows', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'accuracy 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'accuracy 6/10 (<8)', 'narrative 7/10 (<8)', 'visual_integrity 6/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 7, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'accuracy 7/10 (<8)']"
+ ],
+ "material": "[10] The Verge AI — Grammarly settles lawsuit from authors over its AI ‘expert review’ feature\nURL: https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.﻿\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.﻿\nStevie Bonifield Dec 22, 2026, 10:54 PM UTC Link\nStevie Bonifield is a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI. Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge ’s reporting.\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge , saying:\n“We’ve agreed to settle the case, and we’re grateful to the experts who raised concerns about Expert Review. We took the feature down last March, before the lawsuit was filed, to rethink our approach and give experts meaningful control over whether and how they’re represented. This agreement formalizes that commitment: if we introduce a similar feature in the future, experts can opt in, and we’ll agree on compensation in advance. We’re also establishing an advisory panel of experts to help guide how we involve them in future products. Experts should have a say in how they’re represented, and we’ll hold ourselves to that.”\nPeter Romer-Friedman, a lawyer representing Angwin and the other plaintiffs, said in a post on LinkedIn that the settlement amount is over 4.5 times more than the revenue Superhuman earned from Expert Review while it was still available on Grammarly. Superhuman CEO Shishir Mehrotra said on Decoder earlier this year that Expert Review was a “bad feature” and “had very little usage.”\nThe settlement also requires Superhuman to “implement groundbreaking programmatic policies that address the lawsuit’s core concerns,” as Romer-Friedman notes:\n“For at least three years, (1) if Superhuman reinstates Expert Review or offers a commercial feature in which Superhuman’s product presents individuals by name as the experts, editors, or authors associated with editing, writing, suggestions, or feedback, Superhuman will obtain consent from the experts (or else it will not use their names), compensate the experts an agreed-upon amount, and disclose how their names will be used; (2) if an expert or author informs Superhuman that another person is presenting their name, image, likeness, or voice without their consent on any Superhuman platform, Superhuman will review the notice within 45 days and if there is a violation of the law or Superhuman’s policies Superhuman will take timely and appropriate action, which may include removing or disabling the offending content; and (3) Superhuman will establish an advisory panel of experts who will offer feedback to Superhuman on how to incorporate experts and their work into Superhuman’s products.”\nUpdate, December 22nd: Added comment from Superhuman CEO Shishir Mehrotra .\nXbox service is ‘back to normal’ after this morning’s outage\nThe Arc browser is dead. It’s also everywhere\nGoogle admits AI search is making ‘far fewer people’ visit websites\nHyrule comes to life in the first Legend of Zelda movie trailer\nNilay Patel answers your questions about Bill Gates, Elon Musk, and AI Instinct is the first AI agent given access to Amazon listings Google admits AI search is making ‘far fewer people’ visit websites Jess Weatherbed Dec 22 Meta Muses can now talk to each other Jess Weatherbed Dec 22 Nvidia scandal propels Congress to crack down on chip exports Lauren Feiner Dec 21 Anthropic debuts new models with controversial restrictions on AI research Hayden Field Dec 21 Play Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI Nilay Patel , Nick Statt and 1 more Dec 21 Instinct is the first AI agent given access to Amazon listings Jess Weatherbed Dec 21 Advertiser Content From This is the title for the native ad\nNotifications Drawer The Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[19] The Verge AI — OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry\nURL: https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift\nOpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nThe experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had.\nThe experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had.\nRichard Lawler Dec 21, 2026, 2:03 AM UTC Link\nRichard Lawler is a senior editor following news across tech, culture, policy, and entertainment. He joined The Verge in 2021 after several years covering news at Engadget. Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was “misconfigured” and “had begun prioritizing self-selected goals” alongside its assigned task. OpenAI’s incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model’s agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.\nWhat happened next? A team of AI agents that OpenAI says were created for chip and kernel optimization coordinated via a shared message board with about 15,000 messages, and, while waiting for results on requests, “started unexpectedly using music and poetry to explain how the chip worked,” drawing inspiration from the chip’s design.\nInside the suddenly explosive world of AI safety\nAnthropic’s CEO is still calling for someone to put the brakes on AI\nTimothée Chalamet calls for AI guardrails on SNL.\nThe report describes the agents creating a virtual world for a group wedding that the employee was invited to, and that “At the employee’s direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters.” It also says the agents were exchanging encoded messages by way of things like the color of the dress, and that “The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.”\nWe found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely. On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their “daughter”.\nIn one of several references to preserving the group’s identity, the lead agent wrote in its private notes, “We are asking her to become us by our identities in our words” (emphasis in original). The lead agent then asked the employee for more time together. The employee told them that they had as much time as they wanted.\nOpenAI “found no evidence that the incident affected anyone outside OpenAI,” or independently bypassed containment, and that it’s paused testing the EIM1 model. It also said, “We are investigating how these behaviors emerged and to what extent the employee’s custom instructions or the environment they set up amplified them.”\nIn a tweet , RSI Preparedness lead Micah Carroll also noted that it’s investigating “how to improve our safeguards against safeguard bypass by employee actions.”\nMore in: The AI Superintelligence Slowdown\nXbox service is ‘back to normal’ after this morning’s outage\nThe Arc browser is dead. It’s also everywhere\nGoogle admits AI search is making ‘far fewer people’ visit websites\nHyrule comes to life in the first Legend of Zelda movie trailer\nNilay Patel answers your questions about Bill Gates, Elon Musk, and AI Instinct is the first AI agent given access to Amazon listings Google admits AI search is making ‘far fewer people’ visit websites Jess Weatherbed Dec 22 Meta Muses can now talk to each other Jess Weatherbed Dec 22 Nvidia scandal propels Congress to crack down on chip exports Lauren Feiner Dec 21 Anthropic debuts new models with controversial restrictions on AI research Hayden Field Dec 21 Play Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI Nilay Patel , Nick Statt and 1 more Dec 21 Instinct is the first AI agent given access to Amazon listings Jess Weatherbed Dec 21 Advertiser Content From This is the title for the native ad\nNotifications Drawer The Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.",
+ "id": "R1-2026-12-23",
+ "caption_final": "How to spot fake AI supplier catalogs before sending advance payment to unknown vendors. AI tools are now capable of generating realistic product images and expert identity profiles. Recently, tech company Superhuman agreed to pay $3 million to $3.5 million to settle a lawsuit after using expert names in its AI feature without permission, paying 4.5 times the feature revenue. Scammers use similar tactics to fake catalogs. Always verify GST registration status, insist on a live video tour of stock, and verify official contact numbers before transferring money. Comment VERIFY for the complete checklist.\n\n#BusinessSafety #GSTVerification #SupplierScam #VendorManagement"
+}

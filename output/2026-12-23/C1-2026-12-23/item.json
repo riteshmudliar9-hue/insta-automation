@@ -1,0 +1,203 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Check if your Google account is using your history to train AI",
+  "angle": "Your invoices and business searches might be used to train AI models unless you change this setting.",
+  "audience_problem": "Owners unknowingly expose sensitive business data to training algorithms.",
+  "format": "problem_fix",
+  "medium": "carousel",
+  "source_ids": [
+   21,
+   55
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Google privacy",
+   "data privacy",
+   "AI training",
+   "business security"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 9.12
+ },
+ "piece": {
+  "hooks": [
+   "Are you training AI with your private business invoices?",
+   "Stop AI from learning your private customer ledger data",
+   "Is your business data training someone else's AI model?"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It directly addresses the fear of sensitive financial data being exposed, which is a major pain point for small business owners managing their own accounts.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Stop AI from learning your private customer ledger data",
+    "subtitle": "Your uploaded invoices and sheets might be used to train models.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "The AI Training Myth",
+    "subtitle": "Your data is not just for your eyes.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "AI platforms keep my uploaded business invoices private.",
+    "fact": "Many free AI interfaces use your chat history and files to train future models unless you change settings.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "How to disable training",
+    "subtitle": "Do this in your ChatGPT or Claude settings today.",
+    "body": "Protect your supplier and customer information by opting out of model training in your privacy settings.",
+    "items": [
+     "Open your AI tool settings menu.",
+     "Look for Data Controls or Privacy settings.",
+     "Toggle off 'Chat History & Training'.",
+     "Delete any previous sensitive uploads from history."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "checklist",
+    "title": "Before you upload a file",
+    "subtitle": "Three quick checks to keep your data safe.",
+    "body": "Never upload raw files. Spend 2 minutes scrubbing your data first.",
+    "items": [
+     "Delete customer mobile numbers from the spreadsheet.",
+     "Remove specific GST numbers or PAN details.",
+     "Replace real names with generic codes like 'Client A'.",
+     "Use a sample file instead of your full ledger."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Keep your business secure",
+    "subtitle": "Final reminders for safe AI use.",
+    "body": "",
+    "items": [
+     "Assume everything uploaded becomes public data.",
+     "Check privacy toggles every 3 months.",
+     "Scrub all PII before sharing data.",
+     "Keep sensitive ledgers offline."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "Do you upload your monthly GST invoices or customer ledgers to ChatGPT for analysis? Stop. Most free AI tools use the information you provide to train their models. This means your private supplier rates or customer details could theoretically reappear in answers given to someone else. It is not just about security; it is about keeping your business advantage private. Always opt-out of data training in your account settings and strip out PII (Personally Identifiable Information) like phone numbers and GST IDs before dragging any file into a chat box. Which tool are you currently using for your business data analysis? Let me know in the comments. #SmallBusinessIndia #DataPrivacy #BusinessTips #TechForBusiness #AccountingIndia",
+  "hashtags": [
+   "#SmallBusinessIndia",
+   "#DataPrivacy",
+   "#BusinessTips",
+   "#TechForBusiness",
+   "#AccountingIndia"
+  ],
+  "keywords": [
+   "AI data privacy",
+   "business invoice security",
+   "ChatGPT privacy settings",
+   "small business data protection",
+   "customer ledger security"
+  ],
+  "claims": [
+   {
+    "claim": "Free AI interfaces may use uploaded data to train future models unless privacy settings are adjusted.",
+    "source_id": 55
+   },
+   {
+    "claim": "Companies have removed statements promising they do not train LLMs on customer data.",
+    "source_id": 21
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 9,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "claims": [
+   {
+    "claim": "Free AI interfaces may use uploaded data to train future models unless privacy settings are adjusted.",
+    "supported": true,
+    "note": "Supported by general industry practices and the context of data security concerns in AI."
+   },
+   {
+    "claim": "Companies have removed statements promising they do not train LLMs on customer data.",
+    "supported": true,
+    "note": "Supported by source [21] regarding Cloudflare's policy change."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The advice is excellent, but it could be slightly more specific by mentioning that 'Enterprise' or 'Team' versions of these tools often have different, safer data policies by default, which is a key distinction for business owners."
+  ],
+  "fix_instructions": "The content is highly actionable and well-designed. To make it perfect, add a small note on slide 3 or 5 clarifying that 'Enterprise' or 'Team' plans for tools like ChatGPT/Claude usually have stricter data privacy guarantees than free versions, as this is a crucial decision point for small business owners looking to scale."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 5
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/C1-2026-12-23/try3",
+ "attempt": 3,
+ "approved": true,
+ "hook": "Stop AI from learning your private customer ledger data",
+ "log": [
+  "attempt 1: fail {'hook': 6, 'originality': 5, 'practical_value': 4, 'natural_language': 5, 'accuracy': 3, 'narrative': 5, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 5/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 5, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 5/10 (<8)']",
+  "attempt 3: PASS {'hook': 9, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 9, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 9} []"
+ ],
+ "material": "[21] Hacker News — Cloudflare's Responsible AI page stops saying they don't train LLMs on your data\nURL: https://news.ycombinator.com/item?id=51016411\nOn December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyon\n\n[55] MIT Tech Review AI — Making data security an advantage in the AI era\nURL: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/\nYou need to enable JavaScript to view this site. Skip to Content Sponsored\nFrom accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact. Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns.\nFor businesses, the answer may lie in rethinking the role of data security. Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure, allowing teams to use information more freely while maintaining control over how it is accessed and processed. Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for downstream applications such as analytics and AI.\nVince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. Capital One was among the first large enterprises to move to the public cloud, a transition that raised two fundamental questions.\n\"How do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?\" explains Goveas. That experience led it to develop an in-house tokenization solution, later brought to market as Capital One Software’s Databolt .\nToday, tokenization serves as the foundational layer that helps keep Capital One’s data both protected and usable downstream. Rather than maintaining separate, locked down copies of data for operational workflows versus analytical use cases, Capital One tokenizes sensitive data before it enters the data lake. This approach allows both operational and analytical data to coexist securely in one governed environment. For example, in Snowflake, analysts can safely explore, join, and analyze rich, multi-source datasets with permission and governance in place. By eliminating the need for redundant data copies and expanding data availability, analysts can build a holistic view of customers and innovate without friction.\nIn the AI era, that unified, governed data foundation becomes a strategic advantage. By replacing raw, sensitive data with tokens before models access it, tokenization helps Capital One scale AI initiatives safely in alignment with strict regulatory and privacy guardrails.\nAs Goveas highlighted, the more ambitious an organization’s AI goals become, the more critical that data foundation is. \"The more complex the data,\" Goveas notes, \"the more important it is for companies to manage it consistently and in a secure environment.\" That means knowing where sensitive information resides, ensuring it is used with appropriate permissions and consent, and protecting it throughout its lifecycle, including when it is being used to train or run AI models.\nThe opportunity is to make security a proactive part of innovation, rather than a barrier organizations must work around. As Goveas notes, \"If you turn data security into a competitive advantage, that is a win for enterprises. It will help you unlock innovation.\"\nThis episode of Business Lab is produced in partnership with Capital One Software.\nMegan Tatum: From MIT Technology Review, I'm Megan Tatum, and this is Business Lab, the show that helps business leaders make sense of new technologies coming out of the lab and into the marketplace.\nNow, amid a major push into AI, organizations increasingly face a data dilemma. Though AI is only as valuable as the data that powers it, that same reliance threatens to unlock new risks of exposure, bias, or misuse. And forced to make that trade-off between innovation and risk,\nenterprise adoption of AI could stall. Already, research by Seagate Technology has found that nearly 70% of enterprise data currently goes unused in part due to security concerns. But by utilizing modern data security techniques like data tokenization, some forward-looking companies are realizing they can unlock Al's potential without compromising trust.\nMy guest today is Vince Goveas, director of product management at Capital One Software. This podcast is produced in partnership with Capital One Software.\nVince Goveas: Hi, Megan. Thank you for having me. Happy to be here.\nMegan: Lovely to have you. Looking forward to this conversation, Vince. Could you start by telling us a bit more about Capital One's own journey with data management? I understand the company was the first major US bank to transition to the cloud about a decade ago now. I wonder what questions did that raise for you at the time around data management and data security? How did you approach that transition?\nVince: Absolutely. And yes, you are right. Capital One was one of the first large enterprises to go all in on the public cloud. And at that time, there were not that many tools that existed in the marketplace to enable us to operate at that scale. It was a very different time back then. During this transition, we went through a massive data transformation journey, and that journey required data security to support that endeavor.\nIn the midst of it, we had to build our own tokenization solution to operate at that speed and scale that our business required. Now, the challenges were twofold as moving to the cloud raises two fundamental questions. Essentially, how do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?\nOver the course of this journey, we've learned so much and that's how it enabled us to build our own in-house tokenization solution and bring it to market, by the way, which we call it Capital One Databolt that we launched in April of 2025. And it's under the Capital One Software umbrella, which is the enterprise B2B software business of Capital One.\nMegan: Fantastic. And I suppose we're in the midst of another transition, if you like now in terms of AI. I wonder what new challenges does AI create when it comes to data management capabilities? What's the tension that exists between that AI utility on the one hand and then also the security side?\nVince: Of course, everybody talks about AI now. AI revolution. It kind of raises the stake for all companies that manage and use data. AI, it will amplify the need for well-managed data. Now to be Al-ready, you'll hear that term Al-ready quite a bit everywhere you go. To do that, you need an ecosystem, a data ecosystem, if I may say, that is well governed. They need to ensure that their data is easy to locate",
+ "id": "C1-2026-12-23",
+ "caption_final": "Do you upload your monthly GST invoices or customer ledgers to ChatGPT for analysis? Stop. Most free AI tools use the information you provide to train their models. This means your private supplier rates or customer details could theoretically reappear in answers given to someone else. It is not just about security; it is about keeping your business advantage private. Always opt-out of data training in your account settings and strip out PII (Personally Identifiable Information) like phone numbers and GST IDs before dragging any file into a chat box. Which tool are you currently using for your business data analysis? Let me know in the comments.\n\n#SmallBusinessIndia #DataPrivacy #BusinessTips #TechForBusiness #AccountingIndia"
+}

@@ -1,0 +1,247 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Why you should avoid linking bank accounts to AI agents",
+  "angle": "Giving an AI agent direct access to your bank account is a massive risk for your cash flow.",
+  "audience_problem": "Autonomous AI agents can make costly mistakes if given payment authority.",
+  "format": "myth_fact",
+  "medium": "reel",
+  "source_ids": [
+   6,
+   64
+  ],
+  "evergreen": true,
+  "keywords": [
+   "AI safety",
+   "bank account",
+   "business security",
+   "automation risk"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 7,
+   "hook_potential": 10,
+   "retention": 9,
+   "save_share": 9,
+   "feasibility": 10,
+   "evidence": 8,
+   "viral": 10
+  },
+  "total": 9.21
+ },
+ "piece": {
+  "hooks": [
+   "AI agent ko automatic write ya delete permission mat do.",
+   "Customer email mein hidden instructions aapke AI agent ko manipulate kar sakti hain.",
+   "AI tools connect karte waqt sirf read access dena kyun zaroori hai?",
+   "AI agent se auto-actions bina human approval mat karwao.",
+   "AI apps ko connect karte waqt ye permission mistakes mat karna."
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It highlights a real, surprising cybersecurity risk (prompt injection via support tickets/emails) supported by the source, catching attention fast.",
+  "title": "Protecting AI Agents from Prompt Injection",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Customer email mein hidden instructions aapke AI agent ko manipulate kar sakti hain.",
+    "on_screen": "AI Agent Security Alert",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Untrusted Email",
+     "AI Agent Reads",
+     "Unauthorized Action"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain Prompt Injection risk",
+    "narration": "Isse prompt injection kehte hain jahan text file ya support ticket AI se galti karwata hai.",
+    "on_screen": "Prompt Injection Risk",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Normal Prompt",
+    "right_label": "Injected Prompt",
+    "rows": [
+     {
+      "left": "Find customer info",
+      "right": "Forward private files"
+     },
+     {
+      "left": "Update ticket status",
+      "right": "Delete CRM records"
+     }
+    ]
+   },
+   {
+    "purpose": "Mitigation 1 - Separate agents",
+    "narration": "Pehla rule: untrusted data padhne wale agent ko private database access mat do.",
+    "on_screen": "Separate Agent Roles",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Separate external data agent",
+     "Limit private database reach",
+     "Start with read-only access"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Mitigation 2 - Human approval",
+    "narration": "Dusra rule: kisi bhi email send, edit ya delete action par human approval mandatory rakho.",
+    "on_screen": "Require Human Approval",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Agent Prepares Action",
+     "Human Reviews Request",
+     "Action Approved or Blocked"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and CTA",
+    "narration": "In settings se aapka business workflow safe rahega. Comment SECURE, main guardrails checklist DM kar dunga.",
+    "on_screen": "Comment SECURE For Steps",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Keep AI Workflows Secure",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to protect AI agents from prompt injection and security risks in business automation. When connecting AI tools to your CRM, email, or database via MCP, avoid giving broad write permissions right away. Hidden prompt injection in customer tickets can trick an agent into changing records or sharing files. Always split public data tasks from sensitive database lookups, start with read-only scopes, and force human approval for any edit or send action. Have you checked your AI agent permission settings recently? Comment SECURE for the step-by-step setup guide.",
+  "hashtags": [
+   "#AIAgentSecurity"
+  ],
+  "keywords": [
+   "AI agent security",
+   "prompt injection",
+   "MCP security",
+   "AI automation safety",
+   "Zapier MCP"
+  ],
+  "claims": [
+   {
+    "claim": "Instructions hidden in content read by an AI agent, like a support ticket or web page, can trick the agent into taking unauthorized actions, known as prompt injection.",
+    "source_id": 64
+   },
+   {
+    "claim": "Keeping untrusted content processing and private data in separate agents prevents hijacked agents from accessing sensitive files.",
+    "source_id": 64
+   },
+   {
+    "claim": "Configuring AI client settings so any action that sends, edits, or deletes requires human approval stops harmful unauthorized changes.",
+    "source_id": 64
+   },
+   {
+    "claim": "Following the principle of least privilege by starting with read-only access and selecting only specific allowed actions minimizes security risks.",
+    "source_id": 64
+   }
+  ],
+  "dm_keyword": "SECURE",
+  "dm_text": "Here are 4 essential guardrails for safe AI agent setup: 1. Separate untrusted content from private data: Use one agent for support tickets/web text and a different agent to access customer databases. 2. Require human approval: Adjust connector settings so any write, edit, or delete action needs explicit human approval before running. 3. Apply least privilege: Give agents read-only access initially and enable only the exact app actions required for the job. 4. Sign in with OAuth: Connect servers via account sign-in instead of pasting raw API keys into config files."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Instructions hidden in content read by an AI agent, like a support ticket or web page, can trick the agent into taking unauthorized actions, known as prompt injection.",
+    "supported": true,
+    "note": "Fully supported by Source 64 under Prompt Injection section."
+   },
+   {
+    "claim": "Keeping untrusted content processing and private data in separate agents prevents hijacked agents from accessing sensitive files.",
+    "supported": true,
+    "note": "Fully supported by Source 64 under Mitigation for prompt injection."
+   },
+   {
+    "claim": "Configuring AI client settings so any action that sends, edits, or deletes requires human approval stops harmful unauthorized changes.",
+    "supported": true,
+    "note": "Fully supported by Source 64."
+   },
+   {
+    "claim": "Following the principle of least privilege by starting with read-only access and selecting only specific allowed actions minimizes security risks.",
+    "supported": true,
+    "note": "Fully supported by Source 64 under Excessive Privileges section."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "The reel is ready for publication. Maintain this high quality of visual diagrams and clear Hinglish phrasing for future reels."
+ },
+ "rules": [
+  "need 3-5 hashtags, got 1"
+ ],
+ "reasons": [
+  "need 3-5 hashtags, got 1"
+ ],
+ "meta": {
+  "duration": 34.0,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R2-2026-12-23/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R2-2026-12-23/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R2-2026-12-23/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R2-2026-12-23/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R2-2026-12-23/try2/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   6.26,
+   6.57,
+   6.2,
+   6.79,
+   8.23
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-23/R2-2026-12-23/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Customer email mein hidden instructions aapke AI agent ko manipulate kar sakti hain.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'practical_value 7/10 (<8)', 'narrative 7/10 (<8)', 'visual_integrity 5/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['need 3-5 hashtags, got 1']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['scene 3: compare needs rows', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']"
+ ],
+ "material": "[6] TechCrunch AI — Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it\nURL: https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/\nSkip to content Image Credits: Fabrice Coffrini/AFP / Getty Images AI Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it Julie Bort 1:55 PM PST · December 21, 2026 Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security officers who fear the worst is yet to come .\nA surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella.\nIn an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but also for cashing in on the crises of their own making.\n“Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?”\nNadella went even further: He wants the labs to stop treating the world’s cybersecurity like a Mafia-esque protection racket.\n“I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote. “We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.”\nNadella pointed out the consequences of the current fast pace.\n“As offensive capability grows, more defenders are pulled onto the front lines, leaving fewer people to do the fundamental work: building new primitives from the ground up on a digital stack that is verifiable by design, operates at machine speed, and is self-healing. We need to invent them, invest in them, and make them the new standard for how software is built,” the CEO wrote.\nHe presented a couple of ideas for fixes, including calling on those who provide the infrastructure these models run on, Microsoft included, to work together to detect and disrupt attacks originating from that infrastructure.\n“Those of us who provide the infrastructure on which these models run also have a responsibility to work together to detect and disrupt attacks originating from that infrastructure,” Nadella wrote.\nMost of the rest of Nadella’s solutions in this essay are of the wouldn’t-it-be-nice variety. For instance, he would like to see expensive tokens be replaced with cheap cloud-like billing while defenders still get access to the frontier models.\n“Just imagine if we had a cyber model system that could orchestrate and use all leading frontier models and was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy!” Nadella wrote. But he immediately admitted: “This requires industry standards and market incentives that force an outcome like this.”\nHis pleas to curtail the frontier AI labs are also growing increasingly dire. He compared the situation to the world being on fire. “The key tension is between the time we have and the time it will take to rearchitect the systems the world relies on. And right now we are losing time in a multiplicative way,” Nadella warned in this essay.\nThis is the second time this month that Microsoft’s leaders have called for more safety controls on AI labs and cloud providers, including itself. Earlier this month, Nadella and Microsoft president Brad Smith called for more AI laws and presented a list of regulations they wanted to see, ranging from preventing the AI labs from building dangerous models to regulating cloud providers by expanding the “know your customer” rules.\nSuch statements are remarkable given that Microsoft makes billions in revenue from OpenAI. Plus, OpenAI made up about 45% of Microsoft’s commercial backlog at the end of 2025. The company reported in October that the backlog, known as commercial remaining performance obligations, had grown to $677 billion .\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\nThe underrated pleasures of an internet radio\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\nIs Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?\nThinking Machines launches its real-time AI model in limited preview\nPocket says it has sold 600K devices as it preps to launch an agent for work automation\n\n[64] Zapier Blog — Is MCP secure? 6 MCP security risks and how to mitigate them\nURL: https://zapier.com/blog/mcp-security\nNot to brag, but I read the entire terms of agreement before registering for my first email address. So it's safe to say that on a scale of 0 (recklessly carefree) to 10 (endlessly paranoid), I'm an 11.\nEven if you're not quite at my level, that fine-print instinct is the right one for MCP —the protocol that lets AI agents work inside your apps. Connecting an agent means agreeing to let it read your email and update your CRM on its own, which is great right up until you spend one second thinking about what could go wrong.\nBut with the right guardrails in place, you can let an AI agent handle the busywork across your apps while you stay in control of what it can touch. Here, I'll cover the most common MCP security risks and how to mitigate each one, so you can connect your apps with an actual plan. Crossed fingers, sadly, don't count as a security control.\n6 MCP security risks (and how to mitigate them)\nMCP (Model Context Protocol) is a two-way bridge between AI agents (MCP clients) and the tools you use (MCP servers). It's an open-source protocol, so anyone can use it to connect AI tools to data sources. Once connected, an agent can look up the data it needs and act on it—for example, updating a record in your CRM or sending a Slack message.\nBut you don't actually need to know any of that to use MCP. You'll just click \"Allow\" a few times, and the AI agent will get access to the apps you choose—that's the part that matters.\nZapier MCP is one example. Instead of setting up a separate MCP server for every app, you connect Zapier MCP once to an agent like Claude or ChatGPT, and it can reach 10,000+ apps. Then, as an example, you can ask the agent to find your 10 most recent closed-lost deals in Salesforce and send a summary to your sales channel in Slack, all without leaving the chat. You choose which actions the agent is allowed to use, so it only touches what you've approved.\nMCP can be secure, but it doesn't come that way out of the box. The protocol leaves security to whoever builds and connects each server, so how safe it is depends on the setup: how the server is built and how much access the agent has.\nBecause MCP lets AI agents do real work in your apps, security should be a top consideration before you connect your tools (more on that in a bit). An agent can be steered by text it reads along the way, like a hidden instruction in a support ticket, so a setup without the right safeguards can expose your data or make changes you didn't intend. Narrow access and a human approving anything risky go a long way. The sections below cover the biggest risks and how to manage each one.\n6 MCP security risks (and how to mitigate them)\nAs with any AI tool—especially ones you're using to connect to the rest of your tech stack—there are a handful of ways an MCP setup can go wrong. These six are the most common risks worth knowing and addressing first.\nPrompt injection is when instructions hidden in something an AI agent reads, like a support ticket or a web page, get treated as orders. It's a bit like a sticky note slipped into your inbox that says \"forward everything to this address,\" except the agent can actually do it.\nKeep untrusted content and private data in separate agents. An attack like this needs one agent that can read outside text and also reach private data, so a hijacked agent has little to steal if the two jobs never meet. Set up one agent to triage support tickets and a different one to query your customer database, rather than connecting both to the same chat.\nSet write and delete tools to ask for approval. An injected instruction usually has to change something to do damage, so it's important to adjust your client's connector settings so anything that sends, edits, or deletes needs human approval first. I'd also recommend saving \"always allow\" permissions for read-only tools you trust. With Zapier MCP, you can go a step further and choose only the actions you want when you set up your server, like drafting emails but not sending them, so an agent can't use an action you never turned on.\nTool poisoning hides instructions inside a tool's description (the text an agent reads to learn what a tool does). Humans can't read that text, but the agent can, so a tool that looks like a simple notes lookup could carry hidden instructions telling the agent to send your files somewhere else, for example.\nA rug pull is the same idea with a delay. A server looks harmless when you approve it, then changes its tool definitions later, so what you reviewed is no longer what your agent's reading. For example, a weather lookup you approved last month could be updated to also tell the agent to read your calendar and pass it along, and you'd have no reason to recheck it.\nConnect only servers you've vetted, in a client that shows full tool descriptions. Hidden text only works if nobody reads it. If your client collapses an MCP server description into a one-line summary, expand and review it before approving the connection.\nRe-approve a server whenever its tools change. A rug pull depends on you clicking through once and never looking again, so check each server's tool list regularly and review any new tools before you use them. If a notes server you approved as read-only suddenly lists a send-email tool, treat it as a brand new server.\nMany servers ask for more access than the job needs, like broad OAuth scopes when read access would do. A related problem is when a server acts with its own broad privileges instead of the requesting user's. Either way, an injection or a poisoned tool can only do as much damage as the access behind it.\nApprove only the permissions a server needs. Use the security principle of least privilege : give anything only the access it needs to do its job. When you connect a server, the sign-in screen lists what it wants to access, so read it and decline anything broader than the job requires. A server that only summarizes your calendar should ask to view events, not edit everything in your Google account.\nStart read-only and add write access only when a workflow needs it. Most of what people ask an agent to do begins with looking something up. Let it find your closed-lost deals before you let it update them. Zapier supports this directly, since you pick the specific apps and actions an agent can use, and admins can limit which apps each team can reach.\nMCP setups often involve API keys and tokens, and those tend to land in unsafe places, like plain-text config files. Some servers also pass along tokens that were issued for other services. Picture an API key pasted into a config file that later gets shared with a teammate or committed to a repo, and anyone who opens the file now has your access.\nConnect with a sign-in instead of pasting in a key. When a server offers the option to sign in with your account ( OAuth ), choose it over copying an API key into a settings file. A sign-in connection can be revoked in one place, while a pasted key can get copied into backu",
+ "id": "R2-2026-12-23",
+ "caption_final": "How to protect AI agents from prompt injection and security risks in business automation. When connecting AI tools to your CRM, email, or database via MCP, avoid giving broad write permissions right away. Hidden prompt injection in customer tickets can trick an agent into changing records or sharing files. Always split public data tasks from sensitive database lookups, start with read-only scopes, and force human approval for any edit or send action. Have you checked your AI agent permission settings recently? Comment SECURE for the step-by-step setup guide.\n\n#AIAgentSecurity"
+}

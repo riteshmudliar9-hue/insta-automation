@@ -10096,5 +10096,260 @@
   "media_id": "18619208500066724",
   "permalink": "https://www.instagram.com/p/DhPl1_zG1ur/",
   "published_at": "2026-12-22T13:39:33.297550+05:30"
+ },
+ {
+  "id": "R3-2026-12-23",
+  "kind": "reel",
+  "date": "2026-12-23",
+  "slot": "2026-12-23T21:00",
+  "dir": "output/2026-12-23/R3-2026-12-23/try3",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "How to automate daily business tasks using Zapier AI and Claude models. If you are manually copying customer emails or support messages into chat apps, you are losing speed. Zapier connects your AI assistant across 10,000+ business applications. For simple tasks like message classification, use Claude Haiku to keep operational costs low. For daily drafting, Claude Sonnet works well. Setting up automated Zaps handles recurring tasks in the background without manual effort. Have you tried connecting AI tools to your existing business software? Comment ZAPIER for the full setup guide.\n\n#Zapier #ClaudeAI #BusinessAutomation #AIWorkflows #WorkflowAutomation",
+  "topic": "The manual vs automated way to handle invoice notes",
+  "format": "manual_vs_auto",
+  "hook": "ChatGPT par customer data manually copy paste karna band karo.",
+  "keywords": [
+   "Zapier AI",
+   "Claude Haiku",
+   "business automation",
+   "AI assistant",
+   "task automation"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1798000354,
+  "log": [],
+  "dm_keyword": "ZAPIER",
+  "dm_text": "Here is your quick guide to automating business admin with AI tools: 1. Zapier Integration: Connect AI assistants to 10,000+ apps (free plan available, paid from $19.99/mo). Zapier runs on SOC 2-certified infrastructure. 2. Model Selection: Use Claude Haiku for fast, low-cost message routing. Use Claude Sonnet ($20/mo Pro plan) for daily drafting and standard analysis. Use Opus for complex reasoning tasks. 3. Automated Workflows: Convert repeating prompts into Zaps so background tasks run automatically without opening chat windows. Read more at https://zapier.com/blog/ai-personal-assistant and https://zapier.com/blog/claude-models",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "ChatGPT par customer data manually copy paste karna band karo, yeh bahut purana tarika ho chuka hai.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points directly at the camera with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"ChatGPT par customer data manually copy paste karna band karo, yeh bahut purana tarika ho chuka hai.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Zapier aapke AI assistant ko apps se connect karta hai aur repetitive steps automatically run ho jaate hain.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly and lowers his voice for emphasis. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Zapier aapke AI assistant ko apps se connect karta hai aur repetitive steps automatically run ho jaate hain.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Simple message routing ke liye Claude Haiku use karo, comment ZAPIER, main aapko automated setup DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and shrugs lightly while gesturing to the comment section. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Simple message routing ke liye Claude Haiku use karo, comment ZAPIER, main aapko automated setup DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[61] Zapier Blog — Claude models: Fable vs. Opus vs. Sonnet vs. Haiku\nURL: https://zapier.com/blog/claude-models\nAnthropic's Claude family has four primary models: Haiku , Sonnet , Opus , and Fable . (There's also Mythos , but the general public doesn't have access to that.) All four Claude models are incredibly capable. Even the smallest model, Haiku, is better than the best frontier models from two years ago. This makes teasing out the differences between them a challenge.\nBenchmarks are one tool to help. Zapier's AutomationBench , for example, tests AI agents on end-to-end workflow execution using real tools across different business functions. Each task drops an agent into an isolated environment (CRM records, inbox threads, calendars, and more), and it's built on real patterns from 2B+ monthly tasks across 3.7M companies.\nSo if you're looking for a comparison of quality across these Claude models, here's how each model's best-performing setting stacks up on AutomationBench 1.5, where a task only counts if the model gets it right on all five runs.\nBut I wanted to put all these models through my own tests. To do so, I used the same five prompts for each.\nCategorize 25 customer support messages into Billing, Bug, Feature Request, Account Access, or Other with a confidence score. The model had to return a JSON array, and there were a few ambiguous messages.\nAn impossible calendar scheduling puzzle. This wasn't about getting the right answer, but seeing how each model handled an unsolvable problem. Earlier models would have just silently changed the constraints or claimed success when they clearly had failed.\nRewrite a product announcement to less than 150 words while avoiding jargon and cutting any unsupported or overblown claims. It then had to explain what it had cut and why.\nAnalyze an annual report, terms of service, and privacy policy for contradictions and disagreements.\nBuild a Kanban board in a single HTML file with no external libraries. It had to list any requirements it couldn't meet.\nOf course, these tests aren't the only thing I'm basing this write-up on. I've been writing almost exclusively about AI for the past four years, I've spent hundreds of hours working with every Claude model, and my personal AI bill is at least $400/month. As well as some real-world results, I'll try to give you a practical framework for thinking about each model.\nTo make things simple, I used the Claude app for the tests, but all the models are available through Claude Code and the API too. (For advanced uses, Claude Code is normally the most suitable tool.)\nClaude Haiku vs. Sonnet vs. Opus vs. Fable at a glance\nClaude Sonnet: The conversational default\nClaude Haiku vs. Sonnet vs. Opus vs. Fable at a glance\nHigh-volume, repeatable tasks: classification, routing, real-time chat\nThe everyday default: chat, drafting, analysis\nWork and coding; the best balance of price and performance\nFrontier coding and long-running agentic work\nContext window: 1M context, 128K max output\nClaude Haiku is Anthropic's fastest and cheapest model, though that comes with a couple of caveats. Haiku is best for simple and repeatable tasks, like categorizing messages, routing support tickets, and powering the real-time chat layer of a customer service app where speed matters more than depth.\nHaiku is a reasoning model. The catch is that it isn't very good at it compared to the other Claude models. For tasks that are beyond its capabilities, it can fail without alerting you, and also take longer to get worse results than more advanced models.\nIn my opinion, Haiku is only worth using through the API (or for an automation). It's not a model you want to work with on a daily basis; you want to assign it a very specific and limited task that it does automatically.\nClaude Sonnet: The conversational default\nContext window: 1M context, 128K max output\nClaude Sonnet is a big step up from Haiku and a solid all-rounder. If you're on the free plan, it's the most advanced model you have access to. If you're on the $20/month Claude Pro plan or you want to conserve your token usage on a Max plan, it's a very good default model, especially through chat.\nI've also had good results getting Opus to delegate some coding tasks to Sonnet agents, but that's getting deep into the technical weeds.\nAll told, Sonnet is a useful and flexible model. If budget isn't an issue, Opus and Fable generally outperform it—though by how much depends on the task. For API use, it's capable of more advanced linguistic reasoning than Haiku. I use it to generate SEO briefs from search data, and it consistently gives solid results.\nContext window: 1M context, 128K max output\nOpus is only available to paid Claude subscribers (or through the API). For most people doing coding and development work, Opus at various different reasoning efforts will be the default model for essentially everything.\nRecently, I've used Opus through chat to analyze my blood work, find a paint color match available in Ireland for British Racing Green, fact-check articles I'm writing, and figure out if there's an open-source alternative to Bird Buddy I can build. Could Sonnet have got good results for these? Maybe, but Opus aced them all first time and quickly enough that it fits with my workflow.\nReally, for most people, Opus will hit the balance between good enough at everything and not so expensive to run that it wipes out your usage instantly that it will be the model you want to use in most cases. Sometimes, you'll be token constrained or need Fable's power, but Opus is the Claude model I default to 95% of the time.\nContext window: 1M context, 128K max output\nClaude Fable is great at frontier coding and advanced long-running tasks, but it's pricey.\nWhere I've found Fable especially useful is in planning code. I've used it to create implementation plans, or review implementation plans that I can then delegate to other models to actually run. I'll also use it to do targeted code and feature audits. I feel it gives you a huge amount of Fable's advantages without the astronomical usage costs.\nPart of the issue, I suspect, is that frontier models like Fable are trained to think hard about everything . Even simple tasks can turn into overwrought reasoning exercises, especially at higher reasoning levels.\nReally, Fable is a great model, but if you don't know for sure you need it for a specific task or have unlimited budget, Opus is the better default.\nOne quirk worth noting: you might end up using Opus anyway. Fable falls back to Opus when it detects a request that trips its safety guardrails. This includes some things around computer security, biology, and science and can be triggered by your prompt, the files you upload, or other details. It tells you when it happened, so it isn't hidden, but it's still worth understanding.\nClaude Haiku, Sonnet, Opus, and Fable all have legitimate use cases, though there's a huge amount of overlap in everyday capabilities. For lots of tasks, Fable and Opus don't significantly outperform Sonnet and Haiku. Of course, for more advanced tasks (especially cod\n\n[67] Zapier Blog — The 10 best AI personal assistant apps in 2027\nURL: https://zapier.com/blog/ai-personal-assistant\nWe independently review every app we recommend in our best apps lists. When you click some of the links on this page, we may earn a commission. Learn more .\nI have a tiny, extremely specific fantasy that involves opening my laptop, typing a sentence like \"please make this week less stupid,\" and watching my emails, calendar, and assorted loose ends quietly sort themselves out.\nI am not there yet. My inbox is a raccoon den with labels.\nBut thanks to AI personal assistants, a version of that dream is already here. These tools use artificial intelligence to help manage your daily tasks, schedule, emails, research, and other mundane admin tasks that would otherwise consume your entire existence. The best of them can take actions across multiple platforms, learn y",
+   "scenes": [
+    {
+     "purpose": "Hook user with the downside of manual data entry.",
+     "narration": "ChatGPT par customer data manually copy paste karna band karo.",
+     "on_screen": "Stop Manual Copy Paste",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Manual Way",
+     "right_label": "Auto Way",
+     "rows": [
+      {
+       "left": "Copy data to chat",
+       "right": "Connect 10000+ apps"
+      },
+      {
+       "left": "Slow manual entries",
+       "right": "Automated Zaps run"
+      }
+     ]
+    },
+    {
+     "purpose": "Highlight inefficiency in manual routing.",
+     "narration": "Manual entry mein fast support responses aur routing aasan nahi hoti.",
+     "on_screen": "High Volume Routing",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Haiku handles high volume tasks",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Introduce Zapier integration with apps.",
+     "narration": "Zapier aapke AI assistant ko 10,000 se zyada apps se connect karta hai.",
+     "on_screen": "Connect 10000+ Apps",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "App Event",
+      "Zapier Link",
+      "Claude AI",
+      "Auto Task"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Show actionable benefits of automated workflows.",
+     "narration": "Repetitive steps automatically run hote hain, chat window open kiye bina.",
+     "on_screen": "Automated Workflows",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Update CRM records",
+      "Draft email responses",
+      "Sync calendar events"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Compare AI models for specific business tasks.",
+     "narration": "Simple message routing ke liye Claude Haiku fast aur cheap option hai.",
+     "on_screen": "Fast and Affordable AI",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Claude Haiku",
+     "right_label": "Claude Opus",
+     "rows": [
+      {
+       "left": "Fast classification",
+       "right": "Deep reasoning"
+      },
+      {
+       "left": "Low cost routing",
+       "right": "Complex coding"
+      }
+     ]
+    },
+    {
+     "purpose": "Deliver payoff and single comment call to action.",
+     "narration": "Comment ZAPIER, main aapko automated setup ki complete guide DM kar dunga.",
+     "on_screen": "Comment ZAPIER for Guide",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Get the AI workflow guide",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "Stop Manual Data Entry",
+   "cta": "Comment ZAPIER for guide"
+  }
+ },
+ {
+  "id": "C1-2026-12-23",
+  "kind": "carousel",
+  "date": "2026-12-23",
+  "slot": "2026-12-23T09:00",
+  "dir": "output/2026-12-23/C1-2026-12-23/try3",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg"
+  ],
+  "caption": "Do you upload your monthly GST invoices or customer ledgers to ChatGPT for analysis? Stop. Most free AI tools use the information you provide to train their models. This means your private supplier rates or customer details could theoretically reappear in answers given to someone else. It is not just about security; it is about keeping your business advantage private. Always opt-out of data training in your account settings and strip out PII (Personally Identifiable Information) like phone numbers and GST IDs before dragging any file into a chat box. Which tool are you currently using for your business data analysis? Let me know in the comments.\n\n#SmallBusinessIndia #DataPrivacy #BusinessTips #TechForBusiness #AccountingIndia",
+  "topic": "Check if your Google account is using your history to train AI",
+  "format": "problem_fix",
+  "hook": "Stop AI from learning your private customer ledger data",
+  "keywords": [
+   "AI data privacy",
+   "business invoice security",
+   "ChatGPT privacy settings",
+   "small business data protection",
+   "customer ledger security"
+  ],
+  "scores": {
+   "hook": 9,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "status": "queued",
+  "produced_at": 1798000354,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

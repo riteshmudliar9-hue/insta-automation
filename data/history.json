@@ -1686,5 +1686,37 @@
   "status": "published",
   "media_id": "18619208500066724",
   "permalink": "https://www.instagram.com/p/DhPl1_zG1ur/"
+ },
+ {
+  "id": "R3-2026-12-23",
+  "date": "2026-12-23",
+  "kind": "reel",
+  "format": "manual_vs_auto",
+  "topic": "The manual vs automated way to handle invoice notes",
+  "hook": "ChatGPT par customer data manually copy paste karna band karo.",
+  "keywords": [
+   "Zapier AI",
+   "Claude Haiku",
+   "business automation",
+   "AI assistant",
+   "task automation"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-23",
+  "date": "2026-12-23",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Check if your Google account is using your history to train AI",
+  "hook": "Stop AI from learning your private customer ledger data",
+  "keywords": [
+   "AI data privacy",
+   "business invoice security",
+   "ChatGPT privacy settings",
+   "small business data protection",
+   "customer ledger security"
+  ],
+  "status": "queued"
  }
 ]
