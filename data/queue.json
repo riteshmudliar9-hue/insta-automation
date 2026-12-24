@@ -10406,7 +10406,7 @@
      "line": "Agar aap shop floor pe ChatGPT Voice use kar rahe ho, toh ye ek galti mat karo.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly towards the camera with a serious yet friendly expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Agar aap shop floor pe ChatGPT Voice use kar rahe ho, toh ye ek galti mat karo.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1101,
      "file": null,
      "got_msg": null
     },
@@ -10417,7 +10417,7 @@
      "line": "Counter pe jab do log ek sath bolte hain, tab ChatGPT Voice confuse ho jata hai.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Raises two fingers to emphasize two people talking at the same time. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Counter pe jab do log ek sath bolte hain, tab ChatGPT Voice confuse ho jata hai.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1102,
      "file": null,
      "got_msg": null
     },
@@ -10427,7 +10427,7 @@
      "cover": 2,
      "desc": "close-up of hands typing on a laptop beside paper invoices on a wooden counter",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of hands typing on a laptop beside paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1103,
      "file": null,
      "got_msg": null
     },
@@ -10438,7 +10438,7 @@
      "line": "Shop noise se bachne ke liye headset pehno. Comment VOICE, main aapko setup list DM kar dunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Smiles warmly and points directly towards the viewer. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Shop noise se bachne ke liye headset pehno. Comment VOICE, main aapko setup list DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1104,
      "file": null,
      "got_msg": null
     }
@@ -10535,7 +10535,9 @@
    ],
    "composed_from": null,
    "hook_title": "ChatGPT Voice Big Mistake",
-   "cta": "Comment VOICE for setup list"
+   "cta": "Comment VOICE for setup list",
+   "prompts_sent": true,
+   "prompts_sent_at": 1798126165
   }
  },
  {
