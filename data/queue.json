@@ -10358,5 +10358,227 @@
   "media_id": "18011907569791682",
   "permalink": "https://www.instagram.com/p/DhSJomOG6Is/",
   "published_at": "2026-12-23T13:30:53.748271+05:30"
+ },
+ {
+  "id": "R2-2026-12-24",
+  "kind": "reel",
+  "date": "2026-12-24",
+  "slot": "2026-12-24T21:00",
+  "dir": "output/2026-12-24/R2-2026-12-24/try3",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "How to use ChatGPT Voice on busy Indian shop floors without transcription errors. OpenAI reported a nearly 7X jump in ChatGPT Voice usage in India, with new Indian English accents added to its 41 voice options. While it helps with hands-free queries and file analysis, the model gets confused when multiple people talk simultaneously on a noisy counter. To avoid bad dictation, use a close-range headset microphone. Also remember that ChatGPT Voice stores audio recordings linked to your chat history for 30 days. Have you tried dictating stock or invoice notes with voice AI in your shop? Comment VOICE for the complete testing guide.\n\n#ChatGPTVoice #SmallBusinessIndia #AIVoiceAssistant #ShopAutomation",
+  "topic": "Real-world test of top AI voice assistants in noisy Indian shop and warehouse environments",
+  "format": "tool_test",
+  "hook": "Shop floor pe ChatGPT Voice use kar rahe ho? Ye galti mat karo.",
+  "keywords": [
+   "ChatGPT Voice India shop floor",
+   "AI voice assistant background noise",
+   "ChatGPT Voice limits Indian accent",
+   "Voice AI dictation retail counter",
+   "OpenAI GPT Live voice test"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1798087161,
+  "log": [],
+  "dm_keyword": "VOICE",
+  "dm_text": "Here is the summary of ChatGPT Voice limits and setup checks for shop environments:\n1. Multi-Speaker Limit: ChatGPT Voice gets confused when multiple people talk at the same time. Use a headset mic near noisy counters.\n2. Audio Retention: Voice recordings are saved alongside chat history for 30 days.\n3. Regional Support: OpenAI's GPT-Live-1.2 added Indian English accents, expanding total options to 41 voices across 11 languages.\n4. App Access: Works across Web, iOS, Android, macOS, Windows, and CarPlay.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Agar aap shop floor pe ChatGPT Voice use kar rahe ho, toh ye ek galti mat karo.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly towards the camera with a serious yet friendly expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Agar aap shop floor pe ChatGPT Voice use kar rahe ho, toh ye ek galti mat karo.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Counter pe jab do log ek sath bolte hain, tab ChatGPT Voice confuse ho jata hai.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Raises two fingers to emphasize two people talking at the same time. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Counter pe jab do log ek sath bolte hain, tab ChatGPT Voice confuse ho jata hai.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of hands typing on a laptop beside paper invoices on a wooden counter",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of hands typing on a laptop beside paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Shop noise se bachne ke liye headset pehno. Comment VOICE, main aapko setup list DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Smiles warmly and points directly towards the viewer. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Shop noise se bachne ke liye headset pehno. Comment VOICE, main aapko setup list DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[60] Zapier Blog — The 6 best AI voice assistants in 2027\nURL: https://zapier.com/blog/ai-voice-assistants\nI talk to AI a lot. Sometimes, I use it for mundane tasks like setting cooking timers or dictating texts. Other times, I use it to settle 20-minute arguments with my friends about whether the rice or the fish is the most important part of sushi (it's the rice—look it up, John).\nAI also talks to me a lot. I'm convinced I'm living in some dystopian Truman Show where every business number I dial connects me to a lifeless AI receptionist that takes my profanities as glowing feedback. (In fairness, a few have been so good I didn't notice until the end of the call.)\nThat's kind of the deal with AI voice assistants now. Some of them do your general bidding, like turning off the lights when you're too comfortable on the couch to move. Others pick up calls for a business and log every conversation before a human ever gets involved.\nI decided to lump both types into one harmonious group. After countless hours of research and testing (and a few expletive-laden rants), I settled on the best AI voice assistants on the market today. Whether you want something to take orders or take your calls, you'll find it here.\nGoogle Gemini (Gemini Live) for Google app users\nSynthflow AI for multi-location businesses\nAn AI-powered voice assistant is a conversational tool that can understand what you say and the context around it, reason through a request, and reply out loud in real time. In human terms: it's software you can talk to that talks back and (ideally) does something useful along the way.\nOlder assistants worked off a fixed list of commands, kind of like a dog. They understood the equivalent of \"let's go for a walk\" or \"roll over,\" but would cock their heads to the side at anything beyond that. Newer ones can follow a rambling question, handle follow-ups, and let you interrupt them mid-sentence without nervously glancing around for an adult to help.\nAs I mentioned up top, there are now two broad types of AI voice assistants:\nPersonal assistants work for you. LLM-based tools like ChatGPT Voice (and Skydive), Gemini Live, Alexa+, and Siri help you look things up, manage your schedule, or run your home. If you own a smartphone, you already have some kind of voice assistant AI in your pocket.\nBusiness voice agents work for your company by talking to your customers. Tools like Retell AI and Synthflow put an AI agent on your phone line to answer calls around the clock, book appointments, and qualify leads before handing the conversation (and the notes) to your team.\nWhat makes the best AI-powered voice assistant?\nOur best apps roundups are written by humans who've spent much of their careers using, testing, and writing about software. Unless explicitly stated, we spend dozens of hours researching and testing apps, using each app as it's intended to be used and evaluating it against the criteria we set for the category. We're never paid for placement in our articles from any app or for links to any site—we value the trust readers put in us to offer authentic evaluations of the categories and apps we review. For more details on our process, read the full rundown of how we select apps to feature on the Zapier blog .\nPicking the best AI voice assistant is tricky when half the contenders want to help you run your day, and the other half want to answer your company's phones. But once I dug into both, I realized that the things that make an AI voice assistant truly great are pretty much the same.\nSo, regardless of use case, I held every tool to the same five criteria:\nAccurate speech understanding: A good voice assistant gets what you said the first time, even with a Southern drawl, a barking dog in the background, or the inclusion of industry jargon. Having to repeat yourself is the fastest way to make someone break out the naughty words (ask me how I know).\nFast, natural conversations: Talking to a voice assistant should feel like talking to a person. That means minimal lag, a voice that doesn't sound like a 1999 dial tone, and the ability to handle follow-ups, interruptions, and mid-sentence pivots without losing the thread.\nReliable task completion: The best assistants complete the tasks you give them. They turn off the lights, book the appointment, or log the call in your CRM, and they do it the same way every time.\nIntegrations and setup: A voice assistant can't do much for you if it can't get into the apps you use. Whether that's native support on your phone or pre-built connections to your calendar, CRM, and Zapier, the best options fit into your existing workflow without needing an engineering team just to get started.\nPrivacy and data controls: Anything that's always listening should make it easy to see what it records, opt out of model training, and delete what you don't want kept. For business voice agents, I also looked for compliance standards like SOC 2 and HIPAA, since your customers' phone calls are on the line.\nGPT-Live voice chats, plus Skydive to operate your Mac by voice\nFree plan available; paid plans from $8/month (Skydive requires Pro or Business Premium)\nWorks with Gmail, Calendar, Drive, Tasks, and Keep mid-conversation\nFree plan available; paid plans from $4.99/month\nBooks repairs, reservations, rides, and groceries for you\nFree plan available (text chat); full Alexa+ free with Prime or $19.99/month\nFinds your photos, emails, and notes without Apple storing your data\nNo-code agent builder with full API access for developers\nRuns inside phone systems you already use, like Five9, Zoom, and RingCentral\nBest AI voice assistant for voice-powered work\nOpenAI (Web, iOS, Android, macOS, Windows)\nYou can interrupt it mid-answer, just like a real conversation (ChatGPT Voice)\nWorks almost anywhere: web, phone, desktop, even CarPlay (ChatGPT Voice)\nLets ChatGPT operate your Mac while you talk to it (Skydive)\nGets confused when more than one person is talking (ChatGPT Voice)\nKeeps voice audio with your chat for 30 days (ChatGPT Voice)\nMac-only and requires a Pro or Business Premium plan (Skydive)\nChatGPT Voice is the OpenAI incumbent. It's a voice assistant you can talk to across a multitude of media, and unlike Siri or Alexa+, it isn't tied to a specific phone, speaker, or ecosystem.\nGPT-Live (the model behind ChatGPT's voice conversations) is the brains of the operation. It listens and speaks at the same time, so you can cut it off mid-answer, keep rambling while it responds, or ask for the short version. It's a great sparring partner for brainstorming, interview prep, language practice, or real-time translation. Every response also shows up as text in the chat, so you can scroll back later and find the idea you had five minutes into your now 30-minute diatribe.\nIt's a little more than just a personal therapist and hypeLLM, however. ChatGPT Voice can search the web, tap into ChatGPT's memory, take images or typed messages without ending the call, and work with your connected apps. This was actually pretty cool for me: I had ChatGPT open in another window while I worked, and I was a\n\n[76] Inc42 — Time Spent On ChatGPT Voice In India Rises Nearly 7X In 2026: OpenAI\nURL: https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai/\nTime Spent On ChatGPT Voice In India Rises Nearly 7X In 2026: OpenAI --> tag --> Skip to content Time Spent On ChatGPT Voice In India Rises Nearly 7X In 2026: OpenAI --> SHARE Share on Facebook\nSUMMARY Indian users spent nearly 7X as much time on ChatGPT Voice in 2026 compared with 2025, according to OpenAI\nPreparation and practice accounted for over 60% of education and learning interactions on Voice in India.\nShopping-related messages more than doubled, while electronics accounted for around 45% of product research requests\nAdded to Saved Stories in Login VIEW SAVED STORIES\nIndian users spent nearly seven times as much time on ChatGPT Voice in 2026 compared with 2025, according to OpenAI’s India editi",
+   "scenes": [
+    {
+     "purpose": "Hook and problem highlight",
+     "narration": "Shop floor pe ChatGPT Voice use kar rahe ho? Ye galti mat karo.",
+     "on_screen": "ChatGPT Voice Limit",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Multiple Speaker Conflict",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Usage context in India",
+     "narration": "India me ChatGPT Voice usage 7X badh chuka hai aur 41 voices available hain.",
+     "on_screen": "7X Usage Growth",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "7X India usage growth",
+      "41 global voices added",
+      "Indian English voices live"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Core practical limitation",
+     "narration": "Par jab counter pe ek sath do log bolte hain, GPT Voice confuse ho jata hai.",
+     "on_screen": "Counter Noise Issue",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "Multiple voices overlapping",
+      "AI gets confused",
+      "Transcription errors"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Practical workaround and privacy check",
+     "narration": "Noise se bachne ke liye headset use karo aur 30 days audio retention yaad rakho.",
+     "on_screen": "Shop Floor Fix",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Open Shop Mic",
+     "right_label": "Headset Mic",
+     "rows": [
+      {
+       "left": "Picks secondary voices",
+       "right": "Isolates primary speaker"
+      },
+      {
+       "left": "Confuses voice model",
+       "right": "Clean text output"
+      }
+     ]
+    },
+    {
+     "purpose": "Payoff and comment hook",
+     "narration": "Voice AI testing limits aur audio privacy check karne ke liye Comment VOICE, main list DM kar dunga.",
+     "on_screen": "Comment VOICE",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Get Voice AI Checklist",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "ChatGPT Voice Big Mistake",
+   "cta": "Comment VOICE for setup list"
+  }
+ },
+ {
+  "id": "C1-2026-12-24",
+  "kind": "carousel",
+  "date": "2026-12-24",
+  "slot": "2026-12-24T09:00",
+  "dir": "output/2026-12-24/C1-2026-12-24/try1",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "Customer-facing AI bots are great for WhatsApp orders, but they can be tricked into giving away your margins. If a buyer figures out how to prompt-engineer your bot, they might secure wholesale rates intended only for distributors. Before you deploy, act like a 'red-teamer' and try to break your own bot's logic. If it cracks, re-write your system prompt to strictly define pricing boundaries. Remember, modern models can attempt to hide their own rule-breaking behavior, so don't assume a 'benign' looking chat log means the bot is acting safely. What is the most common 'trick' a customer has tried to use to get a discount in your shop?\n\n#businessautomation #whatsappmarketing #smallbusinessindia #aiethics #businessgrowth",
+  "topic": "3 Red-team tests to run on your customer WhatsApp AI bot before deploying it to real buyers",
+  "format": "problem_fix",
+  "hook": "3 tests to prevent your AI bot from leaking prices",
+  "keywords": [
+   "AI chatbot security",
+   "customer bot pricing",
+   "prevent AI discounts",
+   "small business AI",
+   "WhatsApp business automation"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1798087161,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

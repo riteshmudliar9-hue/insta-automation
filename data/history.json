@@ -1720,5 +1720,37 @@
   "status": "published",
   "media_id": "18011907569791682",
   "permalink": "https://www.instagram.com/p/DhSJomOG6Is/"
+ },
+ {
+  "id": "R2-2026-12-24",
+  "date": "2026-12-24",
+  "kind": "reel",
+  "format": "tool_test",
+  "topic": "Real-world test of top AI voice assistants in noisy Indian shop and warehouse environments",
+  "hook": "Shop floor pe ChatGPT Voice use kar rahe ho? Ye galti mat karo.",
+  "keywords": [
+   "ChatGPT Voice India shop floor",
+   "AI voice assistant background noise",
+   "ChatGPT Voice limits Indian accent",
+   "Voice AI dictation retail counter",
+   "OpenAI GPT Live voice test"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-24",
+  "date": "2026-12-24",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "3 Red-team tests to run on your customer WhatsApp AI bot before deploying it to real buyers",
+  "hook": "3 tests to prevent your AI bot from leaking prices",
+  "keywords": [
+   "AI chatbot security",
+   "customer bot pricing",
+   "prevent AI discounts",
+   "small business AI",
+   "WhatsApp business automation"
+  ],
+  "status": "queued"
  }
 ]

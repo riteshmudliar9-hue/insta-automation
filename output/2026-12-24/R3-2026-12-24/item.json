@@ -1,0 +1,277 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using specialized financial AI models to screen B2B buyer credit risk before extending credit",
+  "angle": "Protect your cash flow by analyzing new B2B client financial filings and payment track records using advanced reasoning models.",
+  "audience_problem": "Traders suffer heavy bad-debt losses by offering credit terms to new clients without proper background financial checks.",
+  "format": "problem_fix",
+  "medium": "both",
+  "source_ids": [
+   41,
+   83
+  ],
+  "evergreen": true,
+  "keywords": [
+   "credit assessment",
+   "b2b lending",
+   "financial reasoning",
+   "gpt-6.3 astra",
+   "risk mitigation"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.39
+ },
+ "piece": {
+  "hooks": [
+   "Naye B2B client ko credit dene se pehle ye dekho.",
+   "Purani report se client credit risk catch nahi hota.",
+   "Client ko udhaar dene se pehle financial AI check kaise karein.",
+   "Client credit risk checking ke waqt ye galti mat karo.",
+   "Bad debt se bachne ke liye AI credit analysis use karo."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets B2B business owners facing credit risk on new buyers, creating immediate curiosity without clickbait.",
+  "title": "Screen B2B Client Credit Risk with Financial AI",
+  "scenes": [
+   {
+    "purpose": "Hook the audience with a real B2B credit risk problem.",
+    "narration": "Naye B2B client ko credit dene se pehle ye dekho.",
+    "on_screen": "B2B Credit Risk Check",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Avoid B2B Bad Debts",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain why static credit checks fail.",
+    "narration": "Sirf pichhla repayment score dekh ke credit dena risky ho sakta hai.",
+    "on_screen": "Traditional Score Drift",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Past scores miss current drift",
+     "Hidden debt stays unnoticed",
+     "Conditions change rapidly"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show how financial AI scans complex documents.",
+    "narration": "Financial AI models filings aur footnotes se full context read karte hain.",
+    "on_screen": "Deep Financial Search",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Read complex filings",
+     "Scan hidden footnotes",
+     "Evaluate debt status"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Compare manual scorecards with AI pattern tracking.",
+    "narration": "AI repayment sequence aur segment changes ko jaldi alert kar deta hai.",
+    "on_screen": "Pattern vs Static Score",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Scorecard",
+    "right_label": "AI Credit Model",
+    "rows": [
+     {
+      "left": "Broad static checks",
+      "right": "Segment-wise alerts"
+     },
+     {
+      "left": "Missed footnote data",
+      "right": "Full document context"
+     }
+    ]
+   },
+   {
+    "purpose": "State the non-negotiable credit decision rule.",
+    "narration": "Har credit driver ka real economic reason hona zaroori hai.",
+    "on_screen": "Credit Decision Rules",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Verify economic reason",
+     "Set firm exposure limits",
+     "Test across full cycle"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Deliver payoff and trigger DM comment hook.",
+    "narration": "Comment CREDIT, main aapko B2B credit check checklist DM kar dunga.",
+    "on_screen": "Comment CREDIT for Checklist",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Credit Checklist DM",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to screen B2B buyer credit risk using financial AI models before giving credit terms.\n\nWhen extending credit to new B2B clients, relying only on old repayment scores or basic income figures can lead to heavy bad debts. Financial AI models like GPT-6.3 Astra scan complex financial filings and hidden footnotes to check actual debt status and refinancing details. AI also tracks repayment sequence patterns across micro-segments to spot financial stress early. But remember: never rely on score alone. Set firm exposure limits and ensure every risk driver has a clear economic reason.\n\nWhich credit check steps do you currently use for new B2B buyers?\n\nComment CREDIT for the B2B credit screening checklist.",
+  "hashtags": [
+   "#B2BCredit",
+   "#CreditRisk",
+   "#BusinessAutomation",
+   "#FintechAI",
+   "#SmallBusinessIndia"
+  ],
+  "keywords": [
+   "B2B credit risk",
+   "AI credit scoring",
+   "financial reasoning",
+   "GPT 6.3 Astra",
+   "payment terms"
+  ],
+  "claims": [
+   {
+    "claim": "GPT-6.3 Astra brings improvements in financial reasoning and searches details buried in complex filings and footnotes.",
+    "source_id": 41
+   },
+   {
+    "claim": "Credit models trained on past data can break when economic conditions change.",
+    "source_id": 83
+   },
+   {
+    "claim": "AI models can watch micro-segments and alert drift in repayment behaviour earlier than broad traditional scorecards.",
+    "source_id": 83
+   },
+   {
+    "claim": "Every major driver in credit risk assessment requires a clear economic reason behind it.",
+    "source_id": 83
+   },
+   {
+    "claim": "Firm limits on exposure must apply regardless of what an AI credit score says.",
+    "source_id": 83
+   }
+  ],
+  "dm_keyword": "CREDIT",
+  "dm_text": "Here is your B2B Credit Risk Screening Checklist:\n\n1. Deep Document Check: Use financial AI tools (like GPT-6.3 Astra) to scan client financial filings and footnotes for hidden debt or refinanced loans.\n2. Economic Logic Test: Ensure every risk driver used in your evaluation has a clear economic reason, not just an unexplained correlation.\n3. Micro-Segment Drift: Monitor repayment behavior in small customer segments to catch financial stress weeks early.\n4. Sequence Analysis: Look at the timing and order of repayments, not just total debt figures.\n5. Hard Exposure Limits: Enforce fixed credit limits regardless of how high the AI score is."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "GPT-6.3 Astra brings improvements in financial reasoning and searches details buried in complex filings and footnotes.",
+    "supported": true
+   },
+   {
+    "claim": "Credit models trained on past data can break when economic conditions change.",
+    "supported": true
+   },
+   {
+    "claim": "AI models can watch micro-segments and alert drift in repayment behaviour earlier than broad traditional scorecards.",
+    "supported": true
+   },
+   {
+    "claim": "Every major driver in credit risk assessment requires a clear economic reason behind it.",
+    "supported": true
+   },
+   {
+    "claim": "Firm limits on exposure must apply regardless of what an AI credit score says.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4: The comparison table is slightly cramped; ensure the text in the 'Manual Scorecard' and 'AI Credit Model' columns remains legible on mobile screens.",
+   "Scene 6: The subtitle 'check checklist DM kar dunga' is slightly repetitive compared to the on-screen text."
+  ],
+  "issues": [
+   "The transition between the technical AI explanation (GPT-6.3) and the general credit risk advice (YourStory source) is a bit abrupt.",
+   "The reel assumes the user has access to enterprise-grade AI tools, which might be out of reach for some small business owners."
+  ],
+  "fix_instructions": "1. In Scene 4, increase the font size of the table rows slightly to ensure readability. 2. In Scene 6, change the narration to 'Comment CREDIT, main aapko ye checklist DM kar dunga' to avoid repeating the word 'check'/'checklist' too close together. 3. Add a brief disclaimer or a small text overlay in the caption that these AI tools are typically for larger financial teams, but the principles of 'economic logic' and 'micro-segment monitoring' apply to all businesses."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 33.9,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-24/R3-2026-12-24/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-24/R3-2026-12-24/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-24/R3-2026-12-24/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-24/R3-2026-12-24/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-24/R3-2026-12-24/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-24/R3-2026-12-24/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.65,
+   5.65,
+   6.64,
+   6.11,
+   5.05,
+   5.75
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-24/R3-2026-12-24/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Naye B2B client ko credit dene se pehle ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 6, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']"
+ ],
+ "material": "[41] OpenAI News — The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\nURL: https://openai.com/index/chatgpt-financial-services-updates\nThe new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI OpenAI December 22, 2026\nStronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\nShare Earlier this month, we released GPT‑6.3 Astra ⁠ , which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents.\nToday, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.\nThrough our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day.\nStronger financial reasoning with GPT‑6.3 Astra\nFinancial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance.\nWe evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.\nFinancial research often requires finding and connecting information scattered across hundreds of pages of filings, earnings call transcripts, and investor presentations. A single footnote can materially change an analyst’s understanding of a company’s financial position. For example, a company’s annual report might show $800 million in debt coming due the following year. A footnote in a subsequent quarterly filing could reveal that $500 million of that debt has since been refinanced, extending its maturity by five years. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs.\nWe’ve built a new financial search index on the same infrastructure that powers ChatGPT’s web search. Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT to find relevant information, including details buried in lengthy filings and footnotes.\nWe also trained GPT‑6.3 Astra to search our financial index more effectively. Through tasks drawn from real financial transactions, the model learned to find and reconcile information across financial documents to reason through complex financial questions.\nTo measure the impact of the new search index, we evaluated GPT‑6.3 Astra using both the previous and updated indexes on two external benchmarks, FrontierFinance and Vals AI’s Finance Agent v2.1. On both benchmarks, GPT‑6.3 Astra scored higher with the new index at all five reasoning effort levels we tested.\nAlongside improvements in reasoning and search, we’re introducing new tools and financial datasets to help teams research companies, evaluate investment opportunities, and prepare for client conversations.\nFind companies that meet your investment criteria\nWith Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures.\nPrepare for client conversations from your inbox\nEmail with ChatGPT lets investment bankers forward a lender’s original and revised term sheets and receive a side-by-side comparison in their inbox. ChatGPT can highlight changes in interest rates, fees, and borrowing limits, helping bankers identify terms worth discussing with their clients.\nContinue your analysis across ChatGPT and Office\nWe’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history, skills, plugins, account memory, and smart suggested prompts. An analyst can research a company in ChatGPT, then pick up the conversation in Excel to test how slower revenue growth would affect its valuation or in PowerPoint to prepare a client presentation using their firm’s templates.\nWith Earnings Calls & Live Events, equity researchers can jump from a line in an earnings transcript to the corresponding moment in the recording. Before revising a revenue forecast, they can replay management’s comments about a delayed order to check whether the company confirmed a new shipping date or simply provided an estimate.\nWe’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, Quartr, Crunchbase, Nasdaq, FMP, and Fiscal.ai.\nLSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences.\nGrata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets.\nConnect your existing financial data and tools\nChatGPT’s directory includes more than 10,000 plugins. Beyond the financial data built into ChatGPT for Financial Services, we’re working with S&P Global, MSCI, Moody’s, and others to let teams use their ChatGPT sign-in to access data covered by their firm’s existing subscriptions.\nThe expanded Datasite integration lets authorized deal teams open and analyze diligence documents from within ChatGPT via their MCP connection to Datasite, which ensures access permissions and keeps the content securely within Datasite.\nAdministrators can control which apps and data sources employees can access, choose which actions teams can take by role, and publish approved templates for Excel and PowerPoint. Firms can also use separate work\n\n[83] YourStory — AI-powered lending: Improving credit decisions through machine learning\nURL: https://yourstory.com/2026/12/ai-powered-lending-improving-credit-decisions-through-machine-learning\nAI-powered lending: Improving credit decisions through machine learning | YourStory Sidebar is Loading... ADVERTISEMENT Artificial intelligence (AI) and machine learning (ML) have given lenders a clearer and earlier view of their borrowers than any scorecard before them. Three criticisms come up most often: models trained on the past break when conditions change, their decisions can be biased, and they make it too easy to lend to people who are already heavily leveraged.\nEach is a real risk, and each has a practical answer. Testing models on periods they have never seen catches a change in conditions early. Checking what a model has learned against credit logic catches bias. And firm limits on exposure apply whatever the score says. With these in place, AI strengthens traditional ML, and every decision can still be explained.\nAI sees change earlier, and in finer detail\nA model only works as long as today's applicants look like the people it learned from. Most lenders track a handful of broad segments, so they notice drift only when it is large enough to move the overall numbers. AI agents can watch hundreds of smaller segments, split by channel, location, profession, bureau score, income and existing obligations. When one starts to move, agents alert within weeks, and policy can be tightened for that segment alone.\nLenders who watch their applicant mix this closely can respond early, while a model is still performing well, and adjust policy only where it is needed.\nGold loans are another example. Auctions are in the news now, but the first signs appeared a year earlier, when borrowers who had missed payments on unsecured loans started taking new gold loans. Lenders who read these patterns early can adjust policy for the segments involved and serve everyone else as usual.\nModels learn patterns; credit needs reasons\nSome signals predict default well but have no credit logic behind them. Device type is a good example. The difference in default rates between iPhone and Android users can be as large as the difference between a median and an 80th-percentile bureau score. Such a signal mostly stands in for income; borrowers can game it, and it stops working once people learn about it.\nThe opposite mistake is also costly: dropping a proven credit rule because a model disagrees with it. Lenders can avoid both by asking two questions of every major driver. Is there an economic reason behind it? And does it hold across vintages? If a signal cannot be explained, it is best treated as temporary.\nTrust embeddings, but explain every decision\nAn embedding is a short list of numbers that sums up a borrower's entire credit history. The model learns these numbers from millions of past histories, so borrowers who behave alike end up with similar numbers. Because an embedding takes in the order and timing of events, not just the totals, it can tell a borrower who is recovering from one who is slipping. It also picks up patterns that an analyst would not think to build by hand.\nThe criticism is about what gets lost along the way. The numbers capture the pattern but not the facts behind it, such as how much was borrowed, from which lender and why. None of the numbers means anything on its own, which makes bias and drift harder to spot.\nThat is why embeddings work best as inputs to a model, not as the final decision. They should sit inside a model that follows basic credit logic and firm policy limits, with reason codes a borrower can understand. Not every weight in a model can be explained, but every decision can.\nBias: what the model learns, and how we keep it honest\nLeverage and loan stacking rarely show up in a single bureau check. A borrower can be paying every lender on time while their total debt grows faster than their income.\nA model trained during a good period may see such borrowers as low risk, simply because they are still paying. Three controls help. First, AI can look for patterns a scorecard cannot see, such as whether repayments come from income or from the next loan. Second, risk is better judged on behaviour over a longer period, well beyond the first few EMIs. Third, training data should cover a full business cycle, not just the most recent quarters.\nOn tabular credit data, gradient-boosted tree models have done better than deep learning for about a decade. Traditional ML is good at ranking borrowers from well-defined features, while AI is better at reading sequences and context. Neither is enough on its own.\nAdding AI to traditional ML can improve how accurately a model ranks borrowers, which is usually measured by AUC (area under the curve). The practical test is whether a lender can approve the same number of borrowers at a lower credit cost.\nAI helps lenders see change earlier, whether in one small segment or in a single repayment pattern, and it makes traditional ML models better at picking borrowers. Those gains last only if the right controls are in place. Every major driver needs an economic reason, firm limits apply whatever the score says, and models are built and tested across business cycles. With those controls, AI supports better credit decisions, and credit teams remain responsible for them.\nThe author is Co-founder & Chief Data & Analytics Officer, Kissht, a digital lending platform.\n(Disclaimer: The views and opinions expressed in this article are those of the author and do not necessarily reflect the views of YourStory.)\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us Artificial intelligence (AI) and machine learning (ML) have given lenders a clearer and earlier view of their borrowers than any scorecard before them. Three criticisms come up most often: models trained on the past break when conditions change, their decisions can be biased, and they make it too easy to lend to people who are already heavily leveraged.\nEach is a real risk, and each has a practical answer. Testing models on periods they have never seen catches a change in conditions early. Checking what a model has learned against credit logic catches bias. And firm limits on exposure apply whatever the score says. With these in place, AI strengthens traditional ML, and every decision can still be explained.\nAI sees change earlier, and in finer detail\nA model only works as long as today's applicants look like the people it learned from. Most lenders track a handful of broad segments, so they notice drift only when it is large enough to move the overall numbers. AI agents can watch hundreds of smaller segments, split by channel, location, profession, bureau score, income and existing obligations. When one starts to move, agents alert within weeks, and policy can be tightened for that segment alone.\nLenders who watch their applicant mix this closely can respond early, while a model is still performing well, and adjust policy only where it is needed.\nGold loans are another example. Auctions are in the news now, but",
+ "id": "R3-2026-12-24",
+ "caption_final": "How to screen B2B buyer credit risk using financial AI models before giving credit terms.\n\nWhen extending credit to new B2B clients, relying only on old repayment scores or basic income figures can lead to heavy bad debts. Financial AI models like GPT-6.3 Astra scan complex financial filings and hidden footnotes to check actual debt status and refinancing details. AI also tracks repayment sequence patterns across micro-segments to spot financial stress early. But remember: never rely on score alone. Set firm exposure limits and ensure every risk driver has a clear economic reason.\n\nWhich credit check steps do you currently use for new B2B buyers?\n\nComment CREDIT for the B2B credit screening checklist.\n\n#B2BCredit #CreditRisk #BusinessAutomation #FintechAI #SmallBusinessIndia"
+}

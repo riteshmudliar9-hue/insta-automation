@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-24",
+ "tag": "2026-12-24",
+ "pilot": false,
+ "sources": 89,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Using ChatGPT Voice hands-free mode for busy shop counter ledger entry and quick stock notes",
+   "format": "manual_vs_auto",
+   "total": 8.78,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "3 Red-team tests to run on your customer WhatsApp AI bot before deploying it to real buyers",
+   "format": "problem_fix",
+   "total": 8.71,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Real-world test of top AI voice assistants in noisy Indian shop and warehouse environments",
+   "format": "tool_test",
+   "total": 8.58,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Using specialized financial AI models to screen B2B buyer credit risk before extending credit",
+   "format": "problem_fix",
+   "total": 8.39,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Vibe-coding custom internal operational apps in 1 day with AI prompts without hiring developers",
+   "format": "case_study",
+   "total": 8.22,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Agent-to-agent coordination (Meta Muse Network) for automated vendor price comparisons",
+   "format": "demo",
+   "total": 8.2,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 7,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Matching Claude AI model tiers to shop tasks to stop overpaying for simple API calls",
+   "format": "manual_vs_auto",
+   "total": 8.14,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Replacing resume screening with practical AI-generated skill tests for small business hiring",
+   "format": "tutorial",
+   "total": 7.92,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Using real-time AI finance assistants to track raw material market volatility on mobile",
+   "format": "tool_test",
+   "total": 7.77,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Setting up smart AI model routing in Zapier to slash workflow automation bills",
+   "format": "tutorial",
+   "total": 7.7,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "4 Security checks for safe Model Context Protocol (MCP) deployment on shop database connectors",
+   "format": "checklist",
+   "total": 7.66,
+   "scores": {
+    "relevance": 7,
+    "novelty": 9,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "Using mobile AI coding agents to fix live client site bugs straight from your phone",
+   "format": "tool_test",
+   "total": 7.65,
+   "scores": {
+    "relevance": 7,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 7,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "ClickUp AI vs Asana AI: Which project management tool actually automates work for trade teams?",
+   "format": "manual_vs_auto",
+   "total": 7.45,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 7,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "Sandboxing autonomous AI agents to prevent accidental system deletion or unwanted actions",
+   "format": "checklist",
+   "total": 7.18,
+   "scores": {
+    "relevance": 7,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 5
+   }
+  }
+ ],
+ "rejected_ideas": [],
+ "items": [
+  {
+   "id": "R1-2026-12-24",
+   "kind": "reel",
+   "format": "manual_vs_auto",
+   "topic": "Using ChatGPT Voice hands-free mode for busy shop counter ledger entry and quick stock notes",
+   "hook": "Bheed wale counter par ledger entry manually mat karo.",
+   "approved": false,
+   "attempts": 3,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 7,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 8,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "practical_value 7/10 (<8)",
+    "reel is 52.9 s long (max 45 s; aim for 15-35 s)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+    "attempt 2: rules failed: ['total narration 100 words (want 40-85, i.e. 15-35 s)', 'scene 4 narration 20 words (want 4-14)']",
+    "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['practical_value 7/10 (<8)', 'reel is 52.9 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 4: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['opening line too long for a 2-second hook (max 12 words)', 'visual_integrity 7/10 (<8)']"
+   ],
+   "dir": "output/2026-12-24/R1-2026-12-24/try3",
+   "duration": 52.9,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-12-24",
+   "kind": "reel",
+   "format": "tool_test",
+   "topic": "Real-world test of top AI voice assistants in noisy Indian shop and warehouse environments",
+   "hook": "Shop floor pe ChatGPT Voice use kar rahe ho? Ye galti mat karo.",
+   "approved": true,
+   "attempts": 3,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 6, 'originality': 5, 'practical_value': 5, 'natural_language': 7, 'accuracy': 9, 'narrative': 5, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['scene 4: compare needs rows', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)']",
+    "attempt 3: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-24/R2-2026-12-24/try3",
+   "duration": 34.0,
+   "voice": "edge"
+  },
+  {
+   "id": "R3-2026-12-24",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Using specialized financial AI models to screen B2B buyer credit risk before extending credit",
+   "hook": "Naye B2B client ko credit dene se pehle ye dekho.",
+   "approved": false,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 7,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "originality 7/10 (<8)",
+    "visual_integrity 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+    "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 6, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']"
+   ],
+   "dir": "output/2026-12-24/R3-2026-12-24/try4",
+   "duration": 33.9,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2026-12-24",
+   "kind": "carousel",
+   "format": "problem_fix",
+   "topic": "3 Red-team tests to run on your customer WhatsApp AI bot before deploying it to real buyers",
+   "hook": "3 tests to prevent your AI bot from leaking prices",
+   "approved": true,
+   "attempts": 1,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-24/C1-2026-12-24/try1",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 23,
+  "tts": 26,
+  "failed": 0
+ }
+}
