@@ -10129,7 +10129,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1798000354,
   "log": [],
   "dm_keyword": "ZAPIER",
@@ -10575,10 +10575,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1798087161,
-  "log": [],
+  "log": [
+   "2026-12-24T13:30:09.630599+05:30 published https://www.instagram.com/p/DhUuWldHPjN/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18133230610873167",
+  "permalink": "https://www.instagram.com/p/DhUuWldHPjN/",
+  "published_at": "2026-12-24T13:30:09.630599+05:30"
  }
 ]
