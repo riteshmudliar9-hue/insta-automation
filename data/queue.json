@@ -10635,7 +10635,7 @@
      "line": "Daily site task checklists manually type karna band karo, iski jagah ye simple trick try karo.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points to the camera with a sharp, confident index finger motion. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Daily site task checklists manually type karna band karo, iski jagah ye simple trick try karo.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1117,
      "file": null,
      "got_msg": null
     },
@@ -10646,7 +10646,7 @@
      "line": "Naye MCP standard se ab ChatGPT ya Claude direct aapke task apps se link ho jaate hain.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly and lowers his voice to sound more helpful. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Naye MCP standard se ab ChatGPT ya Claude direct aapke task apps se link ho jaate hain.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1118,
      "file": null,
      "got_msg": null
     },
@@ -10656,7 +10656,7 @@
      "cover": 2,
      "desc": "close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1119,
      "file": null,
      "got_msg": null
     },
@@ -10667,7 +10667,7 @@
      "line": "Bas contract text AI ko do, wo automatically task lists bana dega. Comment THINGS, main DM karunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Smiles and shrugs lightly while gesturing to the comment section. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Bas contract text AI ko do, wo automatically task lists bana dega. Comment THINGS, main DM karunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1120,
      "file": null,
      "got_msg": null
     },
@@ -10677,7 +10677,7 @@
      "cover": 3,
      "desc": "over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1121,
      "file": null,
      "got_msg": null
     }
@@ -10792,7 +10792,9 @@
    ],
    "composed_from": null,
    "hook_title": "AI SE TASK LISTS",
-   "cta": "Comment THINGS for the guide"
+   "cta": "Comment THINGS for the guide",
+   "prompts_sent": true,
+   "prompts_sent_at": 1798213969
   }
  }
 ]
