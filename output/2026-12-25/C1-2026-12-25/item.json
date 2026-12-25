@@ -1,0 +1,202 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Reconciling Received Physical Goods Against Paper Invoices Using Vision AI Scan",
+  "angle": "Step-by-step tutorial on taking a quick photo of physical stock delivery boxes alongside supplier paper invoices to let AI automatically flag missing items or rate discrepancies.",
+  "audience_problem": "Retail store owners spend hours manually verifying incoming delivery boxes against handwritten supplier paper slips, missing stock discrepancies.",
+  "format": "tutorial",
+  "medium": "carousel",
+  "source_ids": [
+   44
+  ],
+  "evergreen": true,
+  "keywords": [
+   "inventory verification",
+   "vision AI",
+   "invoice matching",
+   "stock audit",
+   "retail automation"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 9.17
+ },
+ "piece": {
+  "hooks": [
+   "Scan paper invoices and stock delivery boxes with AI",
+   "Stop manually matching supplier invoices against delivery boxes",
+   "Spot supplier invoice errors before signing delivery slips"
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It clearly states the practical action and direct benefit for shop owners handling incoming physical inventory.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Scan paper invoices and stock delivery boxes with AI",
+    "subtitle": "Spot missing items and billing errors before signing supplier slips",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "4 steps to scan delivery stock",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Place supplier paper invoice under clear shop light",
+     "Take a flat photo of invoice and delivery box contents",
+     "Upload both images into vision AI prompt window",
+     "Ask AI to list missing items and rate discrepancies"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Where vision AI breaks",
+    "subtitle": "",
+    "body": "Say you run a hardware shop in Pune. Handwritten scribbles and low-light photos make vision AI misread part numbers. Always verify flagged discrepancies manually before calling suppliers.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Real world document scanning proof",
+    "subtitle": "",
+    "body": "Retail giant Loblaw built Robin using OpenAI models to spot stock stuck in back rooms. KPMG Canada uses Codex to review thousands of pages of financial transaction documents.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Delivery audit safety rule",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Use flat lighting for paper invoices",
+     "Keep physical stock unpacked clearly",
+     "Treat AI outputs as preliminary flags",
+     "Verify flagged rate errors on paper"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How to reconcile physical stock delivery against supplier paper invoices using vision AI. Verifying incoming delivery boxes against handwritten paper slips takes up your evening ledger time. Vision AI models can read paper invoices and compare them with photos of unpacked delivery items to spot missing stock or rate differences. Large retailers like Loblaw use OpenAI models to track stock sitting in back rooms, while KPMG uses Codex to analyze transaction pages. For your shop, treat vision scans as an instant preliminary audit rather than an automated sign-off. Have you tried photo scanning paper invoices at your receiving counter?",
+  "hashtags": [
+   "#InventoryManagement",
+   "#SmallBusinessIndia",
+   "#StockAudit",
+   "#RetailTech"
+  ],
+  "keywords": [
+   "vision AI invoice scan",
+   "stock delivery audit",
+   "paper invoice reconciliation",
+   "retail inventory management",
+   "supplier bill verification"
+  ],
+  "claims": [
+   {
+    "claim": "Loblaw built Robin using OpenAI models to help store managers spot products left in back rooms instead of store shelves.",
+    "source_id": 44
+   },
+   {
+    "claim": "KPMG Canada Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.",
+    "source_id": 44
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 7,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Loblaw built Robin using OpenAI models to help store managers spot products left in back rooms instead of store shelves.",
+    "supported": true
+   },
+   {
+    "claim": "KPMG Canada Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The carousel content is slightly disconnected from the source material provided, which focuses on OpenAI's office expansion in Canada rather than a tutorial on inventory management.",
+   "The advice to 'upload both images into vision AI prompt window' is technically vague; it doesn't specify which tool (e.g., ChatGPT Plus, Claude, etc.) or the privacy implications of uploading sensitive supplier invoices to public AI models.",
+   "The jump from a local hardware shop example to global corporate use cases (Loblaw/KPMG) feels a bit jarring in terms of scale."
+  ],
+  "fix_instructions": "Add a disclaimer slide or note about data privacy: remind users not to upload invoices containing sensitive personal or financial data to public AI models. Clarify that this is an 'experimental' workflow. Ensure the transition between the local shop example and the corporate proof points is smoother by framing the latter as 'even global giants use this logic' to validate the approach."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 7/10 (<8)",
+  "narrative 7/10 (<8)"
+ ],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 5
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/C1-2026-12-25/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Scan paper invoices and stock delivery boxes with AI",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'narrative 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 6, 'accuracy': 5, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 7/10 (<8)']"
+ ],
+ "material": "[44] OpenAI News — Opening an OpenAI Office in Canada\nURL: https://openai.com/index/opening-an-openai-office-in-canada\nOpening an OpenAI Office in Canada | OpenAI OpenAI December 22, 2026\nShare We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy.\nToronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity.\n“Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.”\n—George Osborne, Head of OpenAI for Countries\n“OpenAI’s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto’s global importance as a centre of AI research and innovation. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.”\n—Sonia Sennik, CEO of Creative Destruction Lab\n“We are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation. With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.”\n—Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade\nOpenAI’s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers. Loblaw ⁠ (opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves. KPMG Canada ⁠ (opens in a new window) has rolled out ChatGPT Enterprise to more than 3,000 employees, and its Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.\nThe office opening also builds on our partnership with Creative Destruction Lab ⁠ (opens in a new window) , which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses\nWe also partner with Village Media ⁠ (opens in a new window) , a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare.\nWe’re hiring in Toronto. Explore opportunities to join our team on our careers page ⁠ .",
+ "id": "C1-2026-12-25",
+ "caption_final": "How to reconcile physical stock delivery against supplier paper invoices using vision AI. Verifying incoming delivery boxes against handwritten paper slips takes up your evening ledger time. Vision AI models can read paper invoices and compare them with photos of unpacked delivery items to spot missing stock or rate differences. Large retailers like Loblaw use OpenAI models to track stock sitting in back rooms, while KPMG uses Codex to analyze transaction pages. For your shop, treat vision scans as an instant preliminary audit rather than an automated sign-off. Have you tried photo scanning paper invoices at your receiving counter?\n\n#InventoryManagement #SmallBusinessIndia #StockAudit #RetailTech"
+}

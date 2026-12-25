@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-25",
+ "tag": "2026-12-25",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Why Asking ChatGPT or Claude to Do Raw Math for Billing Leads to Hidden Errors",
+   "format": "myth_fact",
+   "total": 9.34,
+   "scores": {
+    "relevance": 10,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 10,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Reconciling Received Physical Goods Against Paper Invoices Using Vision AI Scan",
+   "format": "tutorial",
+   "total": 9.17,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "How Internet Bot Traffic Reaching Over 50% Wastes Shop Ad Budget and How to Stop It",
+   "format": "problem_fix",
+   "total": 9.14,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "MeitY's Proposed Rules for AI Agent Payments & Data Sharing: What Indian Business Owners Must Audit Now",
+   "format": "problem_fix",
+   "total": 8.97,
+   "scores": {
+    "relevance": 10,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "AI Hacking Defense Checklist: Safeguarding SMB Web Counters and Self-Hosted Billing Servers",
+   "format": "checklist",
+   "total": 8.97,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Case Study: Building a Custom Fleet & Order Tracking App in 24 Hours Using AI Prompting",
+   "format": "case_study",
+   "total": 8.88,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 10,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Automating B2B Vendor Contract Audit to Catch Hidden Escalation Clauses",
+   "format": "demo",
+   "total": 8.81,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Connecting Client Contracts to AI-Driven Task Management Tools for Automatic Work Schedules",
+   "format": "demo",
+   "total": 8.72,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Manual Stock Counting vs. AI Voice Dictation on Noisy Shop Counter Floors",
+   "format": "manual_vs_auto",
+   "total": 8.49,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 9,
+    "save_share": 8,
+    "feasibility": 10,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Testing Vibe-Codable Dedicated Hardware Phones for Site Supervisors and Field Teams",
+   "format": "tool_test",
+   "total": 8.48,
+   "scores": {
+    "relevance": 8,
+    "novelty": 10,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Preparing Your Shop's Customer Messaging for WhatsApp Interoperability Rules",
+   "format": "checklist",
+   "total": 8.39,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Using Model Context Protocol (MCP) to Safely Connect AI Agents to Local Inventory Databases",
+   "format": "tutorial",
+   "total": 8.24,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Fixing Internal Custom Tool Bugs On-The-Go Using Mobile AI Coding Assistants",
+   "format": "tool_test",
+   "total": 8.22,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "ClickUp vs Asana for Indian Trade Businesses: Which AI-Integrated Project Tool Fits Your Team?",
+   "format": "manual_vs_auto",
+   "total": 8.21,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 10,
+    "evidence": 10,
+    "viral": 7
+   }
+  }
+ ],
+ "rejected_ideas": [],
+ "items": [
+  {
+   "id": "R1-2026-12-25",
+   "kind": "reel",
+   "format": "myth_fact",
+   "topic": "Why Asking ChatGPT or Claude to Do Raw Math for Billing Leads to Hidden Errors",
+   "hook": "Invoice calculation ke liye direct AI par bharosa mat karo. Ye dekho.",
+   "approved": false,
+   "attempts": 3,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "reel is 51.4 s long (max 45 s; aim for 15-35 s)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'accuracy 6/10 (<8)', 'narrative 7/10 (<8)', 'publish_readiness 6/10 (<7)']",
+    "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 7, 'accuracy': 5, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 5} ['total narration 96 words (want 40-85, i.e. 15-35 s)', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 51.4 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'reel is 49.0 s long (max 45 s; aim for 15-35 s)']"
+   ],
+   "dir": "output/2026-12-25/R1-2026-12-25/try3",
+   "duration": 51.4,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-12-25",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "How Internet Bot Traffic Reaching Over 50% Wastes Shop Ad Budget and How to Stop It",
+   "hook": "Catalog website pe traffic hai par real buyers zero hain?",
+   "approved": false,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 7,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 7
+   },
+   "reasons": [
+    "originality 7/10 (<8)",
+    "accuracy 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 6, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 7, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'accuracy 7/10 (<8)']"
+   ],
+   "dir": "output/2026-12-25/R2-2026-12-25/try4",
+   "duration": 34.3,
+   "voice": "edge"
+  },
+  {
+   "id": "R3-2026-12-25",
+   "kind": "reel",
+   "format": "demo",
+   "topic": "Connecting Client Contracts to AI-Driven Task Management Tools for Automatic Work Schedules",
+   "hook": "Stop typing daily site task checklists manually. Iski jagah ye karo.",
+   "approved": true,
+   "attempts": 1,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-25/R3-2026-12-25/try1",
+   "duration": 34.4,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2026-12-25",
+   "kind": "carousel",
+   "format": "tutorial",
+   "topic": "Reconciling Received Physical Goods Against Paper Invoices Using Vision AI Scan",
+   "hook": "Scan paper invoices and stock delivery boxes with AI",
+   "approved": false,
+   "attempts": 1,
+   "scores": {
+    "hook": 7,
+    "originality": 6,
+    "practical_value": 7,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 7,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 7
+   },
+   "reasons": [
+    "hook 7/10 (<8)",
+    "originality 6/10 (<8)",
+    "practical_value 7/10 (<8)",
+    "narrative 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)', 'narrative 7/10 (<8)']",
+    "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 6, 'accuracy': 5, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 6/10 (<8)']",
+    "attempt 3: fail {'hook': 7, 'originality': 7, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'natural_language 7/10 (<8)']"
+   ],
+   "dir": "output/2026-12-25/C1-2026-12-25/try1",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 25,
+  "tts": 31,
+  "failed": 0
+ }
+}

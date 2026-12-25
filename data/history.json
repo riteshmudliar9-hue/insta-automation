@@ -1754,5 +1754,21 @@
   "status": "published",
   "media_id": "18133230610873167",
   "permalink": "https://www.instagram.com/p/DhUuWldHPjN/"
+ },
+ {
+  "id": "R3-2026-12-25",
+  "date": "2026-12-25",
+  "kind": "reel",
+  "format": "demo",
+  "topic": "Connecting Client Contracts to AI-Driven Task Management Tools for Automatic Work Schedules",
+  "hook": "Stop typing daily site task checklists manually. Iski jagah ye karo.",
+  "keywords": [
+   "Things MCP",
+   "ChatGPT task management",
+   "Claude integration",
+   "automated work schedule",
+   "Todoist MCP"
+  ],
+  "status": "queued"
  }
 ]

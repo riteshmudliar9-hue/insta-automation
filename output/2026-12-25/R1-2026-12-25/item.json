@@ -1,0 +1,252 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Why Asking ChatGPT or Claude to Do Raw Math for Billing Leads to Hidden Errors",
+  "angle": "Frontier AI models throttle or miscalculate complex numerical spreadsheets; business accounting requires AI for text extraction paired with native spreadsheet formulas for math.",
+  "audience_problem": "Traders paste invoice tables directly into AI prompts asking for total discount and GST calculations, leading to hallucinated financial figures.",
+  "format": "myth_fact",
+  "medium": "reel",
+  "source_ids": [
+   15,
+   65
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Claude math limits",
+   "GST calculation",
+   "invoice errors",
+   "Excel automation",
+   "accounting mistakes"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 9.34
+ },
+ "piece": {
+  "hooks": [
+   "Invoice calculation ke liye direct AI par bharosa mat karo. Ye dekho.",
+   "Billing aur GST total ChatGPT se calculate karna risky hai. Ye dekho.",
+   "AI se discount aur GST math calculate karoge toh silent errors aayenge.",
+   "WhatsApp invoices ka math AI se calculate karwa rahe ho? Ye mat karo.",
+   "Invoice discount calculate karne ke liye AI use mat karo. Ye dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly addresses a common, risky mistake shop owners make when processing invoices with AI, using a proven pattern.",
+  "title": "Why AI Raw Math Breaks Invoice Billing",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with a common mistake in AI invoice billing",
+    "narration": "Invoice calculation ke liye direct AI par bharosa mat karo. Ye dekho.",
+    "on_screen": "AI Billing Math Risk",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Don't Rely on AI Math",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain why direct AI math is unreliable for billing",
+    "narration": "LLMs direct math calculate nahi karte, bas text token predict karte hain.",
+    "on_screen": "Text Tokens vs Math",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Text Input",
+     "Token Predict",
+     "Unchecked Output"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the risk of silent failures based on benchmark facts",
+    "narration": "Zapier tests ke mutabiq, chote models fail hone par warning bhi nahi dete.",
+    "on_screen": "Silent Failure Risk",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Fails without alert",
+     "Wrong billing totals",
+     "Unnoticed GST errors"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide the practical solution for small businesses",
+    "narration": "Sahi tarika: AI se sirf raw data extract karo, math hamesha Excel formulas se chalao.",
+    "on_screen": "Extract AI + Excel Math",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Direct AI Math",
+    "right_label": "AI Text + Excel",
+    "rows": [
+     {
+      "left": "Wrong totals",
+      "right": "100% exact math"
+     },
+     {
+      "left": "Silent failure",
+      "right": "Formula audit trail"
+     }
+    ]
+   },
+   {
+    "purpose": "Summarize the benefit for store ledgers",
+    "narration": "Isse aapka GST ledger safe rahega aur zero billing errors honge.",
+    "on_screen": "Zero Billing Errors",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Safe Billing Workflow",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action with comment hook",
+    "narration": "Comment MATH, main aapko safe billing automation workflow steps DM kar dunga.",
+    "on_screen": "Comment MATH for Steps",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment MATH Below",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to safely process GST invoices using AI without calculation errors in Excel. Pushing raw invoice images into ChatGPT or Claude and asking for total discount or GST calculations can lead to subtle ledger errors. AI models generate predictions rather than deterministic mathematical calculations. Benchmarks from Zapier show that lightweight models like Claude Haiku can fail on complex tasks without alerting the user. The reliable workflow for traders and shop owners is to use AI strictly to extract structured line items, then pass those numbers into native Excel or Google Sheets formulas for calculation. This prevents silent math errors in your GST filings. Comment MATH for the safe AI invoice workflow checklist.",
+  "hashtags": [
+   "#GSTBilling",
+   "#ExcelAutomation",
+   "#SmallBusinessIndia",
+   "#InvoiceWorkflow"
+  ],
+  "keywords": [
+   "GST invoice math",
+   "ChatGPT billing errors",
+   "Claude Haiku benchmark",
+   "Excel invoice automation",
+   "small business accounting"
+  ],
+  "claims": [
+   {
+    "claim": "Zapier tested AI models on end-to-end workflow execution across business functions using AutomationBench.",
+    "source_id": 65
+   },
+   {
+    "claim": "Anthropic's Claude Haiku model can fail on tasks beyond its capabilities without alerting the user.",
+    "source_id": 65
+   },
+   {
+    "claim": "Anthropic implemented strict mathematical safeguards on models like Opus 5.6 to protect cybersecurity and cryptography.",
+    "source_id": 15
+   }
+  ],
+  "dm_keyword": "MATH",
+  "dm_text": "Here is the safe AI billing workflow for your business:\n1. Extract, Don't Calculate: Use AI (like Claude or ChatGPT) only to pull supplier name, line items, and quantities into text/JSON format.\n2. Transfer to Sheets: Pipe the extracted text into Excel or Google Sheets using Zapier or Make.\n3. Native Formulas: Use standard SUM, multiply, and GST percentage formulas inside Excel for all math.\n4. Silent Failure Risk: Benchmark tests by Zapier show models like Claude Haiku can fail on tasks beyond their capability without warning. Never let AI calculate raw invoice totals directly."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Zapier tested AI models on end-to-end workflow execution across business functions using AutomationBench.",
+    "supported": true,
+    "note": "Supported by Source [65] which details AutomationBench 1.5 testing end-to-end workflow execution."
+   },
+   {
+    "claim": "Anthropic's Claude Haiku model can fail on tasks beyond its capabilities without alerting the user.",
+    "supported": true,
+    "note": "Supported by Source [65] which states Haiku 'can fail without alerting you' on tasks beyond its capabilities."
+   },
+   {
+    "claim": "Anthropic implemented strict mathematical safeguards on models like Opus 5.6 to protect cybersecurity and cryptography.",
+    "supported": true,
+    "note": "Supported by Source [15] detailing Anthropic's safeguards on math/cryptography."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "This draft is ready to publish. No edits required."
+ },
+ "rules": [],
+ "reasons": [
+  "reel is 51.4 s long (max 45 s; aim for 15-35 s)"
+ ],
+ "meta": {
+  "duration": 51.4,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R1-2026-12-25/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R1-2026-12-25/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R1-2026-12-25/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R1-2026-12-25/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R1-2026-12-25/try3/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R1-2026-12-25/try3/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   2.46,
+   12.44,
+   13.55,
+   4.76,
+   14.18,
+   4.0
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R1-2026-12-25/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Invoice calculation ke liye direct AI par bharosa mat karo. Ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['originality 7/10 (<8)', 'accuracy 6/10 (<8)', 'narrative 7/10 (<8)', 'publish_readiness 6/10 (<7)']",
+  "attempt 2: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 7, 'accuracy': 5, 'narrative': 7, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 5} ['total narration 96 words (want 40-85, i.e. 15-35 s)', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 51.4 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'reel is 49.0 s long (max 45 s; aim for 15-35 s)']"
+ ],
+ "material": "[15] The Verge AI — Claude is refusing to do a ton of math now\nURL: https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now\nClaude is refusing to do a ton of math now | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nMathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research.\nMathematicians say Anthropic’s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research.\nRobert Hart Dec 23, 2026, 3:13 PM UTC Link\nRobert Hart is a London-based reporter at The Verge covering all things AI and a Senior Tarbell Fellow. Previously, he wrote about health, science and tech for Forbes . On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as “conservative” safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure.\n“This renders Opus 5.6 useless for most mathematicians.”\nGiven mounting concerns within the AI industry that its AI models could be dangerously close to cracking modern encryption with new mathematical discoveries, it’s not surprising that Anthropic is worried, not least because it was its own poorly communicated research that helped fuel the recent scare. Much of modern cryptography, including widely used systems like RSA and elliptic curve cryptography, rests on the assumption that certain mathematical problems are prohibitively difficult to solve — and the worry is that AI could soon discover shortcuts that have eluded human mathematicians for decades. AI companies like Anthropic fear that these shortcuts could upend the security of systems used to protect everything from financial transactions to private messages.\nBut mathematicians who spoke to The Verge say that while safeguards are clearly warranted, Anthropic’s heavy-handed approach goes well beyond what is reasonable, rendering its new flagship model practically useless for their work.\nIt did not take long for mathematicians — many of whom use AI tools in their work — to discover the limits of the new Claude. Within hours of the release, researchers began sharing examples on X of Opus 5.6, the more capable of the two models, refusing to help with mathematical problems, citing new “cryptanalysis safeguards.”\nDaniel Litt, a mathematics professor at the University of Toronto, said he was “immediately bumped down” to a less capable model (Opus 5.5) after asking Opus 5.6 a question about arithmetic geometry, describing the situation as “absolutely absurd.” Ryan Williams, a professor of electrical engineering and computer science at MIT, said that he’d tried “well over 20 different old chats” and that “nothing even remotely related to my work gets through Opus 5.6.” This, he said, was not the product he’d paid for.\nLozano-Robledo described Anthropic’s sweeping restrictions as “research censorship.”\nMathematicians who spoke to The Verge described similarly frustrating experiences. “I started testing the new Opus 5.6 (Max) model and it immediately blocked my question from docile number theory,” Bartosz Naskręcki, a mathematician at the Adam Mickiewicz University in Poznań, Poland, said in an email.\nClaude Fable is too scared to teach you about the powerhouse of the cell\nThe transition to post-quantum cryptography is urgent but confusing\n‘Pure insanity’: Mathematicians will need years to make sense of OpenAI’s latest drop\nThen on Tuesday, with no substantial context, Anthropic quietly dumped hundreds of unverified cryptographic research notes and results of unclear significance into a GitHub repository called crypto-notes – a now familiar approach as AI labs continue to bombard the mathematical community with results . Claims of people struggling to use the model on Anthropic’s own, recently published cryptography material have swiftly emerged.\nThe safeguards appear to capture vast swaths of mathematics, much of it seemingly unrelated to Anthropic’s cryptographic concerns. Jasper Dekoninck, a computer science PhD student at ETH Zurich in Switzerland, told The Verge he struggled to run a standard benchmark designed to assess AI models’ mathematical abilities. The benchmark, MathArena , evaluates models using problems drawn from recent mathematical competitions, olympiads, and research problems. MathArena “covers essentially all topics in mathematics,” Dekoninck said, “almost all not related to cryptography.”\nIn a preliminary test, Dekoninck said Opus 5.6 outright refused to answer half of the questions. Many of those refusals were unwarranted, he said, suggesting Anthropic may be using an overly broad and “inaccurate” classifier to identify potentially dangerous requests. That “might be fixed in the future, but it’s hard to say,” he said. If the benchmark is representative of the kinds of problems researchers routinely bring to Claude, “this renders Opus 5.6 useless for most mathematicians,” Dekoninck said.\nAnthropic is well-aware that its safeguards are broad enough to hamper legitimate research and says this is deliberate. “At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work,” the company said in a blog post . “We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.” The company says similar restrictions have also been applied internally, though it noted a select group of researchers will be able to continue “defensive” work.\nAnthropic said it had targeted certain branches of mathematics because of their relevance to the encryption that keeps data secure on the internet. The safeguards, it said, “will trigger for most research on cryptography, number theory, complexity theory, and quantum algorithms, and some research in adjacent fields like algebraic geometry and combinatorics.” Many of these fields underpin modern cryptography or inform our understanding of its security in some way, so breakthroughs could be used to undermine security, but they also encompass vast areas of mathematical research that are of little to no known relevance to breaking encryption. Even those that theoretically undermine encryption standards do not necessarily do so; Anthropic’s recent research in lattices , for example, caused concern as it theoretically threatens post-quantum cryptography , but in reality has no practical applications.\nAnthropic argued that the new safeguards do not represent a loss for users, as Opus 5.5 and Sonne\n\n[65] Zapier Blog — Claude models: Fable vs. Opus vs. Sonnet vs. Haiku\nURL: https://zapier.com/blog/claude-models\nAnthropic's Claude family has four primary models: Haiku , Sonnet , Opus , and Fable . (There's also Mythos , but the general public doesn't have access to that.) All four Claude models are incredibly capable. Even the smallest model, Haiku, is better than the best frontier models from two years ago. This makes teasing out the differences between them a challenge.\nBenchmarks are one tool to help. Zapier's AutomationBench , for example, tests AI agents on end-to-end workflow execution using real tools across different business functions. Each task drops an agent into an isolated environment (CRM records, inbox threads, calendars, and more), and it's built on real patterns from 2B+ monthly tasks across 3.7M companies.\nSo if you're looking for a comparison of quality across these Claude models, here's how each model's best-performing setting stacks up on AutomationBench 1.5, where a task only counts if the model gets it right on all five runs.\nBut I wanted to put all these models through my own tests. To do so, I used the same five prompts for each.\nCategorize 25 customer support messages into Billing, Bug, Feature Request, Account Access, or Other with a confidence score. The model had to return a JSON array, and there were a few ambiguous messages.\nAn impossible calendar scheduling puzzle. This wasn't about getting the right answer, but seeing how each model handled an unsolvable problem. Earlier models would have just silently changed the constraints or claimed success when they clearly had failed.\nRewrite a product announcement to less than 150 words while avoiding jargon and cutting any unsupported or overblown claims. It then had to explain what it had cut and why.\nAnalyze an annual report, terms of service, and privacy policy for contradictions and disagreements.\nBuild a Kanban board in a single HTML file with no external libraries. It had to list any requirements it couldn't meet.\nOf course, these tests aren't the only thing I'm basing this write-up on. I've been writing almost exclusively about AI for the past four years, I've spent hundreds of hours working with every Claude model, and my personal AI bill is at least $400/month. As well as some real-world results, I'll try to give you a practical framework for thinking about each model.\nTo make things simple, I used the Claude app for the tests, but all the models are available through Claude Code and the API too. (For advanced uses, Claude Code is normally the most suitable tool.)\nClaude Haiku vs. Sonnet vs. Opus vs. Fable at a glance\nClaude Sonnet: The conversational default\nClaude Haiku vs. Sonnet vs. Opus vs. Fable at a glance\nHigh-volume, repeatable tasks: classification, routing, real-time chat\nThe everyday default: chat, drafting, analysis\nWork and coding; the best balance of price and performance\nFrontier coding and long-running agentic work\nContext window: 1M context, 128K max output\nClaude Haiku is Anthropic's fastest and cheapest model, though that comes with a couple of caveats. Haiku is best for simple and repeatable tasks, like categorizing messages, routing support tickets, and powering the real-time chat layer of a customer service app where speed matters more than depth.\nHaiku is a reasoning model. The catch is that it isn't very good at it compared to the other Claude models. For tasks that are beyond its capabilities, it can fail without alerting you, and also take longer to get worse results than more advanced models.\nIn my opinion, Haiku is only worth using through the API (or for an automation). It's not a model you want to work with on a daily basis; you want to assign it a very specific and limited task that it does automatically.\nClaude Sonnet: The conversational default\nContext window: 1M context, 128K max output\nClaude Sonnet is a big step up from Haiku and a solid all-rounder. If you're on the free plan, it's the most advanced model you have access to. If you're on the $20/month Claude Pro plan or you want to conserve your token usage on a Max plan, it's a very good default model, especially through chat.\nI've also had good results getting Opus to delegate some coding tasks to Sonnet agents, but that's getting deep into the technical weeds.\nAll told, Sonnet is a useful and flexible model. If budget isn't an issue, Opus and Fable generally outperform it—though by how much depends on the task. For API use, it's capable of more advanced linguistic reasoning than Haiku. I use it to generate SEO briefs from search data, and it consistently gives solid results.\nContext window: 1M context, 128K max output\nOpus is only available to paid Claude subscribers (or through the API). For most people doing coding and development work, Opus at various different reasoning efforts will be the default model for essentially everything.\nRecently, I've used Opus through chat to analyze my blood work, find a paint color match available in Ireland for British Racing Green, fact-check articles I'm writing, and figure out if there's an open-source alternative to Bird Buddy I can build. Could Sonnet have got good results for these? Maybe, but Opus aced them all first time and quickly enough that it fits with my workflow.\nReally, for most people, Opus will hit the balance between good enough at everything and not so expensive to run that it wipes out your usage instantly that it will be the model you want to use in most cases. Sometimes, you'll be token constrained or need Fable's power, but Opus is the Claude model I default to 95% of the time.\nContext window: 1M context, 128K max output\nClaude Fable is great at frontier coding and advanced long-running tasks, but it's pricey.\nWhere I've found Fable especially useful is in planning code. I've used it to create implementation plans, or review implementation plans that I can then delegate to other models to actually run. I'll also use it to do targeted code and feature audits. I feel it gives you a huge amount of Fable's advantages without the astronomical usage costs.\nPart of the issue, I suspect, is that frontier models like Fable are trained to think hard about everything . Even simple tasks can turn into overwrought reasoning exercises, especially at higher reasoning levels.\nReally, Fable is a great model, but if you don't know for sure you need it for a specific task or have unlimited budget, Opus is the better default.\nOne quirk worth noting: you might end up using Opus anyway. Fable falls back to Opus when it detects a request that trips its safety guardrails. This includes some things around computer security, biology, and science and can be triggered by your prompt, the files you upload, or other details. It tells you when it happened, so it isn't hidden, but it's still worth understanding.\nClaude Haiku, Sonnet, Opus, and Fable all have legitimate use cases, though there's a huge amount of overlap in everyday capabilities. For lots of tasks, Fable and Opus don't significantly outperform Sonnet and Haiku. Of course, for more advanced tasks (especially cod",
+ "id": "R1-2026-12-25",
+ "caption_final": "How to safely process GST invoices using AI without calculation errors in Excel. Pushing raw invoice images into ChatGPT or Claude and asking for total discount or GST calculations can lead to subtle ledger errors. AI models generate predictions rather than deterministic mathematical calculations. Benchmarks from Zapier show that lightweight models like Claude Haiku can fail on complex tasks without alerting the user. The reliable workflow for traders and shop owners is to use AI strictly to extract structured line items, then pass those numbers into native Excel or Google Sheets formulas for calculation. This prevents silent math errors in your GST filings. Comment MATH for the safe AI invoice workflow checklist.\n\n#GSTBilling #ExcelAutomation #SmallBusinessIndia #InvoiceWorkflow"
+}

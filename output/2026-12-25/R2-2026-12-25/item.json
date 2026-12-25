@@ -1,0 +1,272 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "How Internet Bot Traffic Reaching Over 50% Wastes Shop Ad Budget and How to Stop It",
+  "angle": "With automated web bots now outnumbering human visitors online, Indian shop owners must enable bot filtering on catalog websites and ad campaigns to stop wasting click spend.",
+  "audience_problem": "E-commerce traders and local service providers lose money on Meta/Google ad campaigns because automated bots click their links and fake catalog traffic.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   56
+  ],
+  "evergreen": true,
+  "keywords": [
+   "bot traffic",
+   "ad spend waste",
+   "digital marketing",
+   "e-commerce security",
+   "Google ads India"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 10,
+   "viral": 9
+  },
+  "total": 9.14
+ },
+ "piece": {
+  "hooks": [
+   "Internet par 50% se zyada traffic fake bots ka hai.",
+   "Catalog website pe traffic hai par real buyers zero hain?",
+   "Kya aapke website clicks fake AI bots consume kar rahe hain?",
+   "Website ad budget waste ho raha hai? Iski badi wajah bots hain.",
+   "Shop website par fake bot clicks kaise filter karein?"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "Directly addresses the practical frustration of Indian small business owners receiving high catalog site traffic without actual sales leads.",
+  "title": "Stop Fake Bot Traffic Wasting Shop Web Spend",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Catalog website pe traffic hai par real buyers zero hain?",
+    "on_screen": "Fake Traffic Spike?",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "50% Web Traffic is Bots",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem details",
+    "narration": "Cloudflare ke global data ke mutabiq internet par aadhi se zyada traffic bots ki hai.",
+    "on_screen": "Cloudflare Web Data",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Web Visitors",
+     "3 in 5 Are Bots",
+     "Wasted Ad Spend"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explanation of bot types",
+    "narration": "60 percent requests bots se aate hain jo AI training aur scrapers ke hote hain.",
+    "on_screen": "60% Bot Traffic",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "AI Training Scrapers",
+     "Search Engine Crawlers",
+     "Automated Web Agents"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Impact comparison",
+    "narration": "Manual site traffic me ad spend waste hota hai par bot filtering se fake clicks rukte hain.",
+    "on_screen": "Traffic Comparison",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Without Protection",
+    "right_label": "With Bot Filter",
+    "rows": [
+     {
+      "left": "60% Bot Clicks",
+      "right": "Filtered Requests"
+     },
+     {
+      "left": "Wasted Server Load",
+      "right": "Real Buyer Traffic"
+     },
+     {
+      "left": "Fake Analytics",
+      "right": "Clean Sales Leads"
+     }
+    ]
+   },
+   {
+    "purpose": "Fix steps",
+    "narration": "Apne domain registrar aur Cloudflare setup par bot filtering enable karo taaki fake scrapers block hon.",
+    "on_screen": "Filter Bot Traffic",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Setup Cloudflare CDN",
+     "Enable Bot Detection",
+     "Block AI Data Scrapers",
+     "Track Real Human Visits"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and CTA",
+    "narration": "Comment BOT, main aapko web bot protection checklist aur steps DM kar dunga.",
+    "on_screen": "Comment BOT",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Bot Protection Guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to block fake web bot traffic on small business catalog websites. If you run an online catalog or local business website, fake traffic can inflate server costs and ruin ad analytics. Cloudflare reports that over 60% of HTTP requests now come from bots, with AI training crawlers rapidly growing. While web bots cannot be eliminated entirely—since search engines like Google still need to index your site—enabling bot filtering helps block unauthorized AI scrapers. Start by routing your domain through Cloudflare and turning on basic bot protection rules. Have you noticed high website traffic with zero customer inquiries on your site? Comment BOT for the step-by-step setup guide.",
+  "hashtags": [
+   "#WebTraffic",
+   "#SmallBusinessIndia",
+   "#Cloudflare",
+   "#BotProtection"
+  ],
+  "keywords": [
+   "web bot traffic",
+   "fake catalog clicks",
+   "Cloudflare bot protection",
+   "stop bot scraping",
+   "business website protection"
+  ],
+  "claims": [
+   {
+    "claim": "Cloudflare data shows bots now outnumber human visitors on the web for the first time.",
+    "source_id": 56
+   },
+   {
+    "claim": "Cloudflare bot detection algorithm revealed that about 3 in 5 (60%) HTTP requests come from bots.",
+    "source_id": 56
+   },
+   {
+    "claim": "Cloudflare facilitates 20% of global internet traffic.",
+    "source_id": 56
+   },
+   {
+    "claim": "Bots trawling for AI training data are overtaking standard search crawlers.",
+    "source_id": 56
+   }
+  ],
+  "dm_keyword": "BOT",
+  "dm_text": "Here is your Web Bot Protection Checklist for shop websites: 1. Set up Cloudflare DNS in front of your domain (Cloudflare processes 20% of global internet traffic). 2. Enable bot detection rules to identify automated scrapers. 3. Cloudflare data shows over 60% of HTTP requests come from bots, including AI scrapers from OpenAI, Apple, and Anthropic. 4. Block unverified AI scrapers to preserve server resources and clean up ad analytics. Source: https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 7,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Cloudflare data shows bots now outnumber human visitors on the web for the first time.",
+    "supported": true
+   },
+   {
+    "claim": "Cloudflare bot detection algorithm revealed that about 3 in 5 (60%) HTTP requests come from bots.",
+    "supported": true
+   },
+   {
+    "claim": "Cloudflare facilitates 20% of global internet traffic.",
+    "supported": true
+   },
+   {
+    "claim": "Bots trawling for AI training data are overtaking standard search crawlers.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 1: The subtitle 'buyers zero hain?' is slightly disconnected from the main text box.",
+   "Scene 4: The table layout is clean but the text '60% Bot Clicks' vs 'Filtered Requests' could be more visually distinct to emphasize the benefit."
+  ],
+  "issues": [
+   "The claim that '50% of web traffic is bots' in the visual contradicts the '3 in 5' (60%) mentioned in the narration and source.",
+   "The advice to 'Block AI Data Scrapers' is technically risky for small businesses that rely on SEO; blocking all crawlers might hurt their Google search ranking if not configured correctly."
+  ],
+  "fix_instructions": "1. Update the visual in Scene 1 to match the 60% figure mentioned in the narration to ensure consistency. 2. Add a small disclaimer or verbal note that 'blocking AI scrapers' should be done carefully so as not to block legitimate Google search crawlers, which are essential for business visibility. 3. Ensure the transition between the 'problem' and 'solution' scenes emphasizes that this is a specific setting within Cloudflare's WAF (Web Application Firewall) to make it more actionable for a non-technical SMB owner."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "accuracy 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.3,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R2-2026-12-25/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R2-2026-12-25/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R2-2026-12-25/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R2-2026-12-25/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R2-2026-12-25/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R2-2026-12-25/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.11,
+   5.93,
+   5.99,
+   6.13,
+   6.76,
+   5.34
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R2-2026-12-25/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Catalog website pe traffic hai par real buyers zero hain?",
+ "log": [
+  "attempt 1: fail {'hook': 6, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 7, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'accuracy 7/10 (<8)']"
+ ],
+ "material": "[56] MIT Tech Review AI — Bots have taken over the internet. The data confirms it\nURL: https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/\nYou need to enable JavaScript to view this site. Skip to Content EXECUTIVE SUMMARY The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.\nThat's the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online. “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar .\nThe primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Read on to find out which viral trends really did go global, and what one thing actually got people to stop browsing for a few minutes.\nCloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans.\nThe largest identifiable subset of those bots actually came from Google, which still operates a search engine somewhere underneath all those AI features, and uses search crawlers to index websites as it has done for decades. But its share of traffic (among web crawlers that identify themselves) fell from 37% in January to 26% in November, as bot traffic from OpenAI and Apple shot up. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models.\nHuman traffic also increased, so it’s not as if people are being replaced by bots online. And in fact, as the use of AI agents increases, it’s possible that a lot of that bot traffic is being conducted on behalf of a human anyway. Instead of one person going to five websites when booking a holiday, it’ll be a thousand bots scouring the web for cheap hotels. \"Bots are not just bad or good, but increasingly people are wanting them to act on behalf of humans, for things that humans would do,” says Ohlsen.\nMore and more of those agents are operated by Anthropic: Claude overtook ChatGPT in September, and has accounted for an average of 50% of AI agent requests in the last quarter of the year so far.\nTo judge from web traffic, the biggest story in the world this year was the never-ending soap opera that is the US government. Cloudflare tried to identify 2026’s biggest news moments by tracking how the volume of human HTTP requests to news websites worldwide against the same time slot varied from week to week, looking for the biggest spikes.\nIt found that on November 4, as early results showed the Democrats taking back both the House and the Senate in the previous day’s election, traffic to news sites almost doubled—rising 94.7% above normal. Six of the other nine biggest moments were tied to the war in Iran. The conflict’s progression was reflected in people’s web visits: At first they turned to Al Jazeera and FlightRadar in search of information on travel disruption, then to sites that tracked the price of oil and gold, and then finally to travel sites like Booking.com as flights resumed.\nConversely, there was a rare lull in internet traffic on August 12, when a solar eclipse crossed much of Europe, with the line of totality passing through Iceland, Spain, and Portugal. Internet traffic dropped by 29% in Portugal, 36% in Spain, and 47% in Iceland. “That's just purely from people going outside and looking — hopefully not directly at the sun — but not at their devices,” says Ohlsen.\nCultural moments also shaped web traffic—Cloudflare was able to track the midnight release of Grand Theft Auto VI as it moved eclipse-like across time zones, causing spikes in visits to PlayStation’s download servers. And a fad for asking ChatGPT to “create a caricature of me and my job based on everything you know about me” trended in 210 locations around the world.\nEven decades into its life, the internet is still being reshaped—and not necessarily in a good way. On the plus side, Cloudflare’s data shows web access pushing into new areas, as better infrastructure and more competition arrive in remote islands or places where the state previously had a monopoly. Elon Musk’s Starlink is now one of the five largest web providers in 114 countries and territories, up from 84 at the start of 2026.\nBut while that has democratized access, the diversity of the web has taken a hit. Cloudflare found that of the tens of thousands of networks on the internet, only around 90 carry half of all connection requests, because platforms like Amazon Web Services are gobbling up more market share. That could have some positive impacts in terms of coordination and the ease of rolling out security upgrades—Cloudflare’s data shows that a significant and growing portion of web traffic is now protected by post-quantum encryption standards. But as we've seen recently, it also means that a problem at one of these providers—or indeed an issue with Cloudflare itself—can take out vast chunks of the web at once.\nWith the rise of personal AI assistants, the internet isn't just for humans anymore.\nI watched a humanoid robot clean my apartment. It felt like a taste of the future.\nThe startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.\nA landmark report forecast AI doom by 2030. We checked if it’s on track\nThe technical forecasts in “AI 2027” are mostly accurate. But we’ll see if its wilder predictions are prescient or science fiction.\nAI is straining America’s open records systems\nStartups are mining public data for AI products, while citizens use chatbots to file more requests.\nGet the latest updates from MIT Technology Review\nDiscover special offers, top stories, upcoming events, and more.",
+ "id": "R2-2026-12-25",
+ "caption_final": "How to block fake web bot traffic on small business catalog websites. If you run an online catalog or local business website, fake traffic can inflate server costs and ruin ad analytics. Cloudflare reports that over 60% of HTTP requests now come from bots, with AI training crawlers rapidly growing. While web bots cannot be eliminated entirely—since search engines like Google still need to index your site—enabling bot filtering helps block unauthorized AI scrapers. Start by routing your domain through Cloudflare and turning on basic bot protection rules. Have you noticed high website traffic with zero customer inquiries on your site? Comment BOT for the step-by-step setup guide.\n\n#WebTraffic #SmallBusinessIndia #Cloudflare #BotProtection"
+}

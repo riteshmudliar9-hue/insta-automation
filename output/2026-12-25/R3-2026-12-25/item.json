@@ -1,0 +1,281 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Connecting Client Contracts to AI-Driven Task Management Tools for Automatic Work Schedules",
+  "angle": "Use AI assistants connected directly to task management apps to parse long PDF client agreements into daily step-by-step field assignments.",
+  "audience_problem": "Contractors waste hours reading long client work orders and manually typing task checklists into team task managers.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   2,
+   50
+  ],
+  "evergreen": true,
+  "keywords": [
+   "task automation",
+   "Things app",
+   "ChatGPT integration",
+   "contractor workflow",
+   "project management"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.72
+ },
+ "piece": {
+  "hooks": [
+   "Long client contracts se task list manually banana band karo.",
+   "AI assistants ab aapke task manager app se direct connect honge.",
+   "Client agreements ko 5 minute mein daily tasks mein convert karo.",
+   "Stop typing daily site task checklists manually. Iski jagah ye karo.",
+   "Contract terms ko task manager mein copy paste karna band karo."
+  ],
+  "chosen_hook": 3,
+  "hook_reason": "Direct action-oriented hook using the popular pattern that immediately addresses the contractor's pain point of manual data entry from contracts.",
+  "title": "Automate Site Task Schedules from Client Contracts",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Stop typing daily site task checklists manually. Iski jagah ye karo.",
+    "on_screen": "Stop Manual Task Entry",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Automate Daily Checklists",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem Context",
+    "narration": "Say aap civil contractor ho aur long agreement standard paper format mein hai.",
+    "on_screen": "Hours Spent Copying Tasks",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Way",
+    "right_label": "AI Way",
+    "rows": [
+     {
+      "left": "Read long contract",
+      "right": "Upload contract text"
+     },
+     {
+      "left": "Type tasks into app",
+      "right": "Auto sync project list"
+     }
+    ]
+   },
+   {
+    "purpose": "Tool Explanation",
+    "narration": "Naye MCP standard se ChatGPT aur Claude direct task apps like Things ya Todoist se link hote hain.",
+    "on_screen": "AI Connects To Task Apps",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Contract Text",
+     "ChatGPT or Claude",
+     "Things / Todoist App"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Workflow Step",
+    "narration": "Contract text AI ko do, wo automatically project headings aur daily task lists ready kar dega.",
+    "on_screen": "Automatic Task Creation",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Paste contract agreement text",
+     "AI parses work schedule",
+     "Tasks sorted under headings"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Limitations and Warning",
+    "narration": "Dhyaan rahe, cloud server naye tasks create kar sakta hai par phone par purana data read nahi karega.",
+    "on_screen": "Important Limit To Know",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Cloud MCP Cannot Read Tasks",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to Action",
+    "narration": "Full setup guide chaahiye? Comment THINGS, main aapko steps DM kar dunga.",
+    "on_screen": "Comment THINGS For Guide",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Update to Things 3.26",
+     "Select Local or Cloud MCP",
+     "Link ChatGPT or Claude"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to connect ChatGPT and Claude to task apps like Things for automatic client contract schedules. If you manage site contracts or work orders, copying action items into your task manager takes hours. With Model Context Protocol support in apps like Things, Todoist, Notion, and Asana, you can link AI directly to create structured checklists with headings. Note that mobile cloud servers can add tasks but cannot read your existing app data. Which task management app does your business currently use?",
+  "hashtags": [
+   "#TaskAutomation",
+   "#ProductivityTools",
+   "#ThingsApp",
+   "#AIWorkflows",
+   "#ContractorTools"
+  ],
+  "keywords": [
+   "Things MCP",
+   "ChatGPT task management",
+   "Claude integration",
+   "automated work schedule",
+   "Todoist MCP"
+  ],
+  "claims": [
+   {
+    "claim": "Things now supports Model Context Protocol (MCP), allowing AI assistants like ChatGPT and Claude to connect to the app.",
+    "source_id": 2
+   },
+   {
+    "claim": "AI apps can create to-dos, lists, and organize projects with headings and notes in Things.",
+    "source_id": 2
+   },
+   {
+    "claim": "Other productivity apps including Todoist, Notion, Asana, and ClickUp also support MCP.",
+    "source_id": 2
+   },
+   {
+    "claim": "Things offers a local MCP server for Mac and a cloud MCP server for mobile AI apps like ChatGPT, Claude, or Grok.",
+    "source_id": 2
+   },
+   {
+    "claim": "The cloud MCP server cannot read existing Things data; it can only enter data to create or edit projects and to-dos.",
+    "source_id": 2
+   },
+   {
+    "claim": "Using MCP requires updating to Things version 3.26.",
+    "source_id": 2
+   }
+  ],
+  "dm_keyword": "THINGS",
+  "dm_text": "Here is how to connect AI to your task management workflow:\n1. Update your app to Things 3.26 (or use other MCP-supported apps like Todoist, Notion, Asana, or ClickUp).\n2. Set up your server: use Local MCP on Mac (allows AI to read and write app data) or Cloud MCP for mobile (allows creating and editing tasks on the go).\n3. Connect your preferred assistant (ChatGPT, Claude, or Grok).\n4. Paste contract terms into the AI and prompt it to generate project lists with headings directly inside your app.\nNote: Cloud MCP servers only enter data and cannot read existing tasks in your app."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Things now supports Model Context Protocol (MCP), allowing AI assistants like ChatGPT and Claude to connect to the app.",
+    "supported": true,
+    "note": "Supported by Source [2]."
+   },
+   {
+    "claim": "AI apps can create to-dos, lists, and organize projects with headings and notes in Things.",
+    "supported": true,
+    "note": "Supported by Source [2]."
+   },
+   {
+    "claim": "Other productivity apps including Todoist, Notion, Asana, and ClickUp also support MCP.",
+    "supported": true,
+    "note": "Supported by Source [2]."
+   },
+   {
+    "claim": "Things offers a local MCP server for Mac and a cloud MCP server for mobile AI apps like ChatGPT, Claude, or Grok.",
+    "supported": true,
+    "note": "Supported by Source [2]."
+   },
+   {
+    "claim": "The cloud MCP server cannot read existing Things data; it can only enter data to create or edit projects and to-dos.",
+    "supported": true,
+    "note": "Supported by Source [2]."
+   },
+   {
+    "claim": "Using MCP requires updating to Things version 3.26.",
+    "supported": true,
+    "note": "Supported by Source [2]."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "Scene 2 mentions paper format contracts while Scene 4 mentions pasting text; users working with physical paper contracts will need an intermediate OCR/scan step (like photo-to-text on mobile)."
+  ],
+  "fix_instructions": "Specify in the DM automation guide that physical paper contracts can be scanned with phone camera OCR before pasting into ChatGPT/Claude for task extraction."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 34.4,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R3-2026-12-25/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R3-2026-12-25/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R3-2026-12-25/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R3-2026-12-25/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R3-2026-12-25/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R3-2026-12-25/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.11,
+   4.98,
+   6.62,
+   5.98,
+   6.45,
+   5.26
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-25/R3-2026-12-25/try1",
+ "attempt": 1,
+ "approved": true,
+ "hook": "Stop typing daily site task checklists manually. Iski jagah ye karo.",
+ "log": [
+  "attempt 1: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[2] TechCrunch AI — Popular to-do app Things now works with ChatGPT and Claude\nURL: https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/\nSkip to content Image Credits: Things Apps Popular to-do app Things now works with ChatGPT and Claude Sarah Perez 7:00 AM PST · December 24, 2026 Things , a popular to-do app and Apple’s 2026 Mac App of the Year , is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.\nToday, people use Things to create to-dos and checklists, or plan their day or week ahead, set reminders, and more. With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same. As users work with their AI, they can ask it to create to-dos or lists in Things or organize their projects with headings and notes, and keep track of them as they are scheduled and completed. AI apps can also query Things, reading the content of current notes or lists.\nThe update expands Things’ AI integrations beyond Apple’s Siri AI, which it began supporting in September . It’s also an example of a broader trend in productivity apps, which are opening themselves up to third-party AI agents, allowing their users to manage their tasks and projects from the AI apps they already use. For instance, Todoist offers its own Todoist Assist features in addition to MCP support. Other productivity apps like Notion , Asana , and ClickUp support MCP as well.\nThings’ developer, Cultured Code, says there are two MCP servers being made available with this launch. One runs on users’ Macs, while the other runs in the cloud.\nThe local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data. The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, or Grok. This server also works with AI agents, like ChatGPT’s Dot, which can add items to lists and to-dos in the background.\nThe cloud MCP server cannot read users’ Things data—it can only enter data as it creates and edits a to-do list or project, as the user chats with their AI assistant.\nTo access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for the local or cloud server. After the cloud MCP server is set up, it will be available in the user’s preferred AI app across all their devices, the company notes.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nTesla delivers its first Cybercab to a private customer\nAI agents are asking questions about their consciousness\nEarendil releases Pi Roam, an open source agentic operating system\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\nThe underrated pleasures of an internet radio\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\n\n[50] MIT Tech Review AI — AI is giving people an extreme case of future shock\nURL: https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/\nYou need to enable JavaScript to view this site. Skip to Content Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds.\nA counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.\nSome commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts.\nBut clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destruction, spreading misinformation and algorithmic discrimination, making infrastructure more fragile, and amplifying cybersecurity threats. The list goes on.\nSome sense that AI is changing our lives faster than technology ever has before, leaving our institutions, laws, and norms in the dust. Is it? The perception of an unusually rapid rate of progress is one the world has experienced before. And there is no one objective measure that can be used to rank the AI era against previous periods of upheaval like the early to mid-20th century, which in a few decades brought us cars, airplanes, widespread electrification, plastics, powerful pharmaceuticals and fertilizers, radio, television, computers, and more.\nRegardless of how the coming years play out, though, many feel that the changes wrought by AI are already happening faster than we can really handle. A tremendous amount of uncertainty hangs over this moment. AI tools could open up new possibilities and create new value, all while giving us more free time—just as they have for Lou Hyman. But they could also ruin work for many people—making it more intense, stressful, mind-numbing, or scarce—or lead to even worse disasters, as Coxon and other AI researchers warn. Recent books, like Cory Doctorow’s The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late and Christopher Kelty’s The Internet We Could Have Had , make clear that these concerns reflect deeper issues around how societies adopt technologies. Perhaps our best available antidote to fear is understanding that both technological and political change come in recurring cycles, and we are only in the first stage. Often our creaky political systems and regulatory frameworks catch up as we watch, experiment, voice our likes and dislikes about technological systems, and advocate for reform.\nThe feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one. In the 1920s, the American sociologist William Fielding Ogburn coined the term “cultural lag” to describe periods when, as he put it, “the material conditions change and the changes in the adaptive culture follow later.” Lots of damage can fill that gap. In the 1960s, the futurist Alvin Toffler created another, more memorable term for this sensation, which became the title of his best-selling 1970 book, Future Shock . Future shock, as one dictionary defines it, is “the physical and psychological distress suffered by one who is unable to cope with the rapidity of social and technological changes.” Are you feeling it now? Many people clearly are.\nThere is a heightened state of tension in moments like the one we’re in. For one thing, the technology is still changing; we do not know the final forms it will take. Companies all over the world are pushing and experimenting on all fronts, and it will take years, maybe decades, for these experiments to settle down and yield something coherent.\nPerhaps even more important, it is never clear how people—or organizations, like governments, that can foist systems on the public whether they like it or not—will end up using a new technology. Finding use cases is its own socially mediated process of experimentation, discovery, and learning. It takes time to learn where tools are genuinely useful and productivity-enhancing; maybe that’s even more true with something as nebulous, weird, and often unreliable as generative AI can be. In his famous 1990 essay, “The Dynamo and the Computer,” the economist Paul David argued that it takes decades for the full economic and social effects of a given technology to emerge.\nPerhaps the main place most of us will see these questions play out is at work, whether we are required to use a technology or opt to do so ourselves. (If your employer has never required you to use a crappy tool or software package that makes your life worse, you are very lucky indeed.) Experts currently have little sense of how much technology adoption in workplaces is bottom-up and how much is top-down. But it is clear that both types of processes are currently happening with AI.\nThe feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one.\nYou can see this tension play out in the opening pages of Doctorow’s book. As a successful author and activist, Doctorow is a lot like Louis Hyman. He can set his own agenda. He uses AI to benefit and enrich his life. One example he provides is that he used OpenAI’s Whisper, an open-source model that can transcribe speech, to search for a quotation in 30 or 40 hours of podcasts he listened to. The tool did just what Doctorow asked it to. It found the quote, which he then used in an article he was writing. He writes, “This was a great experience. It was a great AI experience.”\nBut Doctorow goes on to compare his experience with that of Marco Buscaglia, a Chicago-based fre",
+ "id": "R3-2026-12-25",
+ "caption_final": "How to connect ChatGPT and Claude to task apps like Things for automatic client contract schedules. If you manage site contracts or work orders, copying action items into your task manager takes hours. With Model Context Protocol support in apps like Things, Todoist, Notion, and Asana, you can link AI directly to create structured checklists with headings. Note that mobile cloud servers can add tasks but cannot read your existing app data. Which task management app does your business currently use?\n\n#TaskAutomation #ProductivityTools #ThingsApp #AIWorkflows #ContractorTools"
+}
