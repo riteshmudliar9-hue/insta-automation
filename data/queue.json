@@ -10796,5 +10796,48 @@
    "prompts_sent": true,
    "prompts_sent_at": 1798213969
   }
+ },
+ {
+  "id": "C1-2026-12-26",
+  "kind": "carousel",
+  "date": "2026-12-26",
+  "slot": "2026-12-26T09:00",
+  "dir": "output/2026-12-26/C1-2026-12-26/try3",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "How to protect business invoice data when using AI tools for analytics and summaries. Many business owners want to run customer ledger analysis or extract invoice data using cloud AI tools, but worry about leaking sensitive client info or pricing terms. In fact, research by Seagate Technology shows nearly 70% of enterprise data goes unused partly because of data security concerns. Instead of avoiding AI entirely, adopt tokenization: replace sensitive client names, GST numbers, and ledger values with safe tokens before pasting text into AI. Your AI tool analyzes the structure without ever knowing your actual client identity. Do you redact or tokenize customer tax IDs before processing documents with cloud tools?\n\n#DataSecurity #SmallBusinessIndia #GSTInvoices #B2BAutomation",
+  "topic": "Why you should check your Google settings before uploading business invoices",
+  "format": "problem_fix",
+  "hook": "Before uploading raw invoices to AI, check this data rule",
+  "keywords": [
+   "data security AI invoices",
+   "protect business data AI",
+   "invoice tokenization privacy",
+   "GST invoice privacy cloud",
+   "small business data protection"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 8,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1798258685,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

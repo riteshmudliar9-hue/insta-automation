@@ -1770,5 +1770,21 @@
    "Todoist MCP"
   ],
   "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-26",
+  "date": "2026-12-26",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Why you should check your Google settings before uploading business invoices",
+  "hook": "Before uploading raw invoices to AI, check this data rule",
+  "keywords": [
+   "data security AI invoices",
+   "protect business data AI",
+   "invoice tokenization privacy",
+   "GST invoice privacy cloud",
+   "small business data protection"
+  ],
+  "status": "queued"
  }
 ]

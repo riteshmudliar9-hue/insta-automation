@@ -1,0 +1,232 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Why you should check your Google settings before uploading business invoices",
+  "angle": "Your invoices contain sensitive data; ensure Google isn't using them to train its ad algorithms or AI models.",
+  "audience_problem": "Owners unknowingly training AI on their private business financial data.",
+  "format": "problem_fix",
+  "medium": "carousel",
+  "source_ids": [
+   12,
+   58
+  ],
+  "evergreen": true,
+  "keywords": [
+   "google",
+   "privacy",
+   "invoices",
+   "security"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.95
+ },
+ "piece": {
+  "hooks": [
+   "Why uploading raw business invoices to AI is risky",
+   "Before uploading raw invoices to AI, check this data rule",
+   "How to safely run AI queries on customer invoices"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It targets business owners uploading sensitive financial documents to cloud tools and offers an actionable data governance rule.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Before uploading raw invoices to AI, check this data rule",
+    "subtitle": "Protect private prices, customer names, and tax numbers before AI processing.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "Security fears lock away business data",
+    "subtitle": "",
+    "body": "Seagate research shows nearly 70 percent of enterprise data goes unused, partly due to security concerns. Small firms also stall AI adoption over leak risks.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "External tools consume uploaded text",
+    "subtitle": "",
+    "body": "AI tools process whatever raw data you feed them. Unredacted filings in Meta legal cases show AI systems routinely digest external content without returning direct benefits.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "How to tokenize data before AI intake",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Say you run a tiles shop in Nagpur",
+     "Replace real client names with random tokens",
+     "Swap GST numbers with mock reference IDs",
+     "Send tokenized text to your AI tool",
+     "Map tokens back to real names locally"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "Raw uploads vs Tokenized AI queries",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "Raw Text Upload",
+    "right_label": "Tokenized Input",
+    "rows": [
+     {
+      "left": "Exposes client names",
+      "right": "Uses masked token tags"
+     },
+     {
+      "left": "Leaks exact item prices",
+      "right": "Replaces values with codes"
+     },
+     {
+      "left": "High data leak risk",
+      "right": "Keeps real ledger private"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Data protection checklist for AI",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Never paste raw customer GST numbers",
+     "Replace exact prices with generic tokens",
+     "Store token mapping keys on local disk",
+     "Audit cloud tool permissions regularly"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How to protect business invoice data when using AI tools for analytics and summaries. Many business owners want to run customer ledger analysis or extract invoice data using cloud AI tools, but worry about leaking sensitive client info or pricing terms. In fact, research by Seagate Technology shows nearly 70% of enterprise data goes unused partly because of data security concerns. Instead of avoiding AI entirely, adopt tokenization: replace sensitive client names, GST numbers, and ledger values with safe tokens before pasting text into AI. Your AI tool analyzes the structure without ever knowing your actual client identity. Do you redact or tokenize customer tax IDs before processing documents with cloud tools?",
+  "hashtags": [
+   "#DataSecurity",
+   "#SmallBusinessIndia",
+   "#GSTInvoices",
+   "#B2BAutomation"
+  ],
+  "keywords": [
+   "data security AI invoices",
+   "protect business data AI",
+   "invoice tokenization privacy",
+   "GST invoice privacy cloud",
+   "small business data protection"
+  ],
+  "claims": [
+   {
+    "claim": "Research by Seagate Technology found that nearly 70% of enterprise data goes unused, in part because of security concerns.",
+    "source_id": 58
+   },
+   {
+    "claim": "Unredacted court filings show Meta employees acknowledged their AI models benefit from external content without sharing benefits.",
+    "source_id": 12
+   },
+   {
+    "claim": "Data tokenization replaces raw sensitive data with tokens before models or downstream applications access it.",
+    "source_id": 58
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 8,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Research by Seagate Technology found that nearly 70% of enterprise data goes unused, in part because of security concerns.",
+    "supported": true
+   },
+   {
+    "claim": "Unredacted court filings show Meta employees acknowledged their AI models benefit from external content without sharing benefits.",
+    "supported": true
+   },
+   {
+    "claim": "Data tokenization replaces raw sensitive data with tokens before models or downstream applications access it.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The connection between the Meta lawsuit (Slide 3) and the practical advice on tokenization (Slide 4) is a bit abrupt; it needs a stronger bridge sentence to explain why the Meta example proves the need for local data sanitization.",
+   "The term 'tokenization' is technical; while explained well, a brief 'in simple words' definition would help the target audience of small business owners."
+  ],
+  "fix_instructions": "On Slide 3, add a small sub-text or transition line: 'This is why you must sanitize data before it leaves your local machine.' On Slide 4, add a tiny parenthetical note under the title: '(Replacing sensitive info with placeholders)'. Otherwise, the content is strong, practical, and visually clean."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/C1-2026-12-26/try3",
+ "attempt": 3,
+ "approved": true,
+ "hook": "Before uploading raw invoices to AI, check this data rule",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 2: fail {'hook': 9, 'originality': 8, 'practical_value': 9, 'natural_language': 9, 'accuracy': 8, 'narrative': 9, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 9} ['slide 2 body too long for a phone']",
+  "attempt 3: PASS {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[12] The Verge AI — Meta employees knew AI answers might ‘drive traffic away from publishers’\nURL: https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\nMeta employees knew AI answers might ‘drive traffic away from publishers’ | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nAn unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿\nAn unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿\nDominic Preston Dec 24, 2026, 1:08 PM UTC Link\nDominic Preston is a news editor with over a decade’s experience in journalism. He previously worked at Android Police and Tech Advisor . An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that “we’re benefitting from their content without sharing the benefits($$).”\nA variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that “we are disintermediating websites,” while another flagged the risk that “[w]e drive traffic away from publishers’ links.” One employee put it bluntly: “Value to users is in opposition to value to publishers.”\nEntrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books. It argues Meta intentionally designed its AI answers to prevent users clicking through to publisher websites, noting that in one internal test “only 0.24% of Meta AI’s responses shared any external citation.”\nEntrepreneur points out that the rise in AI tools seems to have directly affected its bottom line through book sales. After Meta released its Llama 3 model in 2024, sales of the books that most closely tracked Llama’s answers dropped by 60 percent relative to books that were less similar to Llama’s answer content.\nThe suit also points out that while Meta was torrenting 236TB of pirated book libraries, it left uploading enabled — meaning it in turn uploaded nearly 83TB of data to other users.\nVolkswagen is the canary in China’s automotive coal mine\nI tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good\nClaude is refusing to do a ton of math now\nThere is no ethical consumption of HBO’s Harry Potter series\nJensen Huang and the dark side of the founder myth\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[58] MIT Tech Review AI — Making data security an advantage in the AI era\nURL: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/\nYou need to enable JavaScript to view this site. Skip to Content Sponsored\nFrom accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact. Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns.\nFor businesses, the answer may lie in rethinking the role of data security. Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure, allowing teams to use information more freely while maintaining control over how it is accessed and processed. Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for downstream applications such as analytics and AI.\nVince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. Capital One was among the first large enterprises to move to the public cloud, a transition that raised two fundamental questions.\n\"How do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?\" explains Goveas. That experience led it to develop an in-house tokenization solution, later brought to market as Capital One Software’s Databolt .\nToday, tokenization serves as the foundational layer that helps keep Capital One’s data both protected and usable downstream. Rather than maintaining separate, locked down copies of data for operational workflows versus analytical use cases, Capital One tokenizes sensitive data before it enters the data lake. This approach allows both operational and analytical data to coexist securely in one governed environment. For example, in Snowflake, analysts can safely explore, join, and analyze rich, multi-source datasets with permission and governance in place. By eliminating the need for redundant data copies and expanding data availability, analysts can build a holistic view of customers and innovate without friction.\nIn the AI era, that unified, governed data foundation becomes a strategic advantage. By replacing raw, sensitive data with tokens before models access it, tokenization helps Capital One scale AI initiatives safely in alignment with strict regulatory and privacy guardrails.\nAs Goveas highlighted, the more ambitious an organization’s AI goals become, the more critical that data foundation is. \"The more complex the data,\" Goveas notes, \"the more important it is for companies to manage it consistently and in a secure environment.\" That means knowing where sensitive information resides, ensuring it is used with appropriate permissions and consent, and protecting it throughout its lifecycle, including when it is being used to train or run AI models.\nThe opportunity is to make security a proactive part of innovation, rather than a barrier organizations must work around. As Goveas notes, \"If you turn data security into a competitive advantage, that is a win for enterprises. It will help you unlock innovation.\"\nThis episode of Business Lab is produced in partnership with Capital One Software.\nMegan Tatum: From MIT Technology Review, I'm Megan Tatum, and this is Business Lab, the show that helps business leaders make sense of new technologies coming out of the lab and into the marketplace.\nNow, amid a major push into AI, organizations increasingly face a data dilemma. Though AI is only as valuable as the data that powers it, that same reliance threatens to unlock new risks of exposure, bias, or misuse. And forced to make that trade-off between innovation and risk,\nenterprise adoption of AI could stall. Already, research by Seagate Technology has found that nearly 70% of enterprise data currently goes unused in part due to security concerns. But by utilizing modern data security techniques like data tokenization, some forward-looking companies are realizing they can unlock Al's potential without compromising trust.\nMy guest today is Vince Goveas, director of product management at Capital One Software. This podcast is produced in partnership with Capital One Software.\nVince Goveas: Hi, Megan. Thank you for having me. Happy to be here.\nMegan: Lovely to have you. Looking forward to this conversation, Vince. Could you start by telling us a bit more about Capital One's own journey with data management? I understand the company was the first major US bank to transition to the cloud about a decade ago now. I wonder what questions did that raise for you at the time around data management and data security? How did you approach that transition?\nVince: Absolutely. And yes, you are right. Capital One was one of the first large enterprises to go all in on the public cloud. And at that time, there were not that many tools that existed in the marketplace to enable us to operate at that scale. It was a very different time back then. During this transition, we went through a massive data transformation journey, and that journey required data security to support that endeavor.\nIn the midst of it, we had to build our own tokenization solution to operate at that speed and scale that our business required. Now, the challenges were twofold as moving to the cloud raises two fundamental questions. Essentially, how do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?\nOver the course of this journey, we've learned so much and that's how it enabled us to build our own in-house tokenization solution and bring it to market, by the way, which we call it Capital One Databolt that we launched in April of 2025. And it's under the Capital One Software umbrella, which is the enterprise B2B software business of Capital One.\nMegan: Fantastic. And I suppose we're in the midst of another transition, if you like now in terms of AI. I wonder what new challenges does AI create when it comes to data management capabilities? What's the tension that exists between that AI utility on the one hand and then also the security side?\nVince: Of course, everybody talks about AI now. AI revolution. It kind of raises the stake for all companies that manage and use data. AI, it will amplify the need for well-managed data. Now to be Al-ready, you'll hear that term Al-ready quite a bit everywhere you go. To do that, you need an ecosystem, a data ecosystem, if I may say, that is well governed. They need to ensure that their data is easy to locate",
+ "id": "C1-2026-12-26",
+ "caption_final": "How to protect business invoice data when using AI tools for analytics and summaries. Many business owners want to run customer ledger analysis or extract invoice data using cloud AI tools, but worry about leaking sensitive client info or pricing terms. In fact, research by Seagate Technology shows nearly 70% of enterprise data goes unused partly because of data security concerns. Instead of avoiding AI entirely, adopt tokenization: replace sensitive client names, GST numbers, and ledger values with safe tokens before pasting text into AI. Your AI tool analyzes the structure without ever knowing your actual client identity. Do you redact or tokenize customer tax IDs before processing documents with cloud tools?\n\n#DataSecurity #SmallBusinessIndia #GSTInvoices #B2BAutomation"
+}

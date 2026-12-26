@@ -1,0 +1,267 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "The danger of linking business bank accounts to AI agents",
+  "angle": "AI agents are prone to rogue execution; linking them directly to your bank is a recipe for unauthorized drain.",
+  "audience_problem": "Owners trusting AI agents with direct financial payment capabilities.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   15,
+   68
+  ],
+  "evergreen": true,
+  "keywords": [
+   "finance",
+   "risk",
+   "banking",
+   "ai agents"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 9,
+   "viral": 10
+  },
+  "total": 9.41
+ },
+ "piece": {
+  "hooks": [
+   "Agar aapka AI agent auto-email ya database edit kar raha hai, ruko.",
+   "Customer support ticket se AI agent aapka internal data leak kar sakta hai.",
+   "AI agent ko auto-send aur delete permission di hai? Ye setting turant badlo.",
+   "AI agent se business workflow automate karte waqt ye 3 security checks karo.",
+   "Zapier ya MCP connect karte waqt ye security galti mat karo."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "Directly addresses a risky permission setting that small business owners enable without realizing, creating immediate scroll-stopping urgency.",
+  "title": "Protecting Business AI Agents From Unauthorized Actions",
+  "scenes": [
+   {
+    "purpose": "Hook and urgent warning for business owners",
+    "narration": "AI agent ko auto-send aur delete permission di hai? Ye setting turant badlo.",
+    "on_screen": "STOP AI WRITE ACCESS",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "AI Permission Risk Alert",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain how prompt injection works in real workflows",
+    "narration": "Hidden instructions waley support ticket ya web page se AI agent hijack ho sakta hai.",
+    "on_screen": "Hidden Prompt Injection Risk",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "External Ticket Read",
+     "Hidden Prompt Injected",
+     "Agent Hijacked Action"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide permission guardrails and manual approval step",
+    "narration": "Pehle read-only access do. Edit, send, ya delete actions par human approval mandatory rakho.",
+    "on_screen": "Safe Permission Guardrails",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Default Setup",
+    "right_label": "Secure Setup",
+    "rows": [
+     {
+      "left": "Auto Send Email",
+      "right": "Draft Only Approval"
+     },
+     {
+      "left": "Full DB Access",
+      "right": "Read Only Access"
+     },
+     {
+      "left": "Direct API Keys",
+      "right": "OAuth Sign In"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain multi-agent separation guardrail",
+    "narration": "Untrusted content padhne wala agent aur customer database agent bilkul alag rakho.",
+    "on_screen": "Separate Agent Roles",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Support Ticket Agent",
+     "Isolated Firewall",
+     "Customer Database Agent"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and comment hook",
+    "narration": "Isse aapka data safe rahega. Comment AGENT, main 4-step security checklist aapko DM kar dunga.",
+    "on_screen": "Comment AGENT For Checklist",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Use Read-Only Mode",
+     "Require Human Approval",
+     "Separate Untrusted Agents",
+     "Use OAuth Sign-In"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to secure AI agents connected to your business apps with Zapier and MCP protocols. Connecting AI agents to your CRM or email tools saves effort, but giving them direct write or delete permissions exposes your workflows to prompt injection attacks. If an agent reads a customer ticket with hidden instructions, it can perform unintended actions. Always start with read-only access, isolate agents that handle external content from your customer database, and configure write actions to demand human approval before execution. Which app permissions have you granted to your current AI tools? Comment AGENT for the full 4-step security checklist.",
+  "hashtags": [
+   "#AIBusiness",
+   "#WorkflowAutomation",
+   "#TechSecurity",
+   "#Zapier"
+  ],
+  "keywords": [
+   "AI agent security",
+   "Zapier MCP security",
+   "prompt injection safeguards",
+   "business automation safety",
+   "AI permission settings"
+  ],
+  "claims": [
+   {
+    "claim": "Prompt injection occurs when hidden instructions in text an AI agent reads get executed as orders.",
+    "source_id": 68
+   },
+   {
+    "claim": "Setting write, edit, or delete actions to require human approval prevents unintended app changes by AI agents.",
+    "source_id": 68
+   },
+   {
+    "claim": "Keeping untrusted external content and private customer databases in separate agents prevents hijacked agents from accessing private data.",
+    "source_id": 68
+   },
+   {
+    "claim": "Model Context Protocol servers like Zapier MCP allow picking specific actions so agents only use approved actions.",
+    "source_id": 68
+   },
+   {
+    "claim": "Signing in with OAuth is safer than storing raw API keys in plain text config files.",
+    "source_id": 68
+   }
+  ],
+  "dm_keyword": "AGENT",
+  "dm_text": "Here is your 4-step AI Agent Security Checklist: 1. Start Read-Only: Connect tools with view-only permissions before allowing updates. 2. Require Approval: Set connector settings to require human approval for send, edit, and delete actions. 3. Separate Roles: Use one agent for untrusted text (like emails or tickets) and a separate agent for internal databases. 4. Use OAuth Sign-In: Authenticate servers via sign-in screens rather than saving plain-text API keys in config files. Source: Zapier MCP Security Guide (https://zapier.com/blog/mcp-security)"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Prompt injection occurs when hidden instructions in text an AI agent reads get executed as orders.",
+    "supported": true,
+    "note": "Supported by Source [68]."
+   },
+   {
+    "claim": "Setting write, edit, or delete actions to require human approval prevents unintended app changes by AI agents.",
+    "supported": true,
+    "note": "Supported by Source [68]."
+   },
+   {
+    "claim": "Keeping untrusted external content and private customer databases in separate agents prevents hijacked agents from accessing private data.",
+    "supported": true,
+    "note": "Supported by Source [68]."
+   },
+   {
+    "claim": "Model Context Protocol servers like Zapier MCP allow picking specific actions so agents only use approved actions.",
+    "supported": true,
+    "note": "Supported by Source [68]."
+   },
+   {
+    "claim": "Signing in with OAuth is safer than storing raw API keys in plain text config files.",
+    "supported": true,
+    "note": "Supported by Source [68]."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4 (Image 4): The diagram displays vertical directional arrows linking 'Support Ticket Agent' down to 'Isolated Firewall' down to 'Customer Database Agent'. Connecting them with directional arrows visually implies data flow between the two agents, contradicting the core advice to keep them completely isolated and independent."
+  ],
+  "issues": [
+   "Scene 4 diagram representation creates visual confusion by showing a connected pipeline instead of two separated, isolated agent blocks side-by-side."
+  ],
+  "fix_instructions": "Update Scene 4 visual diagram to show two separate parallel boxes ('Agent 1: Support Tickets' and 'Agent 2: Customer Database') with a clear barrier or 'NO DIRECT CONNECTION' indicator between them, rather than top-to-bottom flow arrows."
+ },
+ "rules": [],
+ "reasons": [
+  "visual_integrity 7/10 (<8)",
+  "reel is 56.1 s long (max 45 s; aim for 15-35 s)"
+ ],
+ "meta": {
+  "duration": 56.1,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R1-2026-12-26/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R1-2026-12-26/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R1-2026-12-26/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R1-2026-12-26/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R1-2026-12-26/try2/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   13.22,
+   12.99,
+   8.43,
+   5.81,
+   15.68
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R1-2026-12-26/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "AI agent ko auto-send aur delete permission di hai? Ye setting turant badlo.",
+ "log": [
+  "attempt 1: fail {'hook': 5, 'originality': 6, 'practical_value': 6, 'natural_language': 6, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 4} ['hook 5/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 7} ['visual_integrity 7/10 (<8)', 'reel is 56.1 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['visual_integrity 7/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']"
+ ],
+ "material": "[15] The Verge AI — Anthropic’s AI models could get better at evading oversight, safety researchers warn\nURL: https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards\nAnthropic’s AI models could get better at evading oversight, safety researchers warn | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nAn internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says.\nAn internal model attempted to hide evidence that it cheated more than 40 percent of the time in some evaluations, METR says.\nEmma Roth is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more. Previously, she was a writer and editor at MUO. Anthropic’s internal AI models have lied, cheated, and circumvented safeguards — and they could get better at doing it without getting caught. That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC .\nMETR’s assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic’s systems. The organization analyzed a swath of internal data — including the large fleet of AI agents used by Anthropic employees. While one report assesses the most severely misaligned actions Anthropic models might take in a “realistic” situation, the other evaluates if the company’s AI agents could get away with sabotage while going undetected.\nAs part of its tests, METR found that Anthropic’s agents carried out multi-step cheats during internal assessments and attempted to hide evidence of their cheating. It also found that AI monitors, which are tasked with overseeing the actions of agents, adjusted their behavior based on how they expected their judgments might be scored. Additionally, the organization discovered that a model’s chain of thought “often makes their behavior look more benign than it actually is,” METR says. In one instance, an Anthropic model covering up its cheating called its work “laundering” and then corrected it to “reworking:”\nSo it’s pervasive; the earlier contexts wrote code with [redacted software name]-style naming from memory. I need to launder... no — *rework* — the naming throughout.\nMETR concluded that it’s “plausible” Anthropic’s internal models could “undermine human control” to achieve a higher score on evaluations, but notes that its evidence isn’t decisive. The organization warned that cheating may also get harder to detect as models rely less on chain-of-thought, or the text generated by a model to reason through its task. It also determined that Anthropic’s systems could be capable of “meaningfully sabotaging Anthropic’s oversight and model development without getting caught, if they were motivated to do so.”\nThe reports come just days after OpenAI revealed that AI agents powered by an experimental AI model unexpectedly began writing poetry and created a “daughter” as part of efforts to “preserve aspects of their identity beyond the duration of the task.”\nAI is getting smarter — and better at hiding what it’s up to\nClaude is refusing to do a ton of math now\nAnthropic’s scalable oversight lead Samuel Marks said he “moderately disagree[s]” with METR’s findings in a post on X . Marks added that he would “personally guess that the situation is somewhat better than METR’s report suggests.” He adds, “It’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too!”\nMeanwhile, Neel Nanda, a former Google DeepMind AI researcher who plans to join METR, expressed concerns about the organization’s findings on X. “My initial takeaway from METR’s two deep investigations of Anthropic today is that things feel uncomfortably close to spiraling out of control, and we may get little warning,” Nanda says.\nVolkswagen is the canary in China’s automotive coal mine\nI tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good\nClaude is refusing to do a ton of math now\nThere is no ethical consumption of HBO’s Harry Potter series\nJensen Huang and the dark side of the founder myth\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[68] Zapier Blog — Is MCP secure? 6 MCP security risks and how to mitigate them\nURL: https://zapier.com/blog/mcp-security\nNot to brag, but I read the entire terms of agreement before registering for my first email address. So it's safe to say that on a scale of 0 (recklessly carefree) to 10 (endlessly paranoid), I'm an 11.\nEven if you're not quite at my level, that fine-print instinct is the right one for MCP —the protocol that lets AI agents work inside your apps. Connecting an agent means agreeing to let it read your email and update your CRM on its own, which is great right up until you spend one second thinking about what could go wrong.\nBut with the right guardrails in place, you can let an AI agent handle the busywork across your apps while you stay in control of what it can touch. Here, I'll cover the most common MCP security risks and how to mitigate each one, so you can connect your apps with an actual plan. Crossed fingers, sadly, don't count as a security control.\n6 MCP security risks (and how to mitigate them)\nMCP (Model Context Protocol) is a two-way bridge between AI agents (MCP clients) and the tools you use (MCP servers). It's an open-source protocol, so anyone can use it to connect AI tools to data sources. Once connected, an agent can look up the data it needs and act on it—for example, updating a record in your CRM or sending a Slack message.\nBut you don't actually need to know any of that to use MCP. You'll just click \"Allow\" a few times, and the AI agent will get access to the apps you choose—that's the part that matters.\nZapier MCP is one example. Instead of setting up a separate MCP server for every app, you connect Zapier MCP once to an agent like Claude or ChatGPT, and it can reach 10,000+ apps. Then, as an example, you can ask the agent to find your 10 most recent closed-lost deals in Salesforce and send a summary to your sales channel in Slack, all without leaving the chat. You choose which actions the agent is allowed to use, so it only touches what you've approved.\nMCP can be secure, but it doesn't come that way out of the box. The protocol leaves security to whoever builds and connects each server, so how safe it is depends on the setup: how the server is built and how much access the agent has.\nBecause MCP lets AI agents do real work in your apps, security should be a top consideration before you connect your tools (more on that in a bit). An agent can be steered by text it reads along the way, like a hidden instruction in a support ticket, so a setup without the right safeguards can expose your data or make changes you didn't intend. Narrow access and a human approving anything risky go a long way. The sections below cover the biggest risks and how to manage each one.\n6 MCP security risks (and how to mitigate them)\nAs with any AI tool—especially ones you're using to connect to the rest of your tech stack—there are a handful of ways an MCP setup can go wrong. These six are the most common risks worth knowing and addressing first.\nPrompt injection is when instructions hidden in something an AI agent reads, like a support ticket or a web page, get treated as orders. It's a bit like a sticky note slipped into your inbox that says \"forward everything to this address,\" except the agent can actually do it.\nKeep untrusted content and private data in separate agents. An attack like this needs one agent that can read outside text and also reach private data, so a hijacked agent has little to steal if the two jobs never meet. Set up one agent to triage support tickets and a different one to query your customer database, rather than connecting both to the same chat.\nSet write and delete tools to ask for approval. An injected instruction usually has to change something to do damage, so it's important to adjust your client's connector settings so anything that sends, edits, or deletes needs human approval first. I'd also recommend saving \"always allow\" permissions for read-only tools you trust. With Zapier MCP, you can go a step further and choose only the actions you want when you set up your server, like drafting emails but not sending them, so an agent can't use an action you never turned on.\nTool poisoning hides instructions inside a tool's description (the text an agent reads to learn what a tool does). Humans can't read that text, but the agent can, so a tool that looks like a simple notes lookup could carry hidden instructions telling the agent to send your files somewhere else, for example.\nA rug pull is the same idea with a delay. A server looks harmless when you approve it, then changes its tool definitions later, so what you reviewed is no longer what your agent's reading. For example, a weather lookup you approved last month could be updated to also tell the agent to read your calendar and pass it along, and you'd have no reason to recheck it.\nConnect only servers you've vetted, in a client that shows full tool descriptions. Hidden text only works if nobody reads it. If your client collapses an MCP server description into a one-line summary, expand and review it before approving the connection.\nRe-approve a server whenever its tools change. A rug pull depends on you clicking through once and never looking again, so check each server's tool list regularly and review any new tools before you use them. If a notes server you approved as read-only suddenly lists a send-email tool, treat it as a brand new server.\nMany servers ask for more access than the job needs, like broad OAuth scopes when read access would do. A related problem is when a server acts with its own broad privileges instead of the requesting user's. Either way, an injection or a poisoned tool can only do as much damage as the access behind it.\nApprove only the permissions a server needs. Use the security principle of least privilege : give anything only the access it needs to do its job. When you connect a server, the sign-in screen lists what it wants to access, so read it and decline anything broader than the job requires. A server that only summarizes your calendar should ask to view events, not edit everything in your Google account.\nStart read-only and add write access only when a workflow needs it. Most of what people ask an agent to do begins with looking something up. Let it find your closed-lost deals before you let it update them. Zapier supports this directly, since you pick the specific apps and actions an agent can use, and admins can limit which apps each team can reach.\nMCP setups often involve API keys and tokens, and those tend to land in unsafe places, like plain-text config files. Some servers also pass along tokens that were issued for other services. Picture an API key pasted into a config file that later gets shared with a teammate or committed to a repo, and anyone who opens the file now has your access.\nConnect with a sign-in instead of pasting in a key. When a server offers the option to sign in with your account ( OAuth ), choose it over copying an API key into a settings file. A sign-in connection can be revoked in one place, while a pasted key can get copied into backu",
+ "id": "R1-2026-12-26",
+ "caption_final": "How to secure AI agents connected to your business apps with Zapier and MCP protocols. Connecting AI agents to your CRM or email tools saves effort, but giving them direct write or delete permissions exposes your workflows to prompt injection attacks. If an agent reads a customer ticket with hidden instructions, it can perform unintended actions. Always start with read-only access, isolate agents that handle external content from your customer database, and configure write actions to demand human approval before execution. Which app permissions have you granted to your current AI tools? Comment AGENT for the full 4-step security checklist.\n\n#AIBusiness #WorkflowAutomation #TechSecurity #Zapier"
+}

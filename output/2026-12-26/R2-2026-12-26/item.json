@@ -1,0 +1,271 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Build custom shop inventory lookups without a developer",
+  "angle": "Stop paying ₹50k for basic apps; use AI vibe-coding to build a simple inventory search widget for your staff's phones in 10 minutes.",
+  "audience_problem": "Owners struggling to track inventory using pen and paper.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   47
+  ],
+  "evergreen": true,
+  "keywords": [
+   "coding",
+   "inventory",
+   "free tools",
+   "shop"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 7,
+   "evidence": 7,
+   "viral": 9
+  },
+  "total": 8.82
+ },
+ "piece": {
+  "hooks": [
+   "Custom app prototype banane mein weeks waste mat karo. Ye dekho.",
+   "Shop tools ka prototype AI se ek dopehar mein kaise banayein?",
+   "New app feature test karne ke liye weeks wait mat karo.",
+   "Developer hire karne se pehle AI se basic tool prototype try karo.",
+   "Agar aap business tools manually code karwa rahe ho, ye dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets business owners wasting time on slow app development with a clear alternative approach.",
+  "title": "Rapid AI Prototyping for Shop Apps",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Custom app prototype banane mein weeks waste mat karo. Ye dekho.",
+    "on_screen": "App prototype in hours",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Stop wasting weeks on prototypes",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem context",
+    "narration": "Maano aapke paas internal inventory lookup tool ka idea hai, par building mein hafte lagte hain.",
+    "on_screen": "Manual coding takes weeks",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Way",
+    "right_label": "AI Prototyping",
+    "rows": [
+     {
+      "left": "Weeks of coding",
+      "right": "Built in afternoon"
+     },
+     {
+      "left": "Test 1 idea",
+      "right": "Test 10 ideas"
+     }
+    ]
+   },
+   {
+    "purpose": "Core fact from source",
+    "narration": "OpenAI ne Codex AI model use karke specific custom internal tools banaye.",
+    "on_screen": "Codex builds custom tools",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Give Tool Concept",
+     "Codex Writes Logic",
+     "Custom Tool Ready"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Speed takeaway",
+    "narration": "Instructions dene ke sirf ek ghante baad custom setup testing ke liye ready ho gaya.",
+    "on_screen": "Ready in 1 hour",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Give instructions",
+     "Generate logic",
+     "Test playable tool"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Prototyping efficiency fact",
+    "narration": "Pehle ek prototype mein hafte lagte the, ab ek dopehar mein multiple ideas test kar sakte hain.",
+    "on_screen": "Multiple ideas in 1 afternoon",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Traditional",
+    "right_label": "AI Assisted",
+    "rows": [
+     {
+      "left": "1 idea per month",
+      "right": "Multiple in 1 day"
+     },
+     {
+      "left": "Slow feedback",
+      "right": "Instant testing"
+     }
+    ]
+   },
+   {
+    "purpose": "Honest limitation and Payoff",
+    "narration": "Lekin dhyan rahe, ye early prototypes testing ke liye hain, final finished software nahi. Comment BUILD, main details DM kar dunga.",
+    "on_screen": "Comment BUILD for details",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Prototypes are for testing",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to use AI for rapid custom app prototyping in small business workflows. If you want to build internal shop tools or inventory lookups, do not spend weeks coding prototypes from scratch. OpenAI test results show that using Codex AI models lets teams build custom internal tools and test dozens of prototypes in a single afternoon, turning instructions into a usable setup in under an hour. Keep in mind that early AI prototypes are meant for rapid testing, not complete bug-free production systems. Comment BUILD for step details.",
+  "hashtags": [
+   "#BusinessAutomation",
+   "#AITools",
+   "#AppDevelopment",
+   "#TechForBusiness"
+  ],
+  "keywords": [
+   "app prototyping",
+   "AI coding tools",
+   "custom software",
+   "inventory tools",
+   "business automation"
+  ],
+  "claims": [
+   {
+    "claim": "OpenAI used Codex to build custom tools like Character Studio to adjust character details independently.",
+    "source_id": 47
+   },
+   {
+    "claim": "Codex turned instructions into a playable mission setup within one hour.",
+    "source_id": 47
+   },
+   {
+    "claim": "Teams tested dozens of prototypes in a single afternoon using AI models in Codex, compared to spending weeks on a single prototype previously.",
+    "source_id": 47
+   }
+  ],
+  "dm_keyword": "BUILD",
+  "dm_text": "Here is how AI is used for rapid tool prototyping:\n1. Custom Tool Creation: OpenAI used Codex to build specialized custom tools for specific tasks.\n2. Rapid Assembly: Map instructions and details were converted into a playable setup within 1 hour.\n3. Fast Testing: Teams tested dozens of prototypes in a single afternoon instead of spending weeks building one prototype.\nCaveat: Early AI prototypes are research previews designed for rapid concept testing before final software development."
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 5,
+   "natural_language": 7,
+   "accuracy": 6,
+   "narrative": 7,
+   "visual_integrity": 8,
+   "pacing": 7,
+   "brand_consistency": 8,
+   "publish_readiness": 6
+  },
+  "claims": [
+   {
+    "claim": "OpenAI used Codex to build custom tools like Character Studio to adjust character details independently.",
+    "supported": true,
+    "note": "Supported by the source material (Character Studio built via Codex for Skye's expressions)."
+   },
+   {
+    "claim": "Codex turned instructions into a playable mission setup within one hour.",
+    "supported": true,
+    "note": "Supported by source ('An hour after giving it the map and accompanying details, we were playing through the quest')."
+   },
+   {
+    "claim": "Teams tested dozens of prototypes in a single afternoon using AI models in Codex, compared to spending weeks on a single prototype previously.",
+    "supported": true,
+    "note": "Supported by source under the Bite Size Town section."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "Source contextual mismatch: The source paper details 3D game development (GPT-Ada and Codex creating Unreal Engine 5 tools and 3D worlds), but the reel frames this as building internal shop inventory tools without explaining the connection.",
+   "Low actionable value: The reel promises business owners they can build app prototypes fast, but gives zero actionable tools or steps that an SMB owner can actually use today (e.g., v0, Replit Agent, Bolt, Cursor)."
+  ],
+  "fix_instructions": "1. In Scene 3/4, explicitly mention that OpenAI's test was done on game development and 3D world prototyping using GPT-Ada and Codex.\n2. Add concrete practical value to the caption and DM text by naming accessible AI app prototyping tools suitable for SMBs (e.g., v0.dev, Replit Agent, Bolt.new).\n3. Keep the visual slides as they are cleanly designed and on-brand."
+ },
+ "rules": [
+  "scene 6 narration 21 words (want 4-14)"
+ ],
+ "reasons": [
+  "scene 6 narration 21 words (want 4-14)",
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 5/10 (<8)",
+  "natural_language 7/10 (<8)",
+  "accuracy 6/10 (<8)",
+  "narrative 7/10 (<8)",
+  "publish_readiness 6/10 (<7)"
+ ],
+ "meta": {
+  "duration": 34.4,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R2-2026-12-26/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R2-2026-12-26/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R2-2026-12-26/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R2-2026-12-26/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R2-2026-12-26/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R2-2026-12-26/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.81,
+   5.83,
+   4.77,
+   4.88,
+   5.9,
+   8.23
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-26/R2-2026-12-26/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Custom app prototype banane mein weeks waste mat karo. Ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 6, 'narrative': 7, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 6 narration 21 words (want 4-14)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)']",
+  "attempt 2: fail {'hook': 6, 'originality': 5, 'practical_value': 4, 'natural_language': 7, 'accuracy': 5, 'narrative': 5, 'visual_integrity': 4, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 3} ['scene 3: screenshot must be a product page from the sources, not an article', 'hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 4/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 5, 'practical_value': 4, 'natural_language': 6, 'accuracy': 5, 'narrative': 5, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 4} ['hook 7/10 (<8)', 'originality 5/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "material": "[47] OpenAI News — The next generation of game development\nURL: https://openai.com/index/next-generation-game-development\nThe next generation of game development | OpenAI OpenAI December 21, 2026\nShare The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.\nThrough OpenAI Voyager ⁠ , we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room.\nTo explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.\nAlongside filmmakers at Native Foreign ⁠ (opens in a new window) and Amersia ⁠ (opens in a new window) , we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.\nAt OpenAI, a small team built an original game from scratch in Unreal Engine ⁠ (opens in a new window) , drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.\nFor game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves.\nHere’s what we learned while building two games in two weeks.\nDownload CRITTERZ for Mac (opens in a new window)\nDownload CRITTERZ for Windows (opens in a new window)\nNote: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB.\nNative Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada.\nAdapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film.\nWe wanted players to recognize Skye, the film’s main character, from her first few steps.\nGiven clips from the film and 2D concept art, GPT‑Ada identified the timing of Skye’s movements and the subtleties of her gestures. It used that understanding to create a playable 3D character, generating the geometry, textures, materials, and animations that determine how she looks and moves.\nGPT‑Ada could then draw on those movements to animate Skye in situations that never appeared in the film. When Skye climbs out of a pond, for example, she shakes herself dry in a way that’s consistent with how she moves on screen.\nTo give artists finer control over Skye’s expressions, we used Codex to build a custom tool called Character Studio. Artists could adjust Skye’s eyebrows, eyelids, and mouth independently, then experiment with different versions of the same expression.\nGPT‑Ada also built the island’s landscape and the systems that govern how players interact with it.\nIt sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. It created the meshes and textures for the landscape, shaders that made grass bend as Skye passed, and reflections that rippled across the lake. It also implemented the physics governing Skye’s glider, accounting for how wind and gravity affect her flight at different speeds.\nGPT‑Ada’s ability to work across these disciplines in parallel meant the team could experiment with gameplay while the island was still taking shape. As we refined the landscape, we could also test how Skye moved through it and how the environment responded to her.\nOnce we had the character and the world, we turned to the story. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall.\nWe used GPT‑Ada in Codex to build another custom tool that let us plot Skye’s adventure on a 3D map, place characters, write their dialogue, and trace the route from one challenge to the next. The model turned those instructions into a playable mission. An hour after giving it the map and accompanying details, we were playing through the quest.\nA small team at OpenAI built the game prototype in about two weeks, working with the filmmakers. For film studios, this suggests a new possibility: developing a game alongside a film, rather than adapting it only after the film is finished. The two projects can inform one another as their characters, stories, and worlds evolve.\nBuilding an original game in Unreal Engine\nFor our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games.\nTo better understand the technical and creative challenges of developing AAA games, we turned to the team at Epic. Specialists across art, technical design, gameplay, lighting, physics, and rendering shared how they approach these challenges and where they’re already using AI in their work. What we learned helped us improve our models’ capabilities in game development.\nWhen we started, we didn’t have a story, a character, or even a genre in mind. We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6.\nPreviously, if two promising ideas emerged from a brainstorm, we might have spent weeks building a prototype of one before knowing whether it was fun to play. With GPT‑Ada in Codex, we could play early versions of both in a single afternoon.\nAfter testing dozens of prototypes, we landed on a game called Bite Size Town. You start as a stapler, small enough to bite a chunk out of a wooden apple, and you grow until the house you’ve been exploring fits between your jaws.\nDownload for Windows (opens in a new window)\nNote: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later.\nThe central challenge in Bite Size Town was making each bite feel convincing as the player grew. That meant creating hundreds of objects that could break apart at different scales, from a small bite out of a piece of wood to an entire house splitting in two.\nTa",
+ "id": "R2-2026-12-26",
+ "caption_final": "How to use AI for rapid custom app prototyping in small business workflows. If you want to build internal shop tools or inventory lookups, do not spend weeks coding prototypes from scratch. OpenAI test results show that using Codex AI models lets teams build custom internal tools and test dozens of prototypes in a single afternoon, turning instructions into a usable setup in under an hour. Keep in mind that early AI prototypes are meant for rapid testing, not complete bug-free production systems. Comment BUILD for step details.\n\n#BusinessAutomation #AITools #AppDevelopment #TechForBusiness"
+}
