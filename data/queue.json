@@ -10620,7 +10620,7 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1798172390,
   "log": [],
   "dm_keyword": "THINGS",
@@ -10834,10 +10834,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1798258685,
-  "log": [],
+  "log": [
+   "2026-12-26T13:26:58.806618+05:30 published https://www.instagram.com/p/DhZ3la1FaoK/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18483332893140362",
+  "permalink": "https://www.instagram.com/p/DhZ3la1FaoK/",
+  "published_at": "2026-12-26T13:26:58.806618+05:30"
  }
 ]
