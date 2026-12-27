@@ -1,4 +1,4 @@
-# Learnings (auto-generated 2026-12-26)
+# Learnings (auto-generated 2026-12-27)
 
 ## reels (n=33, median reach 18)
 - format checklist: 3.87x account median (n=2)
@@ -14,15 +14,15 @@
 - weakest hooks: Client proposals manually banane mein hours waste mat karo. Ye dekho. | AI aapka business accounts bina supervision sambhal lega? Ye galti mat karna.
 - median avg watch time: 2.8s
 
-## carousels (n=44, median reach 1)
-- format manual_vs_auto: 1.20x account median (n=2)
-- format problem_fix: 1.10x account median (n=10)
-- format myth_fact: 0.80x account median (n=5)
-- format tutorial: 0.80x account median (n=5)
-- format audience_q: 0.80x account median (n=1)
-- format checklist: 0.73x account median (n=17)
-- format case_study: 0.60x account median (n=1)
-- format tool_test: 0.60x account median (n=1)
-- format demo: 0.15x account median (n=2)
+## carousels (n=45, median reach 1)
+- format manual_vs_auto: 1.50x account median (n=2)
+- format problem_fix: 1.38x account median (n=10)
+- format tutorial: 1.00x account median (n=5)
+- format audience_q: 1.00x account median (n=1)
+- format myth_fact: 1.00x account median (n=5)
+- format checklist: 0.86x account median (n=18)
+- format case_study: 0.75x account median (n=1)
+- format tool_test: 0.75x account median (n=1)
+- format demo: 0.19x account median (n=2)
 - best hooks: Your invoices are visible to Google's ad algorithms | Why your AI subscriptions aren't increasing your shop's profit. | Are your AI chat links exposing your business data?
 - weakest hooks: Stop wasting hours searching your own business files | CERT-In WhatsApp warning: 4 security checks for merchant accounts
