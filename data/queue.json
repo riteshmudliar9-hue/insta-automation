@@ -10892,7 +10892,7 @@
      "line": "Vendor bills auto-pay karne ke liye AI use kar rahe ho? Ek baar ruk kar socho.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points to his temple with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Vendor bills auto-pay karne ke liye AI use kar rahe ho? Ek baar ruk kar socho.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1147,
      "file": null,
      "got_msg": null
     },
@@ -10903,7 +10903,7 @@
      "line": "Log sochte hain autonomous agent bina galti pay karega, par OpenAI bhi strict rules lagata hai.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly and lowers his voice. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Log sochte hain autonomous agent bina galti pay karega, par OpenAI bhi strict rules lagata hai.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1148,
      "file": null,
      "got_msg": null
     },
@@ -10913,7 +10913,7 @@
      "cover": 2,
      "desc": "close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1149,
      "file": null,
      "got_msg": null
     },
@@ -10924,7 +10924,7 @@
      "line": "Hamesha manual approval rakho. Comment OVERRIDE, main aapko automated operations secure karne ka checklist DM kar dunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his right (about 20 degrees), camera steady. Smiles and shrugs lightly. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Hamesha manual approval rakho. Comment OVERRIDE, main aapko automated operations secure karne ka checklist DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1150,
      "file": null,
      "got_msg": null
     },
@@ -10934,7 +10934,7 @@
      "cover": 3,
      "desc": "over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1151,
      "file": null,
      "got_msg": null
     }
@@ -11045,7 +11045,9 @@
    ],
    "composed_from": null,
    "hook_title": "AI bill payments risky",
-   "cta": "Comment OVERRIDE for checklist"
+   "cta": "Comment OVERRIDE for checklist",
+   "prompts_sent": true,
+   "prompts_sent_at": 1798383553
   }
  },
  {
