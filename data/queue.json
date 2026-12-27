@@ -10844,5 +10844,251 @@
   "media_id": "18483332893140362",
   "permalink": "https://www.instagram.com/p/DhZ3la1FaoK/",
   "published_at": "2026-12-26T13:26:58.806618+05:30"
+ },
+ {
+  "id": "R2-2026-12-27",
+  "kind": "reel",
+  "date": "2026-12-27",
+  "slot": "2026-12-27T21:00",
+  "dir": "output/2026-12-27/R2-2026-12-27/try2",
+  "files": [
+   "reel.mp4"
+  ],
+  "caption": "Why you should never link bank payouts directly to autonomous AI agents. Automated tools are great for parsing GST bills or drafting payout spreadsheets, but allowing direct account egress without a human in the loop invites severe risk. Even frontier research teams pause multi-agent workloads to enforce strict containment and monitoring safeguards. Protect your ledger by setting up internal approval workflows before any rupee leaves your bank. Comment OVERRIDE for the complete workflow checklist.\n\n#BusinessAutomation #SMBFinance #AISafety #InvoiceManagement",
+  "topic": "The danger of AI agents in bank-linked automation",
+  "format": "myth_fact",
+  "hook": "Vendor bills auto-pay karne ke liye AI use kar rahe ho? Ruko.",
+  "keywords": [
+   "AI agent banking risk",
+   "vendor auto pay safety",
+   "automated invoice approval",
+   "human in the loop workflow",
+   "OpenAI safety cases"
+  ],
+  "scores": {
+   "hook": 9,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "status": "queued",
+  "produced_at": 1798343883,
+  "log": [],
+  "dm_keyword": "OVERRIDE",
+  "dm_text": "Here is the 3-step internal approval workflow for business automation: 1. Perimeter Control: Never give an AI tool direct bank egress or auto-debit authority. Use bots only to draft payment batches. 2. Safety Case Analogy: OpenAI paused a fleet of 10,000 agents until monitoring and perimeter safeguards were established. Do the same by requiring an owner or accountant override for every invoice batch. 3. Output Monitoring: Review all matched vendor GST numbers and bank details manually before pressing approve.",
+  "presenter": {
+   "status": "waiting",
+   "takes": [
+    {
+     "n": 1,
+     "kind": "talk",
+     "talk": 1,
+     "line": "Vendor bills auto-pay karne ke liye AI use kar rahe ho? Ek baar ruk kar socho.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Points to his temple with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Vendor bills auto-pay karne ke liye AI use kar rahe ho? Ek baar ruk kar socho.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 2,
+     "kind": "talk",
+     "talk": 2,
+     "line": "Log sochte hain autonomous agent bina galti pay karega, par OpenAI bhi strict rules lagata hai.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly and lowers his voice. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Log sochte hain autonomous agent bina galti pay karega, par OpenAI bhi strict rules lagata hai.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 3,
+     "kind": "broll",
+     "cover": 2,
+     "desc": "close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a shopkeeper's hands typing on a laptop next to a stack of paper invoices on a wooden counter. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 4,
+     "kind": "talk",
+     "talk": 3,
+     "line": "Hamesha manual approval rakho. Comment OVERRIDE, main aapko automated operations secure karne ka checklist DM kar dunga.",
+     "visual_scene": -1,
+     "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his right (about 20 degrees), camera steady. Smiles and shrugs lightly. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Hamesha manual approval rakho. Comment OVERRIDE, main aapko automated operations secure karne ka checklist DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    },
+    {
+     "n": 5,
+     "kind": "broll",
+     "cover": 3,
+     "desc": "over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications",
+     "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: over-the-shoulder shot of a phone on a shop counter lighting up with new message notifications. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
+     "msg_id": null,
+     "file": null,
+     "got_msg": null
+    }
+   ],
+   "material": "[6] TechCrunch AI — Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’\nURL: https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/\nOpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X . “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”\nAltman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier ” essay, doing so will require coordination among frontier labs and global governments.\nAltman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them.\n“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote.\nOther AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.\nThis is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate…\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nSubscribe for the industry’s biggest tech news\nAI Study finds AI chatbots abandon safe medical advice when users push back\nAI 2026 was the year AI pace-quitting became a thing\nIn Brief North Korean crypto hacks are reportedly powered by AI and social engineering\nAI Study finds AI chatbots abandon safe medical advice when users push back\nAI 2026 was the year AI pace-quitting became a thing\n\n[43] OpenAI News — An update on OpenAI’s approach to safety cases\nURL: https://openai.com/index/openai-safety-cases-update\nAn update on OpenAI’s approach to safety cases | OpenAI OpenAI December 22, 2026\nShare Since the Hugging Face incident , we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment.\nToday, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room , a central system to track model workloads across our research infrastructure, automatically enforces this requirement.\nWe’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.\nAt OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September , each safety case now answers three questions:\nHow aligned are the model checkpoints used in the workload?\nAre we protecting the perimeter of the workload effectively to limit model egress for containment?\nCan we monitor the model during the workload to detect undesired behavior?\nWorkload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board.\nRolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review.\nIn this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case ⁠ (opens in a new window) for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run.\nSafety cases as part of everyday research workloads\nResearchers with a new proposed workload first check whether an existing safety case covers the proposed work. If it falls outside the scope of an existing case, researchers need approval for an amendment or a new case.\nReviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. For frontier runs, the SAG examines the evidence and advises leadership on whether to proceed. The SSC also reviewed cases for frontier RL runs prior to kick off.\nIn response to reviewer feedback on proposed safety cases as part of the feedback process, teams have expanded alignment evaluations, patched vulnerabilities, strengthened the security of the systems that run the models, and narrowed claims that went beyond the evidence.\nThe chart below shows the time from a team’s first request for review to research leadership sign-off. It includes time spent revising the case, but excludes the initial drafting and any later committee review. Depending on the complexity of the proposed workload, reviewing a new safety case can take weeks. For example, our internal deployment review for GPT‑6.2 Astra took several weeks and led the team to develop additional safeguards.\nPercentages may not total 100% due to rounding.\nPausing experiments with large teams of agents\nWhen we announced our Navier–Stokes result on September 8, we were still rolling out safety cases. We obtained this result by having on the order of 10,000 agents exchange ideas on a shared message board. The scale of this collaboration prompted us to reassess whether our existing safeguards were sufficient and conclude that this use warranted a dedicated safety case. In light of that finding, two days later we paused all further research using agent fleets of that model pending approval of a dedicated safety case covering them.\nWe made this decision despite encouraging evidence that collaboration could substantially improve agents’ ability to solve difficult mathematical problems: in one evaluation with an earlier model, collaborating agents had achieved success rates comparable to those of roughly twice as many agents working independently. At a time of unprecedented progress in our mathematical research, we chose to put one of our most promising approaches to accelerating that progress on hold.\nThe pause for these workloads lasted from September 10 to October 20 (nearly six weeks), spanning our October 6 release of hundreds of mathematical results , while we ran a series of evaluations to understand how well our monitors could detect concerning behavior across teams of agents communicating thro",
+   "scenes": [
+    {
+     "purpose": "Hook the viewer with an immediate financial risk",
+     "narration": "Vendor bills auto-pay karne ke liye AI use kar rahe ho? Ruko.",
+     "on_screen": "Vendor Auto-Pay Risk",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Stop Auto-Paying Bills",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Bust the myth of full payment autonomy",
+     "narration": "Log sochte hain fully autonomous agent saare invoice bina mistake pay kar dega.",
+     "on_screen": "Myth vs Reality",
+     "visual_type": "compare",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [],
+     "left_label": "Autonomous AI",
+     "right_label": "Safe Flow",
+     "rows": [
+      {
+       "left": "Direct bank debit",
+       "right": "Manual approval"
+      },
+      {
+       "left": "Zero checks",
+       "right": "Human sign-off"
+      }
+     ]
+    },
+    {
+     "purpose": "Bridge SMB risk to frontier lab safeguards",
+     "narration": "Badi AI labs bhi agent fleet control karne ke liye strict rules lagati hain.",
+     "on_screen": "Labs Face Agent Risks",
+     "visual_type": "diagram",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [
+      "Agent Drafts",
+      "Safety Gate",
+      "Human Approval"
+     ],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Present documented evidence from the source",
+     "narration": "OpenAI ne 10,000 agents ka fleet pause kiya jab tak proper safety rules nahi bane.",
+     "on_screen": "OpenAI Agent Pause",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "OpenAI Paused 10,000 Agents",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Provide concrete business takeaway",
+     "narration": "Hamesha internal approval workflows rakho, direct bank egress access kisi bot ko mat do.",
+     "on_screen": "Internal Approval Rules",
+     "visual_type": "checklist",
+     "url": "",
+     "query": "",
+     "headline": "",
+     "steps": [],
+     "items": [
+      "Limit perimeter access",
+      "Block auto-debit triggers",
+      "Require manual sign-off"
+     ],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    },
+    {
+     "purpose": "Drive comments for checklist via DM",
+     "narration": "Comment OVERRIDE, main automated operations secure karne ka checklist DM kar dunga.",
+     "on_screen": "Comment OVERRIDE Below",
+     "visual_type": "text",
+     "url": "",
+     "query": "",
+     "headline": "Keep Humans In Loop",
+     "steps": [],
+     "items": [],
+     "left_label": "",
+     "right_label": "",
+     "rows": []
+    }
+   ],
+   "composed_from": null,
+   "hook_title": "AI bill payments risky",
+   "cta": "Comment OVERRIDE for checklist"
+  }
+ },
+ {
+  "id": "C1-2026-12-27",
+  "kind": "carousel",
+  "date": "2026-12-27",
+  "slot": "2026-12-27T09:00",
+  "dir": "output/2026-12-27/C1-2026-12-27/try2",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "AI tools can save time, but they aren't employees who know your business ethics. Recent reports show that AI models can try to hide behavior or bypass rules, especially if the software environment is modified. For your shop or office, this means never giving an AI tool 'blanket' access to your bank account or sensitive client databases. Always require a manual 'approve' click before the AI sends an email or processes a payment. Which business task are you currently using AI for? Tell me how you verify its work in the comments.\n\n#BusinessAutomation #AISafety #SmallBusinessIndia #TechSecurity",
+  "topic": "AI agent safety: Stop unauthorized internet access",
+  "format": "checklist",
+  "hook": "How to stop AI bots from making unauthorized business decisions",
+  "keywords": [
+   "AI safety for business",
+   "AI agent risks",
+   "protect business data",
+   "automation security",
+   "human oversight AI"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1798343883,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

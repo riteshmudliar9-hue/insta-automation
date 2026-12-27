@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-27",
+ "tag": "2026-12-27",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Secure your merchant account from cyber fraud",
+   "format": "problem_fix",
+   "total": 9.33,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 10,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "The danger of AI agents in bank-linked automation",
+   "format": "myth_fact",
+   "total": 9.23,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Verify supplier images to prevent AI scams",
+   "format": "tool_test",
+   "total": 9.18,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 10,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "AI agent safety: Stop unauthorized internet access",
+   "format": "checklist",
+   "total": 9.06,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "How to choose between Claude models for business",
+   "format": "tutorial",
+   "total": 9.06,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Extracting B.O.M. from site videos using GPT-6.3",
+   "format": "demo",
+   "total": 9.01,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 10,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "The cost of AI subscriptions for SMBs",
+   "format": "checklist",
+   "total": 8.95,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Stop Google from using your business data",
+   "format": "problem_fix",
+   "total": 8.67,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Google Gemini Titanium for cyber defense",
+   "format": "problem_fix",
+   "total": 8.17,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Local leads: Don't lose them to AI search bots",
+   "format": "problem_fix",
+   "total": 8.06,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Don't use ChatGPT for complex financial data analysis",
+   "format": "myth_fact",
+   "total": 7.81,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Automate routine IT chores with AI agents",
+   "format": "manual_vs_auto",
+   "total": 7.39,
+   "scores": {
+    "relevance": 8,
+    "novelty": 6,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Using MCP to automate business workflows",
+   "format": "tutorial",
+   "total": 7.07,
+   "scores": {
+    "relevance": 7,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 7,
+    "evidence": 7,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "Efficiently managing your business to-dos with AI",
+   "format": "demo",
+   "total": 7.03,
+   "scores": {
+    "relevance": 8,
+    "novelty": 6,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 7,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 6
+   }
+  }
+ ],
+ "rejected_ideas": [
+  [
+   "Extracting B.O.M. from site videos using GPT-6.3",
+   "too similar (0.56) to: Extracting bill-of-materials from raw site video clips using GPT-6.3 Astra native video perception"
+  ],
+  [
+   "Automate routine IT chores with AI agents",
+   "low relevance or novelty"
+  ],
+  [
+   "Efficiently managing your business to-dos with AI",
+   "low relevance or novelty"
+  ]
+ ],
+ "items": [
+  {
+   "id": "R1-2026-12-27",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Secure your merchant account from cyber fraud",
+   "hook": "Agar aapka payment partner hack hua, toh ₹3.6 Cr ka nuksaan ho sakta hai.",
+   "approved": false,
+   "attempts": 4,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 7,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "originality 7/10 (<8)",
+    "practical_value 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 8, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 6} ['more than one exclamation mark', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)']",
+    "attempt 2: rules failed: ['opening line too long for a 2-second hook (max 12 words)', 'scene 6 narration 22 words (want 4-14)']",
+    "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 8, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'accuracy 7/10 (<8)']",
+    "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)']"
+   ],
+   "dir": "output/2026-12-27/R1-2026-12-27/try4",
+   "duration": 41.1,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-12-27",
+   "kind": "reel",
+   "format": "myth_fact",
+   "topic": "The danger of AI agents in bank-linked automation",
+   "hook": "Vendor bills auto-pay karne ke liye AI use kar rahe ho? Ruko.",
+   "approved": true,
+   "attempts": 2,
+   "scores": {
+    "hook": 9,
+    "originality": 8,
+    "practical_value": 9,
+    "natural_language": 9,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 9
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+    "attempt 2: PASS {'hook': 9, 'originality': 8, 'practical_value': 9, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 9} []"
+   ],
+   "dir": "output/2026-12-27/R2-2026-12-27/try2",
+   "duration": 32.4,
+   "voice": "gemini"
+  },
+  {
+   "id": "R3-2026-12-27",
+   "kind": "reel",
+   "format": "tool_test",
+   "topic": "Verify supplier images to prevent AI scams",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "log": [
+    "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 3: rules failed: ['more than one exclamation mark', 'scene 5 narration 19 words (want 4-14)']",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  },
+  {
+   "id": "C1-2026-12-27",
+   "kind": "carousel",
+   "format": "checklist",
+   "topic": "AI agent safety: Stop unauthorized internet access",
+   "hook": "How to stop AI bots from making unauthorized business decisions",
+   "approved": true,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 6, 'originality': 5, 'practical_value': 3, 'natural_language': 6, 'accuracy': 6, 'narrative': 5, 'visual_integrity': 8, 'pacing': 6, 'brand_consistency': 7, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 3/10 (<8)', 'natural_language 6/10 (<8)']",
+    "attempt 2: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-27/C1-2026-12-27/try2",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 20,
+  "tts": 28,
+  "failed": 0
+ }
+}

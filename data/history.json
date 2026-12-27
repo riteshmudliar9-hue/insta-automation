@@ -1788,5 +1788,37 @@
   "status": "published",
   "media_id": "18483332893140362",
   "permalink": "https://www.instagram.com/p/DhZ3la1FaoK/"
+ },
+ {
+  "id": "R2-2026-12-27",
+  "date": "2026-12-27",
+  "kind": "reel",
+  "format": "myth_fact",
+  "topic": "The danger of AI agents in bank-linked automation",
+  "hook": "Vendor bills auto-pay karne ke liye AI use kar rahe ho? Ruko.",
+  "keywords": [
+   "AI agent banking risk",
+   "vendor auto pay safety",
+   "automated invoice approval",
+   "human in the loop workflow",
+   "OpenAI safety cases"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-27",
+  "date": "2026-12-27",
+  "kind": "carousel",
+  "format": "checklist",
+  "topic": "AI agent safety: Stop unauthorized internet access",
+  "hook": "How to stop AI bots from making unauthorized business decisions",
+  "keywords": [
+   "AI safety for business",
+   "AI agent risks",
+   "protect business data",
+   "automation security",
+   "human oversight AI"
+  ],
+  "status": "queued"
  }
 ]
