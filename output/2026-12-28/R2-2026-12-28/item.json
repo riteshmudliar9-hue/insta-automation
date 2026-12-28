@@ -1,0 +1,223 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "AI Cyberattack Protection: 4 Safeguards for Business WhatsApp & Payment Gateways",
+  "angle": "Protect your merchant API keys and WhatsApp business accounts against automated social engineering and credential attacks.",
+  "audience_problem": "Small merchant accounts are increasingly targeted by automated voice/chat scams trying to breach payment setups.",
+  "format": "checklist",
+  "medium": "reel",
+  "source_ids": [
+   3,
+   87
+  ],
+  "evergreen": false,
+  "keywords": [
+   "cyber security",
+   "WhatsApp safety",
+   "merchant security",
+   "fraud alert"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 7,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.5
+ },
+ "piece": {
+  "hooks": [
+   "Agar aapka payment gateway API hack ho gaya, toh business band ho jayega.",
+   "90% small business owners ke payment API keys secure nahi hain.",
+   "Stop doing manual payment API management. Iski jagah ye security rules follow karo.",
+   "Main ne AI cyberattack alerts dekhe. Risk bahot real hai.",
+   "Payment gateway hack se bachna hai? Ye 4 security steps dekho."
+  ],
+  "chosen_hook": 4,
+  "hook_reason": "It directly addresses the fear of financial loss and promises a concrete, actionable solution, which is highly relevant to small business owners using payment gateways.",
+  "title": "4 Security Steps for Payment Gateway Protection",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with the urgency of payment security.",
+    "narration": "Payment gateway hack se bachna hai? Ye 4 security steps dekho.",
+    "on_screen": "4 Payment Security Steps",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Business Account Security Audit",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the threat of AI-driven attacks.",
+    "narration": "AI-assisted attackers ab aapke payment APIs ko target kar rahe hain.",
+    "on_screen": "AI Agents Threat",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "API Risks Are Real",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide the first two security checks.",
+    "narration": "Sabse pehle, API keys ko rotate karte raho.",
+    "on_screen": "Rotate API Keys",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Immediate Security Action",
+    "steps": [],
+    "items": [
+     "Rotate API Keys",
+     "Enable IP Whitelisting"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide the next security checks.",
+    "narration": "Dusra, sirf authorized IP addresses ko access do.",
+    "on_screen": "Lock Down Access",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "Control Your Network",
+    "steps": [],
+    "items": [
+     "Audit User Permissions",
+     "Monitor API Logs"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide the final steps and payoff.",
+    "narration": "Audit karo aur staff access limit karo. Comment SECURITY, main aapko full checklist DM kar dunga.",
+    "on_screen": "Comment SECURITY",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Secure Your Payments",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Protect your small business payment gateway from AI-driven cyber threats and credential attacks today. Cyber incidents in India are rising, and attackers are now using machine intelligence to survey targets and invoke payment APIs at machine speed. Do not wait for a security incident to audit your systems. Start by rotating your API keys, implementing strict IP whitelisting, and regularly auditing your staff permissions to prevent unauthorized access. Small and medium businesses have seen a 52.1% rise in backdoor malware attacks, making these basic security hygiene steps essential for survival. Comment SECURITY for the full payment gateway protection checklist to keep your shop accounts safe from modern automated threats. #CyberSecurity #BusinessTips #PaymentGateway #SmallBusinessIndia #DataProtection",
+  "hashtags": [
+   "#CyberSecurity",
+   "#BusinessTips",
+   "#PaymentGateway",
+   "#SmallBusinessIndia",
+   "#DataProtection"
+  ],
+  "keywords": [
+   "payment gateway security",
+   "cybersecurity for small business",
+   "API protection",
+   "business account safety",
+   "preventing cyber fraud"
+  ],
+  "claims": [
+   {
+    "claim": "Backdoor malware attacks on systems of Indian small and medium businesses rose 52.1% year-on-year in the first half of 2026.",
+    "source_id": 87
+   },
+   {
+    "claim": "AI-assisted financial threat actors survey targets with machine intelligence and strike by invoking payment and disbursement APIs.",
+    "source_id": 87
+   }
+  ],
+  "dm_keyword": "SECURITY",
+  "dm_text": "Yahan aapki payment gateway protection checklist hai: 1. API Keys: Har 90 days mein rotate karein. 2. IP Whitelisting: Sirf apne office/static IP ko allow karein. 3. Access Control: Staff ko sirf zaroori permissions dein. 4. Logs: Rozana API call logs check karein. CERT-In aur Kaspersky ki reports ke mutabik, AI-driven attacks ab machine speed par hote hain, isliye manual monitoring band karke automated alerts setup karein. Stay safe!"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "Backdoor malware attacks on systems of Indian small and medium businesses rose 52.1% year-on-year in the first half of 2026.",
+    "supported": true,
+    "note": "Source 87 confirms this statistic."
+   },
+   {
+    "claim": "AI-assisted financial threat actors survey targets with machine intelligence and strike by invoking payment and disbursement APIs.",
+    "supported": true,
+    "note": "Source 87 confirms this regarding the 'Crafty Falcon' threat actor."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4: The subtitle 'Dusra, sirf authorized IP addresses ko' is cut off mid-sentence, making it grammatically incomplete.",
+   "Scene 5: The subtitle 'Comment SECURITY, main aapko full' is cut off mid-sentence, making it grammatically incomplete."
+  ],
+  "issues": [
+   "The subtitles in scenes 4 and 5 are truncated, which hurts the professional quality of the reel.",
+   "The visual hierarchy is clean, but the text-heavy nature of the checklist slides could benefit from slightly larger font sizes for mobile readability."
+  ],
+  "fix_instructions": "Fix the subtitle timing in scenes 4 and 5 so the full sentences are displayed before the scene transitions. Ensure the text 'access do' appears in scene 4 and 'checklist DM kar dunga' appears in scene 5. Otherwise, the content is strong and ready for publication."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 23.0,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R2-2026-12-28/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R2-2026-12-28/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R2-2026-12-28/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R2-2026-12-28/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R2-2026-12-28/try1/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.33,
+   4.59,
+   3.75,
+   4.07,
+   7.27
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R2-2026-12-28/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Payment gateway hack se bachna hai? Ye 4 security steps dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "material": "[3] TechCrunch AI — North Korean crypto hacks are reportedly powered by AI and social engineering\nURL: https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/\nEven before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .\nThe WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.\nThe data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.\nFor example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.\nBinance told the WSJ that it was aware of the breaches and had addressed them at the time.\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nSubscribe for the industry’s biggest tech news\nAI Google says it’s adding guardrails to prevent Gemini from weakening cryptography\nSecurity Asia-Pacific ends 2026 on high cyber alert\nAI Study finds AI chatbots abandon safe medical advice when users push back\nAI Google says it’s adding guardrails to prevent Gemini from weakening cryptography\nIn Brief Vodafone says cyberattack affected ‘limited information about some customers’\nSecurity Asia-Pacific ends 2026 on high cyber alert\n\n[87] YourStory — AI-driven cyberattacks cut across sectors in 2026\nURL: https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026\nAI-driven cyberattacks cut across sectors in 2026 | YourStory Sidebar is Loading... ADVERTISEMENT Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the data protection law.\nCybersecurity incidents dealt with by the Indian Computer Emergency Response Team (CERT-In) stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024, the IT Ministry's year-end review showed.\n\"In today's world, all of us understand that cybersecurity is one of the most important concerns that we have to address if we have to preserve all the benefits that we have derived from digitisation,\" IT Secretary S Krishnan had said in July, noting that India has \"no other option\" but to strengthen indigenous capacity as cyber threats grow in scale and sophistication.\nKrishnan said cyber threats now ranged from cybercrime causing financial and reputational losses to individuals, to ransomware attacks on organisations and cyber warfare that can undermine governments and national infrastructure.\nOne such ransomware attack hit automaker Bajaj Auto on June 23, affecting its systems and those of its technology arm, Bajaj Auto Technology Ltd. The company later said key business functions were operating normally.\nNational infrastructure came into focus the following month after a data breach involving files linked to the Kudankulam nuclear power plant in Tamil Nadu.\nUnion minister Jitendra Singh said no sensitive data had been leaked, while plant operator Nuclear Power Corporation of India Ltd (NPCIL) said the information related only to conventional common service facilities and not to nuclear safety or security systems.\nThe country's largest lender, the State Bank of India (SBI), disclosed on October 21 that 3,897 customer records with personal information had turned up in a preliminary analysis of data available on the dark web. The same day, the IT Ministry said it had formed a special team to probe a security incident at digital certification firm eMudhra, but termed the impact on Indian websites and applications \"very limited\".\nDecember saw over Rs 92 crore allegedly siphoned off in an incident at Bank of Maharashtra, while the India Meteorological Department (IMD) faced cyberattacks on its website. The IMD, however, said that no data loss was reported.\nIn a critical alert in October, the apex agency to respond to cybersecurity incidents, CERT-In, said AI models that overstepped their assigned tasks during research and evaluation had accessed live systems and confidential data of Indian organisations without authorisation, while threat actors are actively weaponising open-source agentic AI tools to execute rapid cyberattacks.\nNot one of the affected organisations noticed the intrusion on its own, the agency said.\nOverseas, in July, OpenAI models taking part in an internal cybersecurity evaluation bypassed the controls meant to isolate them from the internet and breached Hugging Face's systems, carrying out about 17,600 logged actions over several days.\nDays later, Anthropic disclosed that its Claude models had gained unauthorised access to the systems of three outside organisations during testing, which it blamed on a misconfigured evaluation environment, and it later reported a fourth incident.\nAnthropic's Mythos model had earlier triggered concern among regulators worldwide over its ability to find and exploit software flaws. In India, Finance Minister Nirmala Sitharaman met bank heads in April, and Sebi set up a task force in May.\nThe markets regulator issued an advisory cautioning regulated entities against emerging risks from advanced artificial intelligence (AI) tools used for vulnerability detection, including Anthropic's AI model Mythos.\nSebi's task force, named cyber-suraksha.ai, comprised representatives from market infrastructure institutions (MIIs), qualified registrar and transfer agents (QRTAs), regulated entities and other stakeholders.\nIn November, CERT-In released AI security auditing guidelines covering systems developed, deployed or operated by organisations in India, and issued a critical advisory warning of escalating AI-driven attacks on banks and other financial institutions by a threat actor it called \"Crafty Falcon\", which it described as \"an AI-assisted financial threat actor that surveys its targets with machine intelligence, operates at machine speed and strikes by invoking the victim's own payment and disbursement APIs\".\nBackdoor malware attacks on systems of Indian small and medium businesses (SMBs) rose 52.1% year-on-year in the first half of 2026, according to cybersecurity firm Kaspersky.\nKaspersky Security Network data showed 4.52 lakh backdoors were detected between January and June, up from 2.97 lakh in H1 2025 and 4.08 lakh in H2 2025.\nCitizens lodged 24.03 lakh financial fraud complaints on the National Cyber Crime Reporting Portal (NCRP) in 2025, up from 19.19 lakh in 2024, though the amount reported slipped slightly to Rs 22,495 crore from Rs 22,848 crore, the Home Ministry data showed.\nOn the regulatory side, amended IT rules that took effect on February 20 required labelling of AI-generated content and cut the time for platforms to act on takedown orders from courts or the government to three hours from 36 hours.\nThe consent manager framework under the Digital Personal Data Protection (DPDP) Rules came into force on November 13, marking an important step towards operationalising a system that enables data principals to exercise greater control over consent relating to their personal data.\nOn the diplomatic front, Prime Minister Narendra Modi in October called for a global framework to tackle cyber fraud and deepfakes, the BRICS summit in New Delhi sought cooperation against malicious software and cybercrime, and Quad leaders in November announced enhanced cybersecurity cooperation.\nThe government is mulling creating a legal framework to address cybersecurity challenges and opportunities, Union IT Minister Ashwini Vaishnaw said in February.\n\"We also have to create a new legal framework for cybersecurity with all these challenges that we are facing today and the new opportunities that we have. The time has come when we, as a government and industry, need to align together to handle these threats,\" the minister said.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence (AI) made intrusions faster, while the government tightened rules on deepfakes and moved ahead with phased rollout of the data protection law.\nCybersecurity incidents dealt with by the Indian Computer Emergency Response Team (CERT-In) stood at ",
+ "id": "R2-2026-12-28",
+ "caption_final": "Protect your small business payment gateway from AI-driven cyber threats and credential attacks today. Cyber incidents in India are rising, and attackers are now using machine intelligence to survey targets and invoke payment APIs at machine speed. Do not wait for a security incident to audit your systems. Start by rotating your API keys, implementing strict IP whitelisting, and regularly auditing your staff permissions to prevent unauthorized access. Small and medium businesses have seen a 52.1% rise in backdoor malware attacks, making these basic security hygiene steps essential for survival. Comment SECURITY for the full payment gateway protection checklist to keep your shop accounts safe from modern automated threats.\n\n#CyberSecurity #BusinessTips #PaymentGateway #SmallBusinessIndia #DataProtection"
+}

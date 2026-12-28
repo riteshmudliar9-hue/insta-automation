@@ -1,0 +1,261 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "AI CCTV Search: Turn Raw Shop Security Footage into a Searchable Inventory & Incident Log",
+  "angle": "Stop scrolling through hours of camera footage: use local AI vision tools to search shop video for specific box moves or missing items.",
+  "audience_problem": "Finding a specific misplaced stock box or delivery incident in hours of CCTV recording wastes massive amounts of time.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   73
+  ],
+  "evergreen": true,
+  "keywords": [
+   "CCTV AI",
+   "shop automation",
+   "inventory tracking",
+   "security video"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.55
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap abhi bhi CCTV footage manually scroll kar rahe ho, ye dekho.",
+   "Shop security footage se missing stock minute mein dhoondho.",
+   "Purane CCTV footage par manually hours waste karna band karo.",
+   "Existing CCTV setup par AI natural language search kaise lagayein?",
+   "CCTV camera se missing inventory items search karne ka tariqa."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "It addresses a widespread, highly relatable manual pain point (sifting through hours of shop security camera footage) using a direct before/after pattern.",
+  "title": "AI Natural Language Search for Shop CCTV Footage",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Agar aap abhi bhi CCTV footage manually scroll kar rahe ho, ye dekho.",
+    "on_screen": "Manual CCTV search band karo",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Stop scrubbing CCTV footage",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem and stakes",
+    "narration": "Shop mein missing stock ya theft incident dhundhne mein ghante waste hote hain.",
+    "on_screen": "Ghanton ki manual checking",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Manual Scrub",
+    "right_label": "AI Video Search",
+    "rows": [
+     {
+      "left": "Sift hours of video",
+      "right": "Instant text query"
+     }
+    ]
+   },
+   {
+    "purpose": "How the solution works",
+    "narration": "Naye Vision Language Models aapke existing CCTV video ko text space mein convert karte hain.",
+    "on_screen": "Existing setup pe AI search",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "CCTV Video Stream",
+     "VLM AI Indexing",
+     "Text Search Box"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Examples of use cases",
+    "narration": "Staqu JARVIS aur CP Plus BLUE jaisi tech se aap normal English mein search kar sakte ho.",
+    "on_screen": "Natural language queries",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Search specific box moves",
+     "Check staff entry times",
+     "Identify long queues"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Implementation clarity and limits",
+    "narration": "Ye software layers aapke setup se connect hote hain, naye camera lene ki zaroorat nahi.",
+    "on_screen": "No new cameras needed",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Cloud software integration",
+     "Works with existing cameras",
+     "No new hardware needed"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action",
+    "narration": "Comment CCTV, main aapko shop video AI setup guide DM kar dunga.",
+    "on_screen": "Comment CCTV for details",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment CCTV for the guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to use AI natural language search on existing shop CCTV footage. Sifting through hours of security camera video to find a misplaced stock box or entry time is exhausting. New Vision-Language Models (VLMs) index recorded frames so you can search footage using plain text queries like 'white car near entrance'. Startups like Staqu and BLUE (integrated into CP Plus) offer software layers that connect to your current setup without needing new cameras. Have you ever had to scrub hours of shop CCTV for a single incident? Comment CCTV for details.",
+  "hashtags": [
+   "#CCTVAutomation",
+   "#SmallBusinessTech",
+   "#IndianRetailers",
+   "#ShopManagement"
+  ],
+  "keywords": [
+   "AI CCTV search",
+   "shop camera automation",
+   "Staqu JARVIS GPT",
+   "CP Plus AI video search",
+   "vision language models retail"
+  ],
+  "claims": [
+   {
+    "claim": "CCTV cameras capture hours of daily footage that management has to sifting through manually for incidents or queue checks.",
+    "source_id": 73
+   },
+   {
+    "claim": "Vision-language models (VLMs) allow users to search CCTV video footage using natural language queries without predefined labels.",
+    "source_id": 73
+   },
+   {
+    "claim": "Staqu's JARVIS GPT layer integrates with existing CCTV camera infrastructure using a multimodal AI stack including Llama-based LLMs and semantic search.",
+    "source_id": 73
+   },
+   {
+    "claim": "BLUE's AI video analysis technology is being built into CP Plus products following an investment by parent company Aditya Infotech.",
+    "source_id": 73
+   }
+  ],
+  "dm_keyword": "CCTV",
+  "dm_text": "Here is how AI video search works for small business security camera setups:\n\n1. No New Hardware Needed: Platforms like Staqu JARVIS and CP Plus (BLUE) connect as a software layer to your existing CCTV cameras.\n2. Plain English Search: Vision-Language Models index footage so you can type queries like 'person moving white box' or 'vehicle at gate after 8 PM'.\n3. Deployment Options: Available via cloud subscription, edge computing boxes, or built-in software updates from major manufacturers like CP Plus."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "CCTV cameras capture hours of daily footage that management has to sift through manually for incidents or queue checks.",
+    "supported": true,
+    "note": "Supported directly by source text."
+   },
+   {
+    "claim": "Vision-language models (VLMs) allow users to search CCTV video footage using natural language queries without predefined labels.",
+    "supported": true,
+    "note": "Supported directly by source text."
+   },
+   {
+    "claim": "Staqu's JARVIS GPT layer integrates with existing CCTV camera infrastructure using a multimodal AI stack including Llama-based LLMs and semantic search.",
+    "supported": true,
+    "note": "Supported directly by source text."
+   },
+   {
+    "claim": "BLUE's AI video analysis technology is being built into CP Plus products following an investment by parent company Aditya Infotech.",
+    "supported": true,
+    "note": "Supported directly by source text."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "This draft is high quality and ready to publish. In video production, consider adding actual footage of a text search box querying CCTV frames in the background of Scene 3 and 4 to enhance viewer retention."
+ },
+ "rules": [
+  "scene 2: compare needs rows"
+ ],
+ "reasons": [
+  "scene 2: compare needs rows"
+ ],
+ "meta": {
+  "duration": 30.6,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R1-2026-12-28/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R1-2026-12-28/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R1-2026-12-28/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R1-2026-12-28/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R1-2026-12-28/try4/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R1-2026-12-28/try4/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.91,
+   4.08,
+   6.23,
+   6.07,
+   5.15,
+   4.15
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-28/R1-2026-12-28/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Agar aap abhi bhi CCTV footage manually scroll kar rahe ho, ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 1: compare needs rows', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 5 narration 20 words (want 4-14)', 'originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['scene 2: compare needs rows']"
+ ],
+ "material": "[73] Inc42 — How AI Startups Are Turning Video Into Searchable, Actionable Data\nURL: https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/\nHow AI Startups Are Turning Video Into Searchable, Actionable Data How AI Startups Are Turning Video Into Searchable, Actionable Data --> tag --> Skip to content How AI Startups Are Turning Video Into Searchable, Actionable Data --> SHARE Share on Facebook\nAI startups are making videos searchable and actionable, helping businesses extract intelligence from CCTV footage while reducing dependence on manual review.\nA growing ecosystem is also collecting and annotating egocentric video and multimodal sensor data to train robotics and physical AI models.\nFrom enterprise video analytics to specialist data collection and open datasets, companies are building different layers of an emerging video AI ecosystem.\nAdded to Saved Stories in Login VIEW SAVED STORIES\nThe problem with CCTV is not recording what happens. It’s finding what you are looking for.\nCCTV cameras in offices capture hours of footage every day. But when management wants to understand why a queue stretched unusually long, check whether an employee reported to work, or find out when a particular vehicle entered the premises, someone still has to manually sift through hours of recordings. It’s an ordeal.\nA new generation of video AI companies wants to make this tedious exercise a thing of the past. Instead of treating video as a record to be accessed only after an incident, they want to make it searchable, much like the internet.\nThe shift is being driven by the convergence of vision-language models (VLMs), multimodal embeddings and increasingly affordable AI inference. VLMs can interpret information across modalities such as text, images and video, unlike conventional large language models (LLMs), which primarily work with text. The embeddings, meanwhile, allow video content to be indexed and retrieved based on its semantic meaning rather than just predefined labels or keywords.\n“We are roughly doing to video what Google did to the textual internet,” says Jaspreet Bindra, founder of consultancy firm AI&Beyond.\nEarlier video analytics systems could identify only objects and events they had been specifically trained to recognise. Newer systems, however, allow users to ask questions about recorded footage in natural language, including queries that developers may not have anticipated when the footage was captured.\nThis could turn CCTV from a passive recording device into what Bindra calls a “potentially powerful knowledge repository”.\nGurugram-headquartered Staqu, whose JARVIS video analytics platform works with existing camera infrastructure, has been working on this problem for several years. Its JARVIS GPT layer allows users to search footage through natural-language queries, while retaining conventional analytics capabilities such as crowd-density monitoring, number-plate recognition and facial recognition.\nJARVIS GPT uses a multimodal AI stack combining Llama-based LLMs, proprietary computer vision and audio intelligence models, and RAG-based semantic search. Its proprietary AI orchestration layer integrates insights across video, images, audio and documents, supported by parallel inference and distributed computing for cloud, edge and on-premise deployments. This tool can be integrated with existing CCTV hardware, said Atul Rai, cofounder and CEO of Staqu.\n“Our objective is to make real-world visual and acoustic information as searchable and actionable as textual information is today,” said Rai. The company serves both large enterprises and SMBs. Its clients include Raymond, Embassy Group and Asian Paints, among others.\nAnother company, Bengaluru-based BLUE, wants to turn existing CCTV infrastructure into a source of business intelligence. Its proprietary AI-powered video compression technology reduces file sizes for storage and viewing, while its video analysis capabilities identify relevant portions of footage for indexing and retrieval.\n“Our goal has been to make surveillance footage queryable so that we can get insights out of it,” BLUE founder and CEO Kunal Kislay told Inc42 in an earlier interview.\nThe company’s central proposition is what it calls a “video data lake”, essentially a system that converts video footage into information that businesses can search and analyse.\nIn November, Aditya Infotech, the listed company behind CCTV brand CP Plus, invested ₹45.4 Cr for a 30% stake in KGraph AI Solutions, which operates BLUE. Notably, CP Plus is one of the largest Indian CCTV companies with a 42% market share in FY26. Following the investment, BLUE’s technology will now be built into CP Plus products.\nStartup IPOs In 2027: A Bigger Pipeline, But A Higher Bar\nOla’s Financial Troubles Are Coming Full Circle\nOther Indian companies, including Vogic AI and Stellarview AI, are also attempting to build an intelligence layer on top of recorded camera footage, allowing organisations to derive more value from their existing video infrastructure.\nThe underlying technology, however, represents a shift from conventional video analytics . Traditionally, video analytics relied on fixed classifiers, with each model trained to recognise a specific object or event. Search was limited to filtering the metadata generated by these models. While this worked for predefined requirements, it meant operators had to frame their queries around categories the system already recognised. If a query did not match any of those predefined categories, they had to manually scrub through the footage.\n“Vision-language models remove that constraint,” says Tuhin Bose, senior vice president and CTO of AI video analytics firm Videonetics.\nTrained on images and text together, these models map video frames and the sentences describing them into a shared embedding space. This allows footage to be indexed and later retrieved through natural-language queries. For instance, an operator could search for “a white car parked outside the bank for more than 10 minutes” without having to define that specific event in the system beforehand.\nThe ability to interpret actions and sequences in video is also becoming important beyond enterprise surveillance, particularly in robotics and physical AI.\nOne emerging application is egocentric video, which refers to first-person footage captured through wearable cameras. Unlike conventional surveillance footage, which typically records people and their surroundings from a fixed perspective, egocentric video captures activities from the participant’s point of view. This makes it useful for understanding how humans perform physical tasks, and training AI systems to replicate them.\nIndia has seen growing activity in this segment , with startups such as Humyn Labs, EgoData, Egolab.ai, NeoCambrian AI, Human Archive and Objectways working on first-person video data collection and related services.\nSome of these companies are also moving beyond data collection into model development, using proprietary egocentric datasets to train, fine-tune or evaluate VLMs and vision-language-action models (VLAs). To be sure, VLAs are AI mode",
+ "id": "R1-2026-12-28",
+ "caption_final": "How to use AI natural language search on existing shop CCTV footage. Sifting through hours of security camera video to find a misplaced stock box or entry time is exhausting. New Vision-Language Models (VLMs) index recorded frames so you can search footage using plain text queries like 'white car near entrance'. Startups like Staqu and BLUE (integrated into CP Plus) offer software layers that connect to your current setup without needing new cameras. Have you ever had to scrub hours of shop CCTV for a single incident? Comment CCTV for details.\n\n#CCTVAutomation #SmallBusinessTech #IndianRetailers #ShopManagement"
+}
