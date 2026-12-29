@@ -10877,7 +10877,7 @@
    "brand_consistency": 9,
    "publish_readiness": 9
   },
-  "status": "queued",
+  "status": "expired",
   "produced_at": 1798343883,
   "log": [],
   "dm_keyword": "OVERRIDE",
@@ -11134,10 +11134,15 @@
    "brand_consistency": 9,
    "publish_readiness": 9
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1798522903,
-  "log": [],
+  "log": [
+   "2026-12-29T14:25:29.221494+05:30 published https://www.instagram.com/p/Dhhsp3TFSX-/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18085283966460084",
+  "permalink": "https://www.instagram.com/p/Dhhsp3TFSX-/",
+  "published_at": "2026-12-29T14:25:29.221494+05:30"
  }
 ]
