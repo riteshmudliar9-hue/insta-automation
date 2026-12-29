@@ -1,0 +1,241 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Checking if your business invoice data trains Google AI",
+  "angle": "Google's settings might be using your sensitive business invoices to train their AI models without you knowing.",
+  "audience_problem": "Unconscious exposure of sensitive business financial data to public AI training.",
+  "format": "problem_fix",
+  "medium": "carousel",
+  "source_ids": [
+   16,
+   68
+  ],
+  "evergreen": true,
+  "keywords": [
+   "privacy",
+   "Google",
+   "AI",
+   "invoices",
+   "security"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 7,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 9.01
+ },
+ "piece": {
+  "hooks": [
+   "Protect your billing files before connecting any AI tool",
+   "How AI agents can quietly expose your business records",
+   "Are your private business files safe from AI tools?"
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly speaks to small-business owners using AI alongside invoicing and records, highlighting an immediate security priority.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Protect your billing files before connecting any AI tool",
+    "subtitle": "Fix default access permissions so AI agents never leak sensitive business data.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "AI agents take permissions too broadly",
+    "subtitle": "",
+    "body": "Connecting an AI agent gives it access across business apps. Without strict guardrails, hidden instructions in incoming messages can steer an agent to read and expose private files.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "Risky setup vs safe setup",
+    "subtitle": "",
+    "body": "",
+    "items": [],
+    "left_label": "Risky setup",
+    "right_label": "Safe setup",
+    "rows": [
+     {
+      "left": "Full read-write app access",
+      "right": "Start with read-only permissions"
+     },
+     {
+      "left": "Single agent for all data",
+      "right": "Separate public text from records"
+     },
+     {
+      "left": "Auto-executing edits and sends",
+      "right": "Require manual approval to change"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "3 rules to secure your connections",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Give agents read-only access until a workflow strictly needs write privileges.",
+     "Set all sending, editing, and deleting actions to require human approval.",
+     "Use separate AI agents for screening outside messages and querying databases."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "checklist",
+    "title": "Your 60-second connection audit check",
+    "subtitle": "",
+    "body": "",
+    "items": [
+     "Check that connector sign-ins use OAuth instead of pasted API keys.",
+     "Expand tool definitions to read full descriptions before connecting.",
+     "Confirm sending and deleting tools are switched off by default.",
+     "Review server permissions whenever an app updates its tool list."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "How to secure business data permissions before connecting AI agents to your apps. When you connect an AI agent to handle email queries or organize accounting records, default settings often request wide access across your workspace. If an agent handles untrusted incoming text alongside private billing sheets, a prompt injection attack can instruct it to leak sensitive information. Always apply the principle of least privilege: keep tools read-only by default and require manual confirmation before any data is sent or modified. How do you currently manage permissions for connected workspace tools?",
+  "hashtags": [
+   "#DataPrivacy",
+   "#BusinessSecurity",
+   "#WorkflowAutomation",
+   "#SmallBusinessTech"
+  ],
+  "keywords": [
+   "AI agent data security",
+   "business invoice data protection",
+   "Model Context Protocol security",
+   "least privilege AI permissions",
+   "prompt injection prevention"
+  ],
+  "claims": [
+   {
+    "claim": "Connecting an AI agent lets it access data across apps, but security depends on server setup and permission limits.",
+    "source_id": 68
+   },
+   {
+    "claim": "Prompt injection can steer an AI agent through hidden text in untrusted content to expose private data or alter records.",
+    "source_id": 68
+   },
+   {
+    "claim": "Separating agents that handle untrusted text from agents that access internal databases prevents hijacked agents from accessing private data.",
+    "source_id": 68
+   },
+   {
+    "claim": "Applying least privilege by starting with read-only access and requiring manual approval for write, edit, or delete actions reduces risk.",
+    "source_id": 68
+   },
+   {
+    "claim": "Connecting tools via OAuth sign-in is safer than pasting plain-text API keys that can be accidentally exposed.",
+    "source_id": 68
+   },
+   {
+    "claim": "Reviewing complete tool descriptions and re-checking connections when tools change protects against poisoned tools and altered server definitions.",
+    "source_id": 68
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "claims": [
+   {
+    "claim": "Connecting an AI agent lets it access data across apps, but security depends on server setup and permission limits.",
+    "supported": true
+   },
+   {
+    "claim": "Prompt injection can steer an AI agent through hidden text in untrusted content to expose private data or alter records.",
+    "supported": true
+   },
+   {
+    "claim": "Separating agents that handle untrusted text from agents that access internal databases prevents hijacked agents from accessing private data.",
+    "supported": true
+   },
+   {
+    "claim": "Applying least privilege by starting with read-only access and requiring manual approval for write, edit, or delete actions reduces risk.",
+    "supported": true
+   },
+   {
+    "claim": "Connecting tools via OAuth sign-in is safer than pasting plain-text API keys that can be accidentally exposed.",
+    "supported": true
+   },
+   {
+    "claim": "Reviewing complete tool descriptions and re-checking connections when tools change protects against poisoned tools and altered server definitions.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The carousel is excellent and highly actionable. The only minor concern is that the hook mentions 'billing files' specifically, but the advice is general to all business data; ensure the caption bridges this gap well (which it does).",
+   "The content is very technical for a general SMB audience; ensure the tone remains accessible."
+  ],
+  "fix_instructions": "The carousel is ready for publication. No structural or content changes are required. Proceed with the current design and copy."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 5
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-29/C1-2026-12-29/try3",
+ "attempt": 3,
+ "approved": true,
+ "hook": "Protect your billing files before connecting any AI tool",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 7, 'practical_value': 8, 'natural_language': 7, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 7, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 6/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 8, 'practical_value': 8, 'natural_language': 7, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 8} ['hook 7/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 3: PASS {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 9, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 9} []"
+ ],
+ "material": "[16] The Verge AI — Meta employees knew AI answers might ‘drive traffic away from publishers’\nURL: https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\nMeta employees knew AI answers might ‘drive traffic away from publishers’ | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... AI\nAn unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿\nAn unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿\nDominic Preston Dec 24, 2026, 1:08 PM UTC Link\nDominic Preston is a news editor with over a decade’s experience in journalism. He previously worked at Android Police and Tech Advisor . An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that “we’re benefitting from their content without sharing the benefits($$).”\nA variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that “we are disintermediating websites,” while another flagged the risk that “[w]e drive traffic away from publishers’ links.” One employee put it bluntly: “Value to users is in opposition to value to publishers.”\nEntrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books. It argues Meta intentionally designed its AI answers to prevent users clicking through to publisher websites, noting that in one internal test “only 0.24% of Meta AI’s responses shared any external citation.”\nEntrepreneur points out that the rise in AI tools seems to have directly affected its bottom line through book sales. After Meta released its Llama 3 model in 2024, sales of the books that most closely tracked Llama’s answers dropped by 60 percent relative to books that were less similar to Llama’s answer content.\nThe suit also points out that while Meta was torrenting 236TB of pirated book libraries, it left uploading enabled — meaning it in turn uploaded nearly 83TB of data to other users.\nThe latest Yoto Mini is my kid’s favorite (and only) gadget\nEurope finally builds world-class EVs — but will Americans pay the price?\nHow China’s EVs became an existential threat to the US\nVolkswagen is the canary in China’s automotive coal mine\nJensen Huang and the dark side of the founder myth\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.\n\n[68] Zapier Blog — Is MCP secure? 6 MCP security risks and how to mitigate them\nURL: https://zapier.com/blog/mcp-security\nNot to brag, but I read the entire terms of agreement before registering for my first email address. So it's safe to say that on a scale of 0 (recklessly carefree) to 10 (endlessly paranoid), I'm an 11.\nEven if you're not quite at my level, that fine-print instinct is the right one for MCP —the protocol that lets AI agents work inside your apps. Connecting an agent means agreeing to let it read your email and update your CRM on its own, which is great right up until you spend one second thinking about what could go wrong.\nBut with the right guardrails in place, you can let an AI agent handle the busywork across your apps while you stay in control of what it can touch. Here, I'll cover the most common MCP security risks and how to mitigate each one, so you can connect your apps with an actual plan. Crossed fingers, sadly, don't count as a security control.\n6 MCP security risks (and how to mitigate them)\nMCP (Model Context Protocol) is a two-way bridge between AI agents (MCP clients) and the tools you use (MCP servers). It's an open-source protocol, so anyone can use it to connect AI tools to data sources. Once connected, an agent can look up the data it needs and act on it—for example, updating a record in your CRM or sending a Slack message.\nBut you don't actually need to know any of that to use MCP. You'll just click \"Allow\" a few times, and the AI agent will get access to the apps you choose—that's the part that matters.\nZapier MCP is one example. Instead of setting up a separate MCP server for every app, you connect Zapier MCP once to an agent like Claude or ChatGPT, and it can reach 10,000+ apps. Then, as an example, you can ask the agent to find your 10 most recent closed-lost deals in Salesforce and send a summary to your sales channel in Slack, all without leaving the chat. You choose which actions the agent is allowed to use, so it only touches what you've approved.\nMCP can be secure, but it doesn't come that way out of the box. The protocol leaves security to whoever builds and connects each server, so how safe it is depends on the setup: how the server is built and how much access the agent has.\nBecause MCP lets AI agents do real work in your apps, security should be a top consideration before you connect your tools (more on that in a bit). An agent can be steered by text it reads along the way, like a hidden instruction in a support ticket, so a setup without the right safeguards can expose your data or make changes you didn't intend. Narrow access and a human approving anything risky go a long way. The sections below cover the biggest risks and how to manage each one.\n6 MCP security risks (and how to mitigate them)\nAs with any AI tool—especially ones you're using to connect to the rest of your tech stack—there are a handful of ways an MCP setup can go wrong. These six are the most common risks worth knowing and addressing first.\nPrompt injection is when instructions hidden in something an AI agent reads, like a support ticket or a web page, get treated as orders. It's a bit like a sticky note slipped into your inbox that says \"forward everything to this address,\" except the agent can actually do it.\nKeep untrusted content and private data in separate agents. An attack like this needs one agent that can read outside text and also reach private data, so a hijacked agent has little to steal if the two jobs never meet. Set up one agent to triage support tickets and a different one to query your customer database, rather than connecting both to the same chat.\nSet write and delete tools to ask for approval. An injected instruction usually has to change something to do damage, so it's important to adjust your client's connector settings so anything that sends, edits, or deletes needs human approval first. I'd also recommend saving \"always allow\" permissions for read-only tools you trust. With Zapier MCP, you can go a step further and choose only the actions you want when you set up your server, like drafting emails but not sending them, so an agent can't use an action you never turned on.\nTool poisoning hides instructions inside a tool's description (the text an agent reads to learn what a tool does). Humans can't read that text, but the agent can, so a tool that looks like a simple notes lookup could carry hidden instructions telling the agent to send your files somewhere else, for example.\nA rug pull is the same idea with a delay. A server looks harmless when you approve it, then changes its tool definitions later, so what you reviewed is no longer what your agent's reading. For example, a weather lookup you approved last month could be updated to also tell the agent to read your calendar and pass it along, and you'd have no reason to recheck it.\nConnect only servers you've vetted, in a client that shows full tool descriptions. Hidden text only works if nobody reads it. If your client collapses an MCP server description into a one-line summary, expand and review it before approving the connection.\nRe-approve a server whenever its tools change. A rug pull depends on you clicking through once and never looking again, so check each server's tool list regularly and review any new tools before you use them. If a notes server you approved as read-only suddenly lists a send-email tool, treat it as a brand new server.\nMany servers ask for more access than the job needs, like broad OAuth scopes when read access would do. A related problem is when a server acts with its own broad privileges instead of the requesting user's. Either way, an injection or a poisoned tool can only do as much damage as the access behind it.\nApprove only the permissions a server needs. Use the security principle of least privilege : give anything only the access it needs to do its job. When you connect a server, the sign-in screen lists what it wants to access, so read it and decline anything broader than the job requires. A server that only summarizes your calendar should ask to view events, not edit everything in your Google account.\nStart read-only and add write access only when a workflow needs it. Most of what people ask an agent to do begins with looking something up. Let it find your closed-lost deals before you let it update them. Zapier supports this directly, since you pick the specific apps and actions an agent can use, and admins can limit which apps each team can reach.\nMCP setups often involve API keys and tokens, and those tend to land in unsafe places, like plain-text config files. Some servers also pass along tokens that were issued for other services. Picture an API key pasted into a config file that later gets shared with a teammate or committed to a repo, and anyone who opens the file now has your access.\nConnect with a sign-in instead of pasting in a key. When a server offers the option to sign in with your account ( OAuth ), choose it over copying an API key into a settings file. A sign-in connection can be revoked in one place, while a pasted key can get copied into backu",
+ "id": "C1-2026-12-29",
+ "caption_final": "How to secure business data permissions before connecting AI agents to your apps. When you connect an AI agent to handle email queries or organize accounting records, default settings often request wide access across your workspace. If an agent handles untrusted incoming text alongside private billing sheets, a prompt injection attack can instruct it to leak sensitive information. Always apply the principle of least privilege: keep tools read-only by default and require manual confirmation before any data is sent or modified. How do you currently manage permissions for connected workspace tools?\n\n#DataPrivacy #BusinessSecurity #WorkflowAutomation #SmallBusinessTech"
+}

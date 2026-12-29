@@ -1,0 +1,46 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Cost-effective AI routing: Claude vs Gemini for SMBs",
+  "angle": "Stop wasting money on expensive AI; use Claude for proposals and Gemini for bulk data to cut API bills.",
+  "audience_problem": "SMBs paying too much for premium AI models on tasks that don't need them.",
+  "format": "manual_vs_auto",
+  "medium": "reel",
+  "source_ids": [
+   64,
+   65,
+   66
+  ],
+  "evergreen": true,
+  "keywords": [
+   "cost",
+   "automation",
+   "API",
+   "Gemini",
+   "Claude"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.34
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "log": [
+  "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "id": "R2-2026-12-29",
+ "caption_final": ""
+}

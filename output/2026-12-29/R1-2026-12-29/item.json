@@ -1,0 +1,247 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Setting up WhatsApp business automation without deactivation",
+  "angle": "WhatsApp India's new SIM binding rules: how to stop your business bots from being permanently blocked.",
+  "audience_problem": "Frequent deactivation of business WhatsApp and sales bots due to policy violations.",
+  "format": "tutorial",
+  "medium": "reel",
+  "source_ids": [
+   71,
+   74
+  ],
+  "evergreen": true,
+  "keywords": [
+   "WhatsApp",
+   "automation",
+   "compliance",
+   "SIM",
+   "business"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 8.95
+ },
+ "piece": {
+  "hooks": [
+   "Meta ne India mein 54 lakh items block kiye hain. Dekho kyun.",
+   "Meta ke automated takedowns 131 guna badh gaye hain. Ye updates dekho.",
+   "Meta ke automated account takedowns se business kaise bachayein? Dekho.",
+   "Agar aapka Meta page ya content auto-block hua hai, ye dekho.",
+   "Meta automated blocking par government strict hui hai. Ye rules dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly highlights a massive, surprising number from transparency reports and directly addresses business owners concerned about account restrictions.",
+  "title": "Meta Automated Takedowns and MeitY Notice",
+  "scenes": [
+   {
+    "purpose": "Hook and immediate attention grabber",
+    "narration": "Meta ne India mein 54 lakh items block kiye hain. Dekho kyun.",
+    "on_screen": "54 Lakh Meta Takedowns",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Meta Automated Moderation Surge",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide the scale of the restriction surge",
+    "narration": "Jan se June 2026 ke beech restrictions 131 guna badh gayi.",
+    "on_screen": "131x Increase In 2026",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Jan-June 2026: 54.4 Lakh items",
+     "Previous 6 months: 41,400 items",
+     "Automated moderation systems used"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Clarify specific content categories involved to avoid confusion",
+    "narration": "Ye restrictions local laws, online gaming aur automated system checks par hui hain.",
+    "on_screen": "Why Content Was Restricted",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Online gaming compliance",
+     "Synthetic media checks",
+     "Proactive automated filters"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain government intervention and requirements",
+    "narration": "MeitY ne Meta se automated takedowns par timeline aur clarification mangi hai.",
+    "on_screen": "Govt Steps In On Moderation",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "MeitY flags automated blocks",
+     "Meta officials summoned",
+     "Timeline set for fix"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "State payoff and call to action",
+    "narration": "Government ne takedown reason aur provisions inform karne ko kaha hai. Comment TAKEDOWN, main details DM kar dunga.",
+    "on_screen": "Comment TAKEDOWN For Details",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Know Your Takedown Rights",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Meta automated content takedowns in India increased 131-fold according to transparency reports. Between January and June 2026, Meta restricted over 54.4 lakh items across Facebook and Instagram using automated moderation systems. MeitY has flagged these automated removals and directed platforms to inform users about exact legal provisions and reasons whenever content is removed. If your business account or advertisement faces sudden automated blocks, know that official rules require platforms to provide transparency on takedown notices. Comment TAKEDOWN for the full breakdown.",
+  "hashtags": [
+   "#MetaIndia",
+   "#MeitYUpdate",
+   "#SocialMediaRules",
+   "#BusinessAutomation"
+  ],
+  "keywords": [
+   "Meta automated takedown India",
+   "MeitY Meta notice 2026",
+   "Facebook Instagram content restriction",
+   "Automated moderation rules India",
+   "Meta business account restriction"
+  ],
+  "claims": [
+   {
+    "claim": "Meta restricted access to over 5.44 million items in India between January and June 2026, up 131-fold from around 41,400 in the previous six months.",
+    "source_id": 71
+   },
+   {
+    "claim": "MeitY flagged Meta's automated moderation takedowns and summoned officials to establish timelines for corrective steps.",
+    "source_id": 71
+   },
+   {
+    "claim": "Restricted categories included online gaming, synthetically generated material, and compliance with local IT rules.",
+    "source_id": 71
+   },
+   {
+    "claim": "The Centre directed intermediaries to inform users when posts are taken down, including reasons, agency details, and legal provisions.",
+    "source_id": 71
+   }
+  ],
+  "dm_keyword": "TAKEDOWN",
+  "dm_text": "Here is the summary of MeitY directions on Meta automated moderation: 1. Meta restricted 5.44 Mn items in India between Jan-June 2026 using automated systems. 2. MeitY questioned heavy reliance on automated moderation without clear manual review. 3. Government instructed platforms to notify users regarding the specific legal provisions and agency reasons whenever content or accounts are taken down."
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 5,
+   "natural_language": 7,
+   "accuracy": 9,
+   "narrative": 7,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 6
+  },
+  "claims": [
+   {
+    "claim": "Meta restricted access to over 5.44 million items in India between January and June 2026, up 131-fold from around 41,400 in the previous six months.",
+    "supported": true,
+    "note": "Supported by Source 71."
+   },
+   {
+    "claim": "MeitY flagged Meta's automated moderation takedowns and summoned officials to establish timelines for corrective steps.",
+    "supported": true,
+    "note": "Supported by Source 71."
+   },
+   {
+    "claim": "Restricted categories included online gaming, synthetically generated material, and compliance with local IT rules.",
+    "supported": true,
+    "note": "Supported by Source 71."
+   },
+   {
+    "claim": "The Centre directed intermediaries to inform users when posts are taken down, including reasons, agency details, and legal provisions.",
+    "supported": true,
+    "note": "Supported by Source 71."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The reel acts primarily as a news report rather than offering actionable advice for small business owners on how to protect their ad accounts or appeal automated takedowns."
+  ],
+  "fix_instructions": "Add explicit actionable steps for SMB owners in the script or DM response, such as how to appeal automated page bans, keep compliant with Meta AI/gaming ad policies, and maintain account backups."
+ },
+ "rules": [],
+ "reasons": [
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 5/10 (<8)",
+  "natural_language 7/10 (<8)",
+  "narrative 7/10 (<8)",
+  "publish_readiness 6/10 (<7)"
+ ],
+ "meta": {
+  "duration": 40.0,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-29/R1-2026-12-29/try4/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-29/R1-2026-12-29/try4/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-29/R1-2026-12-29/try4/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-29/R1-2026-12-29/try4/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-29/R1-2026-12-29/try4/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   12.91,
+   4.18,
+   13.99,
+   3.88,
+   5.01
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-29/R1-2026-12-29/try4",
+ "attempt": 4,
+ "approved": false,
+ "hook": "Meta ne India mein 54 lakh items block kiye hain. Dekho kyun.",
+ "log": [
+  "attempt 1: fail {'hook': 6, 'originality': 5, 'practical_value': 3, 'natural_language': 7, 'accuracy': 8, 'narrative': 4, 'visual_integrity': 7, 'pacing': 7, 'brand_consistency': 6, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 5/10 (<8)', 'practical_value 3/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 2: compare needs rows', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)']",
+  "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 8, 'accuracy': 7, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'accuracy 7/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 7/10 (<8)']"
+ ],
+ "material": "[71] Inc42 — [Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action\nURL: https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/\n[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action --> tag --> Skip to content [Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action --> SHARE Share on Facebook\nSUMMARY MeitY has flagged Meta's automated content takedowns on Facebook and Instagram\nMeta restricted over 54 lakh items in India between January and June 2026\nThe government will set a timeline for Meta to implement corrective measures\nAdded to Saved Stories in Login VIEW SAVED STORIES\nThe Ministry of Electronics and Information Technology (MeitY) has reportedly raised concerns with Meta over the large-scale removal of content on Facebook and Instagram, questioning reliance on automated moderation systems.\nDuring a meeting with Meta representatives today, the ministry reportedly asked the company to set a timeline for corrective measures implementation, government sources told news agency ANI.\nAs per the report, MeitY has expressed dissatisfaction with the tech giant’s explanation for the volume of content restrictions, particularly those carried out through automated systems.\nMeta is yet to issue a statement regarding the meeting with the ministry.\nMeta is once again in hot water with the Centre.\nNow, MeitY has summoned the tech giant’s executives over takedowns of certain posts.\n“The Ministry of Electronics and IT has taken cognisance of the takedowns/blocking of posts by Meta on its platforms, Instagram and Facebook. MeitY has summoned Meta officials to explain these takedowns/blockings,” the MeitY announced on X.\nThe summons follows a major controversy between the Facebook parent and the Indian government after it briefly removed a video by PM Narendra Modi back in July.\nMeta blamed a technical glitch, apologised and restored the post, and later said it would apply additional checks to posts by Modi and other prominent accounts.\nThis was not the only cause of tension between the Centre and the social media giant. MeitY had issued a notice to Meta earlier in the year after a BBC investigation found paid advertisements on Instagram that promoted child sexual abuse material. Despite the content being reported, Instagram had reportedly failed to take down the ads.\nIn response, Meta denied the allegations that its system deliberately showed the ads to users and touted its measures to take down content tied to child exploitation.\nAs per reports, CEO Mark Zuckerberg later apologised to the Centre over both the issues raised.\nIn relation to content takedowns, a major subject of debate has centred on online content restrictions by the government. The Department of Telecommunications (DoT) had reportedly issued directions to block 129 websites based on purported orders from the Rajasthan and Allahabad High Courts, which later turned out to be forged. X had also said in court that it received takedown requests that originated from an impostor posing as Delhi Police.\nIn response, the Centre had reportedly directed social media intermediaries to inform users when their posts were taken down, why, by which agency, and under what legal provisions.\nMeta restricted access to more than 5.44 Mn items on Facebook and Instagram in India between January and June 2026, up from around 41,400 in the previous six months, according to its latest transparency disclosures.\nThis marks a roughly 131-fold increase in content restrictions over the preceding six-month period, making India one of Meta’s largest markets for government-mandated content takedowns.\nThe restrictions covered several categories, including content relating to online gaming, synthetically generated material depicting prominent figures, threats to India’s sovereignty and integrity, gender-based harassment and the promotion of enmity between groups.\n“The large majority of these items included instances where we were obligated to proactively restrict content, including instances of restricting 100% identical copies of content, at scale and in country, based on local law requirements such as the amended Information Technology Rules. These items pertain to alleged unlawful content related to online gaming, synthetically generated content depicting prominent figures, threats to the sovereignty and integrity of India, gender based harassment and promoting enmity between groups,” it said.\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our sharp, incisive & data-driven analysis on India’s tech and startup economy!\nUnlock personalised stories, ad-lite reading, and exclusive newsletters on Inc42.\n-- Already Have An Account? Login here --\nGet The Week’s Most Consequential Developments.\nI\n\n[74] Inc42 — Beyond WhatsApp: Can India Make Cross-App Messaging Work?\nURL: https://inc42.com/buzz/beyond-whatsapp-can-india-make-cross-app-messaging-work/\nBeyond WhatsApp: Can India Make Cross-App Messaging Work? --> tag --> Skip to content Beyond WhatsApp: Can India Make Cross-App Messaging Work? --> SHARE Share on Facebook\nMeitY has proposed cross-app messaging, with WhatsApp’s European rollout offering lessons for India\nUsers could try rival apps without moving their contacts, lowering a major barrier for smaller messaging companies\nThe proposal leaves access requirements, encryption safeguards, and responsibility for cross-app complaints unsettled\nAdded to Saved Stories in Login VIEW SAVED STORIES\nWhatsApp users in Europe can exchange messages with people on participating rival apps even without downloading these apps themselves. On December 4, Meta began extending this opening to group chats, starting with Balsio, formerly BirdyChat.\nIndia is considering a similar possibility. MeitY’s online safety consultation paper proposes allowing users of different messaging services to communicate “where technically feasible” , potentially making it easier to try apps such as Zoho’s Arattai without losing touch with WhatsApp contacts.\nUnion IT Minister Ashwini Vaishnaw backed interoperability between WhatsApp and its rival Arattai , drawing comparisons with email services and calls between telecom networks. “Citizens must have a choice,” he said, rejecting suggestions that messaging interoperability was technically unachievable. The consultation paper, open for comments until January 31, 2027, leaves the conditions for enabling this choice unsettled. Europe demonstrates that encrypted cross-app messaging can work. Its experience also exposes the decisions India must make: which features should cross, who sets the conditions for access, and which platform answers when something goes wrong.\nFor smaller apps, these conditions could determine whether interoperability offers a meaningful route to users or a connection too limited to change their habits.\nA messaging app’s usefulness depends heavily on who else uses it. Someone may prefer Arattai’s features but still need WhatsApp for family, colleagues, and neighbourhood groups.\n“Why would a user try out Arattai or any other app when most of the users are on WhatsApp?” asked Faisal Kawoosa, chief analyst at Techarc.\nHe argued that interoperability would let users choose an app without restricting whom they can contact. He, too, compared this with calling across Jio, Airtel, and Vodafone Idea, where subscribers need not choose the same operator.\nKailash Lakhyani, founder and chairman of the All India Mobile Retailers Association, made a similar case from the consumer’s perspective.\n“Why should users have to download multiple apps just to stay connected?” he questioned.\nFor startups, removing this requirement could lower a substantial entry barrier. Amitabh Kumar, cofounder of Contrails AI, said smaller services could compete through design, regional-language experiences, privacy, and safety without first recreating an enormous contact network.\nHe also sees potential for payments, commerce, and customer-support services built around interoperable messaging, although the paper does not specify whether these commercial uses would be covered.\nFor smaller messaging apps, reaching WhatsApp contacts would help attract users. Keeping them active could prove harder. Kawoosa pointed to WhatsApp’s entrenched place in everyday communication and questioned whether interoperability would be enough to change behaviour.\nAn Arattai user could stay in touch with contacts who remain on WhatsApp. Arattai would still need to give that user reasons to keep using it.\nSanchit Vir Gogia, chief analyst at Greyhound Research, suggested tracking how many users communicating with WhatsApp contacts remain active on Arattai after 90 days. He added that message traffic alone would not establish that a durable rival was emerging.\nThe EU’s Digital Markets Act (DMA) requires designated messaging gatekeepers to provide basic interoperability on request, free of charge. The requirements cover different features in stages.\nWhatsApp’s one-to-one obligation began in March 2024, followed by group messaging in September 2025. Voice and video calling obligations begin in September 2027. These regulatory deadlines differ from individual partners’ public launches. Meta announced its initial rollout with BirdyChat and Haiket in November 2025, following more than three years of work. Users must opt in, and participating providers must meet technical and security requirements. However, the resulting experience remains narrower than messaging within WhatsApp. Balsio’s mixed groups support up to 20 people and have no administrators. Members can add participants but cannot remove them. Existing WhatsApp groups cannot be converted, while calls, message editing, and deletion are unavailable. Voice notes work from WhatsApp to Balsio but not in reverse. This means that a user switching to Balsio would still need WhatsApp to participate in an existing family group. Starting a new group across both apps would mean getting relatives to join it. There are signs of usage, nevertheless. Balsio said in December that roughly one in three messages sent by its users went to WhatsApp contacts. India’s paper does not spell out whether cross-app messaging would include files, groups, or calls. Kumar and Lakhyani favour a phased rollout, with security reviews before expanding functionality.\nYear Of Hiring Reset, UNMANND Nets $5 Mn & More\n[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corre...\nKleeNest Raises $2.4 Mn To Expand Homecare Portfolio\nIn Europe, a rival app seeking to connect with WhatsApp must meet Meta’s published technical specifications and contractual terms. The DMA requires Meta to provide access, but it does not create a shared messaging network equivalent to UPI. MeitY’s paper envisages setting interoperability standards through subsequent codes or guidelines, leaving the technical design open. These rules would need to establish both the requirements for connecting and how disputes over meeting them would be resolved. The ministry has proposed allowing cross-app messaging “where technically feasible”, but the paper does not define the test or identify who would review a platform’s refusal to connect.\n“A duty with no judge turns into a request,” Gogia said.\nHe proposed separating responsibility – MeitY would establish the obligation, a public technical body would choose standards, and an independent panel would review refusals against deadlines.\nLakhyani also called for independent oversight to prevent unnecessary technical or commercial barriers.\nFor smaller developers, testing requirements, changing specifications, maintenance costs, and suspension rules could determine whether they can sustain a connection.\nGogia recommended predictable update schedules, deadlines for testing and disputes, and no fees for basic interoperability. He said platforms should be able to temporarily suspend cross-app messaging during a security ",
+ "id": "R1-2026-12-29",
+ "caption_final": "Meta automated content takedowns in India increased 131-fold according to transparency reports. Between January and June 2026, Meta restricted over 54.4 lakh items across Facebook and Instagram using automated moderation systems. MeitY has flagged these automated removals and directed platforms to inform users about exact legal provisions and reasons whenever content is removed. If your business account or advertisement faces sudden automated blocks, know that official rules require platforms to provide transparency on takedown notices. Comment TAKEDOWN for the full breakdown.\n\n#MetaIndia #MeitYUpdate #SocialMediaRules #BusinessAutomation"
+}

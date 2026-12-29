@@ -1822,5 +1822,21 @@
   "status": "published",
   "media_id": "18138319696813092",
   "permalink": "https://www.instagram.com/p/Dhccbn0G1wN/"
+ },
+ {
+  "id": "C1-2026-12-29",
+  "date": "2026-12-29",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Checking if your business invoice data trains Google AI",
+  "hook": "Protect your billing files before connecting any AI tool",
+  "keywords": [
+   "AI agent data security",
+   "business invoice data protection",
+   "Model Context Protocol security",
+   "least privilege AI permissions",
+   "prompt injection prevention"
+  ],
+  "status": "queued"
  }
 ]

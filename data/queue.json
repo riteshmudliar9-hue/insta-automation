@@ -11097,5 +11097,47 @@
   "media_id": "18138319696813092",
   "permalink": "https://www.instagram.com/p/Dhccbn0G1wN/",
   "published_at": "2026-12-27T13:27:26.613127+05:30"
+ },
+ {
+  "id": "C1-2026-12-29",
+  "kind": "carousel",
+  "date": "2026-12-29",
+  "slot": "2026-12-29T09:00",
+  "dir": "output/2026-12-29/C1-2026-12-29/try3",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg"
+  ],
+  "caption": "How to secure business data permissions before connecting AI agents to your apps. When you connect an AI agent to handle email queries or organize accounting records, default settings often request wide access across your workspace. If an agent handles untrusted incoming text alongside private billing sheets, a prompt injection attack can instruct it to leak sensitive information. Always apply the principle of least privilege: keep tools read-only by default and require manual confirmation before any data is sent or modified. How do you currently manage permissions for connected workspace tools?\n\n#DataPrivacy #BusinessSecurity #WorkflowAutomation #SmallBusinessTech",
+  "topic": "Checking if your business invoice data trains Google AI",
+  "format": "problem_fix",
+  "hook": "Protect your billing files before connecting any AI tool",
+  "keywords": [
+   "AI agent data security",
+   "business invoice data protection",
+   "Model Context Protocol security",
+   "least privilege AI permissions",
+   "prompt injection prevention"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 9,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 9
+  },
+  "status": "queued",
+  "produced_at": 1798522903,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]
