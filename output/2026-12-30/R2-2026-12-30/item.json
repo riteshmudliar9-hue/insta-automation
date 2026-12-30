@@ -1,0 +1,45 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using GPT-6.3 Astra financial reasoning tools to automatically cross-check multi-page supplier price lists against past invoices",
+  "angle": "Show how traders can upload long supplier price lists into financial AI models to spot stealth price hikes in 30 seconds.",
+  "audience_problem": "Traders lose margins because manual cross-checking of hundreds of SKU price changes against historical invoices takes hours.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   42,
+   48
+  ],
+  "evergreen": true,
+  "keywords": [
+   "gpt-6.3",
+   "supplier invoices",
+   "price auditing",
+   "trader automation",
+   "excel ai"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 9.14
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "log": [
+  "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "id": "R2-2026-12-30",
+ "caption_final": ""
+}

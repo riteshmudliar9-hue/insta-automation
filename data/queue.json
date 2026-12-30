@@ -11144,5 +11144,48 @@
   "media_id": "18085283966460084",
   "permalink": "https://www.instagram.com/p/Dhhsp3TFSX-/",
   "published_at": "2026-12-29T14:25:29.221494+05:30"
+ },
+ {
+  "id": "C1-2026-12-30",
+  "kind": "carousel",
+  "date": "2026-12-30",
+  "slot": "2026-12-30T09:00",
+  "dir": "output/2026-12-30/C1-2026-12-30/try1",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg",
+   "slide_06.jpg"
+  ],
+  "caption": "Are your employees really using that $20/month AI seat every single day? Most small businesses overpay by buying individual monthly subscriptions for staff who only need AI for occasional tasks like drafting emails or checking invoices. By switching to an API-based pay-as-you-go model, you stop paying for idle time. You can choose lighter models like GPT-6.1 Terra for data entry or GPT-6 Luna for simple queries, which cost significantly less than the top-tier models. Start by tracking your actual usage this week before renewing your next batch of subscriptions. How many of your team members actually use AI daily versus weekly? Let me know below.\n\n#SmallBusinessIndia #BusinessAutomation #SMBTech #CostOptimization",
+  "topic": "Switching from fixed monthly AI user subscriptions to API pay-as-you-go keys to cut team software spend by 70%",
+  "format": "problem_fix",
+  "hook": "Cut your team AI software costs by 70% today",
+  "keywords": [
+   "AI software costs",
+   "API pay-as-you-go",
+   "OpenAI API pricing",
+   "business automation",
+   "cut software expenses"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1798605709,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

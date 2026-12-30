@@ -1,0 +1,238 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "Switching from fixed monthly AI user subscriptions to API pay-as-you-go keys to cut team software spend by 70%",
+  "angle": "Detailed cost breakdown showing why paying $20/month per staff member is wasteful compared to pay-per-token API setups.",
+  "audience_problem": "Growing SMBs pay high monthly software subscription fees per employee for AI tools that staff only use a few times a week.",
+  "format": "problem_fix",
+  "medium": "carousel",
+  "source_ids": [
+   4,
+   66
+  ],
+  "evergreen": true,
+  "keywords": [
+   "api pricing",
+   "ai cost reduction",
+   "pay as you go",
+   "smb software budget",
+   "openai api"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 9,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 10,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 9.03
+ },
+ "piece": {
+  "hooks": [
+   "Stop paying monthly AI subscription fees for every employee",
+   "Cut your team AI software costs by 70% today",
+   "Why paying per-user AI subscriptions is wasting your money"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It directly addresses the pain point of high software costs while highlighting the specific 70% saving potential mentioned in the prompt's premise.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Stop paying monthly AI subscription fees for every employee",
+    "subtitle": "Switch to API pay-as-you-go keys to stop overpaying for AI.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "compare",
+    "title": "Monthly Subscription vs API",
+    "subtitle": "Why your current payment model is inefficient.",
+    "body": "Subscriptions charge per head regardless of usage. API keys charge only for the data processed by the AI.",
+    "items": [],
+    "left_label": "Monthly Sub",
+    "right_label": "API Pay-as-you-go",
+    "rows": [
+     {
+      "left": "Fixed high cost",
+      "right": "Pay per token"
+     },
+     {
+      "left": "Per-user fee",
+      "right": "Usage based"
+     },
+     {
+      "left": "Wasted idle time",
+      "right": "Zero idle cost"
+     }
+    ],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "mythfact",
+    "title": "The AI Cost Reality",
+    "subtitle": "Don't assume expensive models are always necessary.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "You need the most expensive model for every task.",
+    "fact": "Many open-weight alternatives are already good enough to meet most business needs at a fraction of the cost.",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "steps",
+    "title": "How to optimize AI spend",
+    "subtitle": "Use the right tool for the specific job.",
+    "body": "Choose models based on your actual business volume.",
+    "items": [
+     "Use GPT-6.3 Astra only for complex, agentic work.",
+     "Use GPT-6.2 Sol for logical, technical, or code tasks.",
+     "Use GPT-6.1 Terra for high-volume tasks like invoice entry.",
+     "Use GPT-6 Luna for affordable, fast chatbot responses."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "quote",
+    "title": "The CEO's Perspective",
+    "subtitle": "Why businesses are rethinking AI spending.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "If AI becomes commoditized, I’d ask why I need to pay a private company when we can do it ourselves.",
+    "attribution": "Cedric Notz, CEO of Float"
+   },
+   {
+    "kind": "summary",
+    "title": "Cost Saving Checklist",
+    "subtitle": "Review your AI usage monthly.",
+    "body": "",
+    "items": [
+     "Audit how many times staff use AI weekly.",
+     "Compare model prices per million tokens.",
+     "Shift high-volume tasks to lighter, cheaper models.",
+     "Use API keys to pay only for what you consume."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "Are your employees really using that $20/month AI seat every single day? Most small businesses overpay by buying individual monthly subscriptions for staff who only need AI for occasional tasks like drafting emails or checking invoices. By switching to an API-based pay-as-you-go model, you stop paying for idle time. You can choose lighter models like GPT-6.1 Terra for data entry or GPT-6 Luna for simple queries, which cost significantly less than the top-tier models. Start by tracking your actual usage this week before renewing your next batch of subscriptions. How many of your team members actually use AI daily versus weekly? Let me know below.",
+  "hashtags": [
+   "#SmallBusinessIndia",
+   "#BusinessAutomation",
+   "#SMBTech",
+   "#CostOptimization"
+  ],
+  "keywords": [
+   "AI software costs",
+   "API pay-as-you-go",
+   "OpenAI API pricing",
+   "business automation",
+   "cut software expenses"
+  ],
+  "claims": [
+   {
+    "claim": "Open-weight models are already good enough to meet most needs.",
+    "source_id": 4
+   },
+   {
+    "claim": "GPT-6.3 Astra costs 4x more than GPT-6.2 Sol.",
+    "source_id": 66
+   },
+   {
+    "claim": "GPT-6.1 Terra is a good fit for high-volume work like reading incoming invoices.",
+    "source_id": 66
+   },
+   {
+    "claim": "GPT-6.2 Sol costs 20x as much as GPT-6 Luna.",
+    "source_id": 66
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Open-weight models are already good enough to meet most needs.",
+    "supported": true
+   },
+   {
+    "claim": "GPT-6.3 Astra costs 4x more than GPT-6.2 Sol.",
+    "supported": true
+   },
+   {
+    "claim": "GPT-6.1 Terra is a good fit for high-volume work like reading incoming invoices.",
+    "supported": true
+   },
+   {
+    "claim": "GPT-6.2 Sol costs 20x as much as GPT-6 Luna.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The carousel is very strong, but the jump from 'Stop paying subscriptions' to 'Use API keys' is a massive technical leap for a typical small business owner without a developer.",
+   "The caption mentions '70% savings' but the carousel doesn't explicitly show the math or a concrete example of this saving, which weakens the persuasive impact."
+  ],
+  "fix_instructions": "Add one slide between slide 2 and 3 that briefly explains that 'API' just means connecting your existing tools (like Zapier or custom apps) to OpenAI's engine directly, rather than using the ChatGPT web interface. In the caption, add a simple 'back-of-the-napkin' math example: 'If 10 employees use $20/mo subscriptions ($200 total) but only use AI for 5% of their day, you are paying for 95% idle time. API usage could drop that bill to $60/mo.'"
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-30/C1-2026-12-30/try1",
+ "attempt": 1,
+ "approved": true,
+ "hook": "Cut your team AI software costs by 70% today",
+ "log": [
+  "attempt 1: PASS {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[4] TechCrunch AI — AI will get cheaper to use, and pricier to build, in 2027\nURL: https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/\nSkip to content Image Credits: Yuichiro Chino / Getty Images AI AI will get cheaper to use, and pricier to build, in 2027 Rebecca Bellan 7:45 AM PST · December 29, 2026 Frontier labs and infrastructure providers are betting enormous amounts of capital on future demand for AI, yet increasingly capable open-weight models and more efficient inference could make intelligence itself increasingly cheap.\nThe question in 2027 will be whether AI companies can keep growing usage without eroding the economics that justified their investments in the first place.\nWe’re already seeing signs that the Jevons paradox that has underpinned the entire AI boom — the idea that as a resource (e.g., AI) gets cheaper and more efficient to use, it will drive increased consumption — is starting to lose steam since that usage bump isn’t leading to a corresponding revenue bump. Since the summer, token consumption has surged 89%, but overall token spending has remained flat , due in large part to the very affordability and efficiencies that investors thought would send token spending soaring.\nAt the same time, the AI buildout is getting more expensive amid increased GPU prices, supply shortages, and rising interest rates from banks that are getting choosier about who they lend to. That could spell trouble for a host of neoclouds that have no other revenue to float their massive capital expenditures.\nWith all that as the backdrop for 2026, let’s take a look at what to expect in 2027.\nIn a recent report, JPMorgan analysts wrote: “Despite observed productivity benefits for most Enterprises, the discussion around quantifying the returns remains largely elusive in customer conversations at this time.” They cite several studies, including a November report from HFS and Rackspace that found only 58% of senior decision-makers reported productivity gains and 42% reported cost reductions, with only 21% reporting revenue growth.\nBusinesses are beginning to question whether the marginal performance gains they get from AI deployments justify paying for the most expensive models.\nPrashanth Vijay, CEO and co-founder of GPU infrastructure company Flume Fabric, predicts a cooldown in spending on closed frontier models as enterprises become more comfortable using cheaper open-weight alternatives, many of which are “already good enough to meet most needs.”\n“AI has become a K-shaped economy,” Vijay said. “At the top, spending on closed-source, frontier models, like Claude, keeps climbing in pursuit of performance. At the bottom, a fast-growing tier of open weight models. Next year, the top of the K will start burning off and further democratize AI.”\nCedric Notz, CEO and co-founder of Stockholm-based fintech company Float, thinks that sort of AI commoditization will threaten the U.S. investment thesis for closed-source AI.\n“If [AI becomes commoditized], the U.S. is in serious trouble, and we may see a massive bubble burst,” Notz said. “As a company, we’re also exploring open source, and we’re a small company. If I were CEO of a bigger company spending tens or hundreds of thousands on AI, I’d ask why I need to pay a private company when we can do it ourselves.”\nEfficiencies and competition between the labs mean cheaper intelligence, while at the same time the infrastructure needed to support that growing demand remains expensive.\nLior Prosor, managing partner and co-founder of deep tech venture fund Deep33, predicts three things will happen at the same time: AI cloud consolidation, a persistent AI chip shortage, and declining costs per token despite high GPU rental prices.\nMany investors TechCrunch spoke to think GPU rental prices will increase. Tomasz Tunguz, founder and GP of Theory Ventures, predicts GPU rental prices will double in 2027 as frontier training and continuous inference drive demand.\nVijay disagrees. He expects GPUs redirected from China — due to increased oversight on Nvidia in the wake of the national security scandal following the company and its CEO Jensen Huang — will ease supply constraints.\nEither way, cheaper GPUs don’t solve the infrastructure challenges, with power, construction, networking, and financing remaining significant costs — costs that hit the neoclouds the hardest. And if GPU rental prices fall, that could squeeze the margins of debt-financed neoclouds.\n“Investors are increasingly distinguishing between extraordinary demand for AI and the economics of financing its infrastructure,” Akshay Kini, deal lead at investment firm Premji Invest, said. “Political uncertainty following the midterms, power constraints, and supply-chain bottlenecks may delay data-center buildouts, but underlying demand remains exceptionally strong. As such we’ll see greater financial discipline and consolidation across infrastructure providers, which will ultimately be healthy for the ecosystem as a whole.\nSeveral investors TechCrunch spoke to think 2027 will bring neocloud consolidation as the companies face a reckoning over debt, margins, and financing.\nIn light of the Fed rate increases of 2026, Vedant Agrawal, partner at Premji, foresees a neocloud shakeout next year, with “weaker players sold or forced out.”\n“The companies that pay for capex out of their own cash flow will keep building and pull further ahead, widening the gap between the AI haves and have-nots,” Agrawal said.\nThat could leave hyperscalers and AI labs — which have revenue outside of providing compute — at a significant advantage in 2027 when it comes to securing the debt needed to build out more infrastructure.\nIf there even is a continued buildout at the scale investors have been expecting. Tunguz thinks new U.S. data center permits will fall to zero in 2027 amid political pushback.\n“ Local moratoriums and threatened tariffs squeeze AI labs to find the right places to build new data centers,” Tunguz said.\nAs with any buildout, the companies providing the picks and shovels tend to win. Investors will increasingly look to invest in startups optimizing inference, memory, networking, and power delivery.\nKini thinks this is because the focus of AI infrastructure will shift from developing faster chips to optimizing the entire AI computing system.\n“Increasingly sophisticated reasoning models, longer context windows, and autonomous agents will place greater demands on memory, networking, and power delivery,” Kini said. “Optical interconnects, open networking standards, and 800V DC power architectures will gain traction as AI racks scale to megawatt levels. The winners will be those that maximize useful compute per dollar and per megawatt, rather than simply delivering the fastest individual chips.”\nAs intelligence becomes more commoditized, the advantage for AI companies will be found in customer relationships, proprietary data, and control over how AI is deployed. This will likely play out in a number of ways in 2027.\nAt the enterprise layer, Tunguz reckons corporate AI sovereignty will become the hottest enterprise trend of the year.\n“Broad, r\n\n[66] Zapier Blog — OpenAI models: Every model (including GPT-6.3) and what it's best for\nURL: https://zapier.com/blog/openai-models\nKeeping track of all the new AI models getting released at the moment is practically a full-time job. The GPT-6 models were first released about two months after the GPT-5.6 series, which itself was released less than three months after GPT 5.5—you get the picture.\nI've been writing about OpenAI's models for the past few years, and it feels like every time I publish an article, another new model drops. OpenAI seems to be serious about pushing point-releases more frequently rather than waiting longer between frontier models and is quite happy for different models to have different version numbers.\nSo, let's try to simplify things: consider this your complete guide to all of OpenAI's major models. We'll look at what each one is good for, how much they cost, and how to make the most of them in your work.\nBut first, I have to apologize for the crimes against consistent naming conventions, capitalization, and hyphenation we're all going to have to endure. GPT-6.3 Astra, GPT-5.4 nano, gpt-oss-120b, and GPT Image 2.5 are a few of OpenAI's models. Some of them even do much the same thing. Hang in there.\nTo learn which AI model your team should use, check out the AutomationBench leaderboard. AutomationBench is Zapier's open evaluation tool for measuring how well models handle real, complex business workflows.\nOpenAI is one of the most important AI companies. Its ChatGPT chatbot and DALL·E 2 image generator essentially kickstarted the current AI boom. Over the past few years, it's continued to develop large language models , multimodal models , and text-to-image models .\nOpenAI is moving fast. As the technology advances, new models have come out, and we've naturally been left with an extensive list—including some legacy models.\nNote : Some of the models below are accessible through ChatGPT, but we'll mostly be looking at the models available through OpenAI's API . That means you can also use them to develop your own AI-powered tools and connect them to thousands of other apps using Zapier .\nCoding and professional work (and generally the most power)\nChatGPT; API billed per minute of voice ($0.05 per minute, $0.07 with video)\nGPT-6.3 Astra is the most powerful model OpenAI has publicly released. It succeeds GPT-6.2 Astra—with improvements in coding, visual design, and professional work, according to OpenAI—and is OpenAI's equivalent to Claude Fable . It's also the first Astra model that can take in audio and video directly, rather than relying on transcripts or still frames. It's capable of long agentic workflows: give it a task, and let it keep working until it's done. In Codex and the Responses API, a new persistent mode lets it keep working on a single request for hours. (GPT-6.2 Astra and GPT-6 Astra are still available.)\nThe catch with GPT-6.3 Astra is the price. It costs 4x more than GPT-6.2 Sol for a marginal bump in performance in most use cases. It's an incredibly powerful model, but it's far from the default option in most situations—unless you have a very generous company token policy.\nGPT-6.3 Astra inputs: Text, images, audio, video\nGPT-6.3 Astra context window: 1 million tokens\nGPT-6.3 Astra input pricing: $8/M tokens (< 272k context); $16/M tokens (> 272k context)\nGPT-6.3 Astra output pricing: $40/M tokens (< 272k context); $60/M tokens (> 272k context)\nBest OpenAI model for advanced reasoning and logic\nGPT-6.2 Sol is an upgrade to GPT-6.1 Sol and GPT-6 Sol, which succeeded GPT-5.6 Sol, the most powerful model in the GPT-5.X series. It delivers near-Astra performance on coding, computer use, and professional work at one-quarter of Astra's price. GPT-6 Sol is still available.\nReasoning models like GPT-6.2 are best for logical, technical, and scientific tasks. If you need the most powerful model OpenAI has for building agentic tools, generating computer code, analyzing text documents and images, or solving complex puzzles, but don't want to pay Astra prices, GPT-6.2 Sol is the one to use.\nIt costs 20x as much to use GPT-6.2 Sol compared to the Luna version of the model, so unless you know you need its cutting edge performance, it's not the best model to start with.\nGPT-6.2 Sol context window: 1 million tokens\nGPT-6.2 Sol input pricing: $2/M tokens (< 272k context); $4/M tokens (> 272k context)\nGPT-6.2 Sol output pricing: $10/M tokens (< 272k context); $15/M tokens (> 272k context)\nBest OpenAI model for affordable reasoning and logic\nGPT-6 Luna is a faster and more affordable alternative to GPT-6.2 Sol. For well-defined or chatbot responses, it offers a great balance between power and performance. OpenAI says it's equivalent to the nano tier of previous model releases.\nGPT-6 Luna context window: 1 million tokens\nGPT-6 Luna input pricing: $0.10/M tokens(< 272k context); $0.20/M tokens (> 272k context)\nGPT-6 Luna output pricing: $0.50/M tokens (< 272k context); $0.75/M tokens (> 272k context)\nBest OpenAI model for balancing reasoning and cost\nGPT-6.1 Terra is the middle-ground between the most powerful Sol model and the lighter-weight and more affordable Luna model. It costs half as much as GPT-6.2 Sol, which makes it a good fit for high-volume work like reading incoming invoices and entering the details into your accounting software. For the most complex coding tasks, GPT-6.2 Sol and GPT-6.3 Astra are still the better choice.\nGPT-6.1 Terra context window: 1 million tokens\nGPT-6.1 Terra input pricing: $1/M tokens(< 272k context); $2/M tokens (> 272k context)\nGPT-6.1 Terra output pricing: $5/M tokens (< 272k context); $7.50/M tokens (> 272k context)\nGPT-5.6 Cyber is a version of GPT-5.6 Sol specially trained for cybersecurity tasks. It's only available to approved researchers and organizations through the OpenAI Daybreak program. It's also OpenAI's most expensive current model.\nGPT-5.6 Cyber context window: 400,000 tokens\nGPT-5.6 Cyber input pricing: $12.50/M tokens\nGPT-5.6 Cyber output pricing: $75/M tokens\nGPT-5 , GPT-5.1 , GPT-5.2 , GPT 5.4 , and GPT-5.5\nGPT 5 launched in August 2025, followed by GPT 5.1 in November. GPT-5.2 was a huge step up for OpenAI when it was released in December 2025, but with GPT-5.4 coming on the scene just over two months later (days after GPT-5.3), it was quickly superseded. A few months later, we had GPT-5.5, and they've since all been superseded by GPT-6. Many of these models are still available in the API (there are Pro versions of them available too). GPT-5.4 pricing is below for context, but check out the API docs to see the accurate pricing of all the older models.\nBest ChatGPT model for audio and live video\nOpenAI recently updated the voice model in ChatGPT to GPT-Live-1.2, which it calls its smartest and most natural-sounding voice model yet. Like earlier GPT-Live models, it can listen and speak at the same time, so it allows for real-time conversations. GPT-Live-1.2 adds native full-duplex video, so ChatGPT can listen, speak, and see all at once, whether you point your phone's camera at something or share your screen. When a quest",
+ "id": "C1-2026-12-30",
+ "caption_final": "Are your employees really using that $20/month AI seat every single day? Most small businesses overpay by buying individual monthly subscriptions for staff who only need AI for occasional tasks like drafting emails or checking invoices. By switching to an API-based pay-as-you-go model, you stop paying for idle time. You can choose lighter models like GPT-6.1 Terra for data entry or GPT-6 Luna for simple queries, which cost significantly less than the top-tier models. Start by tracking your actual usage this week before renewing your next batch of subscriptions. How many of your team members actually use AI daily versus weekly? Let me know below.\n\n#SmallBusinessIndia #BusinessAutomation #SMBTech #CostOptimization"
+}

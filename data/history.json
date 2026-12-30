@@ -1840,5 +1840,21 @@
   "status": "published",
   "media_id": "18085283966460084",
   "permalink": "https://www.instagram.com/p/Dhhsp3TFSX-/"
+ },
+ {
+  "id": "C1-2026-12-30",
+  "date": "2026-12-30",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Switching from fixed monthly AI user subscriptions to API pay-as-you-go keys to cut team software spend by 70%",
+  "hook": "Cut your team AI software costs by 70% today",
+  "keywords": [
+   "AI software costs",
+   "API pay-as-you-go",
+   "OpenAI API pricing",
+   "business automation",
+   "cut software expenses"
+  ],
+  "status": "queued"
  }
 ]

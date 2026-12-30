@@ -1,0 +1,275 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "CERT-In security warning for shop counter iPhones and iPads used for payment collection",
+  "angle": "Emergency action steps for shopkeepers to update iOS/iPadOS to protect point-of-sale and payment apps from active exploits.",
+  "audience_problem": "Shop owners using unupdated iPads or iPhones as billing counter devices risk app compromise and payment hijacking.",
+  "format": "checklist",
+  "medium": "reel",
+  "source_ids": [
+   89
+  ],
+  "evergreen": false,
+  "keywords": [
+   "cert-in advisory",
+   "ios security",
+   "payment safety",
+   "shop counter security",
+   "iphone vulnerability"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 8,
+   "hook_potential": 10,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 10,
+   "viral": 9
+  },
+  "total": 9.5
+ },
+ "piece": {
+  "hooks": [
+   "Counter iPhone se billing karte ho? CERT-In ki ye warning dekho.",
+   "Billing counter iPad par 27.3 update hai? Tab bhi risk hai.",
+   "Shop billing device crash hone se pehle ye iOS update karo.",
+   "Shop ke iPhone par malicious code run ho sakta hai. Dekho kaise.",
+   "Counter payment iPad par iOS 27.3.1 update nahi kiya? Abhi ruko."
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It directly addresses shop owners using counter iPads and highlights the key CERT-In finding that even version 27.3 requires the 27.3.1 update due to active exploits.",
+  "title": "CERT-In iOS Security Warning for Shop Counter iPads",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "Billing counter iPad par 27.3 update hai? Tab bhi risk hai.",
+    "on_screen": "iPad Security Warning",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "CERT-In Security Warning",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Problem context",
+    "narration": "CERT-In ne warning di hai ki Apple products par exploit active hai.",
+    "on_screen": "Active Exploit Warning",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Active exploit in wild",
+     "High severity advisory",
+     "CVE-2026-145459"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Version comparison",
+    "narration": "iOS 27.3.1 se purane version par attacker malicious code chala sakta hai.",
+    "on_screen": "Version Comparison",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Risky Version",
+    "right_label": "Safe Version",
+    "rows": [
+     {
+      "left": "iOS 27.3 or older",
+      "right": "iOS 27.3.1"
+     },
+     {
+      "left": "SQLite flaw risk",
+      "right": "Patch installed"
+     }
+    ]
+   },
+   {
+    "purpose": "Exploit execution path",
+    "narration": "Crafted webpage visit karne par SQLite flaw se security restrictions bypass ho sakti hain.",
+    "on_screen": "Web Exploit Risk",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Crafted Webpage",
+     "SQLite Handling Flaw",
+     "Data Compromise"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Action steps",
+    "narration": "Settings open karke turant General aur Software Update par jaakar check karo.",
+    "on_screen": "Action Steps",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Open Settings",
+     "Tap General",
+     "Tap Software Update",
+     "Install 27.3.1"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and comment hook",
+    "narration": "Shop device safe rakho. Comment UPDATE, main aapko detailed checklist DM kar dunga.",
+    "on_screen": "Comment UPDATE",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment UPDATE for Checklist",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "CERT-In has issued a high-severity security advisory for Apple iPhone and iPad users. If your shop counter uses an iPad or iPhone for billing and payment collection, operating on software older than iOS or iPadOS 27.3.1 leaves your device vulnerable to CVE-2026-145459. Even if you updated to version 27.3, CERT-In notes a newer update is required. Attackers can trigger malicious code execution or data theft simply by persuading a user to open a crafted webpage due to SQLite handling flaws. Go to Settings, open General, select Software Update, and update all billing counter Apple devices today. Comment UPDATE for the complete step-by-step security checklist.",
+  "hashtags": [
+   "#CERTIn",
+   "#iPhoneSecurity",
+   "#iPadOS",
+   "#ShopTech",
+   "#PaymentSecurity"
+  ],
+  "keywords": [
+   "CERT-In advisory",
+   "iOS security update",
+   "iPadOS update",
+   "CVE-2026-145459",
+   "shop billing security"
+  ],
+  "claims": [
+   {
+    "claim": "CERT-In issued a high-severity advisory warning about active exploits in Apple devices.",
+    "source_id": 89
+   },
+   {
+    "claim": "The vulnerability CVE-2026-145459 affects iPhones and iPads running software older than iOS and iPadOS 27.3.1.",
+    "source_id": 89
+   },
+   {
+    "claim": "Devices updated to version 27.3 still require updating to 27.3.1.",
+    "source_id": 89
+   },
+   {
+    "claim": "Attackers can persuade users to visit a crafted webpage to execute malicious code, obtain sensitive data, and bypass security restrictions.",
+    "source_id": 89
+   },
+   {
+    "claim": "The vulnerabilities stem from improper SQLite database handling, state management, and certificate validation.",
+    "source_id": 89
+   }
+  ],
+  "dm_keyword": "UPDATE",
+  "dm_text": "CERT-In Security Update Checklist for Shop Counter iPhones & iPads:\n1. Open Settings > General > About on your billing devices.\n2. Check your current OS version. If it is older than iOS/iPadOS 27.3.1 (even version 27.3), your device needs an immediate patch.\n3. The vulnerability (CVE-2026-145459) is actively exploited via web pages to steal sensitive data or bypass security due to SQLite database flaws.\n4. Go to Settings > General > Software Update and install iOS/iPadOS 27.3.1 immediately.\n5. Verify that all staff devices connected to payment collection or billing systems complete this update."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "CERT-In issued a high-severity advisory warning about active exploits in Apple devices.",
+    "supported": true,
+    "note": "Supported directly by the CERT-In source material."
+   },
+   {
+    "claim": "The vulnerability CVE-2026-145459 affects iPhones and iPads running software older than iOS and iPadOS 27.3.1.",
+    "supported": true,
+    "note": "Supported by the source text."
+   },
+   {
+    "claim": "Devices updated to version 27.3 still require updating to 27.3.1.",
+    "supported": true,
+    "note": "Supported by the source text."
+   },
+   {
+    "claim": "Attackers can persuade users to visit a crafted webpage to execute malicious code, obtain sensitive data, and bypass security restrictions.",
+    "supported": true,
+    "note": "Supported by the source text."
+   },
+   {
+    "claim": "The vulnerabilities stem from improper SQLite database handling, state management, and certificate validation.",
+    "supported": true,
+    "note": "Supported by the source text."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "This reel is well-structured, visually clean, and accurately reflects the CERT-In security advisory with practical value for shop owners. It is ready for publication."
+ },
+ "rules": [],
+ "reasons": [
+  "reel is 76.5 s long (max 45 s; aim for 15-35 s)"
+ ],
+ "meta": {
+  "duration": 76.5,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-30/R1-2026-12-30/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-30/R1-2026-12-30/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-30/R1-2026-12-30/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-30/R1-2026-12-30/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-30/R1-2026-12-30/try3/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-30/R1-2026-12-30/try3/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.93,
+   12.94,
+   14.38,
+   15.58,
+   14.82,
+   14.86
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-30/R1-2026-12-30/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Billing counter iPad par 27.3 update hai? Tab bhi risk hai.",
+ "log": [
+  "attempt 1: rules failed: ['scene 3 narration 19 words (want 4-14)', 'scene 3: compare needs rows']",
+  "attempt 2: fail {'hook': 6, 'originality': 4, 'practical_value': 6, 'natural_language': 6, 'accuracy': 7, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 6, 'publish_readiness': 5} ['scene 3: compare needs rows', 'hook 6/10 (<8)', 'originality 4/10 (<8)', 'practical_value 6/10 (<8)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 76.5 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 4: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['scene 4: compare needs rows', 'originality 7/10 (<8)', 'visual_integrity 6/10 (<8)']"
+ ],
+ "material": "[89] YourStory — Apple flaw being actively exploited, says CERT-In\nURL: https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in\nSidebar is Loading... ADVERTISEMENT Apple flaw being actively exploited, says CERT-In | YourStory India's cybersecurity agency CERT-In on Monday warned that a vulnerability in Apple products is being actively exploited, and asked users of iPhones, iPads, Macs and other devices to install the latest software updates, in its second high-severity advisory on the company's products in a week.\nThe advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency's December 21 advisory, need a newer update.\n\"This vulnerability (CVE-2026-145459) is being actively exploited in the wild,\" the Indian Computer Emergency Response Team (CERT-In) said.\nAn attacker could exploit the vulnerabilities listed in the advisory by persuading a user to visit a specially crafted webpage, it said.\nIf successful, the attacker could run malicious code, obtain sensitive information and get past security restrictions.\nThe agency attributed the vulnerabilities to improper handling of SQLite databases, improper state management and improper certificate validation.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us India's cybersecurity agency CERT-In on Monday warned that a vulnerability in Apple products is being actively exploited, and asked users of iPhones, iPads, Macs and other devices to install the latest software updates, in its second high-severity advisory on the company's products in a week.\nThe advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency's December 21 advisory, need a newer update.\n\"This vulnerability (CVE-2026-145459) is being actively exploited in the wild,\" the Indian Computer Emergency Response Team (CERT-In) said.\nAn attacker could exploit the vulnerabilities listed in the advisory by persuading a user to visit a specially crafted webpage, it said.\nIf successful, the attacker could run malicious code, obtain sensitive information and get past security restrictions.\nThe agency attributed the vulnerabilities to improper handling of SQLite databases, improper state management and improper certificate validation.",
+ "id": "R1-2026-12-30",
+ "caption_final": "CERT-In has issued a high-severity security advisory for Apple iPhone and iPad users. If your shop counter uses an iPad or iPhone for billing and payment collection, operating on software older than iOS or iPadOS 27.3.1 leaves your device vulnerable to CVE-2026-145459. Even if you updated to version 27.3, CERT-In notes a newer update is required. Attackers can trigger malicious code execution or data theft simply by persuading a user to open a crafted webpage due to SQLite handling flaws. Go to Settings, open General, select Software Update, and update all billing counter Apple devices today. Comment UPDATE for the complete step-by-step security checklist.\n\n#CERTIn #iPhoneSecurity #iPadOS #ShopTech #PaymentSecurity"
+}
