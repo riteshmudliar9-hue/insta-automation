@@ -1858,5 +1858,37 @@
   "status": "published",
   "media_id": "18187601977428784",
   "permalink": "https://www.instagram.com/p/DhkQh2hFTtA/"
+ },
+ {
+  "id": "R1-2026-12-31",
+  "date": "2026-12-31",
+  "kind": "reel",
+  "format": "problem_fix",
+  "topic": "Safeguarding vendor bank transfer approvals amidst 112% surge in Indian financial cyber fraud",
+  "hook": "Vendor ko payment bhejne se pehle ye double check zaroor karo.",
+  "keywords": [
+   "cyber fraud India",
+   "vendor bank account verification",
+   "dual authorization banking",
+   "RBI cyber incidents 2026",
+   "business payment security"
+  ],
+  "status": "queued"
+ },
+ {
+  "id": "C1-2026-12-31",
+  "date": "2026-12-31",
+  "kind": "carousel",
+  "format": "problem_fix",
+  "topic": "Building strict guardrails and human verification rules before letting AI bots issue customer refunds",
+  "hook": "Before letting AI handle customer refunds, set these guardrails",
+  "keywords": [
+   "AI customer service refunds",
+   "bot payment guardrails",
+   "automation human verification",
+   "AI agent risk control",
+   "customer refund workflow"
+  ],
+  "status": "queued"
  }
 ]

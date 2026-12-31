@@ -1,0 +1,43 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Upgrading shop promo banners from static print QR codes to dynamic tracking shortlinks",
+  "angle": "Static printed QR codes can't be updated or tracked; dynamic shortlink tools let owners change destinations and view scan metrics instantly.",
+  "audience_problem": "Shop owners print QR codes on physical banners, but have zero visibility into how many customers scan them or where the traffic goes.",
+  "format": "tutorial",
+  "medium": "reel",
+  "source_ids": [
+   69
+  ],
+  "evergreen": true,
+  "keywords": [
+   "URL shorteners",
+   "dynamic QR codes",
+   "shop marketing",
+   "scan analytics"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 7,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 8,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.21
+ },
+ "approved": false,
+ "reasons": [
+  "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "log": [
+  "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "id": "R3-2026-12-31",
+ "caption_final": ""
+}

@@ -1,0 +1,264 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Safeguarding vendor bank transfer approvals amidst 112% surge in Indian financial cyber fraud",
+  "angle": "With cyber incidents targeting banking interfaces surging, businesses must implement dual-signature phone confirmations before updating vendor payment details.",
+  "audience_problem": "Small businesses risk transferring funds to fraudulent vendor accounts due to compromised email instructions or payment links.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   75,
+   78,
+   79,
+   83
+  ],
+  "evergreen": true,
+  "keywords": [
+   "banking cyber fraud",
+   "payment security",
+   "vendor verification",
+   "Jio Payments Bank"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 7,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 9
+  },
+  "total": 8.82
+ },
+ "piece": {
+  "hooks": [
+   "Indian banks mein cyber fraud 112% badh gaya hai.",
+   "Vendor ko payment bhejne se pehle ye double check zaroor karo.",
+   "Fake vendor bank details se fraud hone se kaise bachein?",
+   "Bank transfer fraud se apne business account ko kaise bachayein?",
+   "Supplier account details change ka message aaye to turant mat bhejo."
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "Directly targets daily business payout operations with a high-stakes actionable warning that stops scroll without hype.",
+  "title": "Vendor Payment Cyber Fraud Protection",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with a critical warning on vendor payments",
+    "narration": "Vendor ko payment bhejne se pehle ye double check zaroor karo.",
+    "on_screen": "Vendor Payment Security Check",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Vendor Payment Risk Alert",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show the statistical proof and financial stakes from RBI data",
+    "narration": "2026 mein banking cyber incidents 112% badh gaye hain aur losses 419 crore par pahunch chuke hain.",
+    "on_screen": "Cyber Fraud Surge 2026",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Year 2025",
+    "right_label": "Year 2026",
+    "rows": [
+     {
+      "left": "181 incidents",
+      "right": "384 incidents"
+     },
+     {
+      "left": "Rs 76.1 Cr loss",
+      "right": "Rs 419.2 Cr loss"
+     }
+    ]
+   },
+   {
+    "purpose": "Explain how hackers compromise bank verification mechanisms",
+    "narration": "Hackers maker-checker mechanisms aur beneficiary details manipulation se fraud payments clear karwa lete hain.",
+    "on_screen": "How Payment Frauds Happen",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Fake Bank Detail Request",
+     "Beneficiary Manipulation",
+     "Unintended Bank Payout"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide the first rule: phone verification step",
+    "narration": "Supplier account details change ka email ya letter aaye to bina trusted call ke update mat karo.",
+    "on_screen": "Rule 1 Phone Verification",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Call known vendor number",
+     "Verify beneficiary name",
+     "Confirm new bank account"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide the second rule: dual approval workflow",
+    "narration": "Payment transfer approve karne ke liye office mein double confirmation rule lagao.",
+    "on_screen": "Rule 2 Dual Approval Workflow",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Staff Verifies Invoice",
+     "Owner Phone Checks Account",
+     "Final Bank Payout"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Deliver the payoff and call to action for the DM checklist",
+    "narration": "Vendor payment security ka 3 step audit checklist chahiye? Comment VENDOR, main aapko DM kar dunga.",
+    "on_screen": "Comment VENDOR For Steps",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get Business Security Checklist",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Protect your business bank account from rising vendor transfer frauds. RBI-regulated entities reported 384 cybersecurity incidents in 2026 with total losses surging to ₹419.2 Cr. Attackers are compromising maker-checker mechanisms and manipulating beneficiary details to divert money. Say you run a hardware shop or office—never update vendor banking details based solely on an email or WhatsApp invoice. What phone verification step does your office follow before paying new accounts? Comment VENDOR for our 3-step verification checklist.",
+  "hashtags": [
+   "#CyberSecurityIndia",
+   "#BusinessBanking",
+   "#FinancialFraud",
+   "#VendorManagement",
+   "#SMEIndia"
+  ],
+  "keywords": [
+   "cyber fraud India",
+   "vendor bank account verification",
+   "dual authorization banking",
+   "RBI cyber incidents 2026",
+   "business payment security"
+  ],
+  "claims": [
+   {
+    "claim": "RBI-regulated entities reported 384 cybersecurity incidents through December 21, 2026, up 112% from 181 in 2025.",
+    "source_id": 75
+   },
+   {
+    "claim": "Associated financial losses from cyber incidents rose to ₹419.2 Cr from ₹76.1 Cr, about 5.5X the previous year's figure.",
+    "source_id": 75
+   },
+   {
+    "claim": "Attackers compromised maker-checker mechanisms requiring separate verification and authorization of payments to execute bulk fraudulent transactions.",
+    "source_id": 75
+   },
+   {
+    "claim": "Bank of India fraud examination found manipulation of beneficiary details where amounts recorded during authentication did not match sums transferred.",
+    "source_id": 75
+   }
+  ],
+  "dm_keyword": "VENDOR",
+  "dm_text": "Here is the 3-step Vendor Payment Safeguard Checklist for your office:\n\n1. Zero Email-Only Updates: Never change vendor bank details based on email/WhatsApp requests alone.\n2. Direct Phone Verification: Call the known contact person on a previously verified phone number to confirm any account detail change.\n3. Dual Authorization: Ensure one staff member checks the bill while a second person approves the bank transfer after phone confirmation.\n\nFact check: Cyber incidents at RBI-regulated entities jumped 112% to 384 in 2026, causing ₹419.2 Cr in losses."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "RBI-regulated entities reported 384 cybersecurity incidents through December 21, 2026, up 112% from 181 in 2025.",
+    "supported": true,
+    "note": "Exact match with source [75] and [79]."
+   },
+   {
+    "claim": "Associated financial losses from cyber incidents rose to ₹419.2 Cr from ₹76.1 Cr, about 5.5X the previous year's figure.",
+    "supported": true,
+    "note": "Exact match with source [75] and [79]."
+   },
+   {
+    "claim": "Attackers compromised maker-checker mechanisms requiring separate verification and authorization of payments to execute bulk fraudulent transactions.",
+    "supported": true,
+    "note": "Supported by source [75] regarding Bank of Maharashtra cyber fraud."
+   },
+   {
+    "claim": "Bank of India fraud examination found manipulation of beneficiary details where amounts recorded during authentication did not match sums transferred.",
+    "supported": true,
+    "note": "Supported by source [75] detailing BoI cyber fraud incident."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "The content is accurate, well-structured, visually clean, and ready to publish. No mandatory edits required."
+ },
+ "rules": [],
+ "reasons": [],
+ "meta": {
+  "duration": 44.8,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R1-2026-12-31/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R1-2026-12-31/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R1-2026-12-31/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R1-2026-12-31/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R1-2026-12-31/try3/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R1-2026-12-31/try3/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   2.79,
+   14.39,
+   15.48,
+   4.53,
+   3.28,
+   4.33
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R1-2026-12-31/try3",
+ "attempt": 3,
+ "approved": true,
+ "hook": "Vendor ko payment bhejne se pehle ye double check zaroor karo.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 7, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 3: compare needs rows', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'natural_language 7/10 (<8)']",
+  "attempt 2: fail {'hook': 9, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 54.2 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 3: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+ ],
+ "material": "[75] Inc42 — Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers\nURL: https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/\nBank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers --> tag --> Skip to content Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers --> SHARE Share on Facebook\nSUMMARY Bank of India reported a ₹5.2 Cr cyber fraud involving 175 unauthorised transactions and 67 customers\nThe alleged bypass allowed transfers to clear without additional authentication, exposing gaps in transaction checks\nRBI-regulated entities reported 384 cyber incidents through December 21, with financial losses of ₹419.2 Cr\nAdded to Saved Stories in Login VIEW SAVED STORIES\nBank of India (BoI) has lodged a police complaint alleging that cybercriminals siphoned off over ₹5.2 Cr through 175 unauthorised transactions involving 67 customers after bypassing its multi-factor authentication (MFA) mechanism.\nAccording to The Times of India , the lender approached the Maharashtra Nodal Cyber Police after customers complained about money being debited from their accounts without their knowledge or authorisation. Police have registered an FIR and are investigating the case. The bank’s fraud risk management department identified discrepancies in the transactions. Its examination found 223 fraudulent transaction attempts, of which 175 were executed using transaction passwords alone, the report said. Investigators allegedly found gaps in the checks linking authentication to a specific transaction, along with manipulation of beneficiary details.\nThe report said the amounts recorded during the MFA process did not match the sums transferred. The authentication system recorded transactions worth ₹1, while significantly higher amounts were moved. The transactions consequently cleared the bank’s fraud risk management system without triggering additional authentication. BoI also identified 29 suspicious attempts from 29 different IP addresses within approximately two hours. The beneficiary accounts were concentrated across three banks.\nThe complaint follows a series of cybersecurity incidents at Indian lenders, ranging from attempted intrusions and unauthorised transactions to temporary restrictions on digital banking services.\nAxis Bank disclosed a cybersecurity incident on December 27 and initiated precautionary and remedial measures. Its preliminary assessment found no impact on operations or business continuity, with digital banking and payment services remaining uninterrupted. The lender said a detailed assessment was underway.\nMeanwhile, Pune Police arrested six more people in the ₹92.5 Cr Bank of Maharashtra cyber fraud case, taking the total number of arrests to 10. Police commissioner Amitesh Kumar confirmed the arrests today.\nThe accused allegedly received portions of the siphoned funds and converted some of the money into Tether (USDT), a cryptocurrency, The Indian Express reported.\nThe fraud took place between December 14 and 17, when attackers allegedly compromised the bank’s maker-checker mechanism, which requires separate verification and authorisation of payments, to execute bulk transactions.\nSeparately, Jio Financial Services today confirmed a cyber incident at its wholly owned subsidiary, Jio Payments Bank, involving a vendor system used to manage its business correspondent network.\nThe incident was identified on December 19, and the affected system was shut down within 32 minutes. Jio Financial Services said forensic investigation, root cause analysis, and remediation had been completed. It added that the incident had no material impact on the company\nThe incidents come amid a sharp increase in cybersecurity incidents reported by RBI-regulated entities.\nIn a written reply to the Rajya Sabha yesterday, Minister of State for Finance Pankaj Chaudhary said these entities reported 384 cybersecurity incidents through December 21, 2026, up 112% from 181 in 2025.\nAssociated financial losses rose to ₹419.2 Cr from ₹76.1 Cr, about 5.5X the previous year’s figure. The ministry said that losses could decline following subsequent recoveries.\nThe data showed that reported incidents had increased each year since 2023, when RBI-regulated entities recorded 91 incidents and losses of ₹16.3 Cr. In 2024, the count rose to 125, with losses of ₹124.1 Cr. Losses declined in 2025 even though the number of incidents increased.\nResponding to a question on cybercrime targeting banks, NBFCs, and fintech companies, Chaudhary said the growing adoption of digital technologies and online financial services has exposed the financial sector to evolving cyber threats, including those involving AI and automation.\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our s\n\n[78] Inc42 — [Update] Jio Financial Services Confirms Cyberattack\nURL: https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/\nNow, Jio Payments Bank Hit By ₹3.6 Cr Cyber Fraud: Report --> tag --> Skip to content [Update] Jio Financial Services Confirms Cyberattack --> SHARE Share on Facebook\nSUMMARY Jio Payments Bank suffered a cyber fraud after hackers compromised the computer system of its third-party software provider\nThe alleged breach of a third-party vendor's system highlights security risks across interconnected banking infrastructure\nThe incident comes amid a series of cyberattacks and attempted intrusions reported by Indian banks in December\nAdded to Saved Stories in Login VIEW SAVED STORIES\nJio Financial Services has confirmed a cyberattack at its wholly owned subsidiary Jio Payments Bank (JPBL), saying the affected vendor system was shut down within 32 minutes of identifying the incident on December 19, 2026.\nIn a clarification filed with stock exchanges on December 30, the company said the incident involved one of the vendor systems used to manage the bank’s Business Correspondent (BC) network.\n“All corrective actions including forensic investigation, root cause analysis and remediation have been carried out,” Jio Financial Services said.\nThe company added that the incident was reported to the Indian Computer Emergency Response Team (CERT-In) and the Reserve Bank of India’s (RBI) CSITE department.\nThe confirmation comes after reports of an alleged cyber fraud, which involved ₹3.63 Cr was siphoned via 111 unauthorised transactions, surfaced.\nJFS did not disclose the number of fraudulent transactions, the amount involved or whether customer data was compromised in its exchange filing.\nShares of Jio Financial Services slipped by 3.5% to end at ₹194 on BSE today.\nJio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr.\nAccording to a Times of India report, hackers compromised the computer system of a third-party software provider, which handled transactions for the payments bank’s business correspondent agents.\nThe attackers reportedly carried out 110 unauthorised transfers via the Immediate Payment Service (IMPS) on December 19, diverting funds from the bank’s virtual accounts into multiple beneficiary accounts, including suspected mule accounts.\nThe bank’s fraud risk team detected the suspicious transactions and attempted to stop them. However, the transfers continued until the compromised system was shut down. The bank subsequently approached the Navi Mumbai Cyber Police, with its nodal manager filing a complaint on December 24.\nPolice have reportedly frozen around ₹68 Lakh across multiple accounts, while investigating the alleged breach and tracing the diverted funds. The complaint names unidentified hackers and the account holders involved in receiving the money.\nThe incident adds to a growing list of cyberattacks and attempted intrusions targeting India’s banking sector in December.\nEarlier, Bank of Maharashtra reported a cyber fraud involving ₹92.5 Cr , with attackers allegedly exploiting its corporate payment platform to divert funds. Bank of India also detected a cyberattack on its digital banking infrastructure on December 24 and temporarily suspended fund transfers and beneficiary additions across its retail and corporate internet banking platforms.\nMeanwhile, CSB Bank reported unauthorised transactions in certain customer accounts , while Indian Bank temporarily suspended internet banking services after detecting a surge in malicious bot traffic.\nKotak Mahindra Bank and Punjab & Sind Bank also reported suspicious cyber activity or attempted intrusions during the month.\nThe incidents have prompted several lenders to temporarily restrict digital banking services and conduct security reviews.\nSeparately, India’s cybercrime agency has warned financial institutions about AI-assisted cyberattacks targeting vulnerabilities in software systems and automated payment infrastructure. The warning highlights the growing risks posed by compromised third-party technology providers and weaknesses in interconnected banking systems.\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our sharp, incisive & data-driven analysis on India’s tech and startup economy!\nUnlock personalised stories, ad-lite reading, and exclusive newsletters on Inc42.\n-- Already Have An Account? Login here --\nGet The Week’s Most Consequential Developments.\nInc42 In-Depth is your daily 9 PM newsletter with sharp insights from India’s startup economy.\nInc42 Moneyball is your Thursday newsletter on India’s venture capital trends. 4 PM sharp.\nThe Indian Startup Economy Is Going Public. Decode It First.\nInc42 Markets is your weekly n\n\n[79] Inc42 — Cyberattacks On Banks, NFBCs Surge 112% YoY In 2026\nURL: https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/\nCyberattacks On Banks, NFBCs Surge 112% YoY In 2026 --> tag --> Skip to content Cyberattacks On Banks, NFBCs Surge 112% YoY In 2026 --> SHARE Share on Facebook\nSUMMARY Cybersecurity incidents involving RBI-regulated entities surged 112% to 384 in 2026, with reported losses reaching ₹419.23 Cr\nBanks and AIFIs reported 4.44 Lakh digital banking frauds involving ₹2,918.49 Cr over FY24-FY26\nRBI's revised customer protection framework, introducing compensation for small-value fraudulent transactions, will take effect from January 1, 2027\nAdded to Saved Stories in Login VIEW SAVED STORIES\nIndia’s banking and financial services sector reported a sharp rise in cyberattacks in 2026, with cybersecurity incidents involving RBI-regulated entities surging 112% YoY to 384 as of December 21, 2026. To note, a plethora of cyber security incidents have hit major banks, including Axis, Bandhan, etc, over the past week, taking the total incidences higher.\nThe incidents resulted in a financial loss of ₹419.23 Cr to the banking ecosystem, an about 6X jump from ₹76.1 Cr last year. RBI-regulated entities reported 91 cybersecurity incidents in 2023, resulting in losses of ₹16.33 Cr. The number increased to 125 incidents in 2024, with losses rising to ₹124.08 Cr. While losses declined to ₹76.1 Cr in 2025, incidents increased to 181.\nThe data was shared by the finance ministry in Rajya Sabha in response to a question about increasing cybercrimes targeting banks, NBFCs and fintech companies.\nThe ministry acknowledged that the growing adoption of digital technologies and online financial services had exposed the financial sector to evolving cyber threats, including those enabled by AI.\nDigital Banking Frauds Involve ₹2,918 Cr In 3 Years\nIn a separate reply, the finance ministry disclosed that commercial banks and All India Financial Institutions (AIFIs) reported 4.4 Lakh fraud cases involving ₹2,918.5 Cr across digital payments, internet banking, credit cards and debit cards between FY24-26.\nThe number of reported frauds stood at 2.9 Lakh in FY24, involving ₹2,060.8 Cr in loss. This declined to 1.4 Lakh cases involving ₹821.9 Cr in FY25, followed by 5,996 cases involving ₹35.9 Cr in FY26.\nThe ministry highlighted that the RBI issued revised customer protection instructions on June 24, 2026, expanding the existing liability framework to cover all types of fraudulent electronic banking transactions.\nThe revised framework introduces compensation for small-value fraudulent transactions and aims to reduce the time taken by banks to process customer complaints. It will apply to customers of commercial and cooperative banks from January 1, 2027.\nThe government is also strengthening coordination between banks, financial institutions, payment platforms and law enforcement agencies to prevent digital financial fraud.\nIn another reply to the Lok Sabha, the finance ministry disclosed that 32.1 Lakh Layer 1 mule accounts had been shared with participating entities of the Suspect Registry under the Citizen Financial Cyber Fraud Reporting and Management System (CFCFRMS) as of June 30, 2026.\nMule accounts are bank accounts used by fraudsters to receive and transfer proceeds from illegal activities.\nAdditionally, the government has incorporated the Indian Digital Payment Intelligence Corporation (IDPIC) as a Section 8 not-for-profit company to serve as a central digital payment fraud intelligence platform. It will use AI, machine learning and big data analytics to detect and prevent fraudulent transactions.\nThe RBI has also advised banks to deploy real-time transaction monitoring software and AI/ML-based tools to identify suspicious transaction patterns and mule networks.\nAdditionally, the Ministry of Home Affairs has established the Cyber Fraud Mitigation Centre, bringing together banks, financial institutions, telecom service providers and law enforcement agencies for near-real-time action against financial cyber frauds.\nThe government has also launched the National Cyber Crime Reporting Portal and helpline 1930 to facilitate reporting of cyber frauds, alongside a Money Restoration Portal to help genuine victims seek the restoration of frozen funds.\nPartner With Inc42 Inc42 Startup Spotlight\nIndian startup stories decoded daily. Up to 10 stories a day, at 9am. 70,000+ companies. All in the app. Track funding, investors and company financials DOWNLOAD INC42 APP Continue on Web Stories Profiles Not Finding what you are looking for? Advanced filter You have reached your limit of free stories want to read the full story? Unlock This Story & Enjoy All Members-Only Benefits With Inc42 Plus.\nUnlock special offers and join 10,000+ founders, investors & operators staying ahead in India’s startup economy.\nOffer Ends In --> 3 YEAR PLAN ₹29999 ₹7999 ₹222/Month --> UNLOCK 73% OFF Become a member Cancel Anytime 2 YEAR PLAN ₹19999 ₹5999 ₹249/Month --> UNLOCK 70% OFF Become a member Cancel Anytime 1 YEAR PLAN ₹9999 ₹3499 ₹291/Month --> UNLOCK 65% OFF Become a member Cancel Anytime Become a member ₹ 7999 Cancel Anytime Already A Member? Sign In Here Discover Startups & Business Models Unleash your potential by exploring unlimited articles, trackers, and playbooks. Identify the hottest startup deals, supercharge your innovation projects, and stay updated with expert curation.\nEmpower yourself with comprehensive playbooks, expert analysis, and invaluable insights. Learn to validate ideas, acquire customers, secure funding, and navigate the journey to startup success.\nAccess 75+ in-depth reports on frontier industries. Gain exclusive market intelligence, understand market landscapes, and decode emerging trends to make informed decisions.\nStay ahead with startup and funding trackers. Analyse investment strategies, profile successful investors, and keep track of upcoming funds, accelerators, and more.\nJoin a community of 10,000+ leaders & operators – unlock unlimited access to Inc42 stories, videos, deals, member-only perks, and more.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nUnlock unlimited access to 500+ monthly new stories and Inc42’s complete archive of 40,000+ stories.\nOver $250,000 worth deals on software & tools to help your business scale up.\nNetwork with industry leaders & operators with exclusive invites to Inc42’s member-only virtual events\nEnjoy an ad-free and clutter-free experience as a member, focus on what really matters to you\nYour contribution will go on to support and empower our unbiased & data-driven journalism\nJoin 1000's of entrepreneurs, business leaders & makers and stay ahead with our sharp, incisive & data-driven analysis on India’s tech and startup economy!\nUnlock personalised stories, ad-lite reading, and exclusive newsletters on Inc42.\n-- Already Have An Account? Login here --\nGet The Week’s Most Consequential Developments.\nInc42 In-Depth is your daily 9 PM newsletter with sharp insights from India’s startup economy.\nInc42 Moneyball is your Thu\n\n[83] YourStory — Jio Payments Bank reports cyber incident involving vendor system; no material impact on company\nURL: https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company\nSidebar is Loading... ADVERTISEMENT Jio Payments Bank reports cyber incident involving vendor system; no material impact on company | YourStory Jio Financial Services Ltd (JFSL) on Wednesday said its subsidiary Jio Payments Bank has reported a cyber incident involving one of its vendor systems used to manage its Business Correspondent network.\nJio Payments Bank said the affected system was shut down within 32 minutes of identifying the breach.\nIn a regulatory filing, the company said the incident was identified on December 19, 2026, and all corrective measures, including forensic investigation, root cause analysis and remediation, have been completed.\nThe matter has also been reported to regulatory authorities, including the Indian Computer Emergency Response Team (CERT-In) and the Reserve Bank of India's CSITE-RBI, in accordance with applicable requirements, it said.\nJio Payments Bank said the incident had no material impact on its operations and there was no undisclosed information requiring disclosure under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, it said.\nAmid a wave of cyberattacks that have hit nearly a dozen Indian banks and financial firms in December 2026, State Bank of India (SBI) on Tuesday reported an outage due to a technical issue.\n\"Our digital banking services are intermittently impacted. The services shall be normal by 02:00 Hrs on 29.12.2026,\" SBI said in a post on X.\nLater, the bank said the digital banking services have resumed.\nAxis Bank had reported a cyber attack on Sunday. In a late filing on Sunday, the bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.\n\"While a detailed assessment is currently underway, based on the preliminary assessment, there is no impact on the Bank's operations/business continuity. All banking services, including digital banking and payment services, are unimpacted and are continuing uninterrupted,\" it said.\nThis came hours after Karur Vysya Bank and Saraswat Co-operative Bank said they had observed a suspected cyber attack.\nEarlier this month, cyber incidents were reported by Bank of Maharashtra, Kotak Mahindra Bank, Indian Bank, Punjab & Sind Bank, Bank of India, and CSB Bank. Besides, there was a security incident involving SBI Life Insurance.\nADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us ADVERTISEMENT Advertise with us Jio Financial Services Ltd (JFSL) on Wednesday said its subsidiary Jio Payments Bank has reported a cyber incident involving one of its vendor systems used to manage its Business Correspondent network.\nJio Payments Bank said the affected system was shut down within 32 minutes of identifying the breach.\nIn a regulatory filing, the company said the incident was identified on December 19, 2026, and all corrective measures, including forensic investigation, root cause analysis and remediation, have been completed.\nThe matter has also been reported to regulatory authorities, including the Indian Computer Emergency Response Team (CERT-In) and the Reserve Bank of India's CSITE-RBI, in accordance with applicable requirements, it said.\nJio Payments Bank said the incident had no material impact on its operations and there was no undisclosed information requiring disclosure under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, it said.\nAmid a wave of cyberattacks that have hit nearly a dozen Indian banks and financial firms in December 2026, State Bank of India (SBI) on Tuesday reported an outage due to a technical issue.\n\"Our digital banking services are intermittently impacted. The services shall be normal by 02:00 Hrs on 29.12.2026,\" SBI said in a post on X.\nLater, the bank said the digital banking services have resumed.\nAxis Bank had reported a cyber attack on Sunday. In a late filing on Sunday, the bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.\n\"While a detailed assessment is currently underway, based on the preliminary assessment, there is no impact on the Bank's operations/business continuity. All banking services, including digital banking and payment services, are unimpacted and are continuing uninterrupted,\" it said.\nThis came hours after Karur Vysya Bank and Saraswat Co-operative Bank said they had observed a suspected cyber attack.\nEarlier this month, cyber incidents were reported by Bank of Maharashtra, Kotak Mahindra Bank, Indian Bank, Punjab & Sind Bank, Bank of India, and CSB Bank. Besides, there was a security incident involving SBI Life Insurance.",
+ "id": "R1-2026-12-31",
+ "caption_final": "Protect your business bank account from rising vendor transfer frauds. RBI-regulated entities reported 384 cybersecurity incidents in 2026 with total losses surging to ₹419.2 Cr. Attackers are compromising maker-checker mechanisms and manipulating beneficiary details to divert money. Say you run a hardware shop or office—never update vendor banking details based solely on an email or WhatsApp invoice. What phone verification step does your office follow before paying new accounts? Comment VENDOR for our 3-step verification checklist.\n\n#CyberSecurityIndia #BusinessBanking #FinancialFraud #VendorManagement #SMEIndia"
+}

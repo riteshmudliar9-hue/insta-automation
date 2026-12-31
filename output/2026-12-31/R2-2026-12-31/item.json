@@ -1,0 +1,260 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Automating bulk financial document review and inventory record extraction using structured AI prompts",
+  "angle": "Enterprise deal teams use specialized AI reasoning models to parse complex financial numbers faster; SMBs can apply the same prompting methods to supplier invoices.",
+  "audience_problem": "Manually reviewing multi-page inventory lists and complex vendor statements takes hours of staff time every week.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   44,
+   48
+  ],
+  "evergreen": true,
+  "keywords": [
+   "financial document review",
+   "inventory management",
+   "Hebbia",
+   "GPT-6.3 Astra"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 8,
+   "evidence": 8,
+   "viral": 8
+  },
+  "total": 8.28
+ },
+ "piece": {
+  "hooks": [
+   "Agar aap complex financial statements manually review kar rahe ho, ye dekho.",
+   "AI se financial records review ab 9 ki jagah 5 steps mein hota hai.",
+   "Heavy financial pages review karne mein time waste mat karo.",
+   "Complex business agreements aur financial numbers trace karne ka naya tarika dekho.",
+   "Large financial data review fast karne ke liye deal teams AI kaise use karti hain?"
+  ],
+  "chosen_hook": 1,
+  "hook_reason": "It uses specific benchmark numbers (9 to 5 steps) from the OpenAI case study, instantly grabbing the attention of business owners who process complex documents.",
+  "title": "AI Document Review Benchmark",
+  "scenes": [
+   {
+    "purpose": "Hook",
+    "narration": "AI se financial records review ab 9 ki jagah 5 steps mein hota hai.",
+    "on_screen": "9 STEPS TO 5 STEPS",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Purana Model",
+    "right_label": "GPT 6.3 Astra",
+    "rows": [
+     {
+      "left": "9 steps analysis",
+      "right": "5 steps analysis"
+     }
+    ]
+   },
+   {
+    "purpose": "Problem context",
+    "narration": "Financial statements aur loan terms ko cross-check karna pehle bahut slow tha.",
+    "on_screen": "MANUAL CROSS CHECK",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Complex Financial Audit",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Source evidence 1",
+    "narration": "Hebbia ke tests mein GPT 6.3 Astra ne financial calculations 40 percent kam steps mein complete kiye.",
+    "on_screen": "40% FEWER STEPS",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Document Upload",
+     "Passage Parsing",
+     "Astra Recalculation",
+     "Verified Answer"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Source evidence 2",
+    "narration": "KPMG Canada ki deal teams Codex use karti hain thousands of financial pages review karne ke liye.",
+    "on_screen": "THOUSANDS OF PAGES",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "KPMG Enterprise Rollout",
+     "Codex Data Review",
+     "Thousands Of Pages",
+     "Direct Sourced Citations"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Limitation caveat",
+    "narration": "Par dhyaan rahe, raw documents accurate hone chahiye taaki model galat source figures compute na kare.",
+    "on_screen": "ACCURATE DATA NEEDED",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Check Raw Sources First",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Call to action",
+    "narration": "Comment AUDIT, main aapko financial review AI tool ka case breakdown DM kar dunga.",
+    "on_screen": "Comment AUDIT",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Comment AUDIT below",
+     "Get case breakdown in DM"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How enterprise deal teams review multi page financial documents with AI. Reviewing complex vendor statements, loan agreements, or annual ledgers manually takes too many steps. Hebbia tested GPT-6.3 Astra for financial analysis, reducing completion steps from 9 down to 5. Meanwhile, KPMG Canada deployed Codex to help deal teams parse thousands of financial documents efficiently. For small business financial audits, ensuring source files are clean is essential before running model calculations. Comment AUDIT for the breakdown of enterprise document parsing tools.",
+  "hashtags": [
+   "#FinancialAudit",
+   "#AITools",
+   "#BusinessAutomation",
+   "#ExcelTips"
+  ],
+  "keywords": [
+   "financial document review AI",
+   "GPT-6.3 Astra financial analysis",
+   "KPMG Codex financial review",
+   "Hebbia AI analysis",
+   "automated document verification"
+  ],
+  "claims": [
+   {
+    "claim": "Hebbia testing showed GPT-6.3 Astra completes financial analysis tasks in 5 steps compared to 9 steps with earlier models.",
+    "source_id": 48
+   },
+   {
+    "claim": "KPMG Canada deployed ChatGPT Enterprise to over 3,000 employees, with Deal Advisory teams using Codex to review thousands of pages of financial data and transaction documents.",
+    "source_id": 44
+   }
+  ],
+  "dm_keyword": "AUDIT",
+  "dm_text": "Here is how enterprise deal teams automate financial document review: 1. Hebbia uses OpenAI's GPT-6.3 Astra to analyze financial statements and contracts in 5 steps instead of 9 (40% fewer steps). 2. KPMG Canada uses Codex to review thousands of pages of financial data and transaction documents across 3,000+ employees. Source links: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra and https://openai.com/index/opening-an-openai-office-in-canada"
+ },
+ "review": {
+  "scores": {
+   "hook": 7,
+   "originality": 6,
+   "practical_value": 3,
+   "natural_language": 7,
+   "accuracy": 9,
+   "narrative": 6,
+   "visual_integrity": 5,
+   "pacing": 6,
+   "brand_consistency": 8,
+   "publish_readiness": 4
+  },
+  "claims": [
+   {
+    "claim": "Hebbia testing showed GPT-6.3 Astra completes financial analysis tasks in 5 steps compared to 9 steps with earlier models.",
+    "supported": true,
+    "note": "Supported by Source 48 (Hebbia case study)."
+   },
+   {
+    "claim": "KPMG Canada deployed ChatGPT Enterprise to over 3,000 employees, with Deal Advisory teams using Codex to review thousands of pages of financial data and transaction documents.",
+    "supported": true,
+    "note": "Supported by Source 44 (OpenAI Canada office announcement)."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 2: Graphic container is virtually empty, showing only 'Complex Financial Audit' without any contextual visual elements or visual hierarchy.",
+   "Scene 4: Checklist items use Title Case inconsistently ('Thousands Of Pages', 'Direct Sourced Citations').",
+   "Scene 5: Graphic container is mostly blank space with just the headline 'Check Raw Sources First'."
+  ],
+  "issues": [
+   "Low practical relevance for Indian SMBs: Case studies about M&A investment banking agents (Hebbia) and enterprise accounting firm deployments (KPMG Canada) do not give an SMB owner any actionable steps or tools they can use themselves.",
+   "Lack of actionable value: The reel tells viewers that big firms use AI for financial review, but doesn't show prompts, workflow steps, or accessible tools for small business accounting."
+  ],
+  "fix_instructions": "1. Pivot the narration to show how an Indian SMB owner or accountant can practically upload financial statements/invoices into ChatGPT/Claude to audit discrepancies, rather than just highlighting high-end M&A corporate tools.\n2. Replace the empty white cards in Scene 2 and Scene 5 with structured visual elements (e.g., sample document audit check items or before/after comparison breakdown).\n3. Standardize text capitalization on Scene 4 checklist items to normal sentence case."
+ },
+ "rules": [
+  "scene 1: compare needs rows"
+ ],
+ "reasons": [
+  "scene 1: compare needs rows",
+  "hook 7/10 (<8)",
+  "originality 6/10 (<8)",
+  "practical_value 3/10 (<8)",
+  "natural_language 7/10 (<8)",
+  "narrative 6/10 (<8)",
+  "visual_integrity 5/10 (<8)",
+  "pacing 6/10 (<7)",
+  "publish_readiness 4/10 (<7)"
+ ],
+ "meta": {
+  "duration": 37.7,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R2-2026-12-31/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R2-2026-12-31/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R2-2026-12-31/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R2-2026-12-31/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R2-2026-12-31/try3/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R2-2026-12-31/try3/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.7,
+   3.98,
+   5.72,
+   15.48,
+   4.89,
+   3.92
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2026-12-31/R2-2026-12-31/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "AI se financial records review ab 9 ki jagah 5 steps mein hota hai.",
+ "log": [
+  "attempt 1: rules failed: ['scene 2: screenshot must be a product page from the sources, not an article', 'scene 3 narration 19 words (want 4-14)', 'scene 4 narration 19 words (want 4-14)']",
+  "attempt 2: rules failed: ['scene 2: screenshot must be a product page from the sources, not an article', 'scene 4: compare needs rows']",
+  "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 3, 'natural_language': 7, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 4} ['scene 1: compare needs rows', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 3/10 (<8)']",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "material": "[44] OpenAI News — Opening an OpenAI Office in Canada\nURL: https://openai.com/index/opening-an-openai-office-in-canada\nOpening an OpenAI Office in Canada | OpenAI OpenAI December 22, 2026\nShare We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy.\nToronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity.\n“Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.”\n—George Osborne, Head of OpenAI for Countries\n“OpenAI’s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto’s global importance as a centre of AI research and innovation. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.”\n—Sonia Sennik, CEO of Creative Destruction Lab\n“We are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation. With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.”\n—Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade\nOpenAI’s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers. Loblaw ⁠ (opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves. KPMG Canada ⁠ (opens in a new window) has rolled out ChatGPT Enterprise to more than 3,000 employees, and its Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.\nThe office opening also builds on our partnership with Creative Destruction Lab ⁠ (opens in a new window) , which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses\nWe also partner with Village Media ⁠ (opens in a new window) , a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare.\nWe’re hiring in Toronto. Explore opportunities to join our team on our careers page ⁠ .\n\n[48] OpenAI News — Hebbia gets the right answer in 40% fewer steps with GPT-6.3\nURL: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra\nHebbia gets the right answer in 40% fewer steps with GPT-6.3 | OpenAI OpenAI December 21, 2026\nWith GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nShare Hebbia ⁠ (opens in a new window) builds AI agents for mergers and acquisitions. Bankers, investors, consultants and lawyers use Hebbia to analyze financial statements, review contracts, and trace each answer back to sourced citations.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant headroom is left?” The investor wanted to know how close a borrower had come to a limit in its loan agreement. The challenge was figuring out how later amendments changed the calculation.\nHebbia read the agreement, its amendments, and the latest quarterly compliance package and cited the passages that defined leverage and interest coverage. GPT‑6.3 Astra then recalculated the borrower’s leverage ratios under the amended terms, showing how its debt compared with its earnings.\nGPT‑6.3 Astra pinpointed “the exact quarter where the cushion got thin,” Andoni says. The investor could go straight to that quarter and check the math against the terms of the loan.\nWith GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.\n(opens in a new window) Get OpenAI for Business updates\nProduct updates, practical guides, upcoming events, and more.",
+ "id": "R2-2026-12-31",
+ "caption_final": "How enterprise deal teams review multi page financial documents with AI. Reviewing complex vendor statements, loan agreements, or annual ledgers manually takes too many steps. Hebbia tested GPT-6.3 Astra for financial analysis, reducing completion steps from 9 down to 5. Meanwhile, KPMG Canada deployed Codex to help deal teams parse thousands of financial documents efficiently. For small business financial audits, ensuring source files are clean is essential before running model calculations. Comment AUDIT for the breakdown of enterprise document parsing tools.\n\n#FinancialAudit #AITools #BusinessAutomation #ExcelTips"
+}

@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-31",
+ "tag": "2026-12-31",
+ "pilot": false,
+ "sources": 90,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Safeguarding vendor bank transfer approvals amidst 112% surge in Indian financial cyber fraud",
+   "format": "problem_fix",
+   "total": 8.82,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Building strict guardrails and human verification rules before letting AI bots issue customer refunds",
+   "format": "problem_fix",
+   "total": 8.43,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Claude model selection matrix: Haiku vs Sonnet vs Opus vs Fable for small business budgets",
+   "format": "checklist",
+   "total": 8.35,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Automating bulk financial document review and inventory record extraction using structured AI prompts",
+   "format": "demo",
+   "total": 8.28,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Why AI intelligence is getting cheaper to use in 2027 while building models gets pricier",
+   "format": "myth_fact",
+   "total": 8.24,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Upgrading shop promo banners from static print QR codes to dynamic tracking shortlinks",
+   "format": "tutorial",
+   "total": 8.21,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Auditing desktop AI applications for silent telemetry and hidden device inspection modules",
+   "format": "problem_fix",
+   "total": 8.2,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Delegating complex file organization to desktop AI agents before taking time off",
+   "format": "case_study",
+   "total": 8.16,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Vendor data breach emergency response plan for Indian business software accounts",
+   "format": "checklist",
+   "total": 8.06,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Blocking automated internet bot traffic from spamming shop website forms and WhatsApp leads",
+   "format": "problem_fix",
+   "total": 7.89,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "How to turn off invasive 'Write with Gemini' pop-ups in Google Docs to boost office productivity",
+   "format": "tutorial",
+   "total": 7.78,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Security audit checklist for Model Context Protocol (MCP) integrations on business PCs",
+   "format": "checklist",
+   "total": 7.63,
+   "scores": {
+    "relevance": 7,
+    "novelty": 9,
+    "hook_potential": 7,
+    "retention": 8,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "ClickUp vs Asana tool audit: Choosing project management software without paying for unused features",
+   "format": "tool_test",
+   "total": 7.45,
+   "scores": {
+    "relevance": 8,
+    "novelty": 7,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 9,
+    "viral": 6
+   }
+  },
+  {
+   "idea": "Tracking local supplier market pricing and stock insights using AI-powered financial tools",
+   "format": "tool_test",
+   "total": 7.44,
+   "scores": {
+    "relevance": 8,
+    "novelty": 8,
+    "hook_potential": 7,
+    "retention": 7,
+    "save_share": 8,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 6
+   }
+  }
+ ],
+ "rejected_ideas": [],
+ "items": [
+  {
+   "id": "R1-2026-12-31",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Safeguarding vendor bank transfer approvals amidst 112% surge in Indian financial cyber fraud",
+   "hook": "Vendor ko payment bhejne se pehle ye double check zaroor karo.",
+   "approved": true,
+   "attempts": 3,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 7, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 3: compare needs rows', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'natural_language 7/10 (<8)']",
+    "attempt 2: fail {'hook': 9, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 54.2 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 3: PASS {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-31/R1-2026-12-31/try3",
+   "duration": 44.8,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2026-12-31",
+   "kind": "reel",
+   "format": "demo",
+   "topic": "Automating bulk financial document review and inventory record extraction using structured AI prompts",
+   "hook": "AI se financial records review ab 9 ki jagah 5 steps mein hota hai.",
+   "approved": false,
+   "attempts": 3,
+   "scores": {
+    "hook": 7,
+    "originality": 6,
+    "practical_value": 3,
+    "natural_language": 7,
+    "accuracy": 9,
+    "narrative": 6,
+    "visual_integrity": 5,
+    "pacing": 6,
+    "brand_consistency": 8,
+    "publish_readiness": 4
+   },
+   "reasons": [
+    "scene 1: compare needs rows",
+    "hook 7/10 (<8)",
+    "originality 6/10 (<8)",
+    "practical_value 3/10 (<8)",
+    "natural_language 7/10 (<8)",
+    "narrative 6/10 (<8)",
+    "visual_integrity 5/10 (<8)",
+    "pacing 6/10 (<7)",
+    "publish_readiness 4/10 (<7)"
+   ],
+   "log": [
+    "attempt 1: rules failed: ['scene 2: screenshot must be a product page from the sources, not an article', 'scene 3 narration 19 words (want 4-14)', 'scene 4 narration 19 words (want 4-14)']",
+    "attempt 2: rules failed: ['scene 2: screenshot must be a product page from the sources, not an article', 'scene 4: compare needs rows']",
+    "attempt 3: fail {'hook': 7, 'originality': 6, 'practical_value': 3, 'natural_language': 7, 'accuracy': 9, 'narrative': 6, 'visual_integrity': 5, 'pacing': 6, 'brand_consistency': 8, 'publish_readiness': 4} ['scene 1: compare needs rows', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 3/10 (<8)']",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": "output/2026-12-31/R2-2026-12-31/try3",
+   "duration": 37.7,
+   "voice": "gemini"
+  },
+  {
+   "id": "R3-2026-12-31",
+   "kind": "reel",
+   "format": "tutorial",
+   "topic": "Upgrading shop promo banners from static print QR codes to dynamic tracking shortlinks",
+   "hook": null,
+   "approved": false,
+   "attempts": null,
+   "scores": null,
+   "reasons": [
+    "no usable draft: attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "log": [
+    "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 2: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 3: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": null,
+   "duration": null,
+   "voice": null
+  },
+  {
+   "id": "C1-2026-12-31",
+   "kind": "carousel",
+   "format": "problem_fix",
+   "topic": "Building strict guardrails and human verification rules before letting AI bots issue customer refunds",
+   "hook": "Before letting AI handle customer refunds, set these guardrails",
+   "approved": true,
+   "attempts": 1,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: PASS {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2026-12-31/C1-2026-12-31/try1",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 18,
+  "tts": 27,
+  "failed": 0
+ }
+}
