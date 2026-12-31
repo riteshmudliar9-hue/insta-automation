@@ -11225,9 +11225,11 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1798692445,
-  "log": [],
+  "log": [
+   "2026-12-31T22:22:34.310727+05:30 published https://www.instagram.com/reel/Dhns0zBxA46/"
+  ],
   "dm_keyword": "VENDOR",
   "dm_text": "Here is the 3-step Vendor Payment Safeguard Checklist for your office:\n\n1. Zero Email-Only Updates: Never change vendor bank details based on email/WhatsApp requests alone.\n2. Direct Phone Verification: Call the known contact person on a previously verified phone number to confirm any account detail change.\n3. Dual Authorization: Ensure one staff member checks the bill while a second person approves the bank transfer after phone confirmation.\n\nFact check: Cyber incidents at RBI-regulated entities jumped 112% to 384 in 2026, causing ₹419.2 Cr in losses.",
   "presenter": {
@@ -11240,7 +11242,7 @@
      "line": "Vendor ko payment bhejne se pehle rukiyega, kyunki banking cyber losses 419 crore tak pahunch chuke hain.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium close-up with a slow, smooth push-in towards his face. Leans in slightly towards the camera with a serious expression. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Vendor ko payment bhejne se pehle rukiyega, kyunki banking cyber losses 419 crore tak pahunch chuke hain.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1195,
      "file": null,
      "got_msg": null
     },
@@ -11251,7 +11253,7 @@
      "line": "Supplier ka account change email aaye toh phone par double confirmation ke bina details update mat karna.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: medium shot from slightly to his left (about 20 degrees), camera steady. Raises one index finger to emphasize the safety rule. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Supplier ka account change email aaye toh phone par double confirmation ke bina details update mat karna.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1196,
      "file": null,
      "got_msg": null
     },
@@ -11261,7 +11263,7 @@
      "cover": 2,
      "desc": "close-up of a hand holding a smartphone on a glass office table displaying an incoming call",
      "prompt": "Create a realistic vertical 9:16 video of about 8 seconds: close-up of a hand holding a smartphone on a glass office table displaying an incoming call. Indian small-business setting, warm natural light, handheld smartphone-camera look, slow subtle camera movement, shallow depth of field. No faces, no readable text, no brand names or logos, no subtitles, no speech, no music.",
-     "msg_id": null,
+     "msg_id": 1197,
      "file": null,
      "got_msg": null
     },
@@ -11272,7 +11274,7 @@
      "line": "Vendor payment security ka simple 3 step audit checklist chahiye? Comment VENDOR, main aapko PDF DM kar dunga.",
      "visual_scene": -1,
      "prompt": "Animate this exact photo into a realistic vertical 9:16 video of about 8 seconds. Keep his face, hair, beard, navy overshirt, white t-shirt and the plain cream background exactly the same as the photo. Camera: close-up, camera steady at eye level. Smiles warmly and points directly towards the viewer. Natural blinks, realistic skin and teeth, soft natural lighting. He speaks in a warm, confident young Indian male voice speaking natural Hinglish (Hindi-English mix) with a natural Indian accent, at a lively but clear pace, saying exactly: \"Vendor payment security ka simple 3 step audit checklist chahiye? Comment VENDOR, main aapko PDF DM kar dunga.\" No subtitles, no on-screen text, no music, no other people.",
-     "msg_id": null,
+     "msg_id": 1198,
      "file": null,
      "got_msg": null
     }
@@ -11387,8 +11389,13 @@
    ],
    "composed_from": null,
    "hook_title": "STOP VENDOR FRAUD NOW",
-   "cta": "Comment VENDOR for safety checklist"
-  }
+   "cta": "Comment VENDOR for safety checklist",
+   "prompts_sent": true,
+   "prompts_sent_at": 1798735960
+  },
+  "media_id": "18073224236623112",
+  "permalink": "https://www.instagram.com/reel/Dhns0zBxA46/",
+  "published_at": "2026-12-31T22:22:34.310727+05:30"
  },
  {
   "id": "C1-2026-12-31",
