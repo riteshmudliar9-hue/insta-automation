@@ -11481,10 +11481,15 @@
    "brand_consistency": 9,
    "publish_readiness": 8
   },
-  "status": "queued",
+  "status": "published",
   "produced_at": 1798779766,
-  "log": [],
+  "log": [
+   "2027-01-01T14:29:56.250941+05:30 published https://www.instagram.com/p/Dhpbi4-lqTg/"
+  ],
   "dm_keyword": "",
-  "dm_text": ""
+  "dm_text": "",
+  "media_id": "18119557121139732",
+  "permalink": "https://www.instagram.com/p/Dhpbi4-lqTg/",
+  "published_at": "2027-01-01T14:29:56.250941+05:30"
  }
 ]
