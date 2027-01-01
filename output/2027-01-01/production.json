@@ -1,0 +1,369 @@
+{
+ "date": "2027-01-01",
+ "tag": "2027-01-01",
+ "pilot": false,
+ "sources": 89,
+ "ideas": 14,
+ "idea_list": [
+  {
+   "idea": "Why linking bank accounts to AI agents is risky",
+   "format": "myth_fact",
+   "total": 9.39,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 10,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 10
+   }
+  },
+  {
+   "idea": "Stop Google from using your invoices for AI training",
+   "format": "problem_fix",
+   "total": 9.02,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 10,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Automating site walk checklists from raw video",
+   "format": "demo",
+   "total": 8.97,
+   "scores": {
+    "relevance": 9,
+    "novelty": 9,
+    "hook_potential": 9,
+    "retention": 9,
+    "save_share": 10,
+    "feasibility": 8,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Preventing AI bots from leaking shop price lists",
+   "format": "checklist",
+   "total": 8.95,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 8,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "WhatsApp Business account SIM binding safety",
+   "format": "problem_fix",
+   "total": 8.83,
+   "scores": {
+    "relevance": 10,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Why ChatGPT is bad for your GST data",
+   "format": "myth_fact",
+   "total": 8.6,
+   "scores": {
+    "relevance": 10,
+    "novelty": 6,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 10,
+    "evidence": 9,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Verifying supplier catalog photos using AI tools",
+   "format": "tool_test",
+   "total": 8.5,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 9
+   }
+  },
+  {
+   "idea": "Stop wasting time searching through your old business files",
+   "format": "demo",
+   "total": 8.42,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 9,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Security audit checklist for payment gateway webhooks",
+   "format": "checklist",
+   "total": 8.4,
+   "scores": {
+    "relevance": 10,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Stop buying per-user AI seats for every staff member",
+   "format": "manual_vs_auto",
+   "total": 8.26,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 10,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Claude desktop app spying: Security audit",
+   "format": "problem_fix",
+   "total": 8.24,
+   "scores": {
+    "relevance": 8,
+    "novelty": 9,
+    "hook_potential": 8,
+    "retention": 7,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 10,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Creating your own inventory lookup widget for free",
+   "format": "demo",
+   "total": 8.11,
+   "scores": {
+    "relevance": 9,
+    "novelty": 8,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 6,
+    "viral": 8
+   }
+  },
+  {
+   "idea": "Stop robotic AI client proposals",
+   "format": "problem_fix",
+   "total": 7.95,
+   "scores": {
+    "relevance": 9,
+    "novelty": 7,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 9,
+    "evidence": 7,
+    "viral": 7
+   }
+  },
+  {
+   "idea": "Offline backup for shop billing in case of cloud outage",
+   "format": "problem_fix",
+   "total": 7.78,
+   "scores": {
+    "relevance": 9,
+    "novelty": 6,
+    "hook_potential": 8,
+    "retention": 8,
+    "save_share": 9,
+    "feasibility": 8,
+    "evidence": 7,
+    "viral": 7
+   }
+  }
+ ],
+ "rejected_ideas": [
+  [
+   "Preventing AI bots from leaking shop price lists",
+   "too similar (0.48) to: Checklist: Preventing AI agents from leaking customer data"
+  ],
+  [
+   "Why ChatGPT is bad for your GST data",
+   "low relevance or novelty"
+  ],
+  [
+   "Offline backup for shop billing in case of cloud outage",
+   "low relevance or novelty"
+  ]
+ ],
+ "items": [
+  {
+   "id": "R1-2027-01-01",
+   "kind": "reel",
+   "format": "myth_fact",
+   "topic": "Why linking bank accounts to AI agents is risky",
+   "hook": "AI agent se direct bank payouts connect karne ki galti mat karna.",
+   "approved": false,
+   "attempts": 3,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 9,
+    "natural_language": 9,
+    "accuracy": 8,
+    "narrative": 9,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "reel is 72.9 s long (max 45 s; aim for 15-35 s)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 6, 'originality': 4, 'practical_value': 5, 'natural_language': 5, 'accuracy': 4, 'narrative': 4, 'visual_integrity': 4, 'pacing': 5, 'brand_consistency': 6, 'publish_readiness': 3} ['more than one exclamation mark', 'hook 6/10 (<8)', 'originality 4/10 (<8)', 'practical_value 5/10 (<8)']",
+    "attempt 2: fail {'hook': 8, 'originality': 8, 'practical_value': 8, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 6} ['visual_integrity 6/10 (<8)', 'publish_readiness 6/10 (<7)', 'reel is 70.4 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 9, 'natural_language': 9, 'accuracy': 8, 'narrative': 9, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} ['reel is 72.9 s long (max 45 s; aim for 15-35 s)']",
+    "attempt 4: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 9, 'publish_readiness': 6} ['hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)', 'narrative 7/10 (<8)']"
+   ],
+   "dir": "output/2027-01-01/R1-2027-01-01/try3",
+   "duration": 72.9,
+   "voice": "gemini"
+  },
+  {
+   "id": "R2-2027-01-01",
+   "kind": "reel",
+   "format": "problem_fix",
+   "topic": "Stop Google from using your invoices for AI training",
+   "hook": "Google Docs mein kaam karte waqt ye annoying AI pop-up band karo.",
+   "approved": false,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 8,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 8,
+    "pacing": 8,
+    "brand_consistency": 8,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "scene 4 narration 21 words (want 4-14)"
+   ],
+   "log": [
+    "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['total narration 99 words (want 40-85, i.e. 15-35 s)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'visual_integrity 6/10 (<8)']",
+    "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 8} ['scene 4 narration 21 words (want 4-14)']",
+    "attempt 3: fail {'hook': 6, 'originality': 6, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 6, 'publish_readiness': 5} ['scene 5: compare needs rows', 'hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)']",
+    "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+   ],
+   "dir": "output/2027-01-01/R2-2027-01-01/try2",
+   "duration": 34.2,
+   "voice": "edge"
+  },
+  {
+   "id": "R3-2027-01-01",
+   "kind": "reel",
+   "format": "demo",
+   "topic": "Automating site walk checklists from raw video",
+   "hook": "Business loan contracts manual review kar rahe ho? Ye AI workflow dekho.",
+   "approved": false,
+   "attempts": 3,
+   "scores": {
+    "hook": 8,
+    "originality": 8,
+    "practical_value": 7,
+    "natural_language": 8,
+    "accuracy": 9,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 8,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [
+    "scene 3: compare needs rows",
+    "practical_value 7/10 (<8)"
+   ],
+   "log": [
+    "attempt 1: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)",
+    "attempt 2: fail {'hook': 3, 'originality': 3, 'practical_value': 2, 'natural_language': 5, 'accuracy': 1, 'narrative': 4, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 5, 'publish_readiness': 1} ['hook 3/10 (<8)', 'originality 3/10 (<8)', 'practical_value 2/10 (<8)', 'natural_language 5/10 (<8)']",
+    "attempt 3: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['scene 3: compare needs rows', 'practical_value 7/10 (<8)']",
+    "attempt 4: fail {'hook': 7, 'originality': 6, 'practical_value': 6, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'visual_integrity 7/10 (<8)']"
+   ],
+   "dir": "output/2027-01-01/R3-2027-01-01/try3",
+   "duration": 34.4,
+   "voice": "edge"
+  },
+  {
+   "id": "C1-2027-01-01",
+   "kind": "carousel",
+   "format": "checklist",
+   "topic": "Security audit checklist for payment gateway webhooks",
+   "hook": "5 security checks for your payment gateway setup",
+   "approved": true,
+   "attempts": 2,
+   "scores": {
+    "hook": 8,
+    "originality": 7,
+    "practical_value": 9,
+    "natural_language": 8,
+    "accuracy": 10,
+    "narrative": 8,
+    "visual_integrity": 9,
+    "pacing": 9,
+    "brand_consistency": 9,
+    "publish_readiness": 8
+   },
+   "reasons": [],
+   "log": [
+    "attempt 1: fail {'hook': 6, 'originality': 6, 'practical_value': 8, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 6/10 (<8)', 'originality 6/10 (<8)', 'natural_language 7/10 (<8)', 'narrative 7/10 (<8)']",
+    "attempt 2: PASS {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 10, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 8} []"
+   ],
+   "dir": "output/2027-01-01/C1-2027-01-01/try2",
+   "duration": null,
+   "voice": null
+  }
+ ],
+ "llm_calls": {
+  "text": 27,
+  "tts": 31,
+  "failed": 0
+ }
+}

@@ -11444,5 +11444,47 @@
   "media_id": "18034539704873534",
   "permalink": "https://www.instagram.com/p/Dhm1HsrFuvJ/",
   "published_at": "2026-12-31T14:15:36.387653+05:30"
+ },
+ {
+  "id": "C1-2027-01-01",
+  "kind": "carousel",
+  "date": "2027-01-01",
+  "slot": "2027-01-01T09:00",
+  "dir": "output/2027-01-01/C1-2027-01-01/try2",
+  "files": [
+   "slide_01.jpg",
+   "slide_02.jpg",
+   "slide_03.jpg",
+   "slide_04.jpg",
+   "slide_05.jpg"
+  ],
+  "caption": "How to perform a payment gateway security audit for Indian small businesses.\n\nWhen managing online payments for your store, webhook security protects you against tampered payment callbacks. In December 2026, Indian financial entities like Jio Payments Bank faced vendor-level cyber incidents, shutting down affected systems in 32 minutes and reporting to CERT-In. Say you run an online stationery store in Pune. If your server accepts unverified payment webhooks, attackers can fake paid order status without transferring funds. Audit your webhook signature verification, restrict allowed IP addresses, and log raw payload headers.\n\nWhat security check do you run on your payment webhooks?\n\n#PaymentGateway #CyberSecurityIndia #SmallBusinessTech #Webhooks",
+  "topic": "Security audit checklist for payment gateway webhooks",
+  "format": "checklist",
+  "hook": "5 security checks for your payment gateway setup",
+  "keywords": [
+   "payment gateway security audit",
+   "merchant webhook security",
+   "Jio Payments Bank cyber incident",
+   "CERT-In reporting",
+   "payment API security"
+  ],
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 10,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "status": "queued",
+  "produced_at": 1798779766,
+  "log": [],
+  "dm_keyword": "",
+  "dm_text": ""
  }
 ]

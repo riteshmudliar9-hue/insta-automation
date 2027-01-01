@@ -1,0 +1,232 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Stop Google from using your invoices for AI training",
+  "angle": "Protecting business ledger data from being used in AI model training",
+  "audience_problem": "Owners unknowingly training Google's AI with sensitive billing documents",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   2,
+   16
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Google AI",
+   "Data Privacy",
+   "Small Business Security",
+   "Invoice Safety"
+  ],
+  "scores": {
+   "relevance": 10,
+   "novelty": 7,
+   "hook_potential": 9,
+   "retention": 9,
+   "save_share": 10,
+   "feasibility": 10,
+   "evidence": 8,
+   "viral": 9
+  },
+  "total": 9.02
+ },
+ "piece": {
+  "hooks": [
+   "Google Docs mein kaam karte waqt ye annoying AI pop-up band karo.",
+   "Gmail aur Docs se Gemini AI pop-ups off karne ka simple tarika.",
+   "Google Workspace ke smart AI features disable kaise karein? Dekho.",
+   "Stop getting annoyed by Google Docs Gemini pop-ups. Ye setting badlo.",
+   "Google Docs ka Gemini AI box hamesha ke liye aise hatao."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly addresses a common user frustration when creating documents in Google Docs and provides an immediate actionable fix.",
+  "title": "Turn Off Google Docs AI Pop-ups",
+  "scenes": [
+   {
+    "purpose": "Hook: highlight the annoyance of AI pop-ups in Google Docs.",
+    "narration": "Google Docs mein kaam karte waqt ye annoying AI pop-up band karo.",
+    "on_screen": "Turn off Docs AI",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Remove Google Docs AI Popups",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Step 1: show how to disable Gemini bottom bar in Google Docs.",
+    "narration": "Docs mein upar Gemini par click karke bottom bar preferences select karo aur box off kar do.",
+    "on_screen": "Hide Docs Gemini Bar",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Click Gemini menu",
+     "Select Preferences",
+     "Turn off bottom bar"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Step 2: navigate to Gmail settings for Workspace-wide changes.",
+    "narration": "Workspace level smart features off karne ke liye Gmail settings mein See all settings kholo.",
+    "on_screen": "Disable Workspace Smart Features",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Open Gmail Settings",
+     "See all settings",
+     "Manage smart features"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Step 3: toggle off Workspace smart features or use an extension.",
+    "narration": "Yahan Manage Workspace smart feature settings se features toggle off kar do. Ya free Bye Bye Gemini Chrome extension use karo.",
+    "on_screen": "Turn Off Smart Features",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Toggle off smart features",
+     "Or use Bye Bye Gemini extension"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Payoff and comment call to action.",
+    "narration": "Smart features off karke clean workspace pao. Comment GEMINI, main steps aur Chrome extension link DM kar dunga.",
+    "on_screen": "Comment GEMINI for guide",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Comment GEMINI for Step Guide",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to turn off Gemini AI pop-ups and Workspace smart features in Google Docs and Gmail.\n\nGoogle Docs kholte hi write with Gemini pop-up se pareshan hain? Aap ise aasaani se disable kar sakte hain. Google Docs menu se bottom bar turn off karein, ya Gmail ki Settings mein See all settings ke andar Workspace smart features disable karein. Agar aap proactively saare Google tools se AI prompts hide karna chahte hain, toh Bye Bye Gemini free Chrome extension try kar sakte hain. Isse aapka workspace clean aur distraction-free rahega.\n\nComment GEMINI for the step-by-step setup guide in your DM.",
+  "hashtags": [
+   "#GoogleDocs",
+   "#WorkspaceTips",
+   "#BusinessAutomation",
+   "#ProductivityTips",
+   "#GmailSettings"
+  ],
+  "keywords": [
+   "turn off google docs ai",
+   "google docs gemini pop up disable",
+   "gmail workspace smart features off",
+   "bye bye gemini chrome extension",
+   "remove ai from google docs"
+  ],
+  "claims": [
+   {
+    "claim": "To turn off Gemini pop-up in Google Doc, click Gemini on top menu, select bottom bar preferences, and turn off the bottom bar.",
+    "source_id": 2
+   },
+   {
+    "claim": "Google Workspace smart features across the platform can be disabled from Gmail Settings under See all settings by clicking Manage Workspace smart feature settings.",
+    "source_id": 2
+   },
+   {
+    "claim": "A free Chrome extension named Bye Bye Gemini uses CSS to hide AI elements across Google Docs, Gmail, Drive, and other products.",
+    "source_id": 2
+   }
+  ],
+  "dm_keyword": "GEMINI",
+  "dm_text": "Google Workspace aur Docs se AI features band karne ke steps:\n\n1. Google Docs AI Box Off Karein:\n- Doc kholne par top menu bar mein Gemini par click karein.\n- Drop-down menu se bottom bar preferences select karein.\n- Bottom bar toggle off kar dein.\n\n2. Workspace Smart Features Disable Karein:\n- Gmail app khol kar gear icon (Settings) par click karein.\n- See all settings par click karein.\n- Page ke beech mein Google Workspace smart features section par jayein aur Manage Workspace smart feature settings par click karein.\n- Smart features toggle off kar dein.\n\n3. Extension Option:\n- Chrome mein free Bye Bye Gemini extension install kar ke CSS se AI elements hide kar sakte hain."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 8,
+   "pacing": 8,
+   "brand_consistency": 8,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "To turn off Gemini pop-up in Google Doc, click Gemini on top menu, select bottom bar preferences, and turn off the bottom bar.",
+    "supported": true,
+    "note": "Fully supported by Source [2]."
+   },
+   {
+    "claim": "Google Workspace smart features across the platform can be disabled from Gmail Settings under See all settings by clicking Manage Workspace smart feature settings.",
+    "supported": true,
+    "note": "Fully supported by Source [2]."
+   },
+   {
+    "claim": "A free Chrome extension named Bye Bye Gemini uses CSS to hide AI elements across Google Docs, Gmail, Drive, and other products.",
+    "supported": true,
+    "note": "Fully supported by Source [2]."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "This draft is well-structured, accurate, and ready for publication. Ensure the automation flow is set up to send the DM keyword GEMINI with the promised links."
+ },
+ "rules": [
+  "scene 4 narration 21 words (want 4-14)"
+ ],
+ "reasons": [
+  "scene 4 narration 21 words (want 4-14)"
+ ],
+ "meta": {
+  "duration": 34.2,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-01/R2-2027-01-01/try2/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-01/R2-2027-01-01/try2/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-01/R2-2027-01-01/try2/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-01/R2-2027-01-01/try2/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-01/R2-2027-01-01/try2/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   4.66,
+   6.31,
+   6.17,
+   8.82,
+   8.24
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2027-01-01/R2-2027-01-01/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Google Docs mein kaam karte waqt ye annoying AI pop-up band karo.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 7} ['total narration 99 words (want 40-85, i.e. 15-35 s)', 'hook 7/10 (<8)', 'originality 6/10 (<8)', 'visual_integrity 6/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 8} ['scene 4 narration 21 words (want 4-14)']",
+  "attempt 3: fail {'hook': 6, 'originality': 6, 'practical_value': 7, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 5, 'pacing': 7, 'brand_consistency': 6, 'publish_readiness': 5} ['scene 5: compare needs rows', 'hook 6/10 (<8)', 'originality 6/10 (<8)', 'practical_value 7/10 (<8)']",
+  "attempt 4: render failed (The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md)"
+ ],
+ "material": "[2] TechCrunch AI — How to get the AI pop-ups in your Google Docs to go away\nURL: https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/\nSkip to content Image Credits: dasilvafa / Getty Images AI How to get the AI pop-ups in your Google Docs to go away Amanda Silberling 7:27 AM PST · December 30, 2026 It happened to me: I opened a Google Doc to write an article, and I was immediately confronted with a text box inviting me to “write with Gemini.” I looked for some button to swipe away the garish AI display, but I could not find it. It made me mad.\nNow, instead of writing the article I’m supposed to be working on, I am writing about how to get the AI pop-ups off your Google Docs screen. You’re welcome.\nClick “Gemini” on the top menu bar above your document.\nOn the drop-down menu, select “bottom bar preferences.”\nYou can choose to turn off that bottom bar, which will get rid of that AI box at the bottom of your screen.\nThat’s one annoying AI pop-up out of your way, but while you’re at it, why not turn off some other potentially bothersome AI features that are embedded across the Google ecosystem? As Benjamin Franklin once said , “An ounce of prevention is worth a pound of cure.” He was talking about fire safety. I am talking about product design.\nInstead of turning off each individual AI feature like a game of Whac-A-Mole, we can disable “smart features” across our Google workspace via Gmail. Yes, for some reason this menu — which applies to other apps across the platform — exists specifically within the Gmail app.\nFrom there, find the gear icon for Settings and click it.\nThen, at the top of the menu, click “See all settings.” (While you’re here, you might as well pick out a fun theme for your inbox. Would a little bit of whimsy kill you?)\nAfter clicking “See all settings,” scroll about halfway down the page to find “Google Workspace smart features,” then click “Manage Workspace smart feature settings.”\nHere, you’re presented with two options: one that lets you toggle off smart features in Google Workspace (like those annoying Gemini pop-ups in Google Docs), and one that applies to other smart features.\nSome smart features can actually be useful, like when Gmail automatically makes calendar events based on flight confirmation emails that appear in your inbox. But if you don’t want those sorts of features, this where you can toggle off all other smart features.\nGoogle is always testing new features, so before the next time we update this article, you might encounter some other pesky AI features that you don’t need. If you want to get proactive about keeping your Google products (sort of) AI-free, or if the above fixes aren’t cutting it, you might want to try a browser extension.\nIn the Google Chrome web browser, you can download an extension called Bye Bye Gemini , which uses CSS to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Sheets, Meet, Maps, and more. The app is free, but you can upgrade to the pro version to toggle specific features within these apps on and off.\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\nAmanda Silberling is a senior writer at TechCrunch covering the intersection of technology and culture. She has also written for publications like Polygon, MTV, the Kenyon Review, NPR, and Business Insider. She is the co-host of Wow If True, a podcast about internet culture, with science fiction author Isabel J. Kim. Prior to joining TechCrunch, she worked as a grassroots organizer, museum educator, and film festival coordinator. She holds a B.A. in English from the University of Pennsylvania and served as a Princeton in Asia Fellow in Laos.\nYou can contact or verify outreach from Amanda by emailing [email protected] or via encrypted message at @amanda.100 on Signal.\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\nMeta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\nWhy nuclear startups are supersizing their small modular reactors\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography\nStudy finds AI chatbots abandon safe medical advice when users push back\n2026 was the year AI pace-quitting became a thing\n\n[16] The Verge AI — PlayStation has been training AI on your personal data for months\nURL: https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\nPlayStation has been training AI on your personal data for months | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Gaming\nThe policy update took effect in September and doesn’t give gamers a clear way to opt out.\nThe policy update took effect in September and doesn’t give gamers a clear way to opt out.\nJess Weatherbed Dec 29, 2026, 1:57 PM UTC Link\nJess Weatherbed is a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews. Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony’s updated privacy policy allows it to use personal information to develop and train “artificial intelligence and machine learning models,” with the changes effective from September 29th, 2026.\nHere’s the full notification that was emailed out to PlayStation users:\nWe want to let you know that we are updating our user Privacy Policy, effective from 29 September 2026. These updates are intended to make our Privacy Policy more consistent and easier to understand and navigate.\nThe new global Privacy Policy brings together previous, region-specific versions into a single global policy that applies across all our PlayStation services. For certain countries and regions, additional information is included in the policy where this is required by local laws.\nWe have also expanded and clarified some parts of the policy to better explain how we may use your personal information to operate our services, including to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities. No action is needed from you for these changes to take effect.\nPersonal information gathered by Sony may include names, usernames, passwords, email addresses, physical addresses, date of birth, billing information, and more. Archival snapshots of the PlayStation policy show that the updated sections around AI training were quietly added in September despite Sony only now choosing to notify its users. Sony hasn’t provided a clear way for anyone to keep their personal information out of AI training datasets.\nWe’ve asked Sony if it’s allowing PlayStation users to opt out of the AI training policy, and will update if we hear back.\nNvidia funded an explosion of AI companies — now it might leave them hanging\nMercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas\nClaude’s office suite is a logical step toward workplace slopification\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.",
+ "id": "R2-2027-01-01",
+ "caption_final": "How to turn off Gemini AI pop-ups and Workspace smart features in Google Docs and Gmail.\n\nGoogle Docs kholte hi write with Gemini pop-up se pareshan hain? Aap ise aasaani se disable kar sakte hain. Google Docs menu se bottom bar turn off karein, ya Gmail ki Settings mein See all settings ke andar Workspace smart features disable karein. Agar aap proactively saare Google tools se AI prompts hide karna chahte hain, toh Bye Bye Gemini free Chrome extension try kar sakte hain. Isse aapka workspace clean aur distraction-free rahega.\n\nComment GEMINI for the step-by-step setup guide in your DM.\n\n#GoogleDocs #WorkspaceTips #BusinessAutomation #ProductivityTips #GmailSettings"
+}
