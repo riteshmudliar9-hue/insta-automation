@@ -1,0 +1,210 @@
+{
+ "kind": "carousel",
+ "idea": {
+  "idea": "3-Step AI Workflow for Auto-Categorizing Inventory and Reviewing Delivery Receipts",
+  "angle": "Practical case breakdown showing how non-technical SMB teams use vision-capable AI to cross-check physical delivery notes against inventory lists in minutes.",
+  "audience_problem": "Small retail and wholesale traders spend hours every week manually counting stock and matching paper receipts against digital inventory.",
+  "format": "case_study",
+  "medium": "carousel",
+  "source_ids": [
+   44
+  ],
+  "evergreen": true,
+  "keywords": [
+   "inventory management",
+   "receipt scanning",
+   "AI document vision",
+   "trader workflow",
+   "stock audit"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 8,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.45
+ },
+ "piece": {
+  "hooks": [
+   "Stop manual stock matching. Use Vision AI for receipts.",
+   "Inventory audit taking hours? Try this Vision AI hack.",
+   "Stop typing delivery receipts. Let AI verify your stock."
+  ],
+  "chosen_hook": 2,
+  "hook_reason": "It addresses the specific pain point of inventory management time-waste and offers a concrete, modern solution that appeals to shop owners' desire for speed.",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Inventory audit taking hours? Try this Vision AI hack.",
+    "subtitle": "Stop manual data entry. Use vision-capable AI to compare paper receipts against your digital ledger in minutes.",
+    "body": "",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "quote",
+    "title": "Proof of concept",
+    "subtitle": "How big firms handle document heavy tasks",
+    "body": "Large firms already use AI to process thousands of pages of financial data and transaction documents to save time on manual review.",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "KPMG Canada... Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.",
+    "attribution": "KPMG Canada via OpenAI"
+   },
+   {
+    "kind": "steps",
+    "title": "The 3-step audit process",
+    "subtitle": "Use ChatGPT or Claude to verify your incoming stock deliveries",
+    "body": "Stop manual matching. Use the vision capabilities of modern AI to cross-reference your paper delivery challans against your stock list.",
+    "items": [
+     "Take a clear photo of your paper delivery receipt.",
+     "Upload the photo to your AI chat interface.",
+     "Paste your inventory list template and prompt the AI to compare."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "point",
+    "title": "The exact prompt to use",
+    "subtitle": "Keep it simple for accurate results",
+    "body": "Upload the image and paste this: 'Extract the item names and quantities from this receipt. Compare them against this list: [Paste Your List]. List any missing items or quantity mismatches.'",
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "checklist",
+    "title": "Before you start",
+    "subtitle": "Ensure accurate and secure processing",
+    "body": "AI helps, but it is not a replacement for your own final verification.",
+    "items": [
+     "Ensure the receipt photo is sharp and readable.",
+     "Double-check AI's math on high-value items.",
+     "Do not upload receipts containing sensitive customer personal data.",
+     "Verify the final count against your physical shelf stock."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   },
+   {
+    "kind": "summary",
+    "title": "Why this works",
+    "subtitle": "Practical efficiency for shop owners",
+    "body": "Save time on repetitive administrative tasks by delegating document comparison to AI tools.",
+    "items": [
+     "Reduces manual entry errors significantly.",
+     "Processes handwritten or typed receipts instantly.",
+     "Frees up your time for customer service.",
+     "Provides a quick audit trail for inventory."
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": [],
+    "myth": "",
+    "fact": "",
+    "quote": "",
+    "attribution": ""
+   }
+  ],
+  "caption": "Stop wasting your weekends matching paper delivery receipts against your stock register. If you run a shop or dealership, you know that manual data entry is where errors happen. Just like enterprise teams use AI to review complex financial documents, you can use vision-capable AI to compare your daily delivery notes to your inventory list. Take a photo, upload it, and ask the AI to spot the differences. It is not perfect—always double-check the final numbers—but it saves you from hours of repetitive work. Have you tried using AI to read your shop documents yet, or do you still prefer the physical ledger?",
+  "hashtags": [
+   "#inventorymanagement",
+   "#smallbusinessindia",
+   "#shopautomation",
+   "#retailtech"
+  ],
+  "keywords": [
+   "inventory management",
+   "delivery receipt",
+   "AI for business",
+   "stock audit",
+   "shop automation"
+  ],
+  "claims": [
+   {
+    "claim": "KPMG Canada's Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.",
+    "source_id": 44
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 9,
+   "natural_language": 8,
+   "accuracy": 7,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 9,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "KPMG Canada's Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.",
+    "supported": true,
+    "note": "The source material explicitly confirms this use case."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [
+   "The carousel relies on a source (OpenAI news) that is completely unrelated to the actual advice provided (inventory management). Using a corporate press release about a Toronto office opening to justify a 'hack' for Indian shop owners feels like a stretch and lacks a genuine connection to the source material provided.",
+   "The term 'Codex' is mentioned in the source, but Codex is a deprecated API/model for code generation, not a current tool for document review. Using it as a reference point for current AI capabilities is technically outdated."
+  ],
+  "fix_instructions": "1. Remove the 'Case Study' slide (Slide 2) as it is irrelevant to the practical advice being given and relies on a tenuous link to the source material. Replace it with a slide explaining the 'why' of Vision AI in simple terms. 2. Update the reference to 'Codex' to 'modern vision-capable AI models' to ensure technical accuracy. 3. Ensure the prompt on Slide 4 is clearly formatted as a copy-paste block to improve user experience."
+ },
+ "rules": [],
+ "reasons": [
+  "originality 7/10 (<8)",
+  "accuracy 7/10 (<8)"
+ ],
+ "meta": {
+  "ai_visuals": false,
+  "slides": 6
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/C1-2027-01-02/try2",
+ "attempt": 2,
+ "approved": false,
+ "hook": "Stop typing delivery receipts. Let AI verify your stock.",
+ "log": [
+  "attempt 1: fail {'hook': 5, 'originality': 4, 'practical_value': 5, 'natural_language': 6, 'accuracy': 4, 'narrative': 5, 'visual_integrity': 7, 'pacing': 6, 'brand_consistency': 7, 'publish_readiness': 4} ['hook 5/10 (<8)', 'originality 4/10 (<8)', 'practical_value 5/10 (<8)', 'natural_language 6/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 9, 'natural_language': 8, 'accuracy': 7, 'narrative': 8, 'visual_integrity': 9, 'pacing': 9, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'accuracy 7/10 (<8)']",
+  "attempt 3: fail {'hook': 6, 'originality': 4, 'practical_value': 4, 'natural_language': 5, 'accuracy': 7, 'narrative': 6, 'visual_integrity': 8, 'pacing': 6, 'brand_consistency': 7, 'publish_readiness': 4} ['hook 6/10 (<8)', 'originality 4/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 5/10 (<8)']"
+ ],
+ "material": "[44] OpenAI News — Opening an OpenAI Office in Canada\nURL: https://openai.com/index/opening-an-openai-office-in-canada\nOpening an OpenAI Office in Canada | OpenAI OpenAI December 22, 2026\nShare We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy.\nToronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity.\n“Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.”\n—George Osborne, Head of OpenAI for Countries\n“OpenAI’s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto’s global importance as a centre of AI research and innovation. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.”\n—Sonia Sennik, CEO of Creative Destruction Lab\n“We are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation. With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.”\n—Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade\nOpenAI’s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers. Loblaw ⁠ (opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves. KPMG Canada ⁠ (opens in a new window) has rolled out ChatGPT Enterprise to more than 3,000 employees, and its Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.\nThe office opening also builds on our partnership with Creative Destruction Lab ⁠ (opens in a new window) , which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses\nWe also partner with Village Media ⁠ (opens in a new window) , a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare.\nWe’re hiring in Toronto. Explore opportunities to join our team on our careers page ⁠ .",
+ "id": "C1-2027-01-02",
+ "caption_final": "Stop wasting your weekends matching paper delivery receipts against your stock register. If you run a shop or dealership, you know that manual data entry is where errors happen. Just like enterprise teams use AI to review complex financial documents, you can use vision-capable AI to compare your daily delivery notes to your inventory list. Take a photo, upload it, and ask the AI to spot the differences. It is not perfect—always double-check the final numbers—but it saves you from hours of repetitive work. Have you tried using AI to read your shop documents yet, or do you still prefer the physical ledger?\n\n#inventorymanagement #smallbusinessindia #shopautomation #retailtech"
+}

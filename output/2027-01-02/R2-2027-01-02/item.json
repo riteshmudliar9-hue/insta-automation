@@ -1,0 +1,274 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Plaud AI Voice Recorder Data Breach: Securing Audio Transcripts of Client Deals",
+  "angle": "Hardware AI recorders can get hacked; small business owners must enable encryption and local storage to prevent trade secret leaks.",
+  "audience_problem": "Traders and contractors recording client negotiation calls using AI gadgets risk having confidential deal notes exposed in hardware data breaches.",
+  "format": "problem_fix",
+  "medium": "reel",
+  "source_ids": [
+   10
+  ],
+  "evergreen": true,
+  "keywords": [
+   "Plaud AI",
+   "voice recorder breach",
+   "data security",
+   "meeting transcription",
+   "privacy audit"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 8,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.47
+ },
+ "piece": {
+  "hooks": [
+   "Client meetings record karne ke liye AI recorder use karte ho? Ruko.",
+   "AI voice recorder par private client deals record karna band karo.",
+   "Hardware AI recorder se client negotiation record karne ki galti mat karo.",
+   "Aapke AI recorder ki private recording leak ho sakti hai. Dekho.",
+   "Plaud AI recorder use karne wale traders ye data warning dekho."
+  ],
+  "chosen_hook": 0,
+  "hook_reason": "Directly targets business owners and contractors using trendy AI recording gadgets for meetings, creating an immediate reason to stop and listen.",
+  "title": "Plaud AI Voice Recorder Data Breach: Protecting Client Transcripts",
+  "scenes": [
+   {
+    "purpose": "Hook the viewer with a direct warning about meeting recorders",
+    "narration": "Client meetings record karne ke liye AI recorder use karte ho? Ruko.",
+    "on_screen": "AI Voice Recorder Warning",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Client Deal Audio Leak Risk",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Highlight the security breach from the verified source",
+    "narration": "Plaud ke 3 million users hain, par unke cloud par hacker attack hua.",
+    "on_screen": "Plaud Cloud Hack Report",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Plaud Recorder",
+     "AWS Cloud",
+     "Unauthorized Access"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Explain the exact data that was exposed",
+    "narration": "Hacker ne customer recordings, transcripts aur AI summaries access kar li.",
+    "on_screen": "Private Audio Transcripts Leaked",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Voice Recordings",
+     "Call Transcripts",
+     "AI Summaries"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Detail the remediation and notification process",
+    "narration": "Plaud affected users ko direct inform kar raha hai aur remediation ki.",
+    "on_screen": "AWS Cloud Access Remediated",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Direct In-App Notice",
+     "AWS Access Fixed",
+     "90 Days Free Service"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Provide concrete business advice for confidential deals",
+    "narration": "Rates aur vendor deals ki recordings cloud AI devices par mat bhejo.",
+    "on_screen": "Keep Deal Rates Offline",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "Cloud AI Gadget",
+    "right_label": "Safe Practice",
+    "rows": [
+     {
+      "left": "Auto cloud sync",
+      "right": "Local notes only"
+     },
+     {
+      "left": "Hacker access risk",
+      "right": "Trade secrets safe"
+     }
+    ]
+   },
+   {
+    "purpose": "Deliver call to action and comment hook",
+    "narration": "Comment AUDIT, main aapko audio recording safety checklist DM kar dunga.",
+    "on_screen": "Comment AUDIT For Checklist",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Secure Client Audio Data",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "Plaud AI voice recorder data breach explained: how to protect confidential client deal transcripts from cloud leaks. Popular AI hardware recorders like Plaud upload your meeting audio, summaries, and transcripts to cloud servers. When cloud storage suffers an unauthorized intrusion, confidential price negotiations and supplier talks can be exposed. Plaud confirmed that hackers accessed recordings and transcripts for a subset of their 3 million users before remediating AWS access. Avoid uploading raw supplier pricing or sensitive deal negotiations to third-party cloud recorders. Comment AUDIT for our audio safety checklist.",
+  "hashtags": [
+   "#DataSecurity",
+   "#SmallBusinessIndia",
+   "#PlaudAI",
+   "#DataBreach",
+   "#BusinessPrivacy"
+  ],
+  "keywords": [
+   "Plaud AI recorder",
+   "data breach audio",
+   "client meeting privacy",
+   "voice recorder security",
+   "cloud transcription leak"
+  ],
+  "claims": [
+   {
+    "claim": "Plaud announced a data breach where an unauthorized actor accessed customer data.",
+    "source_id": 10
+   },
+   {
+    "claim": "Plaud says it has over 3 million users worldwide.",
+    "source_id": 10
+   },
+   {
+    "claim": "Certain recordings, transcriptions, and AI summaries belonging to a subset of customers were accessed by an unauthorized actor.",
+    "source_id": 10
+   },
+   {
+    "claim": "The unauthorized access was to Plaud's AWS cloud storage, which independent cybersecurity experts confirmed has been remediated.",
+    "source_id": 10
+   },
+   {
+    "claim": "Plaud notifies affected customers directly via the app, reveals which files were accessed, and offers 90 extra days of service free.",
+    "source_id": 10
+   }
+  ],
+  "dm_keyword": "AUDIT",
+  "dm_text": "Plaud AI recorder breach alert and audio safety checklist:\n\n1. Incident detail: Plaud reported a cybersecurity incident where an unauthorized actor accessed customer recordings, transcripts, and AI summaries stored on AWS cloud storage.\n2. In-app checks: Plaud stated it will notify affected customers directly inside the Plaud application to show which specific files were accessed, along with 90 free days of service.\n3. Risk check: Avoid uploading trade secrets, tender quotes, or supplier rate negotiations to cloud-synced hardware recorders.\n4. Device boundary: Keep sensitive commercial deal notes on local, offline storage rather than automatic third-party cloud processing."
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 8,
+   "practical_value": 7,
+   "natural_language": 8,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 9,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 8
+  },
+  "claims": [
+   {
+    "claim": "Plaud announced a data breach where an unauthorized actor accessed customer data.",
+    "supported": true,
+    "note": "Supported directly by the source article."
+   },
+   {
+    "claim": "Plaud says it has over 3 million users worldwide.",
+    "supported": true,
+    "note": "Supported directly by the source article."
+   },
+   {
+    "claim": "Certain recordings, transcriptions, and AI summaries belonging to a subset of customers were accessed by an unauthorized actor.",
+    "supported": true,
+    "note": "Supported directly by the source article."
+   },
+   {
+    "claim": "The unauthorized access was to Plaud's AWS cloud storage, which independent cybersecurity experts confirmed has been remediated.",
+    "supported": true,
+    "note": "Supported directly by the source article."
+   },
+   {
+    "claim": "Plaud notifies affected customers directly via the app, reveals which files were accessed, and offers 90 extra days of service free.",
+    "supported": true,
+    "note": "Supported directly by the source article."
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [],
+  "issues": [],
+  "fix_instructions": "The content is ready to publish. Keep monitoring community comments for questions on offline local transcription alternatives."
+ },
+ "rules": [],
+ "reasons": [
+  "practical_value 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 34.0,
+  "voice": "edge",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R2-2027-01-02/try1/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R2-2027-01-02/try1/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R2-2027-01-02/try1/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R2-2027-01-02/try1/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R2-2027-01-02/try1/scene_05.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R2-2027-01-02/try1/scene_06.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   5.86,
+   5.6,
+   5.73,
+   5.69,
+   5.57,
+   5.6
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R2-2027-01-02/try1",
+ "attempt": 1,
+ "approved": false,
+ "hook": "Client meetings record karne ke liye AI recorder use karte ho? Ruko.",
+ "log": [
+  "attempt 1: fail {'hook': 8, 'originality': 8, 'practical_value': 7, 'natural_language': 8, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 8} ['practical_value 7/10 (<8)']",
+  "attempt 2: fail {'hook': 8, 'originality': 7, 'practical_value': 7, 'natural_language': 8, 'accuracy': 8, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['originality 7/10 (<8)', 'practical_value 7/10 (<8)', 'visual_integrity 7/10 (<8)', 'unsupported claims: 3M+ users at risk (as shown on Scene 4 header).']",
+  "attempt 3: fail {'hook': 7, 'originality': 7, 'practical_value': 6, 'natural_language': 7, 'accuracy': 8, 'narrative': 7, 'visual_integrity': 6, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 6} ['scene 4: compare needs rows', 'hook 7/10 (<8)', 'originality 7/10 (<8)', 'practical_value 6/10 (<8)']",
+  "attempt 4: fail {'hook': 8, 'originality': 6, 'practical_value': 6, 'natural_language': 7, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 8, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 2 narration 19 words (want 4-14)', 'originality 6/10 (<8)', 'practical_value 6/10 (<8)', 'natural_language 7/10 (<8)']"
+ ],
+ "material": "[10] The Verge AI — Plaud says a hacker may have accessed your private recordings and conversations\nURL: https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder\nPlaud says a hacker may have accessed your private recordings and conversations | The Verge Skip to main content The homepage The Verge The Verge logo. The homepage The Verge The Verge logo. Notifications Notifications Hamburger Navigation Button Navigation Drawer The Verge The Verge logo. Login / Sign Up\nComments Loading comments Getting the conversation ready... Tech\nSean Hollister Jan 1, 2027, 9:08 PM UTC Link\nSean Hollister is a senior editor and founding member of The Verge who covers gadgets, games, and toys. He spent 15 years editing the likes of CNET, Gizmodo, and Engadget. Has someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data.\nPlaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide.\nOn December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”\nPlaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out.\nThe company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” the company writes. It’ll also offer you 90 extra days of Plaud’s services for free.\nBut that only helps if you’re a Plaud customer, instead of someone who was recorded by Plaud. As we’ve discussed again and again, you can’t opt-out of being recorded by devices like these.\nEverything is spying on you and there’s no opting out\nPrivacy laws can’t keep up with ‘luxury surveillance’\nVergecast: Everything’s recording everybody. What now?\nVergecast: The AI wearables are always listening\nMy therapist thinks I should chuck the Amazon Bee Frontier out a window\nPlaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts,” that it is fully complying with authorities, and that the service is now safe:\nPlaud devices remain secure and Plaud’s global operations have continued without disruption. Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated.\nYou can read the company’s full support page here , but note that it’s missing some of the answers you deserve. We do not know how many customers or files were affected, how long hackers had access before Plaud noticed, or what might have been done with the files.\nPlaud would not answer those questions when we got in touch today.\nGoogle raises Pixel 11 prices by up to $350\nAnthropic says it ‘unintentionally’ sent chat and location data to a third party\nMercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas\nBela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain\nThe Verge The Verge logo. Sign in to see your notifications or create an account to join the conversation.",
+ "id": "R2-2027-01-02",
+ "caption_final": "Plaud AI voice recorder data breach explained: how to protect confidential client deal transcripts from cloud leaks. Popular AI hardware recorders like Plaud upload your meeting audio, summaries, and transcripts to cloud servers. When cloud storage suffers an unauthorized intrusion, confidential price negotiations and supplier talks can be exposed. Plaud confirmed that hackers accessed recordings and transcripts for a subset of their 3 million users before remediating AWS access. Avoid uploading raw supplier pricing or sensitive deal negotiations to third-party cloud recorders. Comment AUDIT for our audio safety checklist.\n\n#DataSecurity #SmallBusinessIndia #PlaudAI #DataBreach #BusinessPrivacy"
+}

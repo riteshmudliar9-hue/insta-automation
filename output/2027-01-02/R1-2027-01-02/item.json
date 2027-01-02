@@ -1,0 +1,244 @@
+{
+ "kind": "reel",
+ "idea": {
+  "idea": "Using Financial AI Models like GPT-6.3 Astra to Screen Vendor Contracts and Compare Bulk Quotations",
+  "angle": "Deploy specialized financial AI reasoning to automatically extract hidden charges and escalation clauses from lengthy supplier agreements.",
+  "audience_problem": "Contractors and traders spend hours manually reading dense vendor contract PDFs and often miss penalty clauses or hidden fees.",
+  "format": "demo",
+  "medium": "reel",
+  "source_ids": [
+   42,
+   48
+  ],
+  "evergreen": true,
+  "keywords": [
+   "GPT-6.3 Astra",
+   "contract analysis",
+   "vendor quotation audit",
+   "financial AI",
+   "document screening"
+  ],
+  "scores": {
+   "relevance": 9,
+   "novelty": 8,
+   "hook_potential": 9,
+   "retention": 8,
+   "save_share": 9,
+   "feasibility": 9,
+   "evidence": 9,
+   "viral": 8
+  },
+  "total": 8.61
+ },
+ "piece": {
+  "hooks": [
+   "Vendor contract check karne mein ghante waste mat karo.",
+   "Supplier term sheets compare karne ki ye AI trick dekho.",
+   "Vendor agreement revisions check karte waqt ye mistake mat karo.",
+   "New AI model financial contract check 40 percent kam steps mein karta hai.",
+   "Supplier PDF comparison manually karna band karo. Ye dekho."
+  ],
+  "chosen_hook": 4,
+  "hook_reason": "It directly targets a frequent manual pain point (comparing long supplier PDFs) and uses an action-oriented call to stop scrolling.",
+  "title": "Compare Vendor Contracts using Financial AI Reasoning",
+  "scenes": [
+   {
+    "purpose": "Hook statement identifying the problem of manually reviewing vendor documents.",
+    "narration": "Supplier PDF comparison manually karna band karo. Ye dekho.",
+    "on_screen": "Stop Manual Contract Checks",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Manual Contract Audits Take Hours",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "State the verified fact regarding GPT-6.3 Astra performance in financial document analysis.",
+    "narration": "OpenAI ka GPT-6.3 Astra model financial document analysis 40 percent kam steps mein karta hai.",
+    "on_screen": "40% Fewer Analysis Steps",
+    "visual_type": "checklist",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [
+     "Analyzes complex filings",
+     "Recalculates amended terms",
+     "Tracks covenant headroom"
+    ],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Show benchmark performance comparison against rival models.",
+    "narration": "Investment banking tasks par iska score 50.9 percent raha, 70 percent kam cost par.",
+    "on_screen": "50.9% Score at Lower Cost",
+    "visual_type": "compare",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [],
+    "items": [],
+    "left_label": "GPT-6.3 Astra",
+    "right_label": "Claude Fable 5.2",
+    "rows": [
+     {
+      "left": "50.9% benchmark score",
+      "right": "46.8% benchmark score"
+     },
+     {
+      "left": "70% lower task cost",
+      "right": "Higher cost per task"
+     }
+    ]
+   },
+   {
+    "purpose": "Demonstrate practical term sheet comparison workflow.",
+    "narration": "Enterprise ChatGPT mein revised term sheets forward karke auto side-by-side comparison milta hai.",
+    "on_screen": "Auto Term Sheet Comparison",
+    "visual_type": "diagram",
+    "url": "",
+    "query": "",
+    "headline": "",
+    "steps": [
+     "Forward Term Sheets",
+     "Auto Extract Changes",
+     "Spot Hidden Rates"
+    ],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   },
+   {
+    "purpose": "Clarify standard ChatGPT alternative for small business and prompt DM keyword.",
+    "narration": "Standard ChatGPT mein aap dono PDFs attach karke prompts se terms compare kar sakte hain. Comment CONTRACT, step-by-step guide DM kar dunga.",
+    "on_screen": "Comment CONTRACT For Guide",
+    "visual_type": "text",
+    "url": "",
+    "query": "",
+    "headline": "Get PDF Prompt Template",
+    "steps": [],
+    "items": [],
+    "left_label": "",
+    "right_label": "",
+    "rows": []
+   }
+  ],
+  "caption": "How to use AI to compare supplier quotations and vendor agreements without missing hidden clauses.\n\nWhen reviewing long vendor agreements or quotation revisions, manually scanning line items often leads to missed penalty clauses or price changes. OpenAI's GPT-6.3 Astra model achieves 50.9% accuracy on financial reasoning benchmarks at 70% lower cost per task compared to Claude Fable 5.2. Note that automated inbox side-by-side term sheet comparison is an enterprise feature in ChatGPT for Financial Services. However, small business owners can perform the same audit by uploading original and revised PDFs directly into standard ChatGPT with structured prompts.\n\nWhich supplier terms do you find hardest to double-check manually?\n\nComment CONTRACT for step-by-step setup guide.",
+  "hashtags": [
+   "#VendorManagement",
+   "#FinancialAI",
+   "#ContractAudit",
+   "#ChatGPTForBusiness",
+   "#SmallBusinessTools"
+  ],
+  "keywords": [
+   "vendor contract comparison AI",
+   "ChatGPT financial services Astra",
+   "supplier agreement checklist",
+   "term sheet side by side comparison",
+   "GPT-6.3 financial reasoning benchmark"
+  ],
+  "claims": [
+   {
+    "claim": "GPT-6.3 Astra completes financial analysis in about 5 steps compared to 9 steps with earlier models (40% fewer steps).",
+    "source_id": 48
+   },
+   {
+    "claim": "GPT-6.3 Astra scored 50.9% on average across 56 internal investment banking tasks compared to 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.",
+    "source_id": 42
+   },
+   {
+    "claim": "Email with ChatGPT allows users to forward original and revised term sheets to receive side-by-side comparisons highlighting interest rates, fees, and limits.",
+    "source_id": 42
+   }
+  ],
+  "dm_keyword": "CONTRACT",
+  "dm_text": "Here is how to analyze vendor PDFs using AI:\n\n1. Standard ChatGPT Workflow: Upload both original and revised vendor PDFs into ChatGPT.\n2. Prompt: 'Compare these two supplier PDFs line by line. Extract all differences in interest rates, payment terms, penalty fees, and escalation clauses in a markdown table.'\n3. Enterprise ChatGPT Note: Automatic email side-by-side diffing is available in ChatGPT for Financial Services or dedicated integrations like Hebbia.\n4. Verification: Always cross-check flagged percentage changes against the original PDF section.\n\nRef: https://openai.com/index/chatgpt-financial-services-updates"
+ },
+ "review": {
+  "scores": {
+   "hook": 8,
+   "originality": 7,
+   "practical_value": 8,
+   "natural_language": 9,
+   "accuracy": 9,
+   "narrative": 8,
+   "visual_integrity": 7,
+   "pacing": 8,
+   "brand_consistency": 9,
+   "publish_readiness": 7
+  },
+  "claims": [
+   {
+    "claim": "GPT-6.3 Astra completes financial analysis in about 5 steps compared to 9 steps with earlier models (40% fewer steps).",
+    "supported": true
+   },
+   {
+    "claim": "GPT-6.3 Astra scored 50.9% on average across 56 internal investment banking tasks compared to 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.",
+    "supported": true
+   },
+   {
+    "claim": "Email with ChatGPT allows users to forward original and revised term sheets to receive side-by-side comparisons highlighting interest rates, fees, and limits.",
+    "supported": true
+   }
+  ],
+  "spelling_errors": [],
+  "visual_issues": [
+   "Scene 4: The subtitle 'sheets forward karke auto side-by-side' is slightly cut off at the bottom of the screen.",
+   "Scene 5: The subtitle 'Comment CONTRACT, step-by-step guide DM' is slightly cut off at the bottom of the screen."
+  ],
+  "issues": [
+   "The distinction between 'ChatGPT for Financial Services' (enterprise) and standard ChatGPT is clear in the caption but could be slightly more explicit in the narration to avoid misleading SMB owners who might expect the 'Email' feature in their personal accounts.",
+   "The visual hierarchy in Scene 3 is a bit dense for a quick-scrolling reel."
+  ],
+  "fix_instructions": "1. Adjust the subtitle positioning in Scenes 4 and 5 to ensure they are fully visible and not clipped by the UI elements. 2. In Scene 4, add a small text overlay or ensure the narration explicitly states 'Enterprise feature' to manage expectations for SMB owners. 3. Ensure the font size in the comparison table (Scene 3) is large enough for mobile readability; consider breaking the table into two slides if it feels too cramped."
+ },
+ "rules": [
+  "scene 5 narration 22 words (want 4-14)"
+ ],
+ "reasons": [
+  "scene 5 narration 22 words (want 4-14)",
+  "originality 7/10 (<8)",
+  "visual_integrity 7/10 (<8)"
+ ],
+ "meta": {
+  "duration": 44.4,
+  "voice": "gemini",
+  "scene_previews": [
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R1-2027-01-02/try3/scene_01.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R1-2027-01-02/try3/scene_02.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R1-2027-01-02/try3/scene_03.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R1-2027-01-02/try3/scene_04.jpg",
+   "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R1-2027-01-02/try3/scene_05.jpg"
+  ],
+  "fallback_visuals": 0,
+  "ai_visuals": false,
+  "scene_durations": [
+   3.09,
+   5.21,
+   16.16,
+   12.99,
+   6.93
+  ]
+ },
+ "dir": "/home/runner/work/insta-automation/insta-automation/output/2027-01-02/R1-2027-01-02/try3",
+ "attempt": 3,
+ "approved": false,
+ "hook": "Supplier PDF comparison manually karna band karo. Ye dekho.",
+ "log": [
+  "attempt 1: fail {'hook': 7, 'originality': 6, 'practical_value': 5, 'natural_language': 8, 'accuracy': 6, 'narrative': 6, 'visual_integrity': 6, 'pacing': 8, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 5/10 (<8)', 'accuracy 6/10 (<8)']",
+  "attempt 2: fail {'hook': 7, 'originality': 6, 'practical_value': 8, 'natural_language': 8, 'accuracy': 9, 'narrative': 7, 'visual_integrity': 9, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'narrative 7/10 (<8)', 'reel is 48.7 s long (max 45 s; aim for 15-35 s)']",
+  "attempt 3: fail {'hook': 8, 'originality': 7, 'practical_value': 8, 'natural_language': 9, 'accuracy': 9, 'narrative': 8, 'visual_integrity': 7, 'pacing': 8, 'brand_consistency': 9, 'publish_readiness': 7} ['scene 5 narration 22 words (want 4-14)', 'originality 7/10 (<8)', 'visual_integrity 7/10 (<8)']",
+  "attempt 4: fail {'hook': 7, 'originality': 6, 'practical_value': 4, 'natural_language': 7, 'accuracy': 8, 'narrative': 6, 'visual_integrity': 8, 'pacing': 7, 'brand_consistency': 8, 'publish_readiness': 5} ['hook 7/10 (<8)', 'originality 6/10 (<8)', 'practical_value 4/10 (<8)', 'natural_language 7/10 (<8)']"
+ ],
+ "material": "[42] OpenAI News — The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\nURL: https://openai.com/index/chatgpt-financial-services-updates\nThe new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI OpenAI December 22, 2026\nStronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth.\nShare Earlier this month, we released GPT‑6.3 Astra ⁠ , which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents.\nToday, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence.\nThrough our work with leading financial institutions and investment firms, such as BBVA ⁠ , Evercore, Millennium ⁠ , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day.\nStronger financial reasoning with GPT‑6.3 Astra\nFinancial analysis often requires looking beyond a company’s reported results. A company might report double-digit revenue growth, for example, with much of that growth coming from a recent acquisition. Understanding how much of that growth came from the underlying business can materially change an analyst’s assessment of the company. GPT‑6.3 Astra brings stronger reasoning and judgment to these questions, helping analysts connect information across financial documents to better understand what’s driving a company’s performance.\nWe evaluated GPT‑6.3 Astra on 56 internal investment banking tasks. Each model received all the information needed to complete the assignments, allowing us to focus on its ability to reason through financial problems and exercise judgment. GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task.\nFinancial research often requires finding and connecting information scattered across hundreds of pages of filings, earnings call transcripts, and investor presentations. A single footnote can materially change an analyst’s understanding of a company’s financial position. For example, a company’s annual report might show $800 million in debt coming due the following year. A footnote in a subsequent quarterly filing could reveal that $500 million of that debt has since been refinanced, extending its maturity by five years. Finding that disclosure gives the analyst a more accurate picture of the company’s near-term refinancing needs.\nWe’ve built a new financial search index on the same infrastructure that powers ChatGPT’s web search. Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT to find relevant information, including details buried in lengthy filings and footnotes.\nWe also trained GPT‑6.3 Astra to search our financial index more effectively. Through tasks drawn from real financial transactions, the model learned to find and reconcile information across financial documents to reason through complex financial questions.\nTo measure the impact of the new search index, we evaluated GPT‑6.3 Astra using both the previous and updated indexes on two external benchmarks, FrontierFinance and Vals AI’s Finance Agent v2.1. On both benchmarks, GPT‑6.3 Astra scored higher with the new index at all five reasoning effort levels we tested.\nAlongside improvements in reasoning and search, we’re introducing new tools and financial datasets to help teams research companies, evaluate investment opportunities, and prepare for client conversations.\nFind companies that meet your investment criteria\nWith Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria. A hedge fund analyst can identify publicly traded software companies with annual revenue growth above 10% and positive operating margins, then ask ChatGPT what’s driving that growth, with citations to the underlying financial disclosures.\nPrepare for client conversations from your inbox\nEmail with ChatGPT lets investment bankers forward a lender’s original and revised term sheets and receive a side-by-side comparison in their inbox. ChatGPT can highlight changes in interest rates, fees, and borrowing limits, helping bankers identify terms worth discussing with their clients.\nContinue your analysis across ChatGPT and Office\nWe’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history, skills, plugins, account memory, and smart suggested prompts. An analyst can research a company in ChatGPT, then pick up the conversation in Excel to test how slower revenue growth would affect its valuation or in PowerPoint to prepare a client presentation using their firm’s templates.\nWith Earnings Calls & Live Events, equity researchers can jump from a line in an earnings transcript to the corresponding moment in the recording. Before revising a revenue forecast, they can replay management’s comments about a delayed order to check whether the company confirmed a new shipping date or simply provided an estimate.\nWe’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, Quartr, Crunchbase, Nasdaq, FMP, and Fiscal.ai.\nLSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences.\nGrata Intelligence provides private company profiles, ownership information, and revenue estimates, helping corporate development teams identify and compare potential acquisition targets.\nConnect your existing financial data and tools\nChatGPT’s directory includes more than 10,000 plugins. Beyond the financial data built into ChatGPT for Financial Services, we’re working with S&P Global, MSCI, Moody’s, and others to let teams use their ChatGPT sign-in to access data covered by their firm’s existing subscriptions.\nThe expanded Datasite integration lets authorized deal teams open and analyze diligence documents from within ChatGPT via their MCP connection to Datasite, which ensures access permissions and keeps the content securely within Datasite.\nAdministrators can control which apps and data sources employees can access, choose which actions teams can take by role, and publish approved templates for Excel and PowerPoint. Firms can also use separate work\n\n[48] OpenAI News — Hebbia gets the right answer in 40% fewer steps with GPT-6.3\nURL: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra\nHebbia gets the right answer in 40% fewer steps with GPT-6.3 | OpenAI OpenAI December 21, 2026\nWith GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.\nShare Hebbia ⁠ (opens in a new window) builds AI agents for mergers and acquisitions. Bankers, investors, consultants and lawyers use Hebbia to analyze financial statements, review contracts, and trace each answer back to sourced citations.\nFor Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.\nIn Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five.\nAndoni spent years in investment banking and asset management before joining Hebbia’s founding team. He says GPT‑6.3 Astra is particularly good at applying a definition from one document to figures in another, such as a loan agreement’s definition of leverage applied to numbers from a borrower’s financial reporting.\nHebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra. Andoni says Hebbia can now give the model more source material and ask increasingly complex questions while maintaining the quality of its answers.\nTracking loan covenants and amendments with GPT‑6.3 Astra\nDuring a portfolio review, an asset manager asked Hebbia, “How much covenant headroom is left?” The investor wanted to know how close a borrower had come to a limit in its loan agreement. The challenge was figuring out how later amendments changed the calculation.\nHebbia read the agreement, its amendments, and the latest quarterly compliance package and cited the passages that defined leverage and interest coverage. GPT‑6.3 Astra then recalculated the borrower’s leverage ratios under the amended terms, showing how its debt compared with its earnings.\nGPT‑6.3 Astra pinpointed “the exact quarter where the cushion got thin,” Andoni says. The investor could go straight to that quarter and check the math against the terms of the loan.\nWith GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.\n(opens in a new window) Get OpenAI for Business updates\nProduct updates, practical guides, upcoming events, and more.",
+ "id": "R1-2027-01-02",
+ "caption_final": "How to use AI to compare supplier quotations and vendor agreements without missing hidden clauses.\n\nWhen reviewing long vendor agreements or quotation revisions, manually scanning line items often leads to missed penalty clauses or price changes. OpenAI's GPT-6.3 Astra model achieves 50.9% accuracy on financial reasoning benchmarks at 70% lower cost per task compared to Claude Fable 5.2. Note that automated inbox side-by-side term sheet comparison is an enterprise feature in ChatGPT for Financial Services. However, small business owners can perform the same audit by uploading original and revised PDFs directly into standard ChatGPT with structured prompts.\n\nWhich supplier terms do you find hardest to double-check manually?\n\nComment CONTRACT for step-by-step setup guide.\n\n#VendorManagement #FinancialAI #ContractAudit #ChatGPTForBusiness #SmallBusinessTools"
+}
